@@ -6,6 +6,7 @@ import 'dart:convert';
 
 import 'package:xajjapp/core/content/content_bundle.dart';
 import 'package:xajjapp/core/content/content_issue.dart';
+import 'package:xajjapp/core/content/content_models.dart';
 import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/content/content_validator.dart';
 
@@ -94,6 +95,11 @@ Map<String, Object?> _guide(String ritual, List<Map<String, Object?>> steps) =>
         'id': 'guide_$ritual',
         'ritual': ritual,
         'title': tri(ritual),
+        if (ritual.startsWith('hajj_'))
+          'comparison': {
+            for (final String row in Guide.comparisonRows)
+              row: row == 'tawaf' ? null : tri('CMP $row'),
+          },
         'steps': steps,
         'review': approved(),
       },

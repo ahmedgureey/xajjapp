@@ -6,6 +6,8 @@ import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
+import '../helpers/test_app.dart';
+
 /// Every screen (Phase 05 routes included), in every language, both themes, on a small phone at
 /// 200% text. Any overflow or exception fails.
 void main() {
@@ -20,6 +22,13 @@ void main() {
     AppRoutes.umrah,
     AppRoutes.hajj,
     '/guides/hajj/tamattu',
+    '/guides/hajj/qiran',
+    '/guides/hajj/ifrad',
+    AppRoutes.hajjCompare,
+    '/step/tamattu_ihram_umrah',
+    '/step/tamattu_arafah',
+    '/step/qiran_sai_early',
+    '/step/ifrad_day13',
     AppRoutes.duas,
     '/dua/sample_dua',
     AppRoutes.tools,
@@ -60,6 +69,7 @@ void main() {
               'settings.v1': '{"v":1,"locale":"$code","theme":"$theme"}',
             }),
           );
+          await preloadContent(tester, services);
           await tester.pumpWidget(const SizedBox());
           await tester.pumpWidget(
             HagahaApp(services: services, initialLocation: route),

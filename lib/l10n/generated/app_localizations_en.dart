@@ -700,4 +700,84 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get hajjCompareTitle => 'Compare the Hajj types';
+
+  @override
+  String get hajjCompareHint => 'Intention, ihram, tawaf, sa’i and hady';
+
+  @override
+  String comparisonRow(String row) {
+    String _temp0 = intl.Intl.selectLogic(row, {
+      'intention': 'Intention',
+      'ihram': 'Ihram',
+      'umrah': 'Umrah',
+      'tawaf': 'Tawaf',
+      'sai': 'Sa’i',
+      'hady': 'Hady',
+      'sequence': 'Order of the rites',
+      'other': 'Other',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String hajjTypeShort(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'Umrah before Hajj',
+      'qiran': 'Hajj and Umrah in one ihram',
+      'ifrad': 'Hajj only',
+      'other': 'Hajj',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get chooseHajjType => 'Choose your Hajj type';
+
+  @override
+  String openGuideOf(String name) {
+    return 'Open guide: $name';
+  }
+
+  @override
+  String get rulingPendingReview => 'The ruling awaits scholarly review.';
+
+  @override
+  String get sectionMeaning => 'Meaning';
+
+  @override
+  String get sectionIntention => 'Intention';
+
+  @override
+  String get sectionTimeline => 'Hajj timeline';
+
+  @override
+  String get stepWhatToDo => 'What to do';
+
+  @override
+  String get sectionDuas => 'Duas and Adhkar';
+
+  @override
+  String get duasPendingBody =>
+      'Duas for this step will be added once their wording and source are verified.';
+
+  @override
+  String get sectionClassification => 'Ruling';
+
+  @override
+  String get sectionWarnings => 'Important warnings';
+
+  @override
+  String get sectionOrderNote => 'Order and timing';
+
+  @override
+  String get draftContentNotice =>
+      'These instructions are a draft not yet checked by scholars. Confirm with a scholar before relying on them.';
+
+  @override
+  String stepDayLocation(String day, String location) {
+    return '$day · $location';
+  }
 }

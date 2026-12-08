@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "religious_sources",
-  "contentVersion": "0.1.0-dev",
+  "contentVersion": "0.2.0-dev",
   "note": "Source and reviewer registry. Bibliographic entries only. Editions, numbering schemes, translations and reviewers must be chosen and confirmed by the religious board before any text is imported.",
   "sources": [
     {

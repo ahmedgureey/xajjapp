@@ -1,0 +1,281 @@
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../../core/content/content_models.dart';
+import '../../../core/content/content_repository.dart';
+import '../../../core/content/content_types.dart';
+import '../../../core/theme/design_tokens.dart';
+import '../../../l10n/l10n.dart';
+import '../../../navigation/app_routes.dart';
+import '../../../shared/widgets/widgets.dart';
+
+/// S10 for a Hajj step, from `hajj_<type>.json`: title and position, day
+/// and place, illustration area, instructions, duas, ruling, evidence,
+/// order and timing, common mistakes, warnings, previous / next.
+///
+/// Sections without reviewed content show their pending state. Nothing is
+/// filled in by the app itself.
+class HajjStepPage extends StatelessWidget {
+  const HajjStepPage({
+    super.key,
+    required this.ritual,
+    required this.step,
+    required this.content,
+  });
+
+  final String ritual;
+  final GuideStep step;
+  final ContentSnapshot content;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = context.l10n;
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    final String locale = Localizations.localeOf(context).languageCode;
+    final List<GuideStep> steps = content.stepsOf(ritual);
+    final int index = steps.indexWhere((s) => s.id == step.id);
+    final String title = step.title.pick(locale) ?? step.id;
+    final Guide? guide = content.guide(ritual);
+    final GuideSection? section = guide?.section(step.sectionId);
+    final String? day = section?.day.pick(locale);
+    final String? location = step.location.pick(locale);
+    final String? condition = step.condition.pick(locale);
+    final String? orderNote = step.orderNote.pick(locale);
+    final List<String> instructions = [
+      for (final LocalizedText i in step.instructions) ?i.pick(locale),
+    ];
+    final List<String> actions = [
+      for (final LocalizedText a in step.actions) ?a.pick(locale),
+    ];
+    final List<String> warnings = [
+      for (final LocalizedText w in step.warnings) ?w.pick(locale),
+    ];
+    final StepRuling? ruling = content.rulingForStep(step.id);
+    final List<Mistake> mistakes = content.mistakesForStep(step.id);
+
+    return AppScrollPage(
+      screenId: 'S10',
+      title: title,
+      overline: l10n.stepOfTotal(index + 1, steps.length),
+      children: [
+        Semantics(
+          label: l10n.stepOfTotal(index + 1, steps.length),
+          excludeSemantics: true,
+          child: ClipRRect(
+            borderRadius: AppRadius.pillAll,
+            child: LinearProgressIndicator(
+              value: steps.isEmpty ? 0 : (index + 1) / steps.length,
+            ),
+          ),
+        ),
+        const SizedBox(height: AppSpacing.md),
+        if (content.needsLabel(step.review)) ...[
+          const DraftContentNotice(),
+          const SizedBox(height: AppSpacing.md),
+        ],
+        Row(
+          key: const ValueKey('step-day-location'),
+          children: [
+            if (step.icon != null) ...[
+              SvgIconBadge(step.icon!),
+              const SizedBox(width: AppSpacing.sm),
+            ],
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (section != null)
+                    Text(
+                      section.title.pick(locale) ?? section.id,
+                      style: t.titleSmall,
+                    ),
+                  if (day != null || location != null)
+                    Text(
+                      l10n.stepDayLocation(day ?? '', location ?? ''),
+                      style: t.bodyMedium!.copyWith(color: p.goldText),
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+        if (condition != null) ...[
+          const SizedBox(height: AppSpacing.sm),
+          InfoNote(key: const ValueKey('step-condition'), text: condition),
+        ],
+        const SizedBox(height: AppSpacing.md),
+        // Not mirrored in Arabic: ritual directions must stay as they are.
+        Directionality(
+          textDirection: TextDirection.ltr,
+          child: IllustrationContainer(
+            semanticLabel: l10n.illustrationPlaceholderLabel(title),
+            approved: false,
+            placeholderText: l10n.illustrationPending,
+            aspectRatio: 16 / 9,
+          ),
+        ),
+        SectionHeader(title: l10n.howToDoIt),
+        if (instructions.isEmpty && actions.isEmpty)
+          const PendingSection()
+        else ...[
+          for (final String i in instructions)
+            Padding(
+              padding: const EdgeInsets.only(bottom: AppSpacing.xs),
+              child: Text(i, style: t.bodyLarge),
+            ),
+          if (actions.isNotEmpty) ...[
+            const SizedBox(height: AppSpacing.xs),
+            InstructionCard(
+              key: const ValueKey('step-actions'),
+              title: l10n.stepWhatToDo,
+              items: actions,
+            ),
+          ],
+        ],
+        SectionHeader(title: l10n.sectionDuas),
+        if (step.duaIds.isEmpty)
+          PendingSection(
+            key: const ValueKey('step-duas-pending'),
+            text: l10n.duasPendingBody,
+            icon: AppIcons.duas,
+          )
+        else
+          for (final String id in step.duaIds) ...[
+            AppListCard(
+              title: content.bundle.duas[id]?.title.pick(locale) ?? id,
+              leading: const SvgIconBadge('duas'),
+              onTap: () => context.push(AppRoutes.dua(id)),
+            ),
+            const ListGap(),
+          ],
+        SectionHeader(title: l10n.sectionClassification),
+        if (ruling == null)
+          PendingSection(
+            key: const ValueKey('step-ruling-pending'),
+            text: l10n.rulingPendingReview,
+          )
+        else
+          AppSurface(
+            key: const ValueKey('step-ruling'),
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (content.needsLabel(ruling.review))
+                  const Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: ReviewStatusLabel(),
+                  ),
+                for (final RulingPosition pos in ruling.positions)
+                  RulingPositionLine(position: pos, content: content),
+              ],
+            ),
+          ),
+        SectionHeader(title: l10n.evidenceTitle),
+        EvidenceSection(stepId: step.id),
+        if (orderNote != null) ...[
+          SectionHeader(title: l10n.sectionOrderNote),
+          InfoNote(key: const ValueKey('step-order-note'), text: orderNote),
+        ],
+        SectionHeader(title: l10n.commonMistakes),
+        if (mistakes.isEmpty)
+          const PendingSection()
+        else
+          for (final Mistake m in mistakes) ...[
+            _MistakeCard(mistake: m, locale: locale),
+            const ListGap(),
+          ],
+        if (warnings.isNotEmpty) ...[
+          SectionHeader(title: l10n.sectionWarnings),
+          for (final String w in warnings) _Warning(text: w),
+        ],
+        const SizedBox(height: AppSpacing.lg),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: index > 0
+                  ? AppButton.secondary(
+                      key: const ValueKey('step-previous'),
+                      label: l10n.previousStep,
+                      onPressed: () =>
+                          context.replace(AppRoutes.step(steps[index - 1].id)),
+                    )
+                  : const SizedBox.shrink(),
+            ),
+            const SizedBox(width: AppSpacing.sm),
+            Expanded(
+              child: index >= 0 && index < steps.length - 1
+                  ? AppButton(
+                      key: const ValueKey('step-next'),
+                      label: l10n.nextStep,
+                      onPressed: () =>
+                          context.replace(AppRoutes.step(steps[index + 1].id)),
+                    )
+                  : const SizedBox.shrink(),
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+class _Warning extends StatelessWidget {
+  const _Warning({required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.xs),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(AppIcons.warning, color: p.error, size: AppSizes.iconMd),
+          const SizedBox(width: AppSpacing.xs),
+          Expanded(
+            child: Text(text, style: Theme.of(context).textTheme.bodyLarge),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _MistakeCard extends StatelessWidget {
+  const _MistakeCard({required this.mistake, required this.locale});
+
+  final Mistake mistake;
+  final String locale;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    Widget line(IconData icon, Color color, String? text) => text == null
+        ? const SizedBox.shrink()
+        : Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(icon, color: color, size: AppSizes.iconMd),
+              const SizedBox(width: AppSpacing.xs),
+              Expanded(child: Text(text, style: t.bodyLarge)),
+            ],
+          );
+    return AppSurface(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          line(AppIcons.wrong, p.error, mistake.mistake.pick(locale)),
+          const SizedBox(height: AppSpacing.xs),
+          line(AppIcons.correct, p.success, mistake.correct.pick(locale)),
+        ],
+      ),
+    );
+  }
+}

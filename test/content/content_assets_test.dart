@@ -88,7 +88,7 @@ void main() {
     expect(dev.report.errors, isEmpty, reason: dev.report.errors.join('\n'));
     expect(dev.evidence('q:3:97'), isNotNull);
     expect(dev.needsLabel(dev.evidence('q:3:97')!.review), isTrue);
-    expect(dev.contentVersion, '0.1.0-dev');
+    expect(dev.contentVersion, '0.2.0-dev');
     // Not linked to any step yet: the step screens show the pending state.
     expect(dev.evidenceForRitual('umrah'), isEmpty);
 

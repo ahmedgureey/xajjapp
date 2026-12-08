@@ -35,6 +35,13 @@ class HajjTypesScreen extends StatelessWidget {
           ),
           const ListGap(),
         ],
+        AppListCard(
+          key: const ValueKey('link-compare'),
+          leading: const SvgIconBadge('hajj'),
+          title: l10n.hajjCompareTitle,
+          subtitle: l10n.hajjCompareHint,
+          onTap: () => context.push(AppRoutes.hajjCompare),
+        ),
         SectionHeader(title: l10n.sectionOverview),
         const PendingSection(),
         const GuideMoreLinks(ritual: 'hajj'),

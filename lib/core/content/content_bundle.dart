@@ -29,6 +29,23 @@ abstract final class ContentFiles {
 
   static const List<String> guides = [umrah, hajjTamattu, hajjQiran, hajjIfrad];
 
+  /// Ritual icons a step may use (`assets/icons/home/<name>.svg`).
+  static const List<String> ritualIcons = [
+    'checklist',
+    'miqat',
+    'ihram',
+    'tawaf_counter',
+    'sai_counter',
+    'hair',
+    'umrah',
+    'tent',
+    'hajj',
+    'muzdalifah',
+    'jamarat',
+    'sacrifice',
+    'farewell',
+  ];
+
   static const List<String> all = [
     sources,
     quran,

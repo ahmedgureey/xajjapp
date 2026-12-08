@@ -24,6 +24,10 @@ class ContentRepository {
   final PublicationChannel channel;
   Future<ContentSnapshot>? _snapshot;
 
+  /// The snapshot once [load] has finished (screens opened later build
+  /// with it at once, without a loading frame).
+  ContentSnapshot? loaded;
+
   /// Loads, parses and validates every file (once; later calls reuse it).
   Future<ContentSnapshot> load() => _snapshot ??= _load();
 
@@ -36,7 +40,7 @@ class ContentRepository {
         files[name] = ContentLoadFailure('could not load: $e');
       }
     }
-    return ContentSnapshot.build(ContentBundle.parse(files), channel);
+    return loaded = ContentSnapshot.build(ContentBundle.parse(files), channel);
   }
 }
 
@@ -110,6 +114,33 @@ class ContentSnapshot {
     });
     return out;
   }
+
+  /// The guide of [ritual] (`hajj_tamattu`, …) if it may be shown.
+  Guide? guide(String ritual) {
+    final Guide? g = bundle.guides[ritual];
+    return g != null && isVisible(g.id, g.review) ? g : null;
+  }
+
+  /// The visible steps of [ritual], in order. Empty when the guide is hidden.
+  List<GuideStep> stepsOf(String ritual) => [
+    for (final GuideStep s in guide(ritual)?.steps ?? const <GuideStep>[])
+      if (isVisible(s.id, s.review)) s,
+  ];
+
+  /// A visible step and the ritual it belongs to.
+  (String, GuideStep)? step(String stepId) {
+    final String? ritual = bundle.ritualOfStep(stepId);
+    if (ritual == null) return null;
+    final GuideStep? s = stepsOf(ritual)
+        .where((s) => s.id == stepId)
+        .firstOrNull;
+    return s == null ? null : (ritual, s);
+  }
+
+  List<Mistake> mistakesForStep(String stepId) => [
+    for (final Mistake m in bundle.mistakes.values)
+      if (m.stepIds.contains(stepId) && isVisible(m.id, m.review)) m,
+  ];
 
   StepRuling? rulingForStep(String stepId) {
     final String? id = bundle.steps[stepId]?.rulingId;

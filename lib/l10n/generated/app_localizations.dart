@@ -1107,6 +1107,114 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'{count, plural, =1{1 daliil} other{{count} daliil}}'**
   String evidenceCount(int count);
+
+  /// Hajj comparison screen title and link.
+  ///
+  /// In so, this message translates to:
+  /// **'Isbarbardhigga noocyada Xajka'**
+  String get hajjCompareTitle;
+
+  /// Subtitle of the comparison link.
+  ///
+  /// In so, this message translates to:
+  /// **'Niyadda, ixraamka, dawaafka, sacyiga iyo hadyiga'**
+  String get hajjCompareHint;
+
+  /// Row of the Hajj comparison.
+  ///
+  /// In so, this message translates to:
+  /// **'{row, select, intention{Niyadda} ihram{Ixraamka} umrah{Cumrada} tawaf{Dawaafka} sai{Sacyiga} hady{Hadyiga} sequence{Tartiibka tallaabooyinka} other{Kale}}'**
+  String comparisonRow(String row);
+
+  /// One-line description of a Hajj type.
+  ///
+  /// In so, this message translates to:
+  /// **'{type, select, tamattu{Cumro ka hor Xaj} qiran{Xaj iyo Cumro hal ixraam} ifrad{Xaj oo keliya} other{Xaj}}'**
+  String hajjTypeShort(String type);
+
+  /// Section above the buttons that open each Hajj guide.
+  ///
+  /// In so, this message translates to:
+  /// **'Dooro nooca Xajkaaga'**
+  String get chooseHajjType;
+
+  /// Button that opens one Hajj type's guide.
+  ///
+  /// In so, this message translates to:
+  /// **'Fur hagaha: {name}'**
+  String openGuideOf(String name);
+
+  /// Shown where a religious ruling is not yet reviewed.
+  ///
+  /// In so, this message translates to:
+  /// **'Xukunka waxaa sugaya dib-u-eegista culimada.'**
+  String get rulingPendingReview;
+
+  /// Guide section: meaning of the rite.
+  ///
+  /// In so, this message translates to:
+  /// **'Macnaha'**
+  String get sectionMeaning;
+
+  /// Guide section: intention.
+  ///
+  /// In so, this message translates to:
+  /// **'Niyadda'**
+  String get sectionIntention;
+
+  /// Guide section: the days and steps.
+  ///
+  /// In so, this message translates to:
+  /// **'Jadwalka Xajka'**
+  String get sectionTimeline;
+
+  /// Checklist title on a step.
+  ///
+  /// In so, this message translates to:
+  /// **'Waxa aad samaynayso'**
+  String get stepWhatToDo;
+
+  /// Step section: duas.
+  ///
+  /// In so, this message translates to:
+  /// **'Ducooyinka iyo Adkaarta'**
+  String get sectionDuas;
+
+  /// Step duas section while none is verified.
+  ///
+  /// In so, this message translates to:
+  /// **'Ducooyinka tallaabadan waxaa lagu dari doonaa kaddib marka la hubiyo qoraalkooda iyo isha.'**
+  String get duasPendingBody;
+
+  /// Step section: religious classification.
+  ///
+  /// In so, this message translates to:
+  /// **'Xukunka'**
+  String get sectionClassification;
+
+  /// Step section: warnings.
+  ///
+  /// In so, this message translates to:
+  /// **'Digniino muhiim ah'**
+  String get sectionWarnings;
+
+  /// Step section: permitted variations.
+  ///
+  /// In so, this message translates to:
+  /// **'Tartiibka iyo waqtiga'**
+  String get sectionOrderNote;
+
+  /// Notice above draft guide content.
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaamahan waa qabyo aan culimadu weli hubin. Ka hubso culimada ka hor intaadan ku tiirsanaan.'**
+  String get draftContentNotice;
+
+  /// Day and place of a step.
+  ///
+  /// In so, this message translates to:
+  /// **'{day} · {location}'**
+  String stepDayLocation(String day, String location);
 }
 
 class _AppLocalizationsDelegate

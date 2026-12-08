@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Mina: rows of white tents -->
+  <path d="M3 38L14 18l11 20z"/>
+  <path d="M14 18v20M10 38l4-8 4 8" stroke="#C5A46D"/>
+  <path d="M23 38l11-20 11 20"/>
+  <path d="M34 18v20M30 38l4-8 4 8" stroke="#C5A46D"/>
+  <path d="M2 42h44"/>
+</svg>

@@ -19,6 +19,7 @@ abstract final class AppRoutes {
   static const String guides = '/guides'; // S05
   static const String umrah = '/guides/umrah'; // S06
   static const String hajj = '/guides/hajj'; // S07
+  static const String hajjCompare = '/guides/hajj/compare'; // S08c
   static String hajjType(String type) => '/guides/hajj/$type'; // S08
   static const String audience = '/guides/audience'; // S23
   static const String special = '/guides/special'; // S24

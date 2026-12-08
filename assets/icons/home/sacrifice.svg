@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Hady / sacrifice: a sheep in outline -->
+  <path d="M12 30c-3 0-5-2.5-5-5.5S9 19 12 19c1-3.5 4-5.5 7.5-5h9c4 0 7 2.5 8 6 2.5.3 4.5 2.4 4.5 5 0 2.8-2.2 5-5 5z"/>
+  <path d="M15 30v8M21 30v8M29 30v8M35 30v8"/>
+  <path d="M36.5 20c1.5-1.5 4-2 6-1" stroke="#C5A46D"/>
+  <path d="M3 42h42"/>
+</svg>

@@ -1,0 +1,179 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:xajjapp/core/content/content_bundle.dart';
+import 'package:xajjapp/core/content/content_models.dart';
+import 'package:xajjapp/core/content/content_repository.dart';
+import 'package:xajjapp/core/content/content_types.dart';
+import 'package:xajjapp/core/data/asset_paths.dart';
+
+ContentBundle _bundle() => ContentBundle.parse({
+  for (final String name in [...ContentFiles.all, ContentFiles.homeHero])
+    name: jsonDecode(File(ContentFiles.path(name)).readAsStringSync()),
+});
+
+const List<String> _types = ['tamattu', 'qiran', 'ifrad'];
+
+/// Canonical timeline order (brief §3).
+const List<String> _timeline = [
+  'prep',
+  'miqat',
+  'makkah',
+  'day8',
+  'day9',
+  'muzdalifah',
+  'day10',
+  'day11',
+  'day12',
+  'day13',
+  'farewell',
+];
+
+void main() {
+  final ContentBundle b = _bundle();
+  Guide guide(String type) => b.guides['hajj_$type']!;
+  Set<String> keys(String type) => {
+    for (final GuideStep s in guide(type).steps)
+      s.id.substring(type.length + 1),
+  };
+
+  test('three independent guides with their own step counts', () {
+    expect(guide('tamattu').steps, hasLength(19));
+    expect(guide('qiran').steps, hasLength(17));
+    expect(guide('ifrad').steps, hasLength(17));
+    for (final String type in _types) {
+      final List<GuideStep> steps = guide(type).steps;
+      expect(steps.map((s) => s.order), [
+        for (int i = 1; i <= steps.length; i++) i,
+      ]);
+      expect(steps.every((s) => s.id.startsWith('${type}_')), isTrue);
+    }
+  });
+
+  test('ritual differences between the types', () {
+    // Tamattu': Umrah first, leave ihram, new ihram on the 8th, own Sa'i
+    // for Hajj.
+    expect(
+      keys('tamattu'),
+      containsAll([
+        'ihram_umrah',
+        'umrah_tawaf',
+        'umrah_sai',
+        'umrah_hair',
+        'makkah_stay',
+        'ihram_hajj',
+        'sai_hajj',
+        'hady',
+      ]),
+    );
+    expect(keys('tamattu'), isNot(contains('qudum')));
+    // Qiran and Ifrad: arrival tawaf, stay in ihram, Sa'i now or later.
+    for (final String type in ['qiran', 'ifrad']) {
+      expect(
+        keys(type),
+        containsAll(['ihram', 'qudum', 'sai_early', 'remain_ihram']),
+      );
+      expect(keys(type), isNot(contains('umrah_tawaf')));
+      expect(keys(type), isNot(contains('ihram_hajj')));
+    }
+    // Hady step for Tamattu' and Qiran; Ifrad has its own sacrifice step.
+    expect(keys('qiran'), contains('hady'));
+    expect(keys('ifrad'), isNot(contains('hady')));
+    expect(keys('ifrad'), contains('sacrifice'));
+    // Different intentions and ihram descriptions.
+    final Set<String?> intentions = {
+      for (final String t in _types) guide(t).intention['en'],
+    };
+    expect(intentions, hasLength(3));
+    final GuideStep qIhram = guide('qiran').steps[1];
+    final GuideStep iIhram = guide('ifrad').steps[1];
+    expect(qIhram.title['en'], isNot(iIhram.title['en']));
+  });
+
+  test('steps follow the Hajj timeline order', () {
+    for (final String type in _types) {
+      final Guide g = guide(type);
+      expect(g.sections.map((s) => s.id), _timeline, reason: '$type sections');
+      int last = -1;
+      for (final GuideStep s in g.steps) {
+        final int i = _timeline.indexOf(s.sectionId!);
+        expect(i, greaterThanOrEqualTo(last), reason: s.id);
+        last = i;
+      }
+    }
+  });
+
+  test('every step has day, place, icon and texts in three languages', () {
+    for (final String type in _types) {
+      for (final GuideStep s in guide(type).steps) {
+        expect(s.title.missing(ContentLocales.all), isEmpty, reason: s.id);
+        expect(s.location.missing(ContentLocales.all), isEmpty, reason: s.id);
+        expect(ContentFiles.ritualIcons, contains(s.icon), reason: s.id);
+        expect(
+          File(AssetPaths.homeIcon(s.icon!)).existsSync(),
+          isTrue,
+          reason: '${s.icon}.svg',
+        );
+        for (final LocalizedText t in [...s.instructions, ...s.actions]) {
+          expect(t.missing(ContentLocales.all), isEmpty, reason: s.id);
+        }
+      }
+    }
+  });
+
+  test('optional and flexible steps are marked, not presented as fixed', () {
+    for (final String type in _types) {
+      final Map<String, GuideStep> byKey = {
+        for (final GuideStep s in guide(type).steps)
+          s.id.substring(type.length + 1): s,
+      };
+      expect(byKey['day13']!.condition.values, isNotEmpty);
+      expect(byKey['aqabah']!.orderNote.values, isNotEmpty);
+      expect(byKey['muzdalifah']!.orderNote.values, isNotEmpty);
+    }
+    expect(
+      guide('qiran').steps
+          .firstWhere((s) => s.id == 'qiran_sai_late')
+          .condition
+          .values,
+      isNotEmpty,
+    );
+  });
+
+  test('no ruling, evidence or dua is invented; all content is draft', () {
+    for (final String type in _types) {
+      final Guide g = guide(type);
+      expect(g.review.status, ReviewStatus.draft);
+      for (final String row in ['tawaf', 'sai', 'hady']) {
+        expect(g.comparison.containsKey(row), isTrue);
+        expect(g.comparison[row], isNull, reason: '$type $row is a ruling');
+      }
+      for (final GuideStep s in g.steps) {
+        expect(s.review.status, ReviewStatus.draft, reason: s.id);
+        expect(s.review.approvals, isEmpty, reason: s.id);
+        expect(s.rulingId, isNull, reason: s.id);
+        expect(s.evidenceIds, isEmpty, reason: s.id);
+        expect(s.duaIds, isEmpty, reason: s.id);
+      }
+    }
+  });
+
+  test('production hides the draft Hajj guides; dev shows them', () {
+    final ContentSnapshot prod = ContentSnapshot.build(
+      b,
+      PublicationChannel.prod,
+    );
+    final ContentSnapshot dev = ContentSnapshot.build(
+      b,
+      PublicationChannel.dev,
+    );
+    for (final String type in _types) {
+      expect(prod.guide('hajj_$type'), isNull);
+      expect(prod.stepsOf('hajj_$type'), isEmpty);
+      expect(prod.step('${type}_arafah'), isNull);
+      expect(dev.stepsOf('hajj_$type'), hasLength(guide(type).steps.length));
+      expect(dev.step('${type}_arafah')!.$1, 'hajj_$type');
+    }
+  });
+}

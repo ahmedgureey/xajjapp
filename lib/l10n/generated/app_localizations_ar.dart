@@ -711,4 +711,84 @@ class AppLocalizationsAr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get hajjCompareTitle => 'مقارنة أنواع الحج';
+
+  @override
+  String get hajjCompareHint => 'النية والإحرام والطواف والسعي والهدي';
+
+  @override
+  String comparisonRow(String row) {
+    String _temp0 = intl.Intl.selectLogic(row, {
+      'intention': 'النية',
+      'ihram': 'الإحرام',
+      'umrah': 'العمرة',
+      'tawaf': 'الطواف',
+      'sai': 'السعي',
+      'hady': 'الهدي',
+      'sequence': 'ترتيب المناسك',
+      'other': 'أخرى',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String hajjTypeShort(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'عمرة ثم حج',
+      'qiran': 'حج وعمرة بإحرام واحد',
+      'ifrad': 'حج فقط',
+      'other': 'حج',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get chooseHajjType => 'اختر نوع حجك';
+
+  @override
+  String openGuideOf(String name) {
+    return 'افتح الدليل: $name';
+  }
+
+  @override
+  String get rulingPendingReview => 'الحكم بانتظار مراجعة العلماء.';
+
+  @override
+  String get sectionMeaning => 'المعنى';
+
+  @override
+  String get sectionIntention => 'النية';
+
+  @override
+  String get sectionTimeline => 'جدول الحج';
+
+  @override
+  String get stepWhatToDo => 'ما تفعله';
+
+  @override
+  String get sectionDuas => 'الأدعية والأذكار';
+
+  @override
+  String get duasPendingBody =>
+      'ستُضاف أدعية هذه الخطوة بعد التحقق من نصها ومصدرها.';
+
+  @override
+  String get sectionClassification => 'الحكم';
+
+  @override
+  String get sectionWarnings => 'تنبيهات مهمة';
+
+  @override
+  String get sectionOrderNote => 'الترتيب والتوقيت';
+
+  @override
+  String get draftContentNotice =>
+      'هذه التعليمات مسودة لم يراجعها العلماء بعد. تحقّق من أهل العلم قبل الاعتماد عليها.';
+
+  @override
+  String stepDayLocation(String day, String location) {
+    return '$day · $location';
+  }
 }

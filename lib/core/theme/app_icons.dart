@@ -21,6 +21,7 @@ abstract final class AppIcons {
   static const IconData wrong = Icons.close_rounded;
   static const IconData info = Icons.info_outline_rounded;
   static const IconData error = Icons.error_outline_rounded;
+  static const IconData warning = Icons.warning_amber_rounded;
   static const IconData empty = Icons.inbox_outlined;
 
   static const IconData learn = Icons.menu_book_outlined; // Barasho

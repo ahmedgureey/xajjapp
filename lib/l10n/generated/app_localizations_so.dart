@@ -702,4 +702,86 @@ class AppLocalizationsSo extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get hajjCompareTitle => 'Isbarbardhigga noocyada Xajka';
+
+  @override
+  String get hajjCompareHint =>
+      'Niyadda, ixraamka, dawaafka, sacyiga iyo hadyiga';
+
+  @override
+  String comparisonRow(String row) {
+    String _temp0 = intl.Intl.selectLogic(row, {
+      'intention': 'Niyadda',
+      'ihram': 'Ixraamka',
+      'umrah': 'Cumrada',
+      'tawaf': 'Dawaafka',
+      'sai': 'Sacyiga',
+      'hady': 'Hadyiga',
+      'sequence': 'Tartiibka tallaabooyinka',
+      'other': 'Kale',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String hajjTypeShort(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'Cumro ka hor Xaj',
+      'qiran': 'Xaj iyo Cumro hal ixraam',
+      'ifrad': 'Xaj oo keliya',
+      'other': 'Xaj',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get chooseHajjType => 'Dooro nooca Xajkaaga';
+
+  @override
+  String openGuideOf(String name) {
+    return 'Fur hagaha: $name';
+  }
+
+  @override
+  String get rulingPendingReview =>
+      'Xukunka waxaa sugaya dib-u-eegista culimada.';
+
+  @override
+  String get sectionMeaning => 'Macnaha';
+
+  @override
+  String get sectionIntention => 'Niyadda';
+
+  @override
+  String get sectionTimeline => 'Jadwalka Xajka';
+
+  @override
+  String get stepWhatToDo => 'Waxa aad samaynayso';
+
+  @override
+  String get sectionDuas => 'Ducooyinka iyo Adkaarta';
+
+  @override
+  String get duasPendingBody =>
+      'Ducooyinka tallaabadan waxaa lagu dari doonaa kaddib marka la hubiyo qoraalkooda iyo isha.';
+
+  @override
+  String get sectionClassification => 'Xukunka';
+
+  @override
+  String get sectionWarnings => 'Digniino muhiim ah';
+
+  @override
+  String get sectionOrderNote => 'Tartiibka iyo waqtiga';
+
+  @override
+  String get draftContentNotice =>
+      'Tilmaamahan waa qabyo aan culimadu weli hubin. Ka hubso culimada ka hor intaadan ku tiirsanaan.';
+
+  @override
+  String stepDayLocation(String day, String location) {
+    return '$day · $location';
+  }
 }

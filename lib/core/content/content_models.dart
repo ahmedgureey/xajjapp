@@ -527,6 +527,16 @@ class Reviewer {
 
 // ------------------------------------------------------------ guides, duas
 
+List<LocalizedText> _textList(
+  JsonReader r,
+  Map<String, Object?> m,
+  String key,
+  String id,
+) => [
+  for (final Map<String, Object?> i in r.objects(m[key], key, id: id))
+    r.text(i, 'text', id: id),
+];
+
 class GuideStep {
   const GuideStep({
     required this.id,
@@ -536,26 +546,34 @@ class GuideStep {
     required this.evidenceIds,
     required this.instructions,
     required this.review,
+    this.sectionId,
+    this.icon,
+    this.location = LocalizedText.empty,
+    this.condition = LocalizedText.empty,
+    this.actions = const [],
+    this.warnings = const [],
+    this.orderNote = LocalizedText.empty,
+    this.duaIds = const [],
   });
 
   factory GuideStep.read(JsonReader r, Map<String, Object?> m) {
     final String id = r.string(m, 'id', required: true) ?? '?';
-    final List<LocalizedText> instructions = [
-      for (final Map<String, Object?> i in r.objects(
-        m['instructions'],
-        'instructions',
-        id: id,
-      ))
-        r.text(i, 'text', id: id),
-    ];
     return GuideStep(
       id: id,
       order: r.integer(m, 'order', id: id, required: true),
       title: r.text(m, 'title', id: id),
       rulingId: r.string(m, 'rulingId', id: id),
       evidenceIds: r.strings(m, 'evidenceIds', id: id),
-      instructions: instructions,
+      instructions: _textList(r, m, 'instructions', id),
       review: Review.read(r, m['review'], id),
+      sectionId: r.string(m, 'sectionId', id: id),
+      icon: r.string(m, 'icon', id: id),
+      location: r.text(m, 'location', id: id),
+      condition: r.text(m, 'condition', id: id),
+      actions: _textList(r, m, 'actions', id),
+      warnings: _textList(r, m, 'warnings', id),
+      orderNote: r.text(m, 'orderNote', id: id),
+      duaIds: r.strings(m, 'duaIds', id: id),
     );
   }
 
@@ -568,6 +586,46 @@ class GuideStep {
   /// App instructions (how to do it), separate from evidence text.
   final List<LocalizedText> instructions;
   final Review review;
+
+  /// Timeline section of the guide (`day9`, …).
+  final String? sectionId;
+
+  /// Bundled ritual icon (`assets/icons/home/<icon>.svg`).
+  final String? icon;
+  final LocalizedText location;
+
+  /// When the step applies only in some cases ("If you stay on the 13th").
+  final LocalizedText condition;
+
+  /// Checklist: what the pilgrim does.
+  final List<LocalizedText> actions;
+  final List<LocalizedText> warnings;
+
+  /// Permitted variation in order or timing, as scholars explain it.
+  final LocalizedText orderNote;
+  final List<String> duaIds;
+}
+
+/// A day or stage of a guide's timeline.
+class GuideSection {
+  const GuideSection({
+    required this.id,
+    required this.title,
+    required this.day,
+  });
+
+  factory GuideSection.read(JsonReader r, Map<String, Object?> m, String g) {
+    final String id = r.string(m, 'id', id: g, required: true) ?? '?';
+    return GuideSection(
+      id: id,
+      title: r.text(m, 'title', id: '$g/$id'),
+      day: r.text(m, 'day', id: '$g/$id'),
+    );
+  }
+
+  final String id;
+  final LocalizedText title;
+  final LocalizedText day;
 }
 
 class Guide {
@@ -577,14 +635,57 @@ class Guide {
     required this.title,
     required this.steps,
     required this.review,
+    this.intro = LocalizedText.empty,
+    this.intention = LocalizedText.empty,
+    this.sections = const [],
+    this.comparison = const {},
   });
+
+  /// Rows of the Hajj comparison screen, in display order.
+  static const List<String> comparisonRows = [
+    'intention',
+    'ihram',
+    'umrah',
+    'tawaf',
+    'sai',
+    'hady',
+    'sequence',
+  ];
 
   factory Guide.read(JsonReader r, Map<String, Object?> m) {
     final String id = r.string(m, 'id', required: true) ?? '?';
+    final Map<String, LocalizedText?> comparison = {};
+    final Map<String, Object?>? cmp = r.map(
+      m['comparison'],
+      'comparison',
+      id: id,
+    );
+    cmp?.forEach((row, value) {
+      if (!comparisonRows.contains(row)) {
+        r.problem(
+          'unknown comparison row "$row"',
+          id: id,
+          code: IssueCode.invalidValue,
+        );
+        return;
+      }
+      comparison[row] = value == null ? null : r.text(cmp, row, id: id);
+    });
     return Guide(
       id: id,
       ritual: r.string(m, 'ritual', id: id, required: true),
       title: r.text(m, 'title', id: id),
+      intro: r.text(m, 'intro', id: id),
+      intention: r.text(m, 'intention', id: id),
+      sections: [
+        for (final Map<String, Object?> s in r.objects(
+          m['sections'],
+          'sections',
+          id: id,
+        ))
+          GuideSection.read(r, s, id),
+      ],
+      comparison: comparison,
       steps: [
         for (final Map<String, Object?> s in r.objects(
           m['steps'],
@@ -600,8 +701,20 @@ class Guide {
   final String id;
   final String? ritual;
   final LocalizedText title;
+
+  /// Meaning of the rite (practical overview, not a ruling).
+  final LocalizedText intro;
+  final LocalizedText intention;
+  final List<GuideSection> sections;
+
+  /// Comparison row → text. A row present with `null` is a ruling that is
+  /// still pending review.
+  final Map<String, LocalizedText?> comparison;
   final List<GuideStep> steps;
   final Review review;
+
+  GuideSection? section(String? id) =>
+      sections.where((s) => s.id == id).firstOrNull;
 }
 
 class LabelledItem {

@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
   "file": "hajj_qiran",
-  "contentVersion": "0.1.0-dev",
+  "contentVersion": "0.2.0-dev",
+  "note": "DRAFT practical guide written for review by the religious board (Phase 07). No Quran, hadith, dua wording or rulings are included: rulings (tawaf, sa’i, hady), evidence and duas are pending. Hidden in production until approved.",
   "guide": {
     "id": "guide_hajj_qiran",
     "ritual": "hajj_qiran",
@@ -10,7 +11,1351 @@
       "en": "Hajj al-Qiran",
       "ar": "حج القِران"
     },
-    "steps": [],
+    "intro": {
+      "so": "Qiraan waa in qofku hal ixraam ugu niyaysto Xaj iyo Cumro wadajir, kana sii jiro ixraamka ilaa Maalinta Nahrka.",
+      "en": "Qiran means entering one ihram with the intention of both Hajj and Umrah, and remaining in it until Yawm an-Nahr.",
+      "ar": "القِران أن يُحرم بالحج والعمرة معًا ويبقى على إحرامه حتى يوم النحر."
+    },
+    "intention": {
+      "so": "Hal niyad oo Xaj iyo Cumro ah, miiqaatka.",
+      "en": "One intention for Hajj and Umrah, at the miqat.",
+      "ar": "نية واحدة للحج والعمرة عند الميقات."
+    },
+    "comparison": {
+      "intention": {
+        "so": "Hal niyad oo Xaj iyo Cumro ah, miiqaatka.",
+        "en": "One intention for Hajj and Umrah, at the miqat.",
+        "ar": "نية واحدة للحج والعمرة عند الميقات."
+      },
+      "ihram": {
+        "so": "Hal ixraam oo socda ilaa 10ka.",
+        "en": "One ihram, kept until the 10th.",
+        "ar": "إحرام واحد حتى يوم النحر."
+      },
+      "umrah": {
+        "so": "Cumradu waxay ku dhex jirtaa Xajka.",
+        "en": "The Umrah is included within the Hajj.",
+        "ar": "العمرة داخلة في الحج."
+      },
+      "sequence": {
+        "so": "Ixraam → Dawaafka Imaatinka → maalmaha Xajka, ixraamkuna wuu socdaa.",
+        "en": "Ihram → Tawaf of Arrival → days of Hajj, staying in ihram.",
+        "ar": "إحرام ← طواف القدوم ← أيام الحج مع البقاء على الإحرام."
+      },
+      "tawaf": null,
+      "sai": null,
+      "hady": null
+    },
+    "sections": [
+      {
+        "id": "prep",
+        "title": {
+          "so": "Diyaargarowga",
+          "en": "Preparation",
+          "ar": "الاستعداد"
+        },
+        "day": {
+          "so": "Xajka ka hor",
+          "en": "Before Hajj",
+          "ar": "قبل الحج"
+        }
+      },
+      {
+        "id": "miqat",
+        "title": {
+          "so": "Miiqaatka iyo Ixraamka",
+          "en": "Miqat and Ihram",
+          "ar": "الميقات والإحرام"
+        },
+        "day": {
+          "so": "Marka la gaaro miiqaatka",
+          "en": "On reaching the miqat",
+          "ar": "عند الوصول إلى الميقات"
+        }
+      },
+      {
+        "id": "makkah",
+        "title": {
+          "so": "Imaatinka Makkah",
+          "en": "Arrival in Makkah",
+          "ar": "الوصول إلى مكة"
+        },
+        "day": {
+          "so": "Ka hor 8da Dul-Xijjah",
+          "en": "Before 8 Dhul Hijjah",
+          "ar": "قبل ٨ ذي الحجة"
+        }
+      },
+      {
+        "id": "day8",
+        "title": {
+          "so": "Maalinta Tarwiyada",
+          "en": "Yawm at-Tarwiyah",
+          "ar": "يوم التروية"
+        },
+        "day": {
+          "so": "8da Dul-Xijjah",
+          "en": "8 Dhul Hijjah",
+          "ar": "٨ ذو الحجة"
+        }
+      },
+      {
+        "id": "day9",
+        "title": {
+          "so": "Maalinta Carafo",
+          "en": "Day of Arafah",
+          "ar": "يوم عرفة"
+        },
+        "day": {
+          "so": "9ka Dul-Xijjah",
+          "en": "9 Dhul Hijjah",
+          "ar": "٩ ذو الحجة"
+        }
+      },
+      {
+        "id": "muzdalifah",
+        "title": {
+          "so": "Muzdalifah",
+          "en": "Muzdalifah",
+          "ar": "مزدلفة"
+        },
+        "day": {
+          "so": "Habeenka 10aad",
+          "en": "Night of 10 Dhul Hijjah",
+          "ar": "ليلة العاشر من ذي الحجة"
+        }
+      },
+      {
+        "id": "day10",
+        "title": {
+          "so": "Maalinta Nahrka (Ciidda)",
+          "en": "Yawm an-Nahr",
+          "ar": "يوم النحر"
+        },
+        "day": {
+          "so": "10ka Dul-Xijjah",
+          "en": "10 Dhul Hijjah",
+          "ar": "١٠ ذو الحجة"
+        }
+      },
+      {
+        "id": "day11",
+        "title": {
+          "so": "Maalmaha Tashriiqa",
+          "en": "Days of Tashreeq",
+          "ar": "أيام التشريق"
+        },
+        "day": {
+          "so": "11ka Dul-Xijjah",
+          "en": "11 Dhul Hijjah",
+          "ar": "١١ ذو الحجة"
+        }
+      },
+      {
+        "id": "day12",
+        "title": {
+          "so": "Maalinta 12aad",
+          "en": "12 Dhul Hijjah",
+          "ar": "اليوم الثاني عشر"
+        },
+        "day": {
+          "so": "12ka Dul-Xijjah",
+          "en": "12 Dhul Hijjah",
+          "ar": "١٢ ذو الحجة"
+        }
+      },
+      {
+        "id": "day13",
+        "title": {
+          "so": "Maalinta 13aad",
+          "en": "13 Dhul Hijjah",
+          "ar": "اليوم الثالث عشر"
+        },
+        "day": {
+          "so": "13ka Dul-Xijjah (haddii aad sii joogto)",
+          "en": "13 Dhul Hijjah (if staying)",
+          "ar": "١٣ ذو الحجة (لمن تأخر)"
+        }
+      },
+      {
+        "id": "farewell",
+        "title": {
+          "so": "Dawaafka Macsalaamaynta",
+          "en": "Farewell Tawaf",
+          "ar": "طواف الوداع"
+        },
+        "day": {
+          "so": "Ka hor intaadan Makkah ka bixin",
+          "en": "Before leaving Makkah",
+          "ar": "قبل مغادرة مكة"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "id": "qiran_prep",
+        "order": 1,
+        "sectionId": "prep",
+        "icon": "checklist",
+        "title": {
+          "so": "Diyaargarowga Xajka",
+          "en": "Preparing for Hajj",
+          "ar": "الاستعداد للحج"
+        },
+        "location": {
+          "so": "Gurigaaga",
+          "en": "At home",
+          "ar": "في بلدك"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Baro tallaabooyinka nooca Xajka aad dooratay, oo weydii culimada wixii kugu adag.",
+              "en": "Learn the steps of the Hajj type you chose, and ask scholars about anything unclear.",
+              "ar": "تعلّم خطوات نوع الحج الذي اخترته، واسأل أهل العلم عمّا أشكل عليك."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Diyaari dukumentiyada safarka iyo fiisaha Xajka.",
+              "en": "Prepare your travel documents and Hajj visa.",
+              "ar": "جهّز وثائق السفر وتأشيرة الحج."
+            }
+          },
+          {
+            "text": {
+              "so": "Diyaari dharka ixraamka iyo agabka lagama maarmaanka ah.",
+              "en": "Prepare your ihram clothing and essentials.",
+              "ar": "جهّز ملابس الإحرام والأغراض الضرورية."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "La tasho dhakhtar haddii aad xaalad caafimaad leedahay.",
+              "en": "See a doctor if you have a health condition.",
+              "ar": "راجع الطبيب إن كانت لديك حالة صحية."
+            }
+          }
+        ],
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_ihram",
+        "order": 2,
+        "sectionId": "miqat",
+        "icon": "ihram",
+        "title": {
+          "so": "Ixraamka Xajka iyo Cumrada",
+          "en": "Ihram for Hajj and Umrah together",
+          "ar": "الإحرام بالحج والعمرة معًا"
+        },
+        "location": {
+          "so": "Miiqaatka",
+          "en": "The miqat",
+          "ar": "الميقات"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Xajka Qiraan wuxuu ku bilaabmaa hal ixraam oo isku daraya Xajka iyo Cumrada.",
+              "en": "Hajj Qiran begins with one ihram that combines Hajj and Umrah.",
+              "ar": "يبدأ حج القران بإحرام واحد يجمع الحج والعمرة."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Gashii dharka ixraamka ka hor intaadan dhaafin miiqaatka.",
+              "en": "Put on your ihram clothing before passing the miqat.",
+              "ar": "البس ملابس الإحرام قبل مجاوزة الميقات."
+            }
+          },
+          {
+            "text": {
+              "so": "Hal mar u niyayso Xaj iyo Cumro, kadibna bilow talbiyada.",
+              "en": "Make one intention for both Hajj and Umrah, then begin the talbiyah.",
+              "ar": "انوِ الحج والعمرة معًا ثم ابدأ التلبية."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ha dhaafin miiqaatka adigoon ixraam ku jirin.",
+              "en": "Do not pass the miqat without ihram.",
+              "ar": "لا تتجاوز الميقات دون إحرام."
+            }
+          }
+        ],
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_qudum",
+        "order": 3,
+        "sectionId": "makkah",
+        "icon": "tawaf_counter",
+        "title": {
+          "so": "Dawaafka Imaatinka (Qudum)",
+          "en": "Tawaf of Arrival (Qudum)",
+          "ar": "طواف القدوم"
+        },
+        "location": {
+          "so": "Masjidka Xaramka – Kacbada",
+          "en": "Masjid al-Haram – the Kaaba",
+          "ar": "المسجد الحرام – الكعبة"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Markaad gaarto Makkah, waxaad samaynaysaa Dawaafka Imaatinka adigoo ixraamka ku jira.",
+              "en": "On reaching Makkah you perform the Tawaf of Arrival while still in ihram.",
+              "ar": "عند وصولك مكة تطوف طواف القدوم وأنت محرم."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow wareeg kasta geeska Xajarul Aswad.",
+              "en": "Start each round at the corner of the Black Stone.",
+              "ar": "ابدأ كل شوط من ركن الحجر الأسود."
+            }
+          },
+          {
+            "text": {
+              "so": "Kacbada ka dhig bidixdaada, oo dhammee toddoba wareeg.",
+              "en": "Keep the Kaaba on your left and complete seven rounds.",
+              "ar": "اجعل الكعبة عن يسارك وأتمّ سبعة أشواط."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          }
+        ],
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_sai_early",
+        "order": 4,
+        "sectionId": "makkah",
+        "icon": "sai_counter",
+        "title": {
+          "so": "Sacyiga Xajka (hadda)",
+          "en": "Sa’i of Hajj (now)",
+          "ar": "سعي الحج (بعد طواف القدوم)"
+        },
+        "location": {
+          "so": "Safa iyo Marwa",
+          "en": "Safa and Marwah",
+          "ar": "الصفا والمروة"
+        },
+        "condition": {
+          "so": "Haddii aad doorato inaad Sacyiga hadda samayso.",
+          "en": "If you choose to perform the Sa’i now.",
+          "ar": "إن اخترت أن تسعى الآن."
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Waxaad Sacyiga Xajka samayn kartaa Dawaafka Imaatinka kadib.",
+              "en": "You may perform the Sa’i of Hajj after the Tawaf of Arrival.",
+              "ar": "يمكنك أن تسعى للحج بعد طواف القدوم."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow Safa, kuna dhammee Marwa.",
+              "en": "Start at Safa and finish at Marwah.",
+              "ar": "ابدأ بالصفا واختم بالمروة."
+            }
+          },
+          {
+            "text": {
+              "so": "Dhammee toddoba socod oo u dhexeeya Safa iyo Marwa.",
+              "en": "Complete seven laps between Safa and Marwah.",
+              "ar": "أتمّ سبعة أشواط بين الصفا والمروة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Qiraanka: culimadu way ku kala duwan yihiin tirada Sacyiga; xukunkan waxaa sugaya dib-u-eegis.",
+          "en": "Qiran: scholars differ on the number of Sa’i; this ruling awaits review.",
+          "ar": "القارن: اختلف العلماء في عدد السعي، والحكم بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_remain_ihram",
+        "order": 5,
+        "sectionId": "makkah",
+        "icon": "ihram",
+        "title": {
+          "so": "Ku sii jiridda ixraamka",
+          "en": "Remaining in ihram",
+          "ar": "البقاء على الإحرام"
+        },
+        "location": {
+          "so": "Makkah",
+          "en": "Makkah",
+          "ar": "مكة"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Ixraamka kama baxaysid ilaa Maalinta Nahrka (10ka Dul-Xijjah).",
+              "en": "You stay in ihram until Yawm an-Nahr (10 Dhul Hijjah).",
+              "ar": "تبقى محرمًا حتى يوم النحر."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka fogow waxyaabaha ixraamka laga mamnuucay.",
+              "en": "Keep away from what is prohibited in ihram.",
+              "ar": "اجتنب محظورات الإحرام."
+            }
+          }
+        ],
+        "warnings": [],
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_mina8",
+        "order": 6,
+        "sectionId": "day8",
+        "icon": "tent",
+        "title": {
+          "so": "U ambabaxa Minaa",
+          "en": "Going to Mina",
+          "ar": "التوجه إلى منى"
+        },
+        "location": {
+          "so": "Minaa",
+          "en": "Mina",
+          "ar": "منى"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "8da Dul-Xijjah xujaajtu waxay u ambabaxaan Minaa, halkaas ayayna ku sugaan ilaa subaxa 9aad.",
+              "en": "On 8 Dhul Hijjah pilgrims go to Mina and stay there until the morning of the 9th.",
+              "ar": "في اليوم الثامن يتوجه الحجاج إلى منى ويبقون فيها إلى صباح التاسع."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "U dhaqaaq Minaa adigoo talbiyada badinaya.",
+              "en": "Go to Mina, saying the talbiyah often.",
+              "ar": "توجّه إلى منى مكثرًا من التلبية."
+            }
+          },
+          {
+            "text": {
+              "so": "Salaadaha ku tuko Minaa ilaa salaadda subaxa ee 9aad.",
+              "en": "Pray the prayers in Mina until the Fajr prayer of the 9th.",
+              "ar": "صلِّ الصلوات في منى إلى صلاة فجر التاسع."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Raac kooxdaada iyo tilmaamaha hay’adaha Xajka.",
+              "en": "Stay with your group and follow the Hajj authorities’ directions.",
+              "ar": "التزم بمجموعتك وتعليمات الجهات المنظِّمة."
+            }
+          }
+        ],
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_arafah",
+        "order": 7,
+        "sectionId": "day9",
+        "icon": "hajj",
+        "title": {
+          "so": "Istaagga Carafo",
+          "en": "Standing at Arafah",
+          "ar": "الوقوف بعرفة"
+        },
+        "location": {
+          "so": "Carafo",
+          "en": "Arafah",
+          "ar": "عرفة"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "9ka Dul-Xijjah waxaad u socotaa Carafo, waxaadna joogaysaa ilaa qorrax-dhaca.",
+              "en": "On 9 Dhul Hijjah you go to Arafah and remain there until sunset.",
+              "ar": "في التاسع تتوجه إلى عرفة وتبقى فيها حتى غروب الشمس."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Waqtiga ku qaado duco, dikri iyo talbiyo.",
+              "en": "Spend the time in supplication, remembrance and talbiyah.",
+              "ar": "اشغل وقتك بالدعاء والذكر والتلبية."
+            }
+          },
+          {
+            "text": {
+              "so": "Hubi inaad ku jirto xuduudda Carafo.",
+              "en": "Make sure you are within the boundaries of Arafah.",
+              "ar": "تأكد أنك داخل حدود عرفة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Kulaylka iska ilaali: biyo badan cab oo hooska raadso.",
+              "en": "Protect yourself from the heat: drink water and stay in the shade.",
+              "ar": "احمِ نفسك من الحر: أكثر من شرب الماء والزم الظل."
+            }
+          },
+          {
+            "text": {
+              "so": "Raac kooxdaada iyo tilmaamaha hay’adaha Xajka.",
+              "en": "Stay with your group and follow the Hajj authorities’ directions.",
+              "ar": "التزم بمجموعتك وتعليمات الجهات المنظِّمة."
+            }
+          }
+        ],
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_muzdalifah",
+        "order": 8,
+        "sectionId": "muzdalifah",
+        "icon": "muzdalifah",
+        "title": {
+          "so": "Habeen-joogga Muzdalifah",
+          "en": "Night at Muzdalifah",
+          "ar": "المبيت بمزدلفة"
+        },
+        "location": {
+          "so": "Muzdalifah",
+          "en": "Muzdalifah",
+          "ar": "مزدلفة"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Qorrax-dhaca kadib waxaad ka dhaqaaqaysaa Carafo, waxaadna u socotaa Muzdalifah.",
+              "en": "After sunset you leave Arafah for Muzdalifah.",
+              "ar": "بعد الغروب تنصرف من عرفة إلى مزدلفة."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Maqribka iyo Cishaha ku tuko Muzdalifah.",
+              "en": "Pray Maghrib and Isha at Muzdalifah.",
+              "ar": "صلِّ المغرب والعشاء بمزدلفة."
+            }
+          },
+          {
+            "text": {
+              "so": "Halkaas ku nasso; waxaad ka soo qaadan kartaa quruuro yaryar.",
+              "en": "Rest there; you may collect small pebbles.",
+              "ar": "استرح فيها، ويمكنك التقاط حصيات صغيرة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Raac kooxdaada iyo tilmaamaha hay’adaha Xajka.",
+              "en": "Stay with your group and follow the Hajj authorities’ directions.",
+              "ar": "التزم بمجموعتك وتعليمات الجهات المنظِّمة."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Waqtiga laga dhaqaaqo Muzdalifah, gaar ahaan dadka tabarta yar, waa arrin culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
+          "en": "When one may leave Muzdalifah, especially the weak, is discussed by scholars; awaiting review.",
+          "ar": "وقت الدفع من مزدلفة، لا سيما للضعفة، مما بحثه العلماء، وهو بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_aqabah",
+        "order": 9,
+        "sectionId": "day10",
+        "icon": "jamarat",
+        "title": {
+          "so": "Tuurista Jamrada Caqabah",
+          "en": "Stoning Jamrat al-Aqabah",
+          "ar": "رمي جمرة العقبة"
+        },
+        "location": {
+          "so": "Minaa – Jamaraadka",
+          "en": "Mina – the Jamarat",
+          "ar": "منى – الجمرات"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Maalinta 10aad waxaad ku noqonaysaa Minaa, waxaadna tuuraysaa Jamrada Caqabah oo keliya.",
+              "en": "On the 10th you return to Mina and stone Jamrat al-Aqabah only.",
+              "ar": "يوم العاشر ترجع إلى منى وترمي جمرة العقبة وحدها."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ku tuur toddoba quruurood, midba mar.",
+              "en": "Throw seven pebbles, one at a time.",
+              "ar": "ارمِ سبع حصيات، واحدة بعد واحدة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ha tuurin dhagxaan waaweyn ama walxo kale.",
+              "en": "Do not throw large stones or other objects.",
+              "ar": "لا ترمِ حجارة كبيرة ولا أشياء أخرى."
+            }
+          },
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
+          "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_hady",
+        "order": 10,
+        "sectionId": "day10",
+        "icon": "sacrifice",
+        "title": {
+          "so": "Gowracidda Hadyiga",
+          "en": "Slaughtering the Hady",
+          "ar": "ذبح الهدي"
+        },
+        "location": {
+          "so": "Goobaha gowracidda (Minaa ama Makkah)",
+          "en": "Slaughter places (Mina or Makkah)",
+          "ar": "أماكن الذبح (منى أو مكة)"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Gowrac hadyigaaga, ama hubi in wakiilkaaga ama hay’adda la oggol yahay ay kuu gowraceen.",
+              "en": "Slaughter your hady, or make sure your agent or the authorised body has done it for you.",
+              "ar": "اذبح هديك، أو تأكد أن وكيلك أو الجهة المعتمدة ذبحته عنك."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Hayso caddaynta (kuuboonka) gowracidda.",
+              "en": "Keep your slaughter voucher or receipt.",
+              "ar": "احتفظ بقسيمة الذبح."
+            }
+          }
+        ],
+        "warnings": [],
+        "orderNote": {
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
+          "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_hair10",
+        "order": 11,
+        "sectionId": "day10",
+        "icon": "hair",
+        "title": {
+          "so": "Timo-xiirid ama timo-gaabin",
+          "en": "Shaving or shortening the hair",
+          "ar": "الحلق أو التقصير"
+        },
+        "location": {
+          "so": "Minaa",
+          "en": "Mina",
+          "ar": "منى"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Kadib waxaad xiiranaysaa ama gaabinaysaa timaha.",
+              "en": "Then you shave or shorten your hair.",
+              "ar": "ثم تحلق أو تقصّر."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Rag: xiir ama gaabi timaha. Dumar: ka gooya cad yar dhammaadka timaha.",
+              "en": "Men shave or shorten the hair. Women cut a small amount from the ends.",
+              "ar": "يحلق الرجل أو يقصّر، وتقصّ المرأة قدرًا يسيرًا من أطراف شعرها."
+            }
+          }
+        ],
+        "warnings": [],
+        "orderNote": {
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
+          "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_ifadah",
+        "order": 12,
+        "sectionId": "day10",
+        "icon": "tawaf_counter",
+        "title": {
+          "so": "Dawaafka Ifaadada",
+          "en": "Tawaf al-Ifadah",
+          "ar": "طواف الإفاضة"
+        },
+        "location": {
+          "so": "Masjidka Xaramka – Kacbada",
+          "en": "Masjid al-Haram – the Kaaba",
+          "ar": "المسجد الحرام – الكعبة"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Waxaad u socotaa Makkah si aad u samayso Dawaafka Ifaadada.",
+              "en": "You go to Makkah to perform Tawaf al-Ifadah.",
+              "ar": "تذهب إلى مكة لطواف الإفاضة."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow wareeg kasta geeska Xajarul Aswad.",
+              "en": "Start each round at the corner of the Black Stone.",
+              "ar": "ابدأ كل شوط من ركن الحجر الأسود."
+            }
+          },
+          {
+            "text": {
+              "so": "Kacbada ka dhig bidixdaada, oo dhammee toddoba wareeg.",
+              "en": "Keep the Kaaba on your left and complete seven rounds.",
+              "ar": "اجعل الكعبة عن يسارك وأتمّ سبعة أشواط."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          },
+          {
+            "text": {
+              "so": "Haweenka caadada qaba waxay leeyihiin xukun gaar ah; eeg Xaaladaha gaarka ah.",
+              "en": "Women in menstruation have a specific ruling; see Special circumstances.",
+              "ar": "للحائض حكم خاص؛ راجع الحالات الخاصة."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
+          "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_sai_late",
+        "order": 13,
+        "sectionId": "day10",
+        "icon": "sai_counter",
+        "title": {
+          "so": "Sacyiga Xajka (haddii aadan horay u samayn)",
+          "en": "Sa’i of Hajj (if not done earlier)",
+          "ar": "سعي الحج (لمن لم يسعَ بعد)"
+        },
+        "location": {
+          "so": "Safa iyo Marwa",
+          "en": "Safa and Marwah",
+          "ar": "الصفا والمروة"
+        },
+        "condition": {
+          "so": "Haddii aadan Sacyiga samayn Dawaafka Imaatinka kadib.",
+          "en": "If you did not perform the Sa’i after the Tawaf of Arrival.",
+          "ar": "إن لم تسعَ بعد طواف القدوم."
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Haddii aadan Sacyiga samayn Dawaafka Imaatinka kadib, samee hadda, Dawaafka Ifaadada kadib.",
+              "en": "If you did not perform the Sa’i after the Tawaf of Arrival, do it now, after Tawaf al-Ifadah.",
+              "ar": "إن لم تسعَ بعد طواف القدوم فاسعَ الآن بعد طواف الإفاضة."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow Safa, kuna dhammee Marwa.",
+              "en": "Start at Safa and finish at Marwah.",
+              "ar": "ابدأ بالصفا واختم بالمروة."
+            }
+          },
+          {
+            "text": {
+              "so": "Dhammee toddoba socod oo u dhexeeya Safa iyo Marwa.",
+              "en": "Complete seven laps between Safa and Marwah.",
+              "ar": "أتمّ سبعة أشواط بين الصفا والمروة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Qiraanka: culimadu way ku kala duwan yihiin tirada Sacyiga; xukunkan waxaa sugaya dib-u-eegis.",
+          "en": "Qiran: scholars differ on the number of Sa’i; this ruling awaits review.",
+          "ar": "القارن: اختلف العلماء في عدد السعي، والحكم بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_mina11",
+        "order": 14,
+        "sectionId": "day11",
+        "icon": "jamarat",
+        "title": {
+          "so": "Minaa iyo tuurista saddexda Jamrado",
+          "en": "Mina and stoning the three Jamarat",
+          "ar": "المبيت بمنى ورمي الجمرات الثلاث"
+        },
+        "location": {
+          "so": "Minaa – Jamaraadka",
+          "en": "Mina – the Jamarat",
+          "ar": "منى – الجمرات"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Maalmaha Tashriiqa habeenada waxaad ku hoyanaysaa Minaa, maalin kastana duhurka kadib waxaad tuuraysaa saddexda Jamrado.",
+              "en": "During the Days of Tashreeq you spend the nights in Mina, and each day after midday you stone the three Jamarat.",
+              "ar": "في أيام التشريق تبيت بمنى، وترمي الجمرات الثلاث كل يوم بعد الزوال."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqabah.",
+              "en": "Start with the small Jamrah, then the middle one, then Jamrat al-Aqabah.",
+              "ar": "ابدأ بالجمرة الصغرى ثم الوسطى ثم جمرة العقبة."
+            }
+          },
+          {
+            "text": {
+              "so": "Jamrad kasta ku tuur toddoba quruurood, midba mar.",
+              "en": "Throw seven pebbles at each Jamrah, one at a time.",
+              "ar": "ارمِ كل جمرة بسبع حصيات، واحدة بعد واحدة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          },
+          {
+            "text": {
+              "so": "Ha tuurin dhagxaan waaweyn ama walxo kale.",
+              "en": "Do not throw large stones or other objects.",
+              "ar": "لا ترمِ حجارة كبيرة ولا أشياء أخرى."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
+          "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
+          "ar": "أوقات الرمي والإنابة فيه للعاجز مما بحثه العلماء، وهو بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_day12",
+        "order": 15,
+        "sectionId": "day12",
+        "icon": "jamarat",
+        "title": {
+          "so": "Tuurista 12aad iyo ka bixitaanka",
+          "en": "Stoning on the 12th and leaving",
+          "ar": "رمي اليوم الثاني عشر والتعجل"
+        },
+        "location": {
+          "so": "Minaa – Jamaraadka",
+          "en": "Mina – the Jamarat",
+          "ar": "منى – الجمرات"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Tuurista 12aad kadib, waxaad Minaa ka bixi kartaa ka hor qorrax-dhaca haddii aad degdegayso.",
+              "en": "After stoning on the 12th, you may leave Mina before sunset if you are hastening.",
+              "ar": "بعد رمي الثاني عشر يجوز لك الخروج من منى قبل الغروب إن تعجلت."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqabah.",
+              "en": "Start with the small Jamrah, then the middle one, then Jamrat al-Aqabah.",
+              "ar": "ابدأ بالجمرة الصغرى ثم الوسطى ثم جمرة العقبة."
+            }
+          },
+          {
+            "text": {
+              "so": "Jamrad kasta ku tuur toddoba quruurood, midba mar.",
+              "en": "Throw seven pebbles at each Jamrah, one at a time.",
+              "ar": "ارمِ كل جمرة بسبع حصيات، واحدة بعد واحدة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
+          "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
+          "ar": "أوقات الرمي والإنابة فيه للعاجز مما بحثه العلماء، وهو بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_day13",
+        "order": 16,
+        "sectionId": "day13",
+        "icon": "jamarat",
+        "title": {
+          "so": "Tuurista 13aad",
+          "en": "Stoning on the 13th",
+          "ar": "رمي اليوم الثالث عشر"
+        },
+        "location": {
+          "so": "Minaa – Jamaraadka",
+          "en": "Mina – the Jamarat",
+          "ar": "منى – الجمرات"
+        },
+        "condition": {
+          "so": "Haddii aadan Minaa ka bixin 12ka ka hor qorrax-dhaca.",
+          "en": "If you did not leave Mina before sunset on the 12th.",
+          "ar": "إن لم تخرج من منى قبل غروب الثاني عشر."
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Haddii aad Minaa ku sii joogto, maalinta 13aad mar kale ayaad tuuraysaa saddexda Jamrado.",
+              "en": "If you stay on in Mina, you stone the three Jamarat again on the 13th.",
+              "ar": "إن تأخرت في منى رميت الجمرات الثلاث يوم الثالث عشر."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqabah.",
+              "en": "Start with the small Jamrah, then the middle one, then Jamrat al-Aqabah.",
+              "ar": "ابدأ بالجمرة الصغرى ثم الوسطى ثم جمرة العقبة."
+            }
+          },
+          {
+            "text": {
+              "so": "Jamrad kasta ku tuur toddoba quruurood, midba mar.",
+              "en": "Throw seven pebbles at each Jamrah, one at a time.",
+              "ar": "ارمِ كل جمرة بسبع حصيات، واحدة بعد واحدة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ka taxaddar cidhiidhiga; ha riixin dadka kale.",
+              "en": "Be careful in crowds; do not push others.",
+              "ar": "احذر الزحام ولا تدفع غيرك."
+            }
+          }
+        ],
+        "orderNote": {
+          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
+          "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
+          "ar": "أوقات الرمي والإنابة فيه للعاجز مما بحثه العلماء، وهو بانتظار المراجعة."
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "qiran_farewell",
+        "order": 17,
+        "sectionId": "farewell",
+        "icon": "farewell",
+        "title": {
+          "so": "Dawaafka Macsalaamaynta",
+          "en": "Farewell Tawaf",
+          "ar": "طواف الوداع"
+        },
+        "location": {
+          "so": "Masjidka Xaramka – Kacbada",
+          "en": "Masjid al-Haram – the Kaaba",
+          "ar": "المسجد الحرام – الكعبة"
+        },
+        "instructions": [
+          {
+            "text": {
+              "so": "Ka hor intaadan Makkah ka bixin, samee Dawaafka Macsalaamaynta si uu u noqdo waxa ugu dambeeya ee aad samayso.",
+              "en": "Before leaving Makkah, perform the Farewell Tawaf as your last act there.",
+              "ar": "قبل مغادرة مكة طف طواف الوداع ليكون آخر عهدك بالبيت."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ka bilow wareeg kasta geeska Xajarul Aswad.",
+              "en": "Start each round at the corner of the Black Stone.",
+              "ar": "ابدأ كل شوط من ركن الحجر الأسود."
+            }
+          },
+          {
+            "text": {
+              "so": "Kacbada ka dhig bidixdaada, oo dhammee toddoba wareeg.",
+              "en": "Keep the Kaaba on your left and complete seven rounds.",
+              "ar": "اجعل الكعبة عن يسارك وأتمّ سبعة أشواط."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Haweenka caadada qaba waxay leeyihiin xukun gaar ah; eeg Xaaladaha gaarka ah.",
+              "en": "Women in menstruation have a specific ruling; see Special circumstances.",
+              "ar": "للحائض حكم خاص؛ راجع الحالات الخاصة."
+            }
+          }
+        ],
+        "rulingId": null,
+        "evidenceIds": [],
+        "duaIds": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:phase07-draft",
+              "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            }
+          ]
+        }
+      }
+    ],
     "review": {
       "status": "draft",
       "revision": 1,
@@ -19,8 +1364,8 @@
         {
           "revision": 1,
           "date": "2026-12-08",
-          "by": "editor:dev-setup",
-          "change": "Guide header only. Steps are written after the methodology decision (D-05)."
+          "by": "editor:phase07-draft",
+          "change": "Guide overview, comparison rows and step sequence drafted (Phase 07). Tawaf, Sa’i and Hady rows are rulings and stay pending."
         }
       ]
     }

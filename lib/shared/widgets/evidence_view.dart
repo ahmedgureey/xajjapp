@@ -143,7 +143,7 @@ class EvidenceView extends StatelessWidget {
                 title: l10n.scholarlyDifferences,
                 children: [
                   for (final RulingPosition pos in ruling!.positions)
-                    _PositionLine(position: pos, content: content),
+                    RulingPositionLine(position: pos, content: content),
                 ],
               ),
             if (explanationText != null)
@@ -237,8 +237,12 @@ class _Expandable extends StatelessWidget {
   }
 }
 
-class _PositionLine extends StatelessWidget {
-  const _PositionLine({required this.position, required this.content});
+class RulingPositionLine extends StatelessWidget {
+  const RulingPositionLine({
+    super.key,
+    required this.position,
+    required this.content,
+  });
 
   final RulingPosition position;
   final ContentSnapshot content;
@@ -291,6 +295,7 @@ class EvidenceSection extends StatelessWidget {
     );
     return FutureBuilder<ContentSnapshot>(
       future: AppScope.of(context).content.load(),
+      initialData: AppScope.of(context).content.loaded,
       builder: (context, snap) {
         final ContentSnapshot? content = snap.data;
         if (content == null) return pending;

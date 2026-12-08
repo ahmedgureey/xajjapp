@@ -14,6 +14,7 @@ import '../features/guided_mode/presentation/guided_mode_screen.dart';
 import '../features/guided_mode/presentation/guided_session_screen.dart';
 import '../features/guides/presentation/guidance_screens.dart';
 import '../features/guides/presentation/guides_hub_screen.dart';
+import '../features/guides/presentation/hajj_comparison_screen.dart';
 import '../features/guides/presentation/hajj_overview_screen.dart';
 import '../features/guides/presentation/hajj_types_screen.dart';
 import '../features/guides/presentation/step_detail_screen.dart';
@@ -122,6 +123,11 @@ GoRouter createAppRouter({
             path: 'hajj',
             builder: (_, _) => const HajjTypesScreen(),
             routes: [
+              // Before ':type', which only accepts the three type names.
+              GoRoute(
+                path: 'compare',
+                builder: (_, _) => const HajjComparisonScreen(),
+              ),
               GoRoute(
                 path: ':type',
                 redirect: _only('type', AppRoutes.hajjTypes),

@@ -14,6 +14,7 @@ Future<AppServices> pumpApp(
   final AppServices services = await bootstrap(
     store: store ?? InMemoryPreferencesStore(),
   );
+  await preloadContent(tester, services);
   await tester.pumpWidget(
     HagahaApp(services: services, initialLocation: initialLocation),
   );
@@ -23,3 +24,8 @@ Future<AppServices> pumpApp(
 
 TextDirection directionOf(WidgetTester tester, Finder finder) =>
     Directionality.of(tester.element(finder));
+
+/// Loads the bundled content with real I/O (asset reads do not finish
+/// under the test's fake clock), so screens show the actual content.
+Future<void> preloadContent(WidgetTester tester, AppServices services) =>
+    tester.runAsync(() => services.content.load());

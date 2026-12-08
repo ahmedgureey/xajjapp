@@ -132,14 +132,16 @@ void main() {
       }
     });
 
-    testWidgets('a type screen shows pending sections, not steps', (
+    // Phase 07: the type screen lists its draft steps in the dev channel
+    // (details in test/features/hajj_guides_test.dart).
+    testWidgets('a type screen shows its draft steps with the label', (
       tester,
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.hajjType('tamattu'));
       expect(_screen('S08'), findsOneWidget);
       expect(find.text('التمتّع'), findsOneWidget); // overline
-      expect(find.byType(StepTile), findsNothing);
-      expect(find.byType(PendingSection), findsWidgets);
+      expect(_key('draft-content'), findsOneWidget);
+      expect(find.byType(StepTile), findsWidgets);
     });
   });
 

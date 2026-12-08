@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "quran",
-  "contentVersion": "0.1.0-dev",
+  "contentVersion": "0.2.0-dev",
   "note": "Quran evidence records. Arabic text is imported from the chosen Quran source by tooling, never typed. q:3:97 is copied unchanged from home_hero.json (owner text) and is pending verification against a mushaf edition.",
   "records": [
     {

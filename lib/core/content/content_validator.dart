@@ -191,10 +191,49 @@ class ContentValidator {
 
     bundle.guides.forEach((ritual, g) {
       final String file = _guideFile(ritual);
+      final Set<String> sections = {
+        for (final GuideSection x in g.sections) x.id,
+      };
+      int? lastOrder;
       for (final GuideStep s in g.steps) {
         _ref(file, s.id, 'rulingId', s.rulingId, bundle.rulings.containsKey);
         for (final String ev in s.evidenceIds) {
           _ref(file, s.id, 'evidenceIds', ev, isEvidence);
+        }
+        for (final String d in s.duaIds) {
+          _ref(file, s.id, 'duaIds', d, bundle.duas.containsKey);
+        }
+        if (g.sections.isNotEmpty || s.sectionId != null) {
+          _ref(file, s.id, 'sectionId', s.sectionId ?? '', sections.contains);
+        }
+        if (s.icon != null && !ContentFiles.ritualIcons.contains(s.icon)) {
+          _add(
+            IssueCode.invalidValue,
+            file,
+            s.id,
+            'unknown icon "${s.icon}" (${ContentFiles.ritualIcons.join(', ')})',
+          );
+        }
+        if (s.order != null && lastOrder != null && s.order! <= lastOrder) {
+          _add(
+            IssueCode.invalidValue,
+            file,
+            s.id,
+            'step order must increase (after $lastOrder)',
+          );
+        }
+        lastOrder = s.order ?? lastOrder;
+      }
+      if (ritual.startsWith('hajj_') && g.steps.isNotEmpty) {
+        for (final String row in Guide.comparisonRows) {
+          if (!g.comparison.containsKey(row)) {
+            _add(
+              IssueCode.brokenReference,
+              file,
+              g.id,
+              'comparison row "$row" is missing (use null while pending)',
+            );
+          }
         }
       }
     });
@@ -388,6 +427,30 @@ class ContentValidator {
       }
     }
 
+    /// Optional texts: when present, every language is required.
+    void texts(
+      String file,
+      String id,
+      Review r,
+      Map<String, List<LocalizedText>> fields,
+    ) {
+      fields.forEach((name, values) {
+        for (final LocalizedText t in values) {
+          if (t.values.isEmpty) continue;
+          final List<String> m = t.missing(ContentLocales.all);
+          if (m.isNotEmpty) {
+            _add(
+              IssueCode.missingTranslation,
+              file,
+              id,
+              '$name missing in ${m.join('/')}',
+              error: r.status == ReviewStatus.approved,
+            );
+          }
+        }
+      });
+    }
+
     bundle.guides.forEach((ritual, g) {
       final String file = _guideFile(ritual);
       titles(file, g.id, g.title, g.review);
@@ -405,7 +468,22 @@ class ContentValidator {
             );
           }
         }
+        texts(file, s.id, s.review, {
+          'location': [s.location],
+          'condition': [s.condition],
+          'orderNote': [s.orderNote],
+          'actions': s.actions,
+          'warnings': s.warnings,
+        });
       }
+      texts(file, g.id, g.review, {
+        'intro': [g.intro],
+        'intention': [g.intention],
+        for (final GuideSection x in g.sections)
+          'section ${x.id}': [x.title, x.day],
+        for (final MapEntry<String, LocalizedText?> c in g.comparison.entries)
+          if (c.value != null) 'comparison ${c.key}': [c.value!],
+      });
     });
     for (final LabelledItem c in bundle.duaCategories) {
       titles(ContentFiles.duas, c.id, c.label, null);

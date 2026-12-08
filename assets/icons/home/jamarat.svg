@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Jamarat: the stoning wall seen from the side, with pebbles thrown towards it -->
+  <rect x="28" y="8" width="8" height="32" rx="1.5"/>
+  <path d="M24 40h16"/>
+  <circle cx="10" cy="22" r="1.8" fill="#C5A46D" stroke="none"/>
+  <circle cx="16" cy="18" r="1.8" fill="#C5A46D" stroke="none"/>
+  <circle cx="21" cy="21" r="1.8" fill="#C5A46D" stroke="none"/>
+  <path d="M6 30c6-8 12-11 18-11" stroke-dasharray="2 3"/>
+  <path d="M4 44h40"/>
+</svg>

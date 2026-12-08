@@ -1,16 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/content/content_models.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import 'hajj_step_page.dart';
 
-/// S10 Step detail, following the reference layout: illustration, "How to
-/// do it", evidence, then previous / next step.
-///
-/// Every content area is an explicit pending state: no instruction,
-/// evidence or illustration is shown until it has been reviewed.
+/// S10 Step detail. Hajj steps come from the content repository
+/// ([HajjStepPage]). Umrah steps keep the Phase 05 layout until the Umrah
+/// guide (Phase 08): illustration, "How to do it", evidence, then
+/// previous / next, all in their pending state.
 class StepDetailScreen extends StatelessWidget {
   const StepDetailScreen({super.key, required this.stepId});
 
@@ -18,6 +19,28 @@ class StepDetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (AppRoutes.umrahSteps.contains(stepId)) return _fallback(context);
+    return ContentBuilder(
+      loading: AppScrollPage(
+        screenId: 'S10',
+        title: context.l10n.sectionSteps,
+        children: const [SizedBox(height: AppSpacing.xxl)],
+      ),
+      builder: (context, content) {
+        final (String, GuideStep)? found = content.step(stepId);
+        if (found != null && found.$1.startsWith('hajj_')) {
+          return HajjStepPage(
+            ritual: found.$1,
+            step: found.$2,
+            content: content,
+          );
+        }
+        return _fallback(context);
+      },
+    );
+  }
+
+  Widget _fallback(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
     const List<String> steps = AppRoutes.umrahSteps;
     final int index = steps.indexOf(stepId);

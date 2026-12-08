@@ -904,5 +904,100 @@
         "type": "int"
       }
     }
+  },
+  "hajjCompareTitle": "Isbarbardhigga noocyada Xajka",
+  "@hajjCompareTitle": {
+    "description": "Hajj comparison screen title and link."
+  },
+  "hajjCompareHint": "Niyadda, ixraamka, dawaafka, sacyiga iyo hadyiga",
+  "@hajjCompareHint": {
+    "description": "Subtitle of the comparison link."
+  },
+  "comparisonRow": "{row, select, intention{Niyadda} ihram{Ixraamka} umrah{Cumrada} tawaf{Dawaafka} sai{Sacyiga} hady{Hadyiga} sequence{Tartiibka tallaabooyinka} other{Kale}}",
+  "@comparisonRow": {
+    "description": "Row of the Hajj comparison.",
+    "placeholders": {
+      "row": {
+        "type": "String"
+      }
+    }
+  },
+  "hajjTypeShort": "{type, select, tamattu{Cumro ka hor Xaj} qiran{Xaj iyo Cumro hal ixraam} ifrad{Xaj oo keliya} other{Xaj}}",
+  "@hajjTypeShort": {
+    "description": "One-line description of a Hajj type.",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseHajjType": "Dooro nooca Xajkaaga",
+  "@chooseHajjType": {
+    "description": "Section above the buttons that open each Hajj guide."
+  },
+  "openGuideOf": "Fur hagaha: {name}",
+  "@openGuideOf": {
+    "description": "Button that opens one Hajj type's guide.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rulingPendingReview": "Xukunka waxaa sugaya dib-u-eegista culimada.",
+  "@rulingPendingReview": {
+    "description": "Shown where a religious ruling is not yet reviewed."
+  },
+  "sectionMeaning": "Macnaha",
+  "@sectionMeaning": {
+    "description": "Guide section: meaning of the rite."
+  },
+  "sectionIntention": "Niyadda",
+  "@sectionIntention": {
+    "description": "Guide section: intention."
+  },
+  "sectionTimeline": "Jadwalka Xajka",
+  "@sectionTimeline": {
+    "description": "Guide section: the days and steps."
+  },
+  "stepWhatToDo": "Waxa aad samaynayso",
+  "@stepWhatToDo": {
+    "description": "Checklist title on a step."
+  },
+  "sectionDuas": "Ducooyinka iyo Adkaarta",
+  "@sectionDuas": {
+    "description": "Step section: duas."
+  },
+  "duasPendingBody": "Ducooyinka tallaabadan waxaa lagu dari doonaa kaddib marka la hubiyo qoraalkooda iyo isha.",
+  "@duasPendingBody": {
+    "description": "Step duas section while none is verified."
+  },
+  "sectionClassification": "Xukunka",
+  "@sectionClassification": {
+    "description": "Step section: religious classification."
+  },
+  "sectionWarnings": "Digniino muhiim ah",
+  "@sectionWarnings": {
+    "description": "Step section: warnings."
+  },
+  "sectionOrderNote": "Tartiibka iyo waqtiga",
+  "@sectionOrderNote": {
+    "description": "Step section: permitted variations."
+  },
+  "draftContentNotice": "Tilmaamahan waa qabyo aan culimadu weli hubin. Ka hubso culimada ka hor intaadan ku tiirsanaan.",
+  "@draftContentNotice": {
+    "description": "Notice above draft guide content."
+  },
+  "stepDayLocation": "{day} · {location}",
+  "@stepDayLocation": {
+    "description": "Day and place of a step.",
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "location": {
+        "type": "String"
+      }
+    }
   }
 }

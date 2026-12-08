@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "rulings",
-  "contentVersion": "0.1.0-dev",
+  "contentVersion": "0.2.0-dev",
   "note": "Ruling classifications (terminology) and per-step rulings. Terminology labels need language review. No step ruling is recorded yet.",
   "classifications": [
     {

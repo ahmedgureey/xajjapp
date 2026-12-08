@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "umrah",
-  "contentVersion": "0.1.0-dev",
+  "contentVersion": "0.2.0-dev",
   "guide": {
     "id": "guide_umrah",
     "ritual": "umrah",
