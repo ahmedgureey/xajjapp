@@ -798,5 +798,111 @@
   "sectionPending": "Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.",
   "@sectionPending": {
     "description": "Section that is not written yet."
+  },
+  "evidenceTypeQuran": "Qur’aan",
+  "@evidenceTypeQuran": {
+    "description": "Chip on an evidence card: Quran."
+  },
+  "evidenceTypeHadith": "Xadiis",
+  "@evidenceTypeHadith": {
+    "description": "Chip on an evidence card: hadith."
+  },
+  "evidenceExcerpt": "Qayb ka mid ah aayadda",
+  "@evidenceExcerpt": {
+    "description": "Shown when only part of a verse is quoted."
+  },
+  "evidenceTranslationPending": "Turjumaadda macnaha weli lama ansixin.",
+  "@evidenceTranslationPending": {
+    "description": "Evidence card when no approved translation exists."
+  },
+  "translationFallback": "Turjumaad luqaddan lagu ansixiyey ma jirto; waxaa la tusay turjumaadda Soomaaliga.",
+  "@translationFallback": {
+    "description": "Notice when the Somali translation is shown instead of the selected language."
+  },
+  "quranReference": "Qur’aanka, suuradda {surah}, aayadda {ayah}",
+  "@quranReference": {
+    "description": "Reference line of a Quran record.",
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      },
+      "ayah": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithReference": "{collection}, lambarka {number} ({scheme})",
+  "@hadithReference": {
+    "description": "Reference line of a hadith: collection, number and numbering edition.",
+    "placeholders": {
+      "collection": {
+        "type": "String"
+      },
+      "number": {
+        "type": "String"
+      },
+      "scheme": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithGrade": "{grade, select, sahih{Saxiix} hasan{Xasan} daif{Daciif} mawdu{Mawduuc (been-abuur)} other{Lama qiimayn}}",
+  "@hadithGrade": {
+    "description": "Hadith grading.",
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      }
+    }
+  },
+  "gradingLine": "Darajada: {grade}",
+  "@gradingLine": {
+    "description": "Grading row without a named scholar.",
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      }
+    }
+  },
+  "gradingLineBy": "Darajada: {grade} — {scholar}",
+  "@gradingLineBy": {
+    "description": "Grading row with the grading scholar.",
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      },
+      "scholar": {
+        "type": "String"
+      }
+    }
+  },
+  "scholarlyDifferences": "Kala duwanaanshaha culimada",
+  "@scholarlyDifferences": {
+    "description": "Expandable section listing the positions of the schools."
+  },
+  "rulingPositionLine": "{schools}: {category}",
+  "@rulingPositionLine": {
+    "description": "One school position: schools, then the ruling.",
+    "placeholders": {
+      "schools": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "explanationTitle": "Sharaxaad",
+  "@explanationTitle": {
+    "description": "Expandable scholarly explanation of an evidence text."
+  },
+  "evidenceCount": "{count, plural, =1{1 daliil} other{{count} daliil}}",
+  "@evidenceCount": {
+    "description": "Number of evidence texts on a screen.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

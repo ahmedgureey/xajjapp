@@ -1,0 +1,817 @@
+/// Typed records of the religious content model. Parsing never throws:
+/// problems are collected as [ContentIssue]s by [JsonReader], and a record
+/// with a missing required field is still built (with nulls) so the
+/// validator can report every problem at once.
+library;
+
+import 'content_issue.dart';
+import 'content_types.dart';
+
+/// Reads JSON values and records structure problems.
+class JsonReader {
+  JsonReader(this.file, this.issues);
+
+  final String file;
+  final List<ContentIssue> issues;
+
+  void problem(String message, {String? id, String? code}) => issues.add(
+    ContentIssue(
+      code: code ?? IssueCode.invalidJson,
+      severity: IssueSeverity.error,
+      file: file,
+      itemId: id,
+      message: message,
+    ),
+  );
+
+  Map<String, Object?>? map(Object? v, String what, {String? id}) {
+    if (v == null) return null;
+    if (v is Map<String, Object?>) return v;
+    problem('$what must be an object', id: id);
+    return null;
+  }
+
+  List<Map<String, Object?>> objects(Object? v, String what, {String? id}) {
+    if (v == null) return const [];
+    if (v is! List) {
+      problem('$what must be a list', id: id);
+      return const [];
+    }
+    final List<Map<String, Object?>> out = [];
+    for (final Object? e in v) {
+      if (e is Map<String, Object?>) {
+        out.add(e);
+      } else {
+        problem('every entry of $what must be an object', id: id);
+      }
+    }
+    return out;
+  }
+
+  String? string(
+    Map<String, Object?> m,
+    String key, {
+    String? id,
+    bool required = false,
+  }) {
+    final Object? v = m[key];
+    if (v == null) {
+      if (required) problem('missing "$key"', id: id);
+      return null;
+    }
+    if (v is String && v.trim().isNotEmpty) return v;
+    problem('"$key" must be a non-empty string', id: id);
+    return null;
+  }
+
+  int? integer(
+    Map<String, Object?> m,
+    String key, {
+    String? id,
+    bool required = false,
+  }) {
+    final Object? v = m[key];
+    if (v == null) {
+      if (required) problem('missing "$key"', id: id);
+      return null;
+    }
+    if (v is int) return v;
+    problem('"$key" must be an integer', id: id);
+    return null;
+  }
+
+  bool flag(Map<String, Object?> m, String key, {String? id}) {
+    final Object? v = m[key];
+    if (v == null) return false;
+    if (v is bool) return v;
+    problem('"$key" must be true or false', id: id);
+    return false;
+  }
+
+  List<String> strings(Map<String, Object?> m, String key, {String? id}) {
+    final Object? v = m[key];
+    if (v == null) return const [];
+    if (v is List && v.every((e) => e is String)) return v.cast<String>();
+    problem('"$key" must be a list of strings', id: id);
+    return const [];
+  }
+
+  LocalizedText text(Map<String, Object?> m, String key, {String? id}) {
+    final Object? v = m[key];
+    if (v == null) return LocalizedText.empty;
+    if (v is! Map<String, Object?>) {
+      problem('"$key" must be an object of language → text', id: id);
+      return LocalizedText.empty;
+    }
+    final Map<String, String> values = {};
+    v.forEach((locale, value) {
+      if (!ContentLocales.all.contains(locale)) {
+        problem('"$key" has unknown language "$locale"', id: id);
+      } else if (value is String) {
+        if (value.trim().isEmpty) {
+          problem('"$key.$locale" is empty; leave the key out', id: id);
+        } else {
+          values[locale] = value;
+        }
+      } else {
+        problem('"$key.$locale" must be a string', id: id);
+      }
+    });
+    return LocalizedText(values);
+  }
+
+  /// Reads an enum value; an unknown value is reported as C05.
+  T? enumValue<T>(
+    Map<String, Object?> m,
+    String key,
+    T? Function(Object?) parse, {
+    String? id,
+    bool required = false,
+  }) {
+    final Object? raw = m[key];
+    if (raw == null) {
+      if (required) problem('missing "$key"', id: id);
+      return null;
+    }
+    final T? v = parse(raw);
+    if (v == null) {
+      problem(
+        '"$key" has invalid value "$raw"',
+        id: id,
+        code: IssueCode.invalidValue,
+      );
+    }
+    return v;
+  }
+}
+
+// ------------------------------------------------------------------ review
+
+class Approval {
+  const Approval({
+    required this.reviewerId,
+    required this.role,
+    required this.revision,
+    required this.date,
+    this.locales = const [],
+  });
+
+  factory Approval.read(JsonReader r, Map<String, Object?> m, String id) =>
+      Approval(
+        reviewerId: r.string(m, 'reviewerId', id: id, required: true),
+        role: r.enumValue(
+          m,
+          'role',
+          ReviewerRole.parse,
+          id: id,
+          required: true,
+        ),
+        revision: r.integer(m, 'revision', id: id, required: true),
+        date: r.string(m, 'date', id: id, required: true),
+        locales: r.strings(m, 'locales', id: id),
+      );
+
+  final String? reviewerId;
+  final ReviewerRole? role;
+
+  /// The revision this approval was given for. An approval of an older
+  /// revision does not count.
+  final int? revision;
+  final String? date;
+
+  /// For language approvals: the languages checked.
+  final List<String> locales;
+}
+
+class RevisionEntry {
+  const RevisionEntry({this.revision, this.date, this.by, this.change});
+
+  factory RevisionEntry.read(JsonReader r, Map<String, Object?> m, String id) =>
+      RevisionEntry(
+        revision: r.integer(m, 'revision', id: id, required: true),
+        date: r.string(m, 'date', id: id, required: true),
+        by: r.string(m, 'by', id: id, required: true),
+        change: r.string(m, 'change', id: id),
+      );
+
+  final int? revision;
+  final String? date;
+  final String? by;
+  final String? change;
+}
+
+/// Review block of a record or translation.
+class Review {
+  const Review({
+    required this.status,
+    required this.rawStatus,
+    required this.revision,
+    this.approvals = const [],
+    this.history = const [],
+  });
+
+  static const Review missing = Review(
+    status: null,
+    rawStatus: null,
+    revision: null,
+  );
+
+  factory Review.read(JsonReader r, Object? raw, String id) {
+    final Map<String, Object?>? m = r.map(raw, 'review', id: id);
+    if (m == null) {
+      r.problem('missing "review" block', id: id);
+      return missing;
+    }
+    return Review(
+      status: r.enumValue(
+        m,
+        'status',
+        ReviewStatus.parse,
+        id: id,
+        required: true,
+      ),
+      rawStatus: m['status'] is String ? m['status']! as String : null,
+      revision: r.integer(m, 'revision', id: id, required: true),
+      approvals: [
+        for (final Map<String, Object?> a in r.objects(
+          m['approvals'],
+          'approvals',
+          id: id,
+        ))
+          Approval.read(r, a, id),
+      ],
+      history: [
+        for (final Map<String, Object?> h in r.objects(
+          m['history'],
+          'history',
+          id: id,
+        ))
+          RevisionEntry.read(r, h, id),
+      ],
+    );
+  }
+
+  final ReviewStatus? status;
+  final String? rawStatus;
+  final int? revision;
+  final List<Approval> approvals;
+  final List<RevisionEntry> history;
+
+  /// Approvals given for the current revision.
+  Iterable<Approval> get current =>
+      approvals.where((a) => a.revision != null && a.revision == revision);
+}
+
+/// A translation of an Arabic source text, with its own approval.
+class Translation {
+  const Translation({required this.text, this.sourceId, required this.review});
+
+  factory Translation.read(JsonReader r, Map<String, Object?> m, String id) =>
+      Translation(
+        text: r.string(m, 'text', id: id, required: true),
+        sourceId: r.string(m, 'sourceId', id: id),
+        review: Review.read(r, m['review'], id),
+      );
+
+  final String? text;
+
+  /// Translation source (translator / edition) in `religious_sources.json`.
+  final String? sourceId;
+  final Review review;
+}
+
+Map<String, Translation> _translations(
+  JsonReader r,
+  Map<String, Object?> m,
+  String id,
+) {
+  final Map<String, Object?>? raw = r.map(
+    m['translations'],
+    'translations',
+    id: id,
+  );
+  if (raw == null) return const {};
+  final Map<String, Translation> out = {};
+  raw.forEach((locale, value) {
+    if (!ContentLocales.translated.contains(locale)) {
+      r.problem(
+        'translations.$locale: only ${ContentLocales.translated.join('/')} '
+        'are translated; Arabic is the original text',
+        id: id,
+        code: IssueCode.invalidValue,
+      );
+      return;
+    }
+    final Map<String, Object?>? t = r.map(
+      value,
+      'translations.$locale',
+      id: id,
+    );
+    if (t != null) out[locale] = Translation.read(r, t, '$id/$locale');
+  });
+  return out;
+}
+
+/// A scholarly explanation, kept apart from the original text and from
+/// app instructions, with its own sources and approval.
+class Explanation {
+  const Explanation({
+    required this.text,
+    required this.sourceIds,
+    required this.review,
+  });
+
+  static Explanation? read(JsonReader r, Object? raw, String id) {
+    final Map<String, Object?>? m = r.map(raw, 'explanation', id: id);
+    if (m == null) return null;
+    return Explanation(
+      text: r.text(m, 'text', id: id),
+      sourceIds: r.strings(m, 'sourceIds', id: id),
+      review: Review.read(r, m['review'], '$id/explanation'),
+    );
+  }
+
+  final LocalizedText text;
+  final List<String> sourceIds;
+  final Review review;
+}
+
+// ---------------------------------------------------------------- evidence
+
+/// A Quran verse (range) or a hadith used as evidence.
+class Evidence {
+  const Evidence({
+    required this.id,
+    required this.file,
+    required this.type,
+    required this.arabic,
+    required this.arabicSourceId,
+    required this.isExcerpt,
+    required this.translations,
+    required this.sourceId,
+    required this.reference,
+    required this.relatedStepIds,
+    required this.review,
+    this.surah,
+    this.ayahStart,
+    this.ayahEnd,
+    this.collection,
+    this.number,
+    this.numberingScheme,
+    this.narrator = LocalizedText.empty,
+    this.grade,
+    this.gradedBy,
+    this.gradingSourceId,
+    this.explanation,
+    this.usedBy = const [],
+  });
+
+  factory Evidence.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    final EvidenceType? type = r.enumValue(
+      m,
+      'type',
+      EvidenceType.parse,
+      id: id,
+      required: true,
+    );
+    final Map<String, Object?> arabic =
+        r.map(m['arabic'], 'arabic', id: id) ?? const {};
+    final Map<String, Object?> grading =
+        r.map(m['grading'], 'grading', id: id) ?? const {};
+    return Evidence(
+      id: id,
+      file: r.file,
+      type: type,
+      arabic: r.string(arabic, 'text', id: id),
+      arabicSourceId: r.string(arabic, 'sourceId', id: id),
+      isExcerpt: r.flag(arabic, 'isExcerpt', id: id),
+      translations: _translations(r, m, id),
+      sourceId: r.string(m, 'sourceId', id: id, required: true),
+      reference: r.text(m, 'reference', id: id),
+      relatedStepIds: r.strings(m, 'relatedStepIds', id: id),
+      review: Review.read(r, m['review'], id),
+      surah: r.integer(m, 'surah', id: id),
+      ayahStart: r.integer(m, 'ayahStart', id: id),
+      ayahEnd: r.integer(m, 'ayahEnd', id: id),
+      collection: r.enumValue(m, 'collection', HadithCollection.parse, id: id),
+      number: r.string(m, 'number', id: id),
+      numberingScheme: r.string(m, 'numberingScheme', id: id),
+      narrator: r.text(m, 'narrator', id: id),
+      grade: r.enumValue(grading, 'grade', HadithGrade.parse, id: id),
+      gradedBy: r.string(grading, 'gradedBy', id: id),
+      gradingSourceId: r.string(grading, 'sourceId', id: id),
+      explanation: Explanation.read(r, m['explanation'], id),
+      usedBy: r.strings(m, 'usedBy', id: id),
+    );
+  }
+
+  final String id;
+  final String file;
+  final EvidenceType? type;
+
+  /// Original Arabic wording, imported from [arabicSourceId]. Never
+  /// rewritten by the app.
+  final String? arabic;
+  final String? arabicSourceId;
+  final bool isExcerpt;
+
+  /// `so` / `en` translations, each approved separately.
+  final Map<String, Translation> translations;
+  final String? sourceId;
+
+  /// Human-readable, verifiable reference (e.g. book, chapter, number).
+  final LocalizedText reference;
+  final List<String> relatedStepIds;
+  final Review review;
+
+  // Quran
+  final int? surah;
+  final int? ayahStart;
+  final int? ayahEnd;
+
+  // Hadith
+  final HadithCollection? collection;
+  final String? number;
+  final String? numberingScheme;
+  final LocalizedText narrator;
+  final HadithGrade? grade;
+
+  /// Scholar responsible for the grading.
+  final String? gradedBy;
+  final String? gradingSourceId;
+
+  final Explanation? explanation;
+
+  /// Other bundled files that show the same text (kept in sync by C12).
+  final List<String> usedBy;
+}
+
+// ----------------------------------------------------------------- sources
+
+class ReligiousSource {
+  const ReligiousSource({
+    required this.id,
+    required this.kind,
+    required this.title,
+    required this.author,
+    required this.edition,
+    required this.numberingSchemes,
+    required this.selectedNumberingScheme,
+    required this.review,
+  });
+
+  factory ReligiousSource.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    return ReligiousSource(
+      id: id,
+      kind: r.string(m, 'kind', id: id, required: true),
+      title: r.text(m, 'title', id: id),
+      author: r.text(m, 'author', id: id),
+      edition: r.string(m, 'edition', id: id),
+      numberingSchemes: r.strings(m, 'numberingSchemes', id: id),
+      selectedNumberingScheme: r.string(m, 'selectedNumberingScheme', id: id),
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final String? kind;
+  final LocalizedText title;
+  final LocalizedText author;
+  final String? edition;
+  final List<String> numberingSchemes;
+  final String? selectedNumberingScheme;
+  final Review review;
+}
+
+/// A qualified reviewer. Contact details are never stored.
+class Reviewer {
+  const Reviewer({
+    required this.id,
+    required this.name,
+    required this.roles,
+    required this.locales,
+    required this.qualifications,
+    required this.active,
+  });
+
+  factory Reviewer.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    final List<ReviewerRole> roles = [];
+    for (final String raw in r.strings(m, 'roles', id: id)) {
+      final ReviewerRole? role = ReviewerRole.parse(raw);
+      if (role == null) {
+        r.problem('unknown role "$raw"', id: id, code: IssueCode.invalidValue);
+      } else {
+        roles.add(role);
+      }
+    }
+    return Reviewer(
+      id: id,
+      name: r.string(m, 'name', id: id, required: true),
+      roles: roles,
+      locales: r.strings(m, 'locales', id: id),
+      qualifications: r.string(m, 'qualifications', id: id, required: true),
+      active: r.flag(m, 'active', id: id),
+    );
+  }
+
+  final String id;
+  final String? name;
+  final List<ReviewerRole> roles;
+  final List<String> locales;
+  final String? qualifications;
+  final bool active;
+}
+
+// ------------------------------------------------------------ guides, duas
+
+class GuideStep {
+  const GuideStep({
+    required this.id,
+    required this.order,
+    required this.title,
+    required this.rulingId,
+    required this.evidenceIds,
+    required this.instructions,
+    required this.review,
+  });
+
+  factory GuideStep.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    final List<LocalizedText> instructions = [
+      for (final Map<String, Object?> i in r.objects(
+        m['instructions'],
+        'instructions',
+        id: id,
+      ))
+        r.text(i, 'text', id: id),
+    ];
+    return GuideStep(
+      id: id,
+      order: r.integer(m, 'order', id: id, required: true),
+      title: r.text(m, 'title', id: id),
+      rulingId: r.string(m, 'rulingId', id: id),
+      evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      instructions: instructions,
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final int? order;
+  final LocalizedText title;
+  final String? rulingId;
+  final List<String> evidenceIds;
+
+  /// App instructions (how to do it), separate from evidence text.
+  final List<LocalizedText> instructions;
+  final Review review;
+}
+
+class Guide {
+  const Guide({
+    required this.id,
+    required this.ritual,
+    required this.title,
+    required this.steps,
+    required this.review,
+  });
+
+  factory Guide.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    return Guide(
+      id: id,
+      ritual: r.string(m, 'ritual', id: id, required: true),
+      title: r.text(m, 'title', id: id),
+      steps: [
+        for (final Map<String, Object?> s in r.objects(
+          m['steps'],
+          'steps',
+          id: id,
+        ))
+          GuideStep.read(r, s),
+      ],
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final String? ritual;
+  final LocalizedText title;
+  final List<GuideStep> steps;
+  final Review review;
+}
+
+class LabelledItem {
+  const LabelledItem({required this.id, required this.label});
+
+  factory LabelledItem.read(
+    JsonReader r,
+    Map<String, Object?> m, {
+    String key = 'label',
+  }) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    return LabelledItem(
+      id: id,
+      label: r.text(m, key, id: id),
+    );
+  }
+
+  final String id;
+  final LocalizedText label;
+}
+
+class Dua {
+  const Dua({
+    required this.id,
+    required this.categoryId,
+    required this.title,
+    required this.arabic,
+    required this.translations,
+    required this.evidenceIds,
+    required this.review,
+  });
+
+  factory Dua.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    final Map<String, Object?> arabic =
+        r.map(m['arabic'], 'arabic', id: id) ?? const {};
+    return Dua(
+      id: id,
+      categoryId: r.string(m, 'categoryId', id: id, required: true),
+      title: r.text(m, 'title', id: id),
+      arabic: r.string(arabic, 'text', id: id),
+      translations: _translations(r, m, id),
+      evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final String? categoryId;
+  final LocalizedText title;
+  final String? arabic;
+  final Map<String, Translation> translations;
+
+  /// The Quran or hadith records the wording comes from.
+  final List<String> evidenceIds;
+  final Review review;
+}
+
+// ----------------------------------------------------------------- rulings
+
+/// One school's (or group of schools') classification of a step.
+class RulingPosition {
+  const RulingPosition({
+    required this.schools,
+    required this.category,
+    required this.evidenceIds,
+    required this.scholarlySourceIds,
+    required this.note,
+  });
+
+  factory RulingPosition.read(JsonReader r, Map<String, Object?> m, String id) {
+    final List<Madhhab> schools = [];
+    for (final String raw in r.strings(m, 'schools', id: id)) {
+      final Madhhab? s = Madhhab.parse(raw);
+      if (s == null) {
+        r.problem(
+          'unknown school "$raw"',
+          id: id,
+          code: IssueCode.invalidValue,
+        );
+      } else {
+        schools.add(s);
+      }
+    }
+    return RulingPosition(
+      schools: schools,
+      category: r.enumValue(
+        m,
+        'category',
+        RulingCategory.parse,
+        id: id,
+        required: true,
+      ),
+      evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      scholarlySourceIds: r.strings(m, 'scholarlySourceIds', id: id),
+      note: r.text(m, 'note', id: id),
+    );
+  }
+
+  final List<Madhhab> schools;
+  final RulingCategory? category;
+  final List<String> evidenceIds;
+
+  /// Works that document this position.
+  final List<String> scholarlySourceIds;
+  final LocalizedText note;
+}
+
+/// The ruling of one step. Several positions mean a recognised scholarly
+/// difference; the app must show them, never just one.
+class StepRuling {
+  const StepRuling({
+    required this.id,
+    required this.stepId,
+    required this.positions,
+    required this.review,
+  });
+
+  factory StepRuling.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    final List<RulingPosition> positions = [
+      for (final Map<String, Object?> p in r.objects(
+        m['positions'],
+        'positions',
+        id: id,
+      ))
+        RulingPosition.read(r, p, id),
+    ];
+    if (positions.isEmpty) {
+      r.problem('a ruling needs at least one position', id: id);
+    }
+    return StepRuling(
+      id: id,
+      stepId: r.string(m, 'stepId', id: id, required: true),
+      positions: positions,
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final String? stepId;
+  final List<RulingPosition> positions;
+  final Review review;
+
+  bool get hasDifference => positions.map((p) => p.category).toSet().length > 1;
+}
+
+// ------------------------------------------------- mistakes, circumstances
+
+class Mistake {
+  const Mistake({
+    required this.id,
+    required this.stepIds,
+    required this.mistake,
+    required this.correct,
+    required this.evidenceIds,
+    required this.review,
+  });
+
+  factory Mistake.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    return Mistake(
+      id: id,
+      stepIds: r.strings(m, 'stepIds', id: id),
+      mistake: r.text(m, 'mistake', id: id),
+      correct: r.text(m, 'correct', id: id),
+      evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final List<String> stepIds;
+  final LocalizedText mistake;
+  final LocalizedText correct;
+  final List<String> evidenceIds;
+  final Review review;
+}
+
+class SpecialCircumstance {
+  const SpecialCircumstance({
+    required this.id,
+    required this.title,
+    required this.body,
+    required this.relatedStepIds,
+    required this.evidenceIds,
+    required this.askScholar,
+    required this.review,
+  });
+
+  factory SpecialCircumstance.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    return SpecialCircumstance(
+      id: id,
+      title: r.text(m, 'title', id: id),
+      body: r.text(m, 'body', id: id),
+      relatedStepIds: r.strings(m, 'relatedStepIds', id: id),
+      evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      askScholar: r.flag(m, 'askScholar', id: id),
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final LocalizedText title;
+  final LocalizedText body;
+  final List<String> relatedStepIds;
+  final List<String> evidenceIds;
+
+  /// Show "ask a qualified scholar about your own case".
+  final bool askScholar;
+  final Review review;
+}

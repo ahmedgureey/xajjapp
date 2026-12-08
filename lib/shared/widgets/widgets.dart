@@ -16,6 +16,7 @@ export 'checklist_tile.dart';
 export 'comparison_card.dart';
 export 'counter_widgets.dart';
 export 'evidence_card.dart';
+export 'evidence_view.dart';
 export 'feature_tile.dart';
 export 'filter_chips.dart';
 export 'illustration_container.dart';

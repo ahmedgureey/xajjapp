@@ -1,0 +1,138 @@
+/// Loads the bundled religious content once and answers the questions the
+/// screens ask: evidence for a step, translation for a language, what may be
+/// shown in this build. Offline only: every file comes from the asset bundle.
+library;
+
+import '../config/app_config.dart';
+import '../data/asset_json_loader.dart';
+import 'content_bundle.dart';
+import 'content_models.dart';
+import 'content_policy.dart';
+import 'content_types.dart';
+import 'content_validator.dart';
+
+PublicationChannel publicationChannelOf(ContentChannel c) => switch (c) {
+  ContentChannel.dev => PublicationChannel.dev,
+  ContentChannel.prod => PublicationChannel.prod,
+};
+
+class ContentRepository {
+  ContentRepository(this._loader, {PublicationChannel? channel})
+    : channel = channel ?? publicationChannelOf(AppConfig.contentChannel);
+
+  final AssetJsonLoader _loader;
+  final PublicationChannel channel;
+  Future<ContentSnapshot>? _snapshot;
+
+  /// Loads, parses and validates every file (once; later calls reuse it).
+  Future<ContentSnapshot> load() => _snapshot ??= _load();
+
+  Future<ContentSnapshot> _load() async {
+    final Map<String, Object?> files = {};
+    for (final String name in [...ContentFiles.all, ContentFiles.homeHero]) {
+      try {
+        files[name] = await _loader.loadObject(ContentFiles.path(name));
+      } catch (e) {
+        files[name] = ContentLoadFailure('could not load: $e');
+      }
+    }
+    return ContentSnapshot.build(ContentBundle.parse(files), channel);
+  }
+}
+
+/// Parsed, validated content with the publication rules applied.
+class ContentSnapshot {
+  ContentSnapshot._(this.bundle, this.report, this.policy);
+
+  factory ContentSnapshot.build(
+    ContentBundle bundle,
+    PublicationChannel channel,
+  ) => ContentSnapshot._(
+    bundle,
+    ContentValidator(bundle, channel).validate(),
+    ContentPolicy(channel, bundle.reviewers),
+  );
+
+  final ContentBundle bundle;
+  final ValidationReport report;
+  final ContentPolicy policy;
+
+  PublicationChannel get channel => policy.channel;
+
+  /// `contentVersion` shared by the files (or the first one found).
+  String? get contentVersion => bundle.contentVersions.values.firstOrNull;
+
+  /// May this record be shown? In production a record with any validation
+  /// error is hidden as well, even if marked approved.
+  bool isVisible(String id, Review review) {
+    if (!policy.isVisible(review)) return false;
+    return channel == PublicationChannel.dev ||
+        !report.idsWithErrors.contains(id);
+  }
+
+  /// Not fully approved: the UI shows the review-status label.
+  bool needsLabel(Review review) => !policy.isApproved(review);
+
+  Evidence? evidence(String id) {
+    final Evidence? e = bundle.evidence[id];
+    return e != null && isVisible(e.id, e.review) ? e : null;
+  }
+
+  /// Evidence linked to [stepId], from the step's `evidenceIds` (in order)
+  /// and from evidence that names the step in `relatedStepIds`.
+  List<Evidence> evidenceForStep(String stepId) {
+    final List<String> ids = [
+      ...?bundle.steps[stepId]?.evidenceIds,
+      for (final Evidence e in bundle.evidence.values)
+        if (e.relatedStepIds.contains(stepId)) e.id,
+    ];
+    final Set<String> seen = {};
+    return [
+      for (final String id in ids)
+        if (seen.add(id) && evidence(id) != null) evidence(id)!,
+    ];
+  }
+
+  /// Evidence linked to any step of a ritual: `umrah`, or `hajj` for all
+  /// three Hajj types.
+  List<Evidence> evidenceForRitual(String ritual) {
+    final Set<String> seen = {};
+    final List<Evidence> out = [];
+    bundle.guides.forEach((key, guide) {
+      if (key != ritual && !(ritual == 'hajj' && key.startsWith('hajj_'))) {
+        return;
+      }
+      for (final GuideStep s in guide.steps) {
+        for (final Evidence e in evidenceForStep(s.id)) {
+          if (seen.add(e.id)) out.add(e);
+        }
+      }
+    });
+    return out;
+  }
+
+  StepRuling? rulingForStep(String stepId) {
+    final String? id = bundle.steps[stepId]?.rulingId;
+    final StepRuling? r = id == null ? null : bundle.rulings[id];
+    return r != null && isVisible(r.id, r.review) ? r : null;
+  }
+
+  ReligiousSource? source(String? id) => id == null ? null : bundle.sources[id];
+
+  /// The translation of [e] to show in [locale] (null: none available).
+  /// In production a translation with a validation error is skipped (the
+  /// Somali fallback may then apply).
+  ResolvedTranslation? translation(Evidence e, String locale) =>
+      policy.translationFor({
+        for (final MapEntry<String, Translation> t in e.translations.entries)
+          if (channel == PublicationChannel.dev ||
+              !report.idsWithErrors.contains('${e.id}/${t.key}'))
+            t.key: t.value,
+      }, locale);
+
+  /// The explanation of [e], if it may be shown.
+  Explanation? explanation(Evidence e) {
+    final Explanation? x = e.explanation;
+    return x != null && isVisible('${e.id}/explanation', x.review) ? x : null;
+  }
+}

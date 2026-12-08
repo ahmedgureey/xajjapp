@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 
+import '../content/content_repository.dart';
 import '../data/asset_json_loader.dart';
 import '../storage/preferences_store.dart';
 import 'settings_controller.dart';
@@ -11,6 +12,7 @@ class AppServices {
     required this.settings,
     required this.jsonLoader,
     required this.store,
+    required this.content,
   });
 
   final SettingsController settings;
@@ -18,6 +20,9 @@ class AppServices {
 
   /// Local key-value storage (settings, progress, bookmarks …).
   final PreferencesStore store;
+
+  /// Bundled religious content (Phase 06).
+  final ContentRepository content;
 }
 
 /// Exposes [AppServices] to the widget tree without a third-party package

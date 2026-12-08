@@ -1,0 +1,680 @@
+/// Structural validation of the religious content (rules C01–C14,
+/// docs/CONTENT_VALIDATION_REPORT.md).
+///
+/// A clean report means the files are well-formed and consistent. It is
+/// NOT scholarly verification: only the review board can verify content.
+library;
+
+import 'content_bundle.dart';
+import 'content_issue.dart';
+import 'content_models.dart';
+import 'content_policy.dart';
+import 'content_types.dart';
+
+/// A record (or a translation / explanation inside one) that carries a
+/// review block.
+class ReviewedItem {
+  const ReviewedItem({
+    required this.file,
+    required this.id,
+    required this.kind,
+    required this.review,
+    this.locale,
+  });
+
+  final String file;
+  final String id;
+
+  /// `evidence`, `translation`, `explanation`, `source`, `guide`, `step`,
+  /// `dua`, `ruling`, `mistake`, `circumstance`.
+  final String kind;
+  final Review review;
+
+  /// For translations: their language.
+  final String? locale;
+}
+
+class ValidationReport {
+  ValidationReport(this.channel, this.issues, this.items);
+
+  final PublicationChannel channel;
+  final List<ContentIssue> issues;
+  final List<ReviewedItem> items;
+
+  List<ContentIssue> get errors => [
+    for (final ContentIssue i in issues)
+      if (i.isError) i,
+  ];
+  List<ContentIssue> get warnings => [
+    for (final ContentIssue i in issues)
+      if (!i.isError) i,
+  ];
+  bool get hasErrors => issues.any((i) => i.isError);
+
+  /// Item IDs with at least one error (hidden in production). A
+  /// translation or explanation has its own ID (`q:2:1/en`), so an error
+  /// there hides only that part.
+  late final Set<String> idsWithErrors = {
+    for (final ContentIssue i in issues)
+      if (i.isError && i.itemId != null) i.itemId!,
+  };
+
+  /// Number of reviewed items per status (`invalid` for a bad status).
+  Map<String, int> get statusCounts {
+    final Map<String, int> out = {};
+    for (final ReviewedItem i in items) {
+      final String k = i.review.status?.wire ?? 'invalid';
+      out[k] = (out[k] ?? 0) + 1;
+    }
+    return out;
+  }
+}
+
+class ContentValidator {
+  ContentValidator(this.bundle, this.channel)
+    : policy = ContentPolicy(channel, bundle.reviewers);
+
+  final ContentBundle bundle;
+  final PublicationChannel channel;
+  final ContentPolicy policy;
+  final List<ContentIssue> _issues = [];
+
+  static final RegExp _quranId = RegExp(r'^q:(\d+):(\d+)(?:-(\d+))?$');
+
+  ValidationReport validate() {
+    _issues
+      ..clear()
+      ..addAll(bundle.parseIssues);
+    final List<ReviewedItem> items = reviewedItems(bundle);
+    _duplicates();
+    _versions();
+    _references();
+    _evidence();
+    _translations();
+    _rulings();
+    _reviewers();
+    for (final ReviewedItem i in items) {
+      _review(i);
+    }
+    _homeHero();
+    return ValidationReport(channel, List.unmodifiable(_issues), items);
+  }
+
+  void _add(
+    String code,
+    String file,
+    String? id,
+    String message, {
+    bool error = true,
+  }) => _issues.add(
+    ContentIssue(
+      code: code,
+      severity: error ? IssueSeverity.error : IssueSeverity.warning,
+      file: file,
+      itemId: id,
+      message: message,
+    ),
+  );
+
+  /// Error once the record is approved (or in prod); a warning while it is
+  /// still being drafted.
+  bool _strict(Review r) =>
+      r.status == ReviewStatus.approved || channel == PublicationChannel.prod;
+
+  // ------------------------------------------------------------ C02, C05
+
+  void _duplicates() {
+    bundle.idOccurrences.forEach((id, files) {
+      if (files.length > 1) {
+        _add(
+          IssueCode.duplicateId,
+          files.first,
+          id,
+          'ID used ${files.length} times (${files.join(', ')})',
+        );
+      }
+    });
+  }
+
+  void _versions() {
+    final Set<String> versions = bundle.contentVersions.values.toSet();
+    if (versions.length > 1) {
+      _add(
+        IssueCode.invalidValue,
+        ContentFiles.sources,
+        null,
+        'files carry different contentVersion values: '
+        '${bundle.contentVersions}',
+      );
+    }
+  }
+
+  // ------------------------------------------------------------------ C03
+
+  void _ref(
+    String file,
+    String id,
+    String what,
+    String? target,
+    bool Function(String) exists,
+  ) {
+    if (target != null && !exists(target)) {
+      _add(
+        IssueCode.brokenReference,
+        file,
+        id,
+        '$what "$target" does not exist',
+      );
+    }
+  }
+
+  void _references() {
+    final Map<String, GuideStep> steps = bundle.steps;
+    bool isSource(String s) => bundle.sources.containsKey(s);
+    bool isEvidence(String s) => bundle.evidence.containsKey(s);
+    bool isStep(String s) => steps.containsKey(s);
+
+    for (final Evidence e in bundle.evidence.values) {
+      _ref(e.file, e.id, 'sourceId', e.sourceId, isSource);
+      _ref(e.file, e.id, 'arabic.sourceId', e.arabicSourceId, isSource);
+      _ref(e.file, e.id, 'grading.sourceId', e.gradingSourceId, isSource);
+      for (final String s in e.relatedStepIds) {
+        _ref(e.file, e.id, 'relatedStepIds', s, isStep);
+      }
+      e.translations.forEach((locale, t) {
+        _ref(e.file, '${e.id}/$locale', 'sourceId', t.sourceId, isSource);
+      });
+      for (final String s in e.explanation?.sourceIds ?? const <String>[]) {
+        _ref(e.file, e.id, 'explanation.sourceIds', s, isSource);
+      }
+    }
+
+    bundle.guides.forEach((ritual, g) {
+      final String file = _guideFile(ritual);
+      for (final GuideStep s in g.steps) {
+        _ref(file, s.id, 'rulingId', s.rulingId, bundle.rulings.containsKey);
+        for (final String ev in s.evidenceIds) {
+          _ref(file, s.id, 'evidenceIds', ev, isEvidence);
+        }
+      }
+    });
+
+    for (final StepRuling r in bundle.rulings.values) {
+      _ref(ContentFiles.rulings, r.id, 'stepId', r.stepId, isStep);
+      final GuideStep? step = r.stepId == null ? null : steps[r.stepId];
+      if (step != null && step.rulingId != r.id) {
+        _add(
+          IssueCode.brokenReference,
+          ContentFiles.rulings,
+          r.id,
+          'step "${step.id}" does not point back to this ruling',
+        );
+      }
+      for (final RulingPosition p in r.positions) {
+        for (final String ev in p.evidenceIds) {
+          _ref(ContentFiles.rulings, r.id, 'evidenceIds', ev, isEvidence);
+        }
+        for (final String s in p.scholarlySourceIds) {
+          _ref(ContentFiles.rulings, r.id, 'scholarlySourceIds', s, isSource);
+        }
+      }
+    }
+
+    final Set<String> categories = {
+      for (final LabelledItem c in bundle.duaCategories) c.id,
+    };
+    for (final Dua d in bundle.duas.values) {
+      _ref(
+        ContentFiles.duas,
+        d.id,
+        'categoryId',
+        d.categoryId,
+        categories.contains,
+      );
+      for (final String ev in d.evidenceIds) {
+        _ref(ContentFiles.duas, d.id, 'evidenceIds', ev, isEvidence);
+      }
+    }
+    for (final Mistake m in bundle.mistakes.values) {
+      for (final String s in m.stepIds) {
+        _ref(ContentFiles.mistakes, m.id, 'stepIds', s, isStep);
+      }
+      for (final String ev in m.evidenceIds) {
+        _ref(ContentFiles.mistakes, m.id, 'evidenceIds', ev, isEvidence);
+      }
+    }
+    for (final SpecialCircumstance c in bundle.circumstances.values) {
+      for (final String s in c.relatedStepIds) {
+        _ref(ContentFiles.circumstances, c.id, 'relatedStepIds', s, isStep);
+      }
+      for (final String ev in c.evidenceIds) {
+        _ref(ContentFiles.circumstances, c.id, 'evidenceIds', ev, isEvidence);
+      }
+    }
+  }
+
+  String _guideFile(String ritual) => switch (ritual) {
+    'umrah' => ContentFiles.umrah,
+    'hajj_tamattu' => ContentFiles.hajjTamattu,
+    'hajj_qiran' => ContentFiles.hajjQiran,
+    'hajj_ifrad' => ContentFiles.hajjIfrad,
+    _ => ritual,
+  };
+
+  // ------------------------------------------------------------ C09, C10
+
+  void _evidence() {
+    for (final Evidence e in bundle.evidence.values) {
+      final bool strict = _strict(e.review);
+      if (e.arabic == null || e.arabicSourceId == null) {
+        _add(
+          e.type == EvidenceType.hadith
+              ? IssueCode.hadithRules
+              : IssueCode.quranRules,
+          e.file,
+          e.id,
+          'original Arabic text and its sourceId are required',
+          error: strict,
+        );
+      }
+      if (e.reference.values.isEmpty) {
+        _add(
+          IssueCode.brokenReference,
+          e.file,
+          e.id,
+          'a verifiable reference is required',
+          error: strict,
+        );
+      }
+      switch (e.type) {
+        case EvidenceType.quran:
+          _quran(e);
+        case EvidenceType.hadith:
+          _hadith(e, strict);
+        case null:
+          break;
+      }
+    }
+  }
+
+  void _quran(Evidence e) {
+    void bad(String m) => _add(IssueCode.quranRules, e.file, e.id, m);
+    final int? s = e.surah, a = e.ayahStart, b = e.ayahEnd;
+    if (s == null || s < 1 || s > 114) bad('surah must be 1–114');
+    if (a == null || a < 1) bad('ayahStart must be ≥ 1');
+    if (b == null || (a != null && b < a)) bad('ayahEnd must be ≥ ayahStart');
+    if (e.collection != null || e.grade != null || e.number != null) {
+      bad('a Quran record has no hadith fields');
+    }
+    final RegExpMatch? m = _quranId.firstMatch(e.id);
+    final String expected = a == b ? 'q:$s:$a' : 'q:$s:$a-$b';
+    if (m == null || e.id != expected) {
+      _add(
+        IssueCode.invalidValue,
+        e.file,
+        e.id,
+        'Quran IDs are stable "q:surah:ayah[-ayah]"; expected "$expected"',
+      );
+    }
+  }
+
+  void _hadith(Evidence e, bool strict) {
+    void bad(String m, {bool error = true}) =>
+        _add(IssueCode.hadithRules, e.file, e.id, m, error: error);
+    final HadithCollection? c = e.collection;
+    if (c == null) {
+      bad('collection is required');
+      return;
+    }
+    if (e.sourceId != c.sourceId) {
+      bad('sourceId must be "${c.sourceId}" for ${c.wire}');
+    }
+    if (e.number == null) bad('hadith number is required');
+    final ReligiousSource? src = bundle.sources[c.sourceId];
+    if (e.numberingScheme == null) {
+      bad('numberingScheme is required (numbers differ between editions)');
+    } else if (src != null &&
+        !src.numberingSchemes.contains(e.numberingScheme)) {
+      bad(
+        'numberingScheme "${e.numberingScheme}" is not listed for '
+        '${c.sourceId} (${src.numberingSchemes.join(', ')})',
+      );
+    }
+    if (e.narrator.values.isEmpty) bad('narrator is required', error: strict);
+    if (e.grade == null) {
+      bad('grade is required (graded individually)', error: strict);
+    } else if (!e.grade!.acceptableAsEvidence &&
+        e.review.status == ReviewStatus.approved) {
+      bad('a ${e.grade!.wire} narration cannot be approved as evidence');
+    }
+    if (!c.isSahihCollection &&
+        (e.gradedBy == null || e.gradingSourceId == null)) {
+      bad(
+        'narrations outside Bukhari and Muslim need gradedBy and '
+        'grading.sourceId',
+        error: strict,
+      );
+    }
+  }
+
+  // --------------------------------------------------------------- C04
+
+  void _translations() {
+    for (final Evidence e in bundle.evidence.values) {
+      final List<String> missing = [
+        for (final String l in ContentLocales.translated)
+          if (e.translations[l]?.text == null) l,
+      ];
+      if (missing.isNotEmpty) {
+        _add(
+          IssueCode.missingTranslation,
+          e.file,
+          e.id,
+          'no ${missing.join('/')} translation',
+          error: e.review.status == ReviewStatus.approved,
+        );
+      }
+    }
+    void titles(String file, String id, LocalizedText t, Review? r) {
+      final List<String> missing = t.missing(ContentLocales.all);
+      if (missing.isNotEmpty) {
+        _add(
+          IssueCode.missingTranslation,
+          file,
+          id,
+          'title missing in ${missing.join('/')}',
+          error: r?.status == ReviewStatus.approved,
+        );
+      }
+    }
+
+    bundle.guides.forEach((ritual, g) {
+      final String file = _guideFile(ritual);
+      titles(file, g.id, g.title, g.review);
+      for (final GuideStep s in g.steps) {
+        titles(file, s.id, s.title, s.review);
+        for (final LocalizedText i in s.instructions) {
+          final List<String> m = i.missing(ContentLocales.all);
+          if (m.isNotEmpty) {
+            _add(
+              IssueCode.missingTranslation,
+              file,
+              s.id,
+              'instruction missing in ${m.join('/')}',
+              error: s.review.status == ReviewStatus.approved,
+            );
+          }
+        }
+      }
+    });
+    for (final LabelledItem c in bundle.duaCategories) {
+      titles(ContentFiles.duas, c.id, c.label, null);
+    }
+    for (final LabelledItem c in [
+      ...bundle.classifications,
+      ...bundle.schools,
+    ]) {
+      titles(ContentFiles.rulings, c.id, c.label, null);
+    }
+    for (final ReligiousSource s in bundle.sources.values) {
+      titles(ContentFiles.sources, s.id, s.title, s.review);
+    }
+    for (final Dua d in bundle.duas.values) {
+      titles(ContentFiles.duas, d.id, d.title, d.review);
+    }
+  }
+
+  // --------------------------------------------------------------- C13
+
+  void _rulings() {
+    for (final StepRuling r in bundle.rulings.values) {
+      for (final RulingPosition p in r.positions) {
+        if ((p.category?.needsEvidence ?? false) && p.evidenceIds.isEmpty) {
+          _add(
+            IssueCode.rulingEvidence,
+            ContentFiles.rulings,
+            r.id,
+            '"${p.category!.wire}" position needs evidence',
+            error: _strict(r.review),
+          );
+        }
+        if (p.scholarlySourceIds.isEmpty) {
+          _add(
+            IssueCode.rulingEvidence,
+            ContentFiles.rulings,
+            r.id,
+            'position must cite the scholarly work that documents it',
+            error: _strict(r.review),
+          );
+        }
+        if (r.positions.length > 1 && p.schools.isEmpty) {
+          _add(
+            IssueCode.rulingEvidence,
+            ContentFiles.rulings,
+            r.id,
+            'with several positions, each must name its schools',
+          );
+        }
+      }
+    }
+  }
+
+  // --------------------------------------------------------------- C11
+
+  void _reviewers() {
+    for (final Reviewer v in bundle.reviewers.values) {
+      if (v.roles.isEmpty) {
+        _add(
+          IssueCode.reviewerInvalid,
+          ContentFiles.sources,
+          v.id,
+          'reviewer has no role',
+        );
+      }
+      if (v.roles.contains(ReviewerRole.language) && v.locales.isEmpty) {
+        _add(
+          IssueCode.reviewerInvalid,
+          ContentFiles.sources,
+          v.id,
+          'language reviewer must list their languages',
+        );
+      }
+    }
+  }
+
+  // ----------------------------------------- C06, C07, C08, C11, C14
+
+  void _review(ReviewedItem item) {
+    final Review r = item.review;
+    final String f = item.file, id = item.id;
+    if (r.status == null) return; // reported while parsing (C01 / C05)
+    final int? rev = r.revision;
+    if (rev == null || rev < 1) {
+      _add(IssueCode.revisionHistory, f, id, 'revision must be ≥ 1');
+    } else if (!r.history.any((h) => h.revision == rev)) {
+      _add(
+        IssueCode.revisionHistory,
+        f,
+        id,
+        'history has no entry for the current revision $rev',
+      );
+    }
+    for (int i = 1; i < r.history.length; i++) {
+      final int? a = r.history[i - 1].revision, b = r.history[i].revision;
+      if (a != null && b != null && b < a) {
+        _add(IssueCode.revisionHistory, f, id, 'history is out of order');
+      }
+    }
+
+    for (final Approval a in r.approvals) {
+      final Reviewer? v = a.reviewerId == null
+          ? null
+          : bundle.reviewers[a.reviewerId];
+      if (a.reviewerId != null && v == null) {
+        _add(
+          IssueCode.reviewerInvalid,
+          f,
+          id,
+          'approval by unregistered reviewer "${a.reviewerId}"',
+        );
+      } else if (v != null) {
+        if (!v.active) {
+          _add(
+            IssueCode.reviewerInvalid,
+            f,
+            id,
+            'reviewer "${v.id}" is not active',
+          );
+        }
+        if (a.role != null && !v.roles.contains(a.role)) {
+          _add(
+            IssueCode.reviewerInvalid,
+            f,
+            id,
+            'reviewer "${v.id}" does not hold the ${a.role!.wire} role',
+          );
+        }
+        for (final String l in a.locales) {
+          if (!v.locales.contains(l)) {
+            _add(
+              IssueCode.reviewerInvalid,
+              f,
+              id,
+              'reviewer "${v.id}" is not registered for language "$l"',
+            );
+          }
+        }
+      }
+      if (rev != null && a.revision != null && a.revision! > rev) {
+        _add(
+          IssueCode.approvalIncomplete,
+          f,
+          id,
+          'approval for revision ${a.revision} is newer than the record',
+        );
+      }
+    }
+
+    if (item.kind == 'translation') {
+      _translationReview(item);
+    } else if (r.status == ReviewStatus.approved && !policy.isApproved(r)) {
+      _add(
+        IssueCode.approvalIncomplete,
+        f,
+        id,
+        'marked approved but has ${policy.shariaApprovals(r)} of '
+        '${ContentPolicy.requiredShariaApprovals} sharia approvals by active '
+        'registered reviewers for revision $rev',
+      );
+    } else if (r.status == ReviewStatus.verified &&
+        policy.shariaApprovals(r) < 1) {
+      _add(
+        IssueCode.approvalIncomplete,
+        f,
+        id,
+        'marked verified but no sharia reviewer has signed revision $rev',
+      );
+    }
+
+    if (channel == PublicationChannel.prod &&
+        r.status != ReviewStatus.approved) {
+      _add(
+        IssueCode.unapprovedInProduction,
+        f,
+        id,
+        '${item.kind} is "${r.status!.wire}"; production only ships '
+        'approved content',
+      );
+    }
+  }
+
+  void _translationReview(ReviewedItem item) {
+    final Review r = item.review;
+    final String locale = item.locale!;
+    if (r.status == ReviewStatus.approved &&
+        policy.languageApprovals(r, locale) <
+            ContentPolicy.requiredLanguageApprovals) {
+      _add(
+        IssueCode.translationApproval,
+        item.file,
+        item.id,
+        'translation marked approved without a "$locale" language approval '
+        'for revision ${r.revision}',
+      );
+    }
+  }
+
+  // --------------------------------------------------------------- C12
+
+  void _homeHero() {
+    final Map<String, Object?>? hero = bundle.homeHero;
+    for (final Evidence e in bundle.evidence.values) {
+      if (!e.usedBy.contains('home_hero')) continue;
+      void bad(String m) =>
+          _add(IssueCode.duplicatedText, ContentFiles.homeHero, e.id, m);
+      if (hero == null) {
+        bad('home_hero.json is missing or invalid');
+        continue;
+      }
+      if (hero['textAr'] != e.arabic) {
+        bad('Arabic text differs from ${e.file}');
+      }
+      if (hero['surah'] != e.surah ||
+          hero['ayahFrom'] != e.ayahStart ||
+          hero['ayahTo'] != e.ayahEnd) {
+        bad('surah/ayah differ from ${e.file}');
+      }
+    }
+  }
+}
+
+/// Every review block in the bundle.
+List<ReviewedItem> reviewedItems(ContentBundle b) {
+  final List<ReviewedItem> out = [];
+  void add(String file, String id, String kind, Review r, {String? locale}) =>
+      out.add(
+        ReviewedItem(file: file, id: id, kind: kind, review: r, locale: locale),
+      );
+  void translations(String file, String id, Map<String, Translation> ts) {
+    ts.forEach(
+      (l, t) => add(file, '$id/$l', 'translation', t.review, locale: l),
+    );
+  }
+
+  for (final ReligiousSource s in b.sources.values) {
+    add(ContentFiles.sources, s.id, 'source', s.review);
+  }
+  for (final Evidence e in b.evidence.values) {
+    add(e.file, e.id, 'evidence', e.review);
+    translations(e.file, e.id, e.translations);
+    if (e.explanation != null) {
+      add(e.file, '${e.id}/explanation', 'explanation', e.explanation!.review);
+    }
+  }
+  for (final String file in ContentFiles.guides) {
+    final Guide? g = b.guides.values
+        .where((g) => _fileOfRitual(g.ritual) == file)
+        .firstOrNull;
+    if (g == null) continue;
+    add(file, g.id, 'guide', g.review);
+    for (final GuideStep s in g.steps) {
+      add(file, s.id, 'step', s.review);
+    }
+  }
+  for (final Dua d in b.duas.values) {
+    add(ContentFiles.duas, d.id, 'dua', d.review);
+    translations(ContentFiles.duas, d.id, d.translations);
+  }
+  for (final StepRuling r in b.rulings.values) {
+    add(ContentFiles.rulings, r.id, 'ruling', r.review);
+  }
+  for (final Mistake m in b.mistakes.values) {
+    add(ContentFiles.mistakes, m.id, 'mistake', m.review);
+  }
+  for (final SpecialCircumstance c in b.circumstances.values) {
+    add(ContentFiles.circumstances, c.id, 'circumstance', c.review);
+  }
+  return out;
+}
+
+String? _fileOfRitual(String? ritual) => ritual == null ? null : '$ritual.json';

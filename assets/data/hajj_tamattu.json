@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "file": "hajj_tamattu",
+  "contentVersion": "0.1.0-dev",
+  "guide": {
+    "id": "guide_hajj_tamattu",
+    "ritual": "hajj_tamattu",
+    "title": {
+      "so": "Xajka Tamattuc",
+      "en": "Hajj al-Tamattu’",
+      "ar": "حج التمتع"
+    },
+    "steps": [],
+    "review": {
+      "status": "draft",
+      "revision": 1,
+      "approvals": [],
+      "history": [
+        {
+          "revision": 1,
+          "date": "2026-12-08",
+          "by": "editor:dev-setup",
+          "change": "Guide header only. Steps are written after the methodology decision (D-05)."
+        }
+      ]
+    }
+  }
+}

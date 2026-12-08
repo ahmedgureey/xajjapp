@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "file": "rulings",
+  "contentVersion": "0.1.0-dev",
+  "note": "Ruling classifications (terminology) and per-step rulings. Terminology labels need language review. No step ruling is recorded yet.",
+  "classifications": [
+    {
+      "id": "rukn",
+      "label": {
+        "so": "Rukun",
+        "en": "Pillar (rukn)",
+        "ar": "ركن"
+      }
+    },
+    {
+      "id": "wajib",
+      "label": {
+        "so": "Waajib",
+        "en": "Obligatory (wajib)",
+        "ar": "واجب"
+      }
+    },
+    {
+      "id": "sunnah",
+      "label": {
+        "so": "Sunnah",
+        "en": "Sunnah",
+        "ar": "سنة"
+      }
+    },
+    {
+      "id": "mubah",
+      "label": {
+        "so": "Mubaax (banaan)",
+        "en": "Permissible (mubah)",
+        "ar": "مباح"
+      }
+    },
+    {
+      "id": "makruh",
+      "label": {
+        "so": "Makruuh",
+        "en": "Disliked (makruh)",
+        "ar": "مكروه"
+      }
+    },
+    {
+      "id": "haram",
+      "label": {
+        "so": "Xaaraan",
+        "en": "Prohibited (haram)",
+        "ar": "حرام"
+      }
+    }
+  ],
+  "schools": [
+    {
+      "id": "hanafi",
+      "label": {
+        "so": "Xanafi",
+        "en": "Hanafi",
+        "ar": "الحنفية"
+      }
+    },
+    {
+      "id": "maliki",
+      "label": {
+        "so": "Maaliki",
+        "en": "Maliki",
+        "ar": "المالكية"
+      }
+    },
+    {
+      "id": "shafii",
+      "label": {
+        "so": "Shaafici",
+        "en": "Shafi’i",
+        "ar": "الشافعية"
+      }
+    },
+    {
+      "id": "hanbali",
+      "label": {
+        "so": "Xanbali",
+        "en": "Hanbali",
+        "ar": "الحنابلة"
+      }
+    }
+  ],
+  "records": []
+}

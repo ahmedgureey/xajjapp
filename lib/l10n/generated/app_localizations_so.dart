@@ -631,4 +631,75 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get sectionPending =>
       'Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.';
+
+  @override
+  String get evidenceTypeQuran => 'Qur’aan';
+
+  @override
+  String get evidenceTypeHadith => 'Xadiis';
+
+  @override
+  String get evidenceExcerpt => 'Qayb ka mid ah aayadda';
+
+  @override
+  String get evidenceTranslationPending =>
+      'Turjumaadda macnaha weli lama ansixin.';
+
+  @override
+  String get translationFallback =>
+      'Turjumaad luqaddan lagu ansixiyey ma jirto; waxaa la tusay turjumaadda Soomaaliga.';
+
+  @override
+  String quranReference(String surah, String ayah) {
+    return 'Qur’aanka, suuradda $surah, aayadda $ayah';
+  }
+
+  @override
+  String hadithReference(String collection, String number, String scheme) {
+    return '$collection, lambarka $number ($scheme)';
+  }
+
+  @override
+  String hadithGrade(String grade) {
+    String _temp0 = intl.Intl.selectLogic(grade, {
+      'sahih': 'Saxiix',
+      'hasan': 'Xasan',
+      'daif': 'Daciif',
+      'mawdu': 'Mawduuc (been-abuur)',
+      'other': 'Lama qiimayn',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String gradingLine(String grade) {
+    return 'Darajada: $grade';
+  }
+
+  @override
+  String gradingLineBy(String grade, String scholar) {
+    return 'Darajada: $grade — $scholar';
+  }
+
+  @override
+  String get scholarlyDifferences => 'Kala duwanaanshaha culimada';
+
+  @override
+  String rulingPositionLine(String schools, String category) {
+    return '$schools: $category';
+  }
+
+  @override
+  String get explanationTitle => 'Sharaxaad';
+
+  @override
+  String evidenceCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count daliil',
+      one: '1 daliil',
+    );
+    return '$_temp0';
+  }
 }

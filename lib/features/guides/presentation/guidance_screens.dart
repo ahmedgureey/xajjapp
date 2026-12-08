@@ -71,8 +71,8 @@ class CommonMistakesScreen extends StatelessWidget {
   }
 }
 
-/// S11b Evidence list for a rite (verses and hadith). Empty until the
-/// evidence pipeline delivers verified texts (Phase 06).
+/// S11b Evidence list for a rite (verses and hadith), from the content
+/// repository. Shows the pending state until evidence is linked to steps.
 class EvidenceListScreen extends StatelessWidget {
   const EvidenceListScreen({super.key, required this.ritual});
 
@@ -87,7 +87,7 @@ class EvidenceListScreen extends StatelessWidget {
       children: [
         const PendingNotice.content(),
         const SizedBox(height: AppSpacing.md),
-        PendingSection(text: l10n.evidencePendingBody, icon: AppIcons.evidence),
+        EvidenceSection(ritual: ritual),
       ],
     );
   }

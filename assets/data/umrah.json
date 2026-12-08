@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "file": "umrah",
+  "contentVersion": "0.1.0-dev",
+  "guide": {
+    "id": "guide_umrah",
+    "ritual": "umrah",
+    "title": {
+      "so": "Cumrada",
+      "en": "Umrah",
+      "ar": "العمرة"
+    },
+    "steps": [
+      {
+        "id": "umrah_miqat",
+        "order": 1,
+        "title": {
+          "so": "Miiqaatka",
+          "en": "Miqat",
+          "ar": "الميقات"
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "instructions": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:dev-setup",
+              "change": "Section title only. Instructions, ruling and evidence not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "umrah_ihram",
+        "order": 2,
+        "title": {
+          "so": "Ihraamka",
+          "en": "Ihram",
+          "ar": "الإحرام"
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "instructions": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:dev-setup",
+              "change": "Section title only. Instructions, ruling and evidence not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "umrah_talbiyah",
+        "order": 3,
+        "title": {
+          "so": "Talbiyada",
+          "en": "Talbiyah",
+          "ar": "التلبية"
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "instructions": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:dev-setup",
+              "change": "Section title only. Instructions, ruling and evidence not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "umrah_tawaf",
+        "order": 4,
+        "title": {
+          "so": "Dawaafka",
+          "en": "Tawaf",
+          "ar": "الطواف"
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "instructions": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:dev-setup",
+              "change": "Section title only. Instructions, ruling and evidence not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "umrah_sai",
+        "order": 5,
+        "title": {
+          "so": "Saciga",
+          "en": "Sa'i",
+          "ar": "السعي"
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "instructions": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:dev-setup",
+              "change": "Section title only. Instructions, ruling and evidence not written."
+            }
+          ]
+        }
+      },
+      {
+        "id": "umrah_hair",
+        "order": 6,
+        "title": {
+          "so": "Xiirashada ama gaabinta timaha",
+          "en": "Shaving or shortening the hair",
+          "ar": "الحلق أو التقصير"
+        },
+        "rulingId": null,
+        "evidenceIds": [],
+        "instructions": [],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:dev-setup",
+              "change": "Section title only. Instructions, ruling and evidence not written."
+            }
+          ]
+        }
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1,
+      "approvals": [],
+      "history": [
+        {
+          "revision": 1,
+          "date": "2026-12-08",
+          "by": "editor:dev-setup",
+          "change": "Guide structure: section titles in the order already shown in the app."
+        }
+      ]
+    }
+  }
+}

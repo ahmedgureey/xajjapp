@@ -629,4 +629,75 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get sectionPending =>
       'This section will be added after scholarly review.';
+
+  @override
+  String get evidenceTypeQuran => 'Quran';
+
+  @override
+  String get evidenceTypeHadith => 'Hadith';
+
+  @override
+  String get evidenceExcerpt => 'Part of the verse';
+
+  @override
+  String get evidenceTranslationPending =>
+      'The translation of the meaning is not approved yet.';
+
+  @override
+  String get translationFallback =>
+      'No approved translation in this language yet. The Somali translation is shown.';
+
+  @override
+  String quranReference(String surah, String ayah) {
+    return 'Quran, surah $surah, verse $ayah';
+  }
+
+  @override
+  String hadithReference(String collection, String number, String scheme) {
+    return '$collection, no. $number ($scheme)';
+  }
+
+  @override
+  String hadithGrade(String grade) {
+    String _temp0 = intl.Intl.selectLogic(grade, {
+      'sahih': 'Sahih (authentic)',
+      'hasan': 'Hasan (good)',
+      'daif': 'Da’if (weak)',
+      'mawdu': 'Mawdu’ (fabricated)',
+      'other': 'Not graded',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String gradingLine(String grade) {
+    return 'Grading: $grade';
+  }
+
+  @override
+  String gradingLineBy(String grade, String scholar) {
+    return 'Grading: $grade — $scholar';
+  }
+
+  @override
+  String get scholarlyDifferences => 'Scholarly differences';
+
+  @override
+  String rulingPositionLine(String schools, String category) {
+    return '$schools: $category';
+  }
+
+  @override
+  String get explanationTitle => 'Explanation';
+
+  @override
+  String evidenceCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count evidence texts',
+      one: '1 evidence text',
+    );
+    return '$_temp0';
+  }
 }

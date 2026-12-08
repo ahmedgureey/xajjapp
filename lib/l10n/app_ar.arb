@@ -153,5 +153,19 @@
   "privacyNoTrackingBody": "لا يجمع التطبيق أي بيانات عنك ولا يرسلها، ولا يستخدم أدوات تحليل.",
   "privacyLocalTitle": "إعداداتك تبقى على هاتفك",
   "privacyLocalBody": "تُحفظ اللغة والمظهر والتقدّم على هذا الجهاز فقط، وتُحذف عند إزالة التطبيق.",
-  "sectionPending": "سيُضاف هذا القسم بعد مراجعة العلماء."
+  "sectionPending": "سيُضاف هذا القسم بعد مراجعة العلماء.",
+  "evidenceTypeQuran": "قرآن",
+  "evidenceTypeHadith": "حديث",
+  "evidenceExcerpt": "جزء من الآية",
+  "evidenceTranslationPending": "ترجمة المعنى لم تُعتمد بعد.",
+  "translationFallback": "لا توجد ترجمة معتمدة بهذه اللغة بعد. تُعرض الترجمة الصومالية.",
+  "quranReference": "القرآن، سورة {surah}، الآية {ayah}",
+  "hadithReference": "{collection}، رقم {number} ({scheme})",
+  "hadithGrade": "{grade, select, sahih{صحيح} hasan{حسن} daif{ضعيف} mawdu{موضوع} other{غير مُقيَّم}}",
+  "gradingLine": "الدرجة: {grade}",
+  "gradingLineBy": "الدرجة: {grade} — {scholar}",
+  "scholarlyDifferences": "خلاف العلماء",
+  "rulingPositionLine": "{schools}: {category}",
+  "explanationTitle": "الشرح",
+  "evidenceCount": "{count, plural, =0{لا أدلة} =1{دليل واحد} =2{دليلان} few{{count} أدلة} many{{count} دليلًا} other{{count} دليل}}"
 }

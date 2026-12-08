@@ -7,6 +7,8 @@
 | Status | Draft, awaiting approval |
 | Related | [REQUIREMENTS.md](REQUIREMENTS.md) · [SCREEN_FLOW.md](SCREEN_FLOW.md) |
 
+> **Phase 06 update.** The schema actually implemented is described in [RELIGIOUS_CONTENT_MODEL.md](RELIGIOUS_CONTENT_MODEL.md). It uses five review statuses (`draft, pending_review, verified, approved, rejected`) and a revision number instead of a content hash. §9 of that document maps the differences. This document remains the long-term plan.
+
 > **About the examples.** The JSON examples show structure only. Every example has `"status": "draft"`. Quran and hadith texts in the examples are written as `<imported …>` placeholders **on purpose**: no religious text is typed by hand in this project, not even in documentation. References such as `2:158` show the format; the board confirms every reference before use.
 
 ---

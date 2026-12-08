@@ -1,0 +1,320 @@
+import 'package:flutter/material.dart';
+
+import '../../core/content/content_models.dart';
+import '../../core/content/content_policy.dart';
+import '../../core/content/content_repository.dart';
+import '../../core/content/content_types.dart';
+import '../../core/state/app_scope.dart';
+import '../../core/theme/design_tokens.dart';
+import '../../l10n/l10n.dart';
+import 'arabic_text.dart';
+import 'pending_notice.dart';
+import 'review_status_label.dart';
+
+/// One evidence record from the content repository: original Arabic,
+/// translation of the meaning, verifiable reference, hadith grading, and
+/// expandable scholarly differences and explanation.
+///
+/// Every text comes from `assets/data/`. The widget never supplies
+/// religious wording of its own (REQUIREMENTS §7.1). Same parchment style
+/// as [EvidenceCard].
+class EvidenceView extends StatelessWidget {
+  const EvidenceView({
+    super.key,
+    required this.evidence,
+    required this.content,
+    this.ruling,
+  });
+
+  final Evidence evidence;
+  final ContentSnapshot content;
+
+  /// The ruling of the step this evidence supports. When it records more
+  /// than one position, the scholarly differences section is shown.
+  final StepRuling? ruling;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    final AppLocalizations l10n = context.l10n;
+    final String locale = Localizations.localeOf(context).languageCode;
+    final Evidence e = evidence;
+    final ResolvedTranslation? tr = content.translation(e, locale);
+    final Explanation? explanation = content.explanation(e);
+    final String? explanationText = explanation?.text.pick(locale);
+    final bool showDifferences = ruling != null && ruling!.positions.length > 1;
+
+    return Container(
+      key: ValueKey('evidence-${e.id}'),
+      padding: const EdgeInsets.all(AppSpacing.md),
+      decoration: BoxDecoration(
+        color: p.evidenceBackground,
+        borderRadius: AppRadius.lgAll,
+        border: Border.all(color: p.evidenceBorder),
+      ),
+      // ExpansionTile needs a Material above it, inside the coloured box.
+      child: Material(
+        type: MaterialType.transparency,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Wrap(
+              spacing: AppSpacing.xs,
+              runSpacing: AppSpacing.xxs,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                Icon(
+                  AppIcons.evidence,
+                  color: p.goldText,
+                  size: AppSizes.iconMd,
+                ),
+                _Chip(
+                  text: e.type == EvidenceType.hadith
+                      ? l10n.evidenceTypeHadith
+                      : l10n.evidenceTypeQuran,
+                ),
+                if (content.needsLabel(e.review)) const ReviewStatusLabel(),
+              ],
+            ),
+            if (e.arabic != null) ...[
+              const SizedBox(height: AppSpacing.sm),
+              ArabicText(e.arabic!, size: 26),
+            ],
+            if (e.isExcerpt)
+              Text(
+                l10n.evidenceExcerpt,
+                textAlign: TextAlign.center,
+                style: t.labelSmall!.copyWith(color: p.textSecondary),
+              ),
+            if (locale != ContentLocales.ar) ...[
+              const SizedBox(height: AppSpacing.sm),
+              if (tr != null)
+                Text(
+                  tr.text,
+                  key: const ValueKey('evidence-translation'),
+                  textAlign: TextAlign.center,
+                  style: t.bodyLarge,
+                )
+              else
+                Text(
+                  l10n.evidenceTranslationPending,
+                  key: const ValueKey('evidence-translation-pending'),
+                  textAlign: TextAlign.center,
+                  style: t.bodyMedium!.copyWith(
+                    color: p.textSecondary,
+                    fontStyle: FontStyle.italic,
+                  ),
+                ),
+              if (tr != null && tr.isFallback) ...[
+                const SizedBox(height: AppSpacing.xxs),
+                Text(
+                  l10n.translationFallback,
+                  key: const ValueKey('evidence-translation-fallback'),
+                  textAlign: TextAlign.center,
+                  style: t.bodySmall!.copyWith(color: p.textSecondary),
+                ),
+              ],
+            ],
+            const SizedBox(height: AppSpacing.xs),
+            Text(
+              _reference(context, e, locale),
+              key: const ValueKey('evidence-reference'),
+              textAlign: TextAlign.center,
+              style: t.bodySmall,
+            ),
+            if (e.type == EvidenceType.hadith && e.grade != null) ...[
+              const SizedBox(height: AppSpacing.xxs),
+              Text(
+                e.gradedBy == null
+                    ? l10n.gradingLine(l10n.hadithGrade(e.grade!.wire))
+                    : l10n.gradingLineBy(
+                        l10n.hadithGrade(e.grade!.wire),
+                        e.gradedBy!,
+                      ),
+                key: const ValueKey('evidence-grading'),
+                textAlign: TextAlign.center,
+                style: t.labelMedium!.copyWith(color: p.goldText),
+              ),
+            ],
+            if (showDifferences)
+              _Expandable(
+                key: const ValueKey('evidence-differences'),
+                title: l10n.scholarlyDifferences,
+                children: [
+                  for (final RulingPosition pos in ruling!.positions)
+                    _PositionLine(position: pos, content: content),
+                ],
+              ),
+            if (explanationText != null)
+              _Expandable(
+                key: const ValueKey('evidence-explanation'),
+                title: l10n.explanationTitle,
+                children: [
+                  if (content.needsLabel(explanation!.review))
+                    const Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: ReviewStatusLabel(),
+                    ),
+                  Text(explanationText, style: t.bodyMedium),
+                ],
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// The record's own reference in this language, else one built from the
+  /// structured fields (surah/ayah, or collection, number and edition).
+  String _reference(BuildContext context, Evidence e, String locale) {
+    if (e.reference.has(locale)) return e.reference[locale]!;
+    final AppLocalizations l10n = context.l10n;
+    if (e.type == EvidenceType.quran && e.surah != null) {
+      final int? a = e.ayahStart, b = e.ayahEnd;
+      final String ayah = a == b || b == null ? '$a' : '$a–$b';
+      return l10n.quranReference('${e.surah}', ayah);
+    }
+    if (e.type == EvidenceType.hadith && e.collection != null) {
+      final ReligiousSource? src = content.source(e.sourceId);
+      return l10n.hadithReference(
+        src?.title.pick(locale) ?? e.collection!.wire,
+        e.number ?? '?',
+        e.numberingScheme ?? '?',
+      );
+    }
+    return e.reference.pick(locale) ?? e.id;
+  }
+}
+
+class _Chip extends StatelessWidget {
+  const _Chip({required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    return Container(
+      padding: const EdgeInsets.symmetric(
+        horizontal: AppSpacing.xs,
+        vertical: AppSpacing.xxs,
+      ),
+      decoration: BoxDecoration(
+        borderRadius: AppRadius.smAll,
+        border: Border.all(color: p.evidenceBorder),
+      ),
+      child: Text(
+        text,
+        style: Theme.of(context).textTheme.labelSmall!
+            .copyWith(color: p.goldText),
+      ),
+    );
+  }
+}
+
+class _Expandable extends StatelessWidget {
+  const _Expandable({super.key, required this.title, required this.children});
+
+  final String title;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    return Theme(
+      data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+      child: ExpansionTile(
+        tilePadding: EdgeInsets.zero,
+        childrenPadding: const EdgeInsets.only(bottom: AppSpacing.xs),
+        expandedCrossAxisAlignment: CrossAxisAlignment.start,
+        iconColor: p.goldText,
+        collapsedIconColor: p.goldText,
+        title: Text(title, style: Theme.of(context).textTheme.titleSmall),
+        children: children,
+      ),
+    );
+  }
+}
+
+class _PositionLine extends StatelessWidget {
+  const _PositionLine({required this.position, required this.content});
+
+  final RulingPosition position;
+  final ContentSnapshot content;
+
+  @override
+  Widget build(BuildContext context) {
+    final String locale = Localizations.localeOf(context).languageCode;
+    String label(List<LabelledItem> items, String id) =>
+        items.where((i) => i.id == id).firstOrNull?.label.pick(locale) ?? id;
+    final String schools = position.schools
+        .map((s) => label(content.bundle.schools, s.wire))
+        .join(', ');
+    final String category = position.category == null
+        ? '?'
+        : label(content.bundle.classifications, position.category!.wire);
+    final String? note = position.note.pick(locale);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.xs),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            context.l10n.rulingPositionLine(schools, category),
+            style: Theme.of(context).textTheme.bodyMedium,
+          ),
+          if (note != null)
+            Text(note, style: Theme.of(context).textTheme.bodySmall),
+        ],
+      ),
+    );
+  }
+}
+
+/// Evidence for a step ([stepId]) or for a whole rite ([ritual]: `umrah`
+/// or `hajj`), loaded from the content repository. Shows the pending
+/// state while loading and when nothing may be shown yet.
+class EvidenceSection extends StatelessWidget {
+  const EvidenceSection({super.key, this.stepId, this.ritual})
+    : assert((stepId == null) != (ritual == null));
+
+  final String? stepId;
+  final String? ritual;
+
+  @override
+  Widget build(BuildContext context) {
+    final Widget pending = PendingSection(
+      key: const ValueKey('evidence-pending'),
+      text: context.l10n.evidencePendingBody,
+      icon: AppIcons.evidence,
+    );
+    return FutureBuilder<ContentSnapshot>(
+      future: AppScope.of(context).content.load(),
+      builder: (context, snap) {
+        final ContentSnapshot? content = snap.data;
+        if (content == null) return pending;
+        final List<Evidence> items = stepId != null
+            ? content.evidenceForStep(stepId!)
+            : content.evidenceForRitual(ritual!);
+        if (items.isEmpty) return pending;
+        final StepRuling? ruling = stepId == null
+            ? null
+            : content.rulingForStep(stepId!);
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            for (int i = 0; i < items.length; i++) ...[
+              if (i > 0) const SizedBox(height: AppSpacing.sm),
+              EvidenceView(
+                evidence: items[i],
+                content: content,
+                ruling: ruling,
+              ),
+            ],
+          ],
+        );
+      },
+    );
+  }
+}

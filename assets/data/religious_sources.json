@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "file": "religious_sources",
+  "contentVersion": "0.1.0-dev",
+  "note": "Source and reviewer registry. Bibliographic entries only. Editions, numbering schemes, translations and reviewers must be chosen and confirmed by the religious board before any text is imported.",
+  "sources": [
+    {
+      "id": "src_quran",
+      "kind": "quran_text",
+      "title": {
+        "so": "Qur’aanka Kariimka ah",
+        "en": "The Noble Quran",
+        "ar": "القرآن الكريم"
+      },
+      "author": null,
+      "edition": null,
+      "numberingSchemes": [
+        "kufan"
+      ],
+      "selectedNumberingScheme": "kufan",
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Quran text source (mushaf edition and digital text) not yet chosen. Decision C1."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_bukhari",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Saxiix al-Bukhaari",
+        "en": "Sahih al-Bukhari",
+        "ar": "صحيح البخاري"
+      },
+      "author": {
+        "en": "Muhammad ibn Isma’il al-Bukhari",
+        "ar": "محمد بن إسماعيل البخاري"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "fath_al_bari"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Scholars accept the connected (musnad) narrations of this collection as authentic. Record the exact edition and number, and check that the cited text is a musnad narration (not a chapter heading or a suspended report)."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_muslim",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Saxiix Muslim",
+        "en": "Sahih Muslim",
+        "ar": "صحيح مسلم"
+      },
+      "author": {
+        "en": "Muslim ibn al-Hajjaj al-Naysaburi",
+        "ar": "مسلم بن الحجاج النيسابوري"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "fuad_abdulbaqi"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Scholars accept the connected (musnad) narrations of this collection as authentic. Record the exact edition and number, and check that the cited text is a musnad narration (not a chapter heading or a suspended report)."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_abu_dawud",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunan Abii Daawuud",
+        "en": "Sunan Abi Dawud",
+        "ar": "سنن أبي داود"
+      },
+      "author": {
+        "en": "Abu Dawud Sulayman ibn al-Ash’ath al-Sijistani",
+        "ar": "أبو داود سليمان بن الأشعث السجستاني"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "muhyi_al_din_abd_al_hamid"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_tirmidhi",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Jaamic at-Tirmidi",
+        "en": "Jami’ al-Tirmidhi",
+        "ar": "جامع الترمذي"
+      },
+      "author": {
+        "en": "Abu ‘Isa Muhammad ibn ‘Isa al-Tirmidhi",
+        "ar": "أبو عيسى محمد بن عيسى الترمذي"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "ahmad_shakir"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_nasai",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunan an-Nasaa’i",
+        "en": "Sunan al-Nasa’i",
+        "ar": "سنن النسائي"
+      },
+      "author": {
+        "en": "Abu ‘Abd al-Rahman Ahmad ibn Shu’ayb al-Nasa’i",
+        "ar": "أبو عبد الرحمن أحمد بن شعيب النسائي"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "abu_ghuddah"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_ibn_majah",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunan Ibnu Maajah",
+        "en": "Sunan Ibn Majah",
+        "ar": "سنن ابن ماجه"
+      },
+      "author": {
+        "en": "Abu ‘Abd Allah Muhammad ibn Yazid Ibn Majah",
+        "ar": "أبو عبد الله محمد بن يزيد ابن ماجه"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "fuad_abdulbaqi"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_owner_home_verse",
+      "kind": "owner_provided",
+      "title": {
+        "so": "Qoraal uu bixiyay milkiilaha mashruuca",
+        "en": "Text supplied by the project owner",
+        "ar": "نص قدّمه صاحب المشروع"
+      },
+      "author": null,
+      "edition": null,
+      "numberingSchemes": [],
+      "selectedNumberingScheme": null,
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Owner supplied the Home verse on 2026-12-08. Must be checked against the chosen Quran text source."
+          }
+        ]
+      }
+    }
+  ],
+  "reviewers": []
+}

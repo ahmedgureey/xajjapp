@@ -153,5 +153,19 @@
   "privacyNoTrackingBody": "The app does not collect or send any data about you and uses no analytics.",
   "privacyLocalTitle": "Your settings stay on your phone",
   "privacyLocalBody": "Language, theme and progress are stored only on this device and are removed when you uninstall the app.",
-  "sectionPending": "This section will be added after scholarly review."
+  "sectionPending": "This section will be added after scholarly review.",
+  "evidenceTypeQuran": "Quran",
+  "evidenceTypeHadith": "Hadith",
+  "evidenceExcerpt": "Part of the verse",
+  "evidenceTranslationPending": "The translation of the meaning is not approved yet.",
+  "translationFallback": "No approved translation in this language yet. The Somali translation is shown.",
+  "quranReference": "Quran, surah {surah}, verse {ayah}",
+  "hadithReference": "{collection}, no. {number} ({scheme})",
+  "hadithGrade": "{grade, select, sahih{Sahih (authentic)} hasan{Hasan (good)} daif{Da’if (weak)} mawdu{Mawdu’ (fabricated)} other{Not graded}}",
+  "gradingLine": "Grading: {grade}",
+  "gradingLineBy": "Grading: {grade} — {scholar}",
+  "scholarlyDifferences": "Scholarly differences",
+  "rulingPositionLine": "{schools}: {category}",
+  "explanationTitle": "Explanation",
+  "evidenceCount": "{count, plural, =1{1 evidence text} other{{count} evidence texts}}"
 }

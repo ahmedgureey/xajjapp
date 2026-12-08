@@ -1023,6 +1023,90 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.'**
   String get sectionPending;
+
+  /// Chip on an evidence card: Quran.
+  ///
+  /// In so, this message translates to:
+  /// **'Qur’aan'**
+  String get evidenceTypeQuran;
+
+  /// Chip on an evidence card: hadith.
+  ///
+  /// In so, this message translates to:
+  /// **'Xadiis'**
+  String get evidenceTypeHadith;
+
+  /// Shown when only part of a verse is quoted.
+  ///
+  /// In so, this message translates to:
+  /// **'Qayb ka mid ah aayadda'**
+  String get evidenceExcerpt;
+
+  /// Evidence card when no approved translation exists.
+  ///
+  /// In so, this message translates to:
+  /// **'Turjumaadda macnaha weli lama ansixin.'**
+  String get evidenceTranslationPending;
+
+  /// Notice when the Somali translation is shown instead of the selected language.
+  ///
+  /// In so, this message translates to:
+  /// **'Turjumaad luqaddan lagu ansixiyey ma jirto; waxaa la tusay turjumaadda Soomaaliga.'**
+  String get translationFallback;
+
+  /// Reference line of a Quran record.
+  ///
+  /// In so, this message translates to:
+  /// **'Qur’aanka, suuradda {surah}, aayadda {ayah}'**
+  String quranReference(String surah, String ayah);
+
+  /// Reference line of a hadith: collection, number and numbering edition.
+  ///
+  /// In so, this message translates to:
+  /// **'{collection}, lambarka {number} ({scheme})'**
+  String hadithReference(String collection, String number, String scheme);
+
+  /// Hadith grading.
+  ///
+  /// In so, this message translates to:
+  /// **'{grade, select, sahih{Saxiix} hasan{Xasan} daif{Daciif} mawdu{Mawduuc (been-abuur)} other{Lama qiimayn}}'**
+  String hadithGrade(String grade);
+
+  /// Grading row without a named scholar.
+  ///
+  /// In so, this message translates to:
+  /// **'Darajada: {grade}'**
+  String gradingLine(String grade);
+
+  /// Grading row with the grading scholar.
+  ///
+  /// In so, this message translates to:
+  /// **'Darajada: {grade} — {scholar}'**
+  String gradingLineBy(String grade, String scholar);
+
+  /// Expandable section listing the positions of the schools.
+  ///
+  /// In so, this message translates to:
+  /// **'Kala duwanaanshaha culimada'**
+  String get scholarlyDifferences;
+
+  /// One school position: schools, then the ruling.
+  ///
+  /// In so, this message translates to:
+  /// **'{schools}: {category}'**
+  String rulingPositionLine(String schools, String category);
+
+  /// Expandable scholarly explanation of an evidence text.
+  ///
+  /// In so, this message translates to:
+  /// **'Sharaxaad'**
+  String get explanationTitle;
+
+  /// Number of evidence texts on a screen.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =1{1 daliil} other{{count} daliil}}'**
+  String evidenceCount(int count);
 }
 
 class _AppLocalizationsDelegate

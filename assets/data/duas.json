@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "file": "duas",
+  "contentVersion": "0.1.0-dev",
+  "categories": [
+    {
+      "id": "talbiyah",
+      "title": {
+        "so": "Talbiyada",
+        "en": "Talbiyah",
+        "ar": "التلبية"
+      }
+    },
+    {
+      "id": "tawaf",
+      "title": {
+        "so": "Ducooyinka Dawaafka",
+        "en": "Duas of Tawaf",
+        "ar": "أدعية الطواف"
+      }
+    },
+    {
+      "id": "safa_marwah",
+      "title": {
+        "so": "Ducada Safa iyo Marwa",
+        "en": "At Safa and Marwah",
+        "ar": "على الصفا والمروة"
+      }
+    },
+    {
+      "id": "arafah",
+      "title": {
+        "so": "Ducada Carafo",
+        "en": "Day of Arafah",
+        "ar": "يوم عرفة"
+      }
+    },
+    {
+      "id": "general",
+      "title": {
+        "so": "Adkaarta guud",
+        "en": "General adhkar",
+        "ar": "أذكار عامة"
+      }
+    }
+  ],
+  "records": []
+}

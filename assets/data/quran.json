@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "file": "quran",
+  "contentVersion": "0.1.0-dev",
+  "note": "Quran evidence records. Arabic text is imported from the chosen Quran source by tooling, never typed. q:3:97 is copied unchanged from home_hero.json (owner text) and is pending verification against a mushaf edition.",
+  "records": [
+    {
+      "id": "q:3:97",
+      "type": "quran",
+      "surah": 3,
+      "ayahStart": 97,
+      "ayahEnd": 97,
+      "arabic": {
+        "text": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا",
+        "sourceId": "src_owner_home_verse",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "en": "Quran, Surat Al Imran (3), verse 97 (part)",
+        "ar": "آل عمران: ٩٧"
+      },
+      "relatedStepIds": [],
+      "usedBy": [
+        "home_hero"
+      ],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Copied from home_hero.json (owner text). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    }
+  ]
+}

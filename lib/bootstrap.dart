@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+import 'core/content/content_repository.dart';
 import 'core/data/asset_json_loader.dart';
 import 'core/state/app_scope.dart';
 import 'core/state/settings_controller.dart';
@@ -12,10 +13,12 @@ Future<AppServices> bootstrap({PreferencesStore? store}) async {
   _registerFontLicenses();
   final PreferencesStore prefs = store ?? await SharedPreferencesStore.create();
   final SettingsController settings = SettingsController(prefs)..load();
+  final AssetJsonLoader loader = AssetJsonLoader();
   return AppServices(
     settings: settings,
-    jsonLoader: AssetJsonLoader(),
+    jsonLoader: loader,
     store: prefs,
+    content: ContentRepository(loader),
   );
 }
 
