@@ -18,6 +18,7 @@ abstract final class AppRoutes {
   // Guides (full screen). /guides is the Learning-mode hub.
   static const String guides = '/guides'; // S05
   static const String umrah = '/guides/umrah'; // S06
+  static const String umrahComplete = '/guides/umrah/complete'; // S06c
   static const String hajj = '/guides/hajj'; // S07
   static const String hajjCompare = '/guides/hajj/compare'; // S08c
   static String hajjType(String type) => '/guides/hajj/$type'; // S08
@@ -57,12 +58,15 @@ abstract final class AppRoutes {
   static const List<String> evidenceRituals = ['umrah', 'hajj'];
   static const List<String> guidedSessions = ['umrah', 'hajj'];
 
-  /// Section structure of the Umrah guide, in order. Titles only; the
-  /// instructions themselves are added after scholarly review.
+  /// Step IDs of the Umrah guide, in order (stable: used by search,
+  /// progress, bookmarks and Guided Mode). The content lives in
+  /// `assets/data/umrah.json`.
   static const List<String> umrahSteps = [
+    'umrah_prep',
     'umrah_miqat',
     'umrah_ihram',
     'umrah_talbiyah',
+    'umrah_arrival',
     'umrah_tawaf',
     'umrah_sai',
     'umrah_hair',

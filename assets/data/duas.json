@@ -57,7 +57,42 @@
         "h:bukhari:1549",
         "h:muslim:1184"
       ],
-      "translations": {},
+      "translations": {
+        "so": {
+          "text": "Waa ii jooga, Allow, waa ii jooga. Waa ii jooga, shariig ma lihid, waa ii jooga. Mahadda, nicmadda iyo xukunkaba adigaa leh; shariig ma lihid.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-08",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Here I am, O Allah, here I am. Here I am; You have no partner; here I am. All praise, all blessing and all dominion are Yours. You have no partner.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-08",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review."
+              }
+            ]
+          }
+        }
+      },
       "review": {
         "status": "draft",
         "revision": 2,
@@ -204,6 +239,70 @@
       },
       "arabic": {
         "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ"
+      }
+    },
+    {
+      "id": "dua_masjid_entry",
+      "categoryId": "general",
+      "title": {
+        "so": "Ducada gelitaanka masjidka",
+        "en": "Entering the mosque",
+        "ar": "دعاء دخول المسجد"
+      },
+      "evidenceIds": [
+        "h:abu_dawud:465"
+      ],
+      "arabic": {
+        "text": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ"
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, ii fur albaabada naxariistaada.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-08",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, open for me the gates of Your mercy.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-08",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review."
+              }
+            ]
+          }
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic cut by script from the wording of Abu Dawud 465 (hadith-api). Not typed. The hadith also mentions greeting the Prophet ﷺ first."
+          }
+        ]
       }
     }
   ]

@@ -575,7 +575,7 @@
   "@audienceWomen": {
     "description": "Guidance group: women."
   },
-  "stepTitle": "{step, select, umrah_miqat{Miiqaatka} umrah_ihram{Ihraamka} umrah_talbiyah{Talbiyada} umrah_tawaf{Dawaafka} umrah_sai{Saciga} umrah_hair{Xiirashada ama gaabinta timaha} other{Tallaabo}}",
+  "stepTitle": "{step, select, umrah_prep{Diyaargarowga Cumrada} umrah_miqat{Miiqaatka} umrah_ihram{Ihraamka} umrah_talbiyah{Talbiyada} umrah_arrival{Imaanshaha Masjidka Xaramka} umrah_tawaf{Dawaafka} umrah_sai{Saciga} umrah_hair{Xiirashada ama gaabinta timaha} other{Tallaabo}}",
   "@stepTitle": {
     "description": "Title of a known step. Unknown ids use \"Tallaabo\".",
     "placeholders": {
@@ -999,5 +999,29 @@
         "type": "String"
       }
     }
+  },
+  "finishUmrah": "Dhammee Cumrada",
+  "@finishUmrah": {
+    "description": "Button on the last Umrah step."
+  },
+  "umrahCompleteTitle": "Cumradaadu way dhammaatay",
+  "@umrahCompleteTitle": {
+    "description": "Umrah completion screen title."
+  },
+  "umrahCompleteBody": "Waxaad dhex martay dhammaan tallaabooyinka Cumrada ee hagahan.",
+  "@umrahCompleteBody": {
+    "description": "Umrah completion message."
+  },
+  "umrahCompleteSteps": "Tallaabooyinka aad dhammaysay",
+  "@umrahCompleteSteps": {
+    "description": "Heading of the completed steps list."
+  },
+  "umrahCompleteDoubt": "Haddii aad ka shakido tallaabo, mid aad ka tagtay, ama khalad ku dhacay, weydii culimo u qalma. Hagaha khaladaadka iyo xaaladaha gaarka ah ayaa halkan ku jira.",
+  "@umrahCompleteDoubt": {
+    "description": "Completion screen note pointing to scholars and guidance."
+  },
+  "backToGuides": "Ku noqo hagayaasha",
+  "@backToGuides": {
+    "description": "Button back to the guides hub."
   }
 }

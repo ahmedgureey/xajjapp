@@ -110,7 +110,7 @@
   "evidenceFor": "{ritual, select, umrah{أدلة العمرة} hajj{أدلة الحج} other{الأدلة}}",
   "audienceMen": "الرجال",
   "audienceWomen": "النساء",
-  "stepTitle": "{step, select, umrah_miqat{الميقات} umrah_ihram{الإحرام} umrah_talbiyah{التلبية} umrah_tawaf{الطواف} umrah_sai{السعي} umrah_hair{الحلق أو التقصير} other{خطوة}}",
+  "stepTitle": "{step, select, umrah_prep{الاستعداد للعمرة} umrah_miqat{الميقات} umrah_ihram{الإحرام} umrah_talbiyah{التلبية} umrah_arrival{الوصول إلى المسجد الحرام} umrah_tawaf{الطواف} umrah_sai{السعي} umrah_hair{الحلق أو التقصير} other{خطوة}}",
   "stepOfTotal": "الخطوة {number} من {total}",
   "previousStep": "الخطوة السابقة",
   "nextStep": "الخطوة التالية",
@@ -185,5 +185,11 @@
   "sectionWarnings": "تنبيهات مهمة",
   "sectionOrderNote": "الترتيب والتوقيت",
   "draftContentNotice": "هذه التعليمات مسودة لم يراجعها العلماء بعد. تحقّق من أهل العلم قبل الاعتماد عليها.",
-  "stepDayLocation": "{day} · {location}"
+  "stepDayLocation": "{day} · {location}",
+  "finishUmrah": "إتمام العمرة",
+  "umrahCompleteTitle": "تمّت عمرتك",
+  "umrahCompleteBody": "أتممت خطوات العمرة في هذا الدليل.",
+  "umrahCompleteSteps": "الخطوات التي أتممتها",
+  "umrahCompleteDoubt": "إن شككت في خطوة أو تركتها أو وقع منك خطأ فاسأل عالمًا مؤهلًا. وتجد هنا إرشادات الأخطاء والحالات الخاصة.",
+  "backToGuides": "العودة إلى الأدلة"
 }

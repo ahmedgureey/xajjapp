@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/content/content_models.dart';
+import '../../../core/content/content_policy.dart';
 import '../../../core/content/content_repository.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
@@ -38,6 +39,10 @@ class DuaDetailScreen extends StatelessWidget {
         (sample != null
             ? l10n.duaSampleTitle(int.parse(sample.group(1)!))
             : l10n.screenDua(duaId));
+    final ResolvedTranslation? tr = dua == null
+        ? null
+        : content.policy.translationFor(dua.translations, locale);
+    final TextTheme t = Theme.of(context).textTheme;
     final List<Evidence> evidence = [
       for (final String id in dua?.evidenceIds ?? const <String>[])
         ?content.evidence(id),
@@ -71,8 +76,31 @@ class DuaDetailScreen extends StatelessWidget {
             key: const ValueKey('dua-arabic-pending'),
             text: l10n.duaArabicPending,
           ),
-        SectionHeader(title: l10n.translationLabel),
-        PendingSection(text: l10n.translationPending),
+        // Arabic UI: the original wording is shown alone (decision D-14).
+        if (locale != 'ar') ...[
+          SectionHeader(title: l10n.translationLabel),
+          if (tr == null)
+            PendingSection(text: l10n.translationPending)
+          else
+            AppSurface(
+              key: const ValueKey('dua-translation'),
+              padding: const EdgeInsets.all(AppSpacing.md),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(tr.text, style: t.bodyLarge),
+                  if (tr.isFallback) ...[
+                    const SizedBox(height: AppSpacing.xxs),
+                    Text(
+                      l10n.translationFallback,
+                      key: const ValueKey('dua-translation-fallback'),
+                      style: t.bodySmall!.copyWith(color: p.textSecondary),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+        ],
         SectionHeader(title: l10n.referenceLabel),
         if (evidence.isEmpty)
           PendingSection(text: l10n.referencePending, icon: AppIcons.evidence)

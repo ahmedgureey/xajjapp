@@ -435,9 +435,11 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String stepTitle(String step) {
     String _temp0 = intl.Intl.selectLogic(step, {
+      'umrah_prep': 'Diyaargarowga Cumrada',
       'umrah_miqat': 'Miiqaatka',
       'umrah_ihram': 'Ihraamka',
       'umrah_talbiyah': 'Talbiyada',
+      'umrah_arrival': 'Imaanshaha Masjidka Xaramka',
       'umrah_tawaf': 'Dawaafka',
       'umrah_sai': 'Saciga',
       'umrah_hair': 'Xiirashada ama gaabinta timaha',
@@ -784,4 +786,24 @@ class AppLocalizationsSo extends AppLocalizations {
   String stepDayLocation(String day, String location) {
     return '$day · $location';
   }
+
+  @override
+  String get finishUmrah => 'Dhammee Cumrada';
+
+  @override
+  String get umrahCompleteTitle => 'Cumradaadu way dhammaatay';
+
+  @override
+  String get umrahCompleteBody =>
+      'Waxaad dhex martay dhammaan tallaabooyinka Cumrada ee hagahan.';
+
+  @override
+  String get umrahCompleteSteps => 'Tallaabooyinka aad dhammaysay';
+
+  @override
+  String get umrahCompleteDoubt =>
+      'Haddii aad ka shakido tallaabo, mid aad ka tagtay, ama khalad ku dhacay, weydii culimo u qalma. Hagaha khaladaadka iyo xaaladaha gaarka ah ayaa halkan ku jira.';
+
+  @override
+  String get backToGuides => 'Ku noqo hagayaasha';
 }

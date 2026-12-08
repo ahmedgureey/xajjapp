@@ -10,18 +10,129 @@
       "en": "Umrah",
       "ar": "العمرة"
     },
+    "intro": {
+      "so": "Cumradu waa booqashada Baytka Alle: ixraam laga galo miiqaatka, dawaafka Kacbada, saciga u dhexeeya Safa iyo Marwa, kadibna xiirasho ama gaabin.",
+      "en": "Umrah is the visit to the House of Allah: ihram from the miqat, tawaf around the Kaaba, sa’i between Safa and Marwah, then shaving or shortening.",
+      "ar": "العمرة زيارة البيت الحرام: إحرام من الميقات، وطواف بالكعبة، وسعي بين الصفا والمروة، ثم حلق أو تقصير."
+    },
+    "intention": {
+      "so": "Niyadda Cumrada waxaa laga galaa miiqaatka; meesheeduna waa qalbiga.",
+      "en": "The intention for Umrah is made at the miqat; its place is the heart.",
+      "ar": "تُعقد نية العمرة عند الميقات، ومحلها القلب."
+    },
+    "sections": [
+      {
+        "id": "prep",
+        "title": {
+          "so": "Diyaargarowga",
+          "en": "Preparation",
+          "ar": "الاستعداد"
+        },
+        "day": {
+          "so": "Ka hor safarka",
+          "en": "Before travelling",
+          "ar": "قبل السفر"
+        }
+      },
+      {
+        "id": "miqat",
+        "title": {
+          "so": "Miiqaatka iyo ixraamka",
+          "en": "Miqat and ihram",
+          "ar": "الميقات والإحرام"
+        },
+        "day": {
+          "so": "Marka la gaaro miiqaatka",
+          "en": "On reaching the miqat",
+          "ar": "عند الوصول إلى الميقات"
+        }
+      },
+      {
+        "id": "makkah",
+        "title": {
+          "so": "Masjidka Xaramka",
+          "en": "Al-Masjid al-Haram",
+          "ar": "المسجد الحرام"
+        },
+        "day": {
+          "so": "Marka la gaaro Makka",
+          "en": "On arriving in Makkah",
+          "ar": "عند الوصول إلى مكة"
+        }
+      }
+    ],
     "steps": [
       {
-        "id": "umrah_miqat",
+        "id": "umrah_prep",
         "order": 1,
+        "sectionId": "prep",
+        "icon": "checklist",
         "title": {
-          "so": "Miiqaatka",
-          "en": "Miqat",
-          "ar": "الميقات"
+          "so": "Diyaargarowga Cumrada",
+          "en": "Preparing for Umrah",
+          "ar": "الاستعداد للعمرة"
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "instructions": [],
+        "rulingId": "rul_umrah_prep",
+        "evidenceIds": [
+          "h:tirmidhi:830",
+          "h:bukhari:1539"
+        ],
+        "duaIds": [],
+        "instructions": [
+          {
+            "text": {
+              "so": "Baro tallaabooyinka Cumrada ka hor safarka, oo culimada weydii wixii kugu adag.",
+              "en": "Learn the steps of Umrah before you travel, and ask scholars about anything unclear.",
+              "ar": "تعلّم خطوات العمرة قبل السفر، واسأل أهل العلم عمّا أشكل عليك."
+            }
+          },
+          {
+            "text": {
+              "so": "Ka hor ixraamka: qubays, ciddiyaha jar, oo timaha aan loo baahnayn ka saar.",
+              "en": "Before ihram: bathe, trim your nails and remove unwanted hair.",
+              "ar": "قبل الإحرام: اغتسل وقصّ أظفارك وأزل الشعر الذي يُستحب إزالته."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ragga: diyaari laba maro oo cad (izaar iyo ridaa’) iyo kabo aan cagta qarin.",
+              "en": "Men: prepare two white sheets (izar and rida’) and sandals that leave the foot uncovered.",
+              "ar": "الرجال: جهّزوا إزارًا ورداءً أبيضين ونعلين."
+            }
+          },
+          {
+            "text": {
+              "so": "Haweenka: diyaari dhar caadi ah oo asturan; ma jiro midab gaar ah.",
+              "en": "Women: prepare normal, modest clothing; no special colour is required.",
+              "ar": "النساء: جهّزن ثيابًا معتادة ساترة، ولا يُشترط لون معيّن."
+            }
+          },
+          {
+            "text": {
+              "so": "Ragga: jirka ku cadar ka hor ixraamka, ee ha marin dharka ixraamka.",
+              "en": "Men: perfume your body before ihram, not the ihram garments.",
+              "ar": "الرجال: تطيّبوا في البدن قبل الإحرام لا في ثياب الإحرام."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Haweeneyda caadada qabta way ixraami kartaa, laakiin dawaafka way sugaysaa ilaa ay ka daahirto. Xaaladdaada culimo weydii.",
+              "en": "A woman in menses may enter ihram but waits to perform tawaf until she is pure. Ask a scholar about your case.",
+              "ar": "للحائض أن تحرم، لكنها تؤخر الطواف حتى تطهر، واسألي أهل العلم عن حالتك."
+            }
+          },
+          {
+            "text": {
+              "so": "La tasho dhakhtar haddii aad xaalad caafimaad leedahay.",
+              "en": "See a doctor if you have a health condition.",
+              "ar": "راجع الطبيب إن كانت لديك حالة صحية."
+            }
+          }
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -30,23 +141,178 @@
             {
               "revision": 1,
               "date": "2026-12-08",
-              "by": "editor:dev-setup",
-              "change": "Section title only. Instructions, ruling and evidence not written."
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            }
+          ]
+        }
+      },
+      {
+        "id": "umrah_miqat",
+        "order": 2,
+        "sectionId": "miqat",
+        "icon": "miqat",
+        "title": {
+          "so": "Miiqaatka",
+          "en": "Miqat",
+          "ar": "الميقات"
+        },
+        "location": {
+          "so": "Miiqaatka safarkaaga",
+          "en": "The miqat on your route",
+          "ar": "الميقات الذي تمر به"
+        },
+        "orderNote": {
+          "so": "Dhaatu-Cirq waxaa la sheegay in Cumar ibn al-Khaddaab u qeexay dadka Ciraaq; daliilkeeda waa la hubinayaa.",
+          "en": "Dhat Irq is reported to have been set by Umar ibn al-Khattab for the people of Iraq; its evidence is being checked.",
+          "ar": "ذات عرق يُروى أن عمر بن الخطاب وقّتها لأهل العراق، ودليلها قيد التحقق."
+        },
+        "rulingId": "rul_umrah_miqat",
+        "evidenceIds": [
+          "h:bukhari:1526",
+          "h:muslim:1181"
+        ],
+        "duaIds": [],
+        "instructions": [
+          {
+            "text": {
+              "so": "Miiqaatku waa meelaha loo qeexay in laga ixraamo; qofka Cumro doonaya kama gudbo isagoo aan ixraamin.",
+              "en": "The miqats are the places set for entering ihram; whoever intends Umrah does not pass them without ihram.",
+              "ar": "المواقيت أماكن حُدّدت للإحرام، فلا يتجاوزها مريد العمرة إلا محرمًا."
+            }
+          },
+          {
+            "text": {
+              "so": "Miiqaatyada: Dul-Xulayfa (Madiina), Al-Juxfa (Shaam, Masar iyo Maghrib), Qarnul-Manaazil (Najd), Yalamlam (Yaman) iyo Dhaatu-Cirq (Ciraaq).",
+              "en": "The miqats: Dhul-Hulayfah (Madinah), al-Juhfah (Syria, Egypt and the Maghreb), Qarn al-Manazil (Najd), Yalamlam (Yemen) and Dhat Irq (Iraq).",
+              "ar": "المواقيت: ذو الحليفة (المدينة)، والجحفة (الشام ومصر والمغرب)، وقرن المنازل (نجد)، ويلملم (اليمن)، وذات عرق (العراق)."
+            }
+          },
+          {
+            "text": {
+              "so": "Qofka ku nool gudaha miiqaatyada wuxuu ka ixraamaa meeshiisa; qofka Makka jooga Cumrada wuxuu uga ixraamaa meel ka baxsan Xaramka.",
+              "en": "Whoever lives inside the miqats enters ihram from home; someone in Makkah enters ihram for Umrah from outside the Haram boundary.",
+              "ar": "من كان دون المواقيت فمن أهله، ومن كان بمكة يحرم للعمرة من الحِلّ."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Diyaaradda: dharka xiro ka hor duulimaadka; niyadda gal ka hor ama marka diyaaradda la sheego inay miiqaatka la siman tahay.",
+              "en": "By air: put on the clothing before the flight; make the intention before or when the plane is announced to be level with the miqat.",
+              "ar": "بالطائرة: البس الإحرام قبل الرحلة، وانوِ قبل محاذاة الميقات أو عندها."
+            }
+          },
+          {
+            "text": {
+              "so": "Waddada: ku joogso miiqaatka ama meesha la siman, oo halkaas ka ixraam.",
+              "en": "By road: stop at the miqat or the point level with it and enter ihram there.",
+              "ar": "بالبر: توقف عند الميقات أو ما يحاذيه وأحرم منه."
+            }
+          },
+          {
+            "text": {
+              "so": "Badda: ixraam gal marka markabku la siman yahay miiqaatka.",
+              "en": "By sea: enter ihram when the ship is level with the miqat.",
+              "ar": "بالبحر: أحرم إذا حاذت السفينة الميقات."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Haddii aad miiqaatka dhaafto adigoon ixraamin, ku noqo oo halkaas ka ixraam; haddii aadan awoodin, culimo weydii.",
+              "en": "If you pass the miqat without ihram, go back and enter ihram there; if you cannot, ask a scholar.",
+              "ar": "إن جاوزت الميقات بلا إحرام فارجع وأحرم منه، فإن لم تستطع فاسأل أهل العلم."
+            }
+          }
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
             }
           ]
         }
       },
       {
         "id": "umrah_ihram",
-        "order": 2,
+        "order": 3,
+        "sectionId": "miqat",
+        "icon": "ihram",
         "title": {
-          "so": "Ihraamka",
+          "so": "Ixraamka",
           "en": "Ihram",
           "ar": "الإحرام"
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "instructions": [],
+        "location": {
+          "so": "Miiqaatka",
+          "en": "At the miqat",
+          "ar": "عند الميقات"
+        },
+        "rulingId": "rul_umrah_ihram",
+        "evidenceIds": [
+          "h:bukhari:1",
+          "h:muslim:1907",
+          "q:2:197",
+          "h:bukhari:1542"
+        ],
+        "duaIds": [],
+        "instructions": [
+          {
+            "text": {
+              "so": "Ixraamku waa niyadda gelitaanka Cumrada. Xirashada dharka keliya ixraam ma aha.",
+              "en": "Ihram is the intention of entering Umrah. Wearing the clothing alone is not ihram.",
+              "ar": "الإحرام نية الدخول في العمرة، ولبس الثياب وحده ليس إحرامًا."
+            }
+          },
+          {
+            "text": {
+              "so": "Qalbiga ku niyadso Cumro; waxaad afkaaga ku sheegi kartaa nooca cibaadada, kadibna talbiyada bilow.",
+              "en": "Make the intention for Umrah in your heart; you may name the rite aloud, then begin the talbiyah.",
+              "ar": "انوِ العمرة بقلبك، ولك أن تسمّي نسكك، ثم ابدأ التلبية."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Ragga: izaar iyo ridaa’; madaxa ha qarin, dhar tolan oo jirka qaabeeya ha xiran.",
+              "en": "Men: izar and rida’; do not cover the head or wear sewn, body-shaped clothing.",
+              "ar": "الرجال: إزار ورداء، ولا يغطي رأسه ولا يلبس المخيط."
+            }
+          },
+          {
+            "text": {
+              "so": "Haweenka: dharkooda caadiga ah; ha xiran niqaab iyo galoofis.",
+              "en": "Women: their normal clothing; no niqab or gloves.",
+              "ar": "النساء: ثيابهن المعتادة، دون نقاب ولا قفازين."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Mamnuucaadka ixraamka: timo iyo ciddiyo jarid, cadar, galmo iyo hordhaceeda, ugaarsi, iyo meher.",
+              "en": "Prohibited in ihram: cutting hair or nails, perfume, intercourse and foreplay, hunting, and marriage contracts.",
+              "ar": "محظورات الإحرام: أخذ الشعر والأظفار، والطيب، والجماع ومقدماته، والصيد، وعقد النكاح."
+            }
+          },
+          {
+            "text": {
+              "so": "Haddii aad ku dhacdo mamnuuc, culimo weydii xukunka iyo magdhabka (fidyada).",
+              "en": "If you commit a prohibition, ask a scholar about the ruling and any compensation (fidyah).",
+              "ar": "إن وقعت في محظور فاسأل أهل العلم عن الحكم والفدية."
+            }
+          }
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -55,23 +321,66 @@
             {
               "revision": 1,
               "date": "2026-12-08",
-              "by": "editor:dev-setup",
-              "change": "Section title only. Instructions, ruling and evidence not written."
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
             }
           ]
         }
       },
       {
         "id": "umrah_talbiyah",
-        "order": 3,
+        "order": 4,
+        "sectionId": "miqat",
+        "icon": "duas",
         "title": {
           "so": "Talbiyada",
           "en": "Talbiyah",
           "ar": "التلبية"
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "instructions": [],
+        "location": {
+          "so": "Laga bilaabo miiqaatka",
+          "en": "From the miqat onwards",
+          "ar": "من الميقات"
+        },
+        "orderNote": {
+          "so": "Waqtiga la joojiyo: inta badan culimadu — marka dawaafka la bilaabo; Maalikiyadu — marka la galo Xaramka ama guryaha Makka la arko.",
+          "en": "When to stop: most scholars — when tawaf begins; Malikis — on entering the Haram or seeing the houses of Makkah.",
+          "ar": "متى تُقطع: عند الجمهور عند البدء بالطواف، وعند المالكية عند دخول الحرم أو رؤية بيوت مكة."
+        },
+        "rulingId": "rul_umrah_talbiyah",
+        "evidenceIds": [
+          "h:bukhari:1549",
+          "h:abu_dawud:1814"
+        ],
+        "duaIds": [
+          "dua_talbiyah"
+        ],
+        "instructions": [
+          {
+            "text": {
+              "so": "Bilow talbiyada isla marka aad ixraamto, oo ku celceli inta aad socoto.",
+              "en": "Begin the talbiyah as soon as you enter ihram, and repeat it as you travel.",
+              "ar": "ابدأ التلبية فور الإحرام وأكثر منها في طريقك."
+            }
+          },
+          {
+            "text": {
+              "so": "Ragga codka ha kor u qaadaan; haweenku cod hoose ha ku dhahaan.",
+              "en": "Men raise their voices; women say it quietly.",
+              "ar": "يرفع الرجال أصواتهم، وتخفض المرأة صوتها."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Akhri talbiyada (hoos ka eeg ducada iyo daliilkeeda).",
+              "en": "Recite the talbiyah (see the dua and its evidence below).",
+              "ar": "ردّد التلبية (انظر الدعاء ودليله أدناه)."
+            }
+          }
+        ],
+        "warnings": [],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -80,23 +389,181 @@
             {
               "revision": 1,
               "date": "2026-12-08",
-              "by": "editor:dev-setup",
-              "change": "Section title only. Instructions, ruling and evidence not written."
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            }
+          ]
+        }
+      },
+      {
+        "id": "umrah_arrival",
+        "order": 5,
+        "sectionId": "makkah",
+        "icon": "umrah",
+        "title": {
+          "so": "Imaanshaha Masjidka Xaramka",
+          "en": "Arriving at al-Masjid al-Haram",
+          "ar": "الوصول إلى المسجد الحرام"
+        },
+        "location": {
+          "so": "Masjidka Xaramka",
+          "en": "Al-Masjid al-Haram",
+          "ar": "المسجد الحرام"
+        },
+        "rulingId": "rul_umrah_arrival",
+        "evidenceIds": [
+          "h:abu_dawud:465"
+        ],
+        "duaIds": [
+          "dua_masjid_entry"
+        ],
+        "instructions": [
+          {
+            "text": {
+              "so": "Marka aad Makka timaaddo, nasasho qaado haddii loo baahdo, kadib u soco Masjidka Xaramka.",
+              "en": "On reaching Makkah, rest if needed, then go to al-Masjid al-Haram.",
+              "ar": "إذا وصلت مكة فاسترح إن احتجت، ثم توجه إلى المسجد الحرام."
+            }
+          },
+          {
+            "text": {
+              "so": "Ku gal lugta midig, Nabiga ﷺ salaan, oo dheh ducada gelitaanka masjidka.",
+              "en": "Enter with the right foot, send greetings on the Prophet ﷺ, and say the supplication for entering the mosque.",
+              "ar": "ادخل برجلك اليمنى، وسلّم على النبي ﷺ، وقل دعاء دخول المسجد."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Wudu qaado oo isu diyaari dawaafka.",
+              "en": "Make wudu and get ready for the tawaf.",
+              "ar": "توضأ واستعد للطواف."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ha raacin ducooyin ama camal aan daliil lahayn oo laga helo buugaag aan la hubin.",
+              "en": "Do not follow supplications or practices without evidence from unverified booklets.",
+              "ar": "لا تتبع أدعية أو أعمالًا بلا دليل من كتيبات غير موثقة."
+            }
+          }
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
             }
           ]
         }
       },
       {
         "id": "umrah_tawaf",
-        "order": 4,
+        "order": 6,
+        "sectionId": "makkah",
+        "icon": "tawaf_counter",
         "title": {
           "so": "Dawaafka",
           "en": "Tawaf",
           "ar": "الطواف"
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "instructions": [],
+        "location": {
+          "so": "Mataafka — hareeraha Kacbada",
+          "en": "The mataf around the Kaaba",
+          "ar": "المطاف حول الكعبة"
+        },
+        "rulingId": "rul_umrah_tawaf",
+        "evidenceIds": [
+          "q:22:29",
+          "q:2:125",
+          "h:muslim:1218",
+          "h:bukhari:1597",
+          "h:bukhari:1603",
+          "h:bukhari:1609",
+          "h:bukhari:1613",
+          "h:abu_dawud:1883"
+        ],
+        "duaIds": [
+          "dua_between_corners",
+          "dua_maqam"
+        ],
+        "instructions": [
+          {
+            "text": {
+              "so": "Ka bilow xariiqda Dhagaxa Madow, Kacbadana bidixda ka dhig.",
+              "en": "Start at the line of the Black Stone, with the Kaaba on your left.",
+              "ar": "ابدأ من محاذاة الحجر الأسود، واجعل الكعبة عن يسارك."
+            }
+          },
+          {
+            "text": {
+              "so": "Samee toddoba wareeg oo dhammaystiran; wareeg kastaa wuxuu ku dhammaadaa marka aad dib u gaarto Dhagaxa Madow.",
+              "en": "Make seven complete rounds; each round ends when you return to the Black Stone.",
+              "ar": "طف سبعة أشواط كاملة، وكل شوط ينتهي بالعودة إلى الحجر الأسود."
+            }
+          },
+          {
+            "text": {
+              "so": "Dhagaxa Madow: dhunko ama taabo haddii ay fududahay; haddii kale u fiiq oo takbiir dheh. Rukunka Yamaaniga: taabo haddii ay fududahay, ha u fiiqin.",
+              "en": "Black Stone: kiss or touch it if easy; otherwise point to it and say takbir. Yemeni Corner: touch it if easy; do not point to it.",
+              "ar": "الحجر الأسود: قبّله أو استلمه إن تيسر، وإلا فأشر إليه وكبّر. الركن اليماني: استلمه إن تيسر ولا تشر إليه."
+            }
+          },
+          {
+            "text": {
+              "so": "Ragga: dawaafkan idtibaac ku samee (garabka midig qaawi), saddexda wareeg ee horena ramal (socod degdeg ah).",
+              "en": "Men: in this tawaf uncover the right shoulder (idtiba’) and walk briskly (ramal) in the first three rounds.",
+              "ar": "الرجال: اضطبعوا في هذا الطواف، وارملوا في الأشواط الثلاثة الأولى."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Kadib dawaafka, laba rakcadood ku tuko gadaasha Maqaamka Ibraahim haddii ay suurtagal tahay, ama meel kasta oo masjidka ah.",
+              "en": "After the tawaf, pray two rak’ahs behind the Station of Ibrahim if possible, or anywhere in the mosque.",
+              "ar": "بعد الطواف صلِّ ركعتين خلف مقام إبراهيم إن تيسر، أو في أي مكان من المسجد."
+            }
+          },
+          {
+            "text": {
+              "so": "Cab biyaha Samsam.",
+              "en": "Drink Zamzam water.",
+              "ar": "اشرب من ماء زمزم."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ha riixin dadka si aad u gaarto Dhagaxa Madow.",
+              "en": "Do not push people to reach the Black Stone.",
+              "ar": "لا تزاحم الناس للوصول إلى الحجر الأسود."
+            }
+          },
+          {
+            "text": {
+              "so": "Haddii aad ka shakido tirada wareegyada, ku dhis tirada aad hubto (tan yar).",
+              "en": "If you are unsure how many rounds you made, build on the number you are sure of (the lower).",
+              "ar": "إن شككت في عدد الأشواط فابنِ على الأقل."
+            }
+          },
+          {
+            "text": {
+              "so": "Haweenku ma sameeyaan idtibaac iyo ramal.",
+              "en": "Women do not perform idtiba’ or ramal.",
+              "ar": "لا اضطباع ولا رمل على النساء."
+            }
+          }
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -105,23 +572,90 @@
             {
               "revision": 1,
               "date": "2026-12-08",
-              "by": "editor:dev-setup",
-              "change": "Section title only. Instructions, ruling and evidence not written."
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
             }
           ]
         }
       },
       {
         "id": "umrah_sai",
-        "order": 5,
+        "order": 7,
+        "sectionId": "makkah",
+        "icon": "sai_counter",
         "title": {
           "so": "Saciga",
-          "en": "Sa'i",
+          "en": "Sa’i",
           "ar": "السعي"
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "instructions": [],
+        "location": {
+          "so": "Mascaa — Safa iyo Marwa",
+          "en": "The Mas’a between Safa and Marwah",
+          "ar": "المسعى بين الصفا والمروة"
+        },
+        "rulingId": "rul_umrah_sai",
+        "evidenceIds": [
+          "q:2:158",
+          "h:muslim:1218"
+        ],
+        "duaIds": [
+          "dua_safa"
+        ],
+        "instructions": [
+          {
+            "text": {
+              "so": "Ka bilow Safa, kuna dhammee Marwa.",
+              "en": "Start at Safa and finish at Marwah.",
+              "ar": "ابدأ بالصفا واختم بالمروة."
+            }
+          },
+          {
+            "text": {
+              "so": "Toddoba socod: Safa ilaa Marwa waa hal; Marwa ilaa Safa waa labaad; socodka toddobaad wuxuu ku dhammaadaa Marwa.",
+              "en": "Seven passages: Safa to Marwah is one; Marwah to Safa is the second; the seventh ends at Marwah.",
+              "ar": "سبعة أشواط: من الصفا إلى المروة شوط، ومن المروة إلى الصفا شوط ثانٍ، والسابع ينتهي بالمروة."
+            }
+          },
+          {
+            "text": {
+              "so": "Markaad Safa u dhowaato akhri aayadda; kor u fuul, Kacbada u jeeso, Alle xus oo baryo. Marwa sidoo kale samee.",
+              "en": "Approaching Safa, recite the verse; climb it, face the Kaaba, remember Allah and supplicate. Do the same at Marwah.",
+              "ar": "إذا دنوت من الصفا فاقرأ الآية، ثم اصعد واستقبل الكعبة واذكر الله وادعه، وافعل كذلك على المروة."
+            }
+          },
+          {
+            "text": {
+              "so": "Ragga: inta u dhexeysa labada calaamadood ee cagaaran orod fudud ku soco; haweenku caadi ha u socdaan.",
+              "en": "Men: between the two green markers walk at a brisk run; women walk normally.",
+              "ar": "الرجال: أسرعوا بين العلمين الأخضرين، والنساء يمشين."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Tiri socod kasta: 1 Safa→Marwa, 2 Marwa→Safa … 7 ku dhammee Marwa. Tiriyaha saciga ayaa ku caawin kara.",
+              "en": "Count each passage: 1 Safa→Marwah, 2 Marwah→Safa … 7 ending at Marwah. The sa’i counter can help.",
+              "ar": "عدّ كل شوط: ١ من الصفا إلى المروة، ٢ من المروة إلى الصفا… والسابع ينتهي بالمروة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ha u tirin Safa ilaa Safa hal socod.",
+              "en": "Do not count Safa to Safa as one passage.",
+              "ar": "لا تعدّ الذهاب والإياب شوطًا واحدًا."
+            }
+          },
+          {
+            "text": {
+              "so": "Haddii aad daalan tahay, waad nasan kartaa ama gaari (kursi) isticmaali kartaa.",
+              "en": "If you are tired you may rest, or use a wheelchair.",
+              "ar": "إن تعبت فلك أن تستريح أو تستعمل العربة."
+            }
+          }
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -130,23 +664,81 @@
             {
               "revision": 1,
               "date": "2026-12-08",
-              "by": "editor:dev-setup",
-              "change": "Section title only. Instructions, ruling and evidence not written."
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
             }
           ]
         }
       },
       {
         "id": "umrah_hair",
-        "order": 6,
+        "order": 8,
+        "sectionId": "makkah",
+        "icon": "hair",
         "title": {
           "so": "Xiirashada ama gaabinta timaha",
           "en": "Shaving or shortening the hair",
           "ar": "الحلق أو التقصير"
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "instructions": [],
+        "location": {
+          "so": "Saciga kadib",
+          "en": "After the sa’i",
+          "ar": "بعد السعي"
+        },
+        "orderNote": {
+          "so": "Culimadu waxay ku kala duwan yihiin inta ugu yar ee la gaabiyo: Xanbali iyo Maaliki — madaxa oo dhan; Shaafici — saddex timood; Xanafi — rubuc madaxa.",
+          "en": "Scholars differ on the minimum to shorten: Hanbalis and Malikis — the whole head; Shafi’is — three hairs; Hanafis — a quarter of the head.",
+          "ar": "اختلفوا في القدر المجزئ: الحنابلة والمالكية جميع الرأس، والشافعية ثلاث شعرات، والحنفية ربع الرأس."
+        },
+        "rulingId": "rul_umrah_hair",
+        "evidenceIds": [
+          "q:48:27",
+          "h:bukhari:1727",
+          "h:muslim:1301",
+          "h:abu_dawud:1985"
+        ],
+        "duaIds": [],
+        "instructions": [
+          {
+            "text": {
+              "so": "Ragga: madaxa xiir (waa ka fadli badan) ama timaha madaxa oo dhan ka gaabi.",
+              "en": "Men: shave the head (better) or shorten hair from the whole head.",
+              "ar": "الرجال: احلقوا الرأس (وهو أفضل) أو قصّروا من جميع الرأس."
+            }
+          },
+          {
+            "text": {
+              "so": "Haweenka: timahooda ka gooy qiyaas caarka farta le’eg; ma xiiraan.",
+              "en": "Women: cut about a fingertip’s length from their hair; they do not shave.",
+              "ar": "النساء: يقصصن قدر أنملة، ولا يحلقن."
+            }
+          },
+          {
+            "text": {
+              "so": "Markaad timaha jarto, Cumradaadu way dhammaatay, mamnuucaadkii ixraamkana waa kaa furmeen.",
+              "en": "Once the hair is cut your Umrah is complete and the prohibitions of ihram are lifted.",
+              "ar": "بالحلق أو التقصير تتم عمرتك، وتحلّ لك محظورات الإحرام."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "text": {
+              "so": "Xiir ama gaabi, kadibna dharkaaga caadiga ah xiro.",
+              "en": "Shave or shorten, then put on your normal clothes.",
+              "ar": "احلق أو قصّر ثم البس ثيابك المعتادة."
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "text": {
+              "so": "Ha ka bixin ixraamka ka hor timo-jarka.",
+              "en": "Do not leave ihram before cutting the hair.",
+              "ar": "لا تتحلل قبل الحلق أو التقصير."
+            }
+          }
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -155,8 +747,8 @@
             {
               "revision": 1,
               "date": "2026-12-08",
-              "by": "editor:dev-setup",
-              "change": "Section title only. Instructions, ruling and evidence not written."
+              "by": "editor:ai-draft",
+              "change": "Draft practical text written for board review (Phase 08). Not reviewed."
             }
           ]
         }
@@ -170,8 +762,8 @@
         {
           "revision": 1,
           "date": "2026-12-08",
-          "by": "editor:dev-setup",
-          "change": "Guide structure: section titles in the order already shown in the app."
+          "by": "editor:ai-draft",
+          "change": "Umrah guide drafted for board review (Phase 08). Not reviewed."
         }
       ]
     }

@@ -32,6 +32,7 @@ abstract final class ContentFiles {
   /// Ritual icons a step may use (`assets/icons/home/<name>.svg`).
   static const List<String> ritualIcons = [
     'checklist',
+    'duas',
     'miqat',
     'ihram',
     'tawaf_counter',

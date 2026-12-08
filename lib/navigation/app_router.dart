@@ -18,6 +18,7 @@ import '../features/guides/presentation/hajj_comparison_screen.dart';
 import '../features/guides/presentation/hajj_overview_screen.dart';
 import '../features/guides/presentation/hajj_types_screen.dart';
 import '../features/guides/presentation/step_detail_screen.dart';
+import '../features/guides/presentation/umrah_complete_screen.dart';
 import '../features/guides/presentation/umrah_overview_screen.dart';
 import '../features/home/presentation/home_screen.dart';
 import '../features/onboarding/presentation/language_screen.dart';
@@ -118,6 +119,12 @@ GoRouter createAppRouter({
           GoRoute(
             path: 'umrah',
             builder: (_, _) => const UmrahOverviewScreen(),
+            routes: [
+              GoRoute(
+                path: 'complete',
+                builder: (_, _) => const UmrahCompleteScreen(),
+              ),
+            ],
           ),
           GoRoute(
             path: 'hajj',

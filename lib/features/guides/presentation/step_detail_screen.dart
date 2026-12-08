@@ -6,12 +6,12 @@ import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
-import 'hajj_step_page.dart';
+import 'guide_step_page.dart';
 
-/// S10 Step detail. Hajj steps come from the content repository
-/// ([HajjStepPage]). Umrah steps keep the Phase 05 layout until the Umrah
-/// guide (Phase 08): illustration, "How to do it", evidence, then
-/// previous / next, all in their pending state.
+/// S10 Step detail. Umrah and Hajj steps come from the content repository
+/// ([GuideStepPage]). When a step may not be shown (production before
+/// approval) the Phase 05 layout is used instead: illustration, "How to do
+/// it", evidence, then previous / next, all in their pending state.
 class StepDetailScreen extends StatelessWidget {
   const StepDetailScreen({super.key, required this.stepId});
 
@@ -19,7 +19,6 @@ class StepDetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (AppRoutes.umrahSteps.contains(stepId)) return _fallback(context);
     return ContentBuilder(
       loading: AppScrollPage(
         screenId: 'S10',
@@ -28,8 +27,8 @@ class StepDetailScreen extends StatelessWidget {
       ),
       builder: (context, content) {
         final (String, GuideStep)? found = content.step(stepId);
-        if (found != null && found.$1.startsWith('hajj_')) {
-          return HajjStepPage(
+        if (found != null) {
+          return GuideStepPage(
             ritual: found.$1,
             step: found.$2,
             content: content,

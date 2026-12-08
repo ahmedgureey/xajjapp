@@ -441,9 +441,11 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String stepTitle(String step) {
     String _temp0 = intl.Intl.selectLogic(step, {
+      'umrah_prep': 'الاستعداد للعمرة',
       'umrah_miqat': 'الميقات',
       'umrah_ihram': 'الإحرام',
       'umrah_talbiyah': 'التلبية',
+      'umrah_arrival': 'الوصول إلى المسجد الحرام',
       'umrah_tawaf': 'الطواف',
       'umrah_sai': 'السعي',
       'umrah_hair': 'الحلق أو التقصير',
@@ -791,4 +793,23 @@ class AppLocalizationsAr extends AppLocalizations {
   String stepDayLocation(String day, String location) {
     return '$day · $location';
   }
+
+  @override
+  String get finishUmrah => 'إتمام العمرة';
+
+  @override
+  String get umrahCompleteTitle => 'تمّت عمرتك';
+
+  @override
+  String get umrahCompleteBody => 'أتممت خطوات العمرة في هذا الدليل.';
+
+  @override
+  String get umrahCompleteSteps => 'الخطوات التي أتممتها';
+
+  @override
+  String get umrahCompleteDoubt =>
+      'إن شككت في خطوة أو تركتها أو وقع منك خطأ فاسأل عالمًا مؤهلًا. وتجد هنا إرشادات الأخطاء والحالات الخاصة.';
+
+  @override
+  String get backToGuides => 'العودة إلى الأدلة';
 }

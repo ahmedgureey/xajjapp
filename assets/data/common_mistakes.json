@@ -2,5 +2,350 @@
   "schemaVersion": 1,
   "file": "common_mistakes",
   "contentVersion": "0.2.0-dev",
-  "records": []
+  "records": [
+    {
+      "id": "mis_umrah_plane_miqat",
+      "stepIds": [
+        "umrah_miqat"
+      ],
+      "mistake": {
+        "so": "Diyaaradda in laga dhaafo miiqaatka iyadoo aan la ixraamin, kadibna Jidda laga ixraamo.",
+        "en": "Flying over the miqat without ihram and entering ihram in Jeddah.",
+        "ar": "تجاوز الميقات بالطائرة دون إحرام ثم الإحرام من جدة."
+      },
+      "correct": {
+        "so": "Dharka ka hor duulimaadka xiro, oo niyadda gal ka hor ama marka diyaaradda la sheego inay miiqaatka la siman tahay.",
+        "en": "Put on the clothing before the flight and make the intention before or when the plane is announced to be level with the miqat.",
+        "ar": "البس ملابس الإحرام قبل الرحلة وانوِ قبل محاذاة الميقات أو عندها."
+      },
+      "evidenceIds": [
+        "h:bukhari:1526"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_clothes_only",
+      "stepIds": [
+        "umrah_ihram"
+      ],
+      "mistake": {
+        "so": "In loo maleeyo in xirashada dharka ixraamka ay tahay ixraamka laftiisa.",
+        "en": "Thinking that wearing the ihram clothing is the ihram itself.",
+        "ar": "ظن أن لبس ملابس الإحرام هو الإحرام."
+      },
+      "correct": {
+        "so": "Ixraamku waa niyadda gelitaanka Cumrada; dharku waa diyaargarow. Mamnuucaadku waxay bilaabmaan marka la niyadsado.",
+        "en": "Ihram is the intention of entering Umrah; the clothing is preparation. The prohibitions begin with the intention.",
+        "ar": "الإحرام نية الدخول في النسك، واللباس استعداد، وتبدأ المحظورات بالنية."
+      },
+      "evidenceIds": [
+        "h:bukhari:1"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_women_clothing",
+      "stepIds": [
+        "umrah_ihram"
+      ],
+      "mistake": {
+        "so": "In loo maleeyo in haweenku ay leeyihiin midab ama dhar gaar ah oo ixraam.",
+        "en": "Thinking women have a special colour or garment for ihram.",
+        "ar": "ظن أن للمرأة لونًا أو لباسًا خاصًا للإحرام."
+      },
+      "correct": {
+        "so": "Haweenku waxay xirtaan dharkooda caadiga ah ee asturan; waxay ka fogaadaan niqaabka iyo galoofisyada.",
+        "en": "Women wear their normal modest clothing; they avoid the face veil (niqab) and gloves.",
+        "ar": "تلبس المرأة ثيابها المعتادة الساترة، وتجتنب النقاب والقفازين."
+      },
+      "evidenceIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_round_duas",
+      "stepIds": [
+        "umrah_tawaf"
+      ],
+      "mistake": {
+        "so": "In wareeg kasta loo qoondeeyo duco gaar ah oo buug laga akhriyo.",
+        "en": "Assigning a set supplication to each round, read from a booklet.",
+        "ar": "تخصيص دعاء معيّن لكل شوط يُقرأ من كتيّب."
+      },
+      "correct": {
+        "so": "Wareeg kasta duco gaar ah looma sugin. Alle xus oo ku baryo luqad kasta; inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow waxaa la wariyay ducada “Rabbanaa aatinaa…”.",
+        "en": "No set supplication for each round is established. Remember Allah and supplicate in any language; between the Yemeni Corner and the Black Stone “Rabbana atina…” is reported.",
+        "ar": "لم يثبت دعاء خاص لكل شوط، فاذكر الله وادعه بما شئت، ويُروى بين الركنين: «ربنا آتنا…»."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:1892"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_tawaf_count",
+      "stepIds": [
+        "umrah_tawaf"
+      ],
+      "mistake": {
+        "so": "In wareegga laga bilaabo meel aan ahayn Dhagaxa Madow, ama in shakiga lagu dhiso tirada badan.",
+        "en": "Starting the round somewhere other than the Black Stone, or resolving doubt with the higher number.",
+        "ar": "البدء من غير الحجر الأسود، أو البناء على الأكثر عند الشك."
+      },
+      "correct": {
+        "so": "Wareeg kastaa wuxuu ka bilaabmaa kuna dhammaadaa xariiqda Dhagaxa Madow. Haddii aad shakido, ku dhis tirada aad hubto (tan yar). Tiriyaha dawaafka ayaa ku caawin kara.",
+        "en": "Every round starts and ends at the line of the Black Stone. If in doubt, build on the number you are sure of (the lower). The tawaf counter can help.",
+        "ar": "كل شوط يبدأ وينتهي بمحاذاة الحجر الأسود، وعند الشك يبني على الأقل المتيقَّن."
+      },
+      "evidenceIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_crowd_stone",
+      "stepIds": [
+        "umrah_tawaf"
+      ],
+      "mistake": {
+        "so": "In dadka la riixo si loo dhunkado Dhagaxa Madow.",
+        "en": "Pushing people to kiss the Black Stone.",
+        "ar": "مزاحمة الناس وإيذاؤهم لتقبيل الحجر الأسود."
+      },
+      "correct": {
+        "so": "Haddii ay adag tahay, meel fog uga fiiq oo takbiir dheh; dhibaatada dadka waa in laga fogaadaa.",
+        "en": "If it is difficult, point to it from a distance and say takbir; avoid harming others.",
+        "ar": "إن شق ذلك فأشر إليه من بعيد وكبّر، واجتنب أذى الناس."
+      },
+      "evidenceIds": [
+        "h:bukhari:1613"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_idtiba_always",
+      "stepIds": [
+        "umrah_tawaf",
+        "umrah_sai"
+      ],
+      "mistake": {
+        "so": "In garabka midig la qaawiyo ixraamka oo dhan ama saciga.",
+        "en": "Uncovering the right shoulder throughout ihram or during sa’i.",
+        "ar": "كشف الكتف الأيمن طوال الإحرام أو في السعي."
+      },
+      "correct": {
+        "so": "Idtibaacu waa dawaafka oo keliya (ragga); kadib garabka dabool, gaar ahaan salaadda.",
+        "en": "Idtiba’ is only during the tawaf (men); cover the shoulder afterwards, especially for prayer.",
+        "ar": "الاضطباع في الطواف فقط للرجال، ثم يغطي كتفه خاصة في الصلاة."
+      },
+      "evidenceIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_sai_count",
+      "stepIds": [
+        "umrah_sai"
+      ],
+      "mistake": {
+        "so": "In Safa ilaa Safa loo tiriyo hal socod (oo 14 socod la sameeyo).",
+        "en": "Counting Safa to Safa as one passage (doing 14 passages).",
+        "ar": "عدّ الذهاب والإياب من الصفا إلى الصفا شوطًا واحدًا."
+      },
+      "correct": {
+        "so": "Safa ilaa Marwa waa hal socod, Marwa ilaa Safa waa labaad; socodka toddobaad wuxuu ku dhammaadaa Marwa.",
+        "en": "Safa to Marwah is one passage and Marwah to Safa the second; the seventh ends at Marwah.",
+        "ar": "من الصفا إلى المروة شوط، ومن المروة إلى الصفا شوط ثانٍ، والسابع ينتهي بالمروة."
+      },
+      "evidenceIds": [
+        "q:2:158",
+        "h:muslim:1218"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_women_run",
+      "stepIds": [
+        "umrah_sai"
+      ],
+      "mistake": {
+        "so": "Haweenka oo orda inta u dhexeysa calaamadaha cagaaran.",
+        "en": "Women running between the green markers.",
+        "ar": "سعي النساء الشديد بين العلمين الأخضرين."
+      },
+      "correct": {
+        "so": "Orodka fudud ee calaamadaha cagaaran waa ragga; haweenku caadi ayay u socdaan.",
+        "en": "The brisk run between the green markers is for men; women walk normally.",
+        "ar": "الإسراع بين العلمين للرجال، والمرأة تمشي."
+      },
+      "evidenceIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_few_hairs",
+      "stepIds": [
+        "umrah_hair"
+      ],
+      "mistake": {
+        "so": "In timo yar oo dhinac ka mid ah la jaro iyadoo loo maleynayo in madhab kasta aqbalayo.",
+        "en": "Cutting a few hairs from one side, assuming every school accepts it.",
+        "ar": "قصّ شعرات من جانب واحد بظن أن كل المذاهب تجيزه."
+      },
+      "correct": {
+        "so": "Culimadu waxay ku kala duwan yihiin inta ugu yar; waxa ugu badbaado badan waa in madaxa oo dhan laga gaabiyo ama la xiiro.",
+        "en": "Scholars differ on the minimum; the safest is to shorten from the whole head or shave.",
+        "ar": "اختلف العلماء في القدر المجزئ، والأحوط التقصير من جميع الرأس أو الحلق."
+      },
+      "evidenceIds": [
+        "q:48:27"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_leave_before_hair",
+      "stepIds": [
+        "umrah_hair"
+      ],
+      "mistake": {
+        "so": "In ixraamka laga baxo (dhar caadi ah la xirto, cadar la isku mariyo) ka hor timo-jarka.",
+        "en": "Leaving ihram (normal clothes, perfume) before cutting the hair.",
+        "ar": "التحلل (لبس المخيط والتطيب) قبل الحلق أو التقصير."
+      },
+      "correct": {
+        "so": "Marka hore timaha xiir ama gaabi; kadibna ixraamka ka bax. Haddii ay dhacday, weydii culimo.",
+        "en": "Shave or shorten first, then leave ihram. If it happened, ask a scholar.",
+        "ar": "احلق أو قصّر أولًا ثم تحلّل، وإن وقع ذلك فاسأل أهل العلم."
+      },
+      "evidenceIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          }
+        ]
+      }
+    }
+  ]
 }

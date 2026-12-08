@@ -763,7 +763,7 @@ abstract class AppLocalizations {
   /// Title of a known step. Unknown ids use "Tallaabo".
   ///
   /// In so, this message translates to:
-  /// **'{step, select, umrah_miqat{Miiqaatka} umrah_ihram{Ihraamka} umrah_talbiyah{Talbiyada} umrah_tawaf{Dawaafka} umrah_sai{Saciga} umrah_hair{Xiirashada ama gaabinta timaha} other{Tallaabo}}'**
+  /// **'{step, select, umrah_prep{Diyaargarowga Cumrada} umrah_miqat{Miiqaatka} umrah_ihram{Ihraamka} umrah_talbiyah{Talbiyada} umrah_arrival{Imaanshaha Masjidka Xaramka} umrah_tawaf{Dawaafka} umrah_sai{Saciga} umrah_hair{Xiirashada ama gaabinta timaha} other{Tallaabo}}'**
   String stepTitle(String step);
 
   /// Overline on a step screen.
@@ -1215,6 +1215,42 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'{day} · {location}'**
   String stepDayLocation(String day, String location);
+
+  /// Button on the last Umrah step.
+  ///
+  /// In so, this message translates to:
+  /// **'Dhammee Cumrada'**
+  String get finishUmrah;
+
+  /// Umrah completion screen title.
+  ///
+  /// In so, this message translates to:
+  /// **'Cumradaadu way dhammaatay'**
+  String get umrahCompleteTitle;
+
+  /// Umrah completion message.
+  ///
+  /// In so, this message translates to:
+  /// **'Waxaad dhex martay dhammaan tallaabooyinka Cumrada ee hagahan.'**
+  String get umrahCompleteBody;
+
+  /// Heading of the completed steps list.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyinka aad dhammaysay'**
+  String get umrahCompleteSteps;
+
+  /// Completion screen note pointing to scholars and guidance.
+  ///
+  /// In so, this message translates to:
+  /// **'Haddii aad ka shakido tallaabo, mid aad ka tagtay, ama khalad ku dhacay, weydii culimo u qalma. Hagaha khaladaadka iyo xaaladaha gaarka ah ayaa halkan ku jira.'**
+  String get umrahCompleteDoubt;
+
+  /// Button back to the guides hub.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku noqo hagayaasha'**
+  String get backToGuides;
 }
 
 class _AppLocalizationsDelegate

@@ -3188,6 +3188,463 @@
           }
         ]
       }
+    },
+    {
+      "id": "rul_umrah_prep",
+      "stepId": "umrah_prep",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:tirmidhi:830",
+            "h:bukhari:1539"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Qubayska ixraamka, nadaafadda (ciddiyaha iyo timaha aan loo baahnayn) iyo cadarka jirka ragga ka hor ixraamka waa sunno, ma aha shardi.",
+            "en": "Bathing for ihram, grooming (nails and unwanted hair) and, for men, perfuming the body before ihram are sunnah, not conditions.",
+            "ar": "الاغتسال للإحرام والتنظف وتطيّب الرجل في بدنه قبل الإحرام سنة وليس شرطًا."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_umrah_miqat",
+      "stepId": "umrah_miqat",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:bukhari:1526",
+            "h:muslim:1181"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Qofka Cumro doonaya waa inuu ka ixraamaa miiqaatka ama ka hor. Ka gudubkiisa isagoon ixraamin waa xaaraan; haddii uusan ku noqon oo ka ixraamin, dam (xoolo) ayaa ku waajibaya.",
+            "en": "Whoever intends Umrah must enter ihram at or before the miqat. Passing it without ihram is prohibited; if he does not go back and enter ihram there, a sacrifice (dam) is due.",
+            "ar": "يجب على مريد العمرة أن يحرم من الميقات أو قبله، ويحرم تجاوزه بلا إحرام، فإن لم يرجع فيحرم منه لزمه دم."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_umrah_ihram",
+      "stepId": "umrah_ihram",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "q:2:197",
+            "h:bukhari:1542"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Ixraamku (niyadda gelitaanka Cumrada) waa rukun. Inta lagu jiro, mamnuucaadka ixraamka waa xaaraan.",
+            "en": "Ihram (the intention of entering Umrah) is a pillar. While in it, the prohibitions of ihram apply.",
+            "ar": "الإحرام (نية الدخول في العمرة) ركن، وتحرم في أثنائه محظورات الإحرام."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "q:2:197",
+            "h:bukhari:1542"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: ixraamku waa shardi ansaxnimo, wuxuuna ku dhacaa niyad iyo talbiyo (ama wax u dhigma).",
+            "en": "Hanafis: ihram is a condition of validity, made by intention together with the talbiyah (or what stands in for it).",
+            "ar": "الإحرام عند الحنفية شرط، وينعقد بالنية مع التلبية أو ما يقوم مقامها."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_umrah_talbiyah",
+      "stepId": "umrah_talbiyah",
+      "positions": [
+        {
+          "schools": [
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:bukhari:1549",
+            "h:abu_dawud:1814"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Talbiyadu waa sunno; ragga waxaa sunno u ah inay codka kor u qaadaan.",
+            "en": "The talbiyah is sunnah; men are to raise their voices.",
+            "ar": "التلبية سنة، ويسن للرجل رفع صوته بها."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1549"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: talbiyada (ama wax u dhigma) oo niyadda la socota ayaa ixraamka lagu galaa.",
+            "en": "Hanafis: the talbiyah (or its equivalent) together with the intention is how ihram is entered.",
+            "ar": "عند الحنفية لا ينعقد الإحرام إلا بالنية مع التلبية أو ما يقوم مقامها."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:bukhari:1549"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: talbiyadu waa waajib; ka-tagiddeeda oo dhan waxaa lagu magdhabaa dam.",
+            "en": "Malikis: the talbiyah is obligatory; omitting it entirely is made up with a sacrifice (dam).",
+            "ar": "التلبية عند المالكية واجبة، وفي تركها دم."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_umrah_arrival",
+      "stepId": "umrah_arrival",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:abu_dawud:465"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Ducada gelitaanka masjidka iyo salaanta Nabiga ﷺ waa sunno.",
+            "en": "The supplication for entering the mosque and sending greetings on the Prophet ﷺ are sunnah.",
+            "ar": "دعاء دخول المسجد والسلام على النبي ﷺ سنة."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_umrah_tawaf",
+      "stepId": "umrah_tawaf",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:125",
+            "h:muslim:1218",
+            "h:bukhari:1597",
+            "h:bukhari:1603",
+            "h:bukhari:1609",
+            "h:bukhari:1613",
+            "h:abu_dawud:1883"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafku waa rukunka Cumrada: toddoba wareeg, Kacbaduna bidixda. Dahaaradu waa shardi. Ramalka iyo idtibaacu waa sunno ragga (inta badan culimada).",
+            "en": "Tawaf is a pillar of Umrah: seven rounds with the Kaaba on the left. Ritual purity is a condition. Ramal and idtiba’ are sunnah for men (most scholars).",
+            "ar": "الطواف ركن العمرة: سبعة أشواط والبيت عن يساره، والطهارة شرط، والرمل والاضطباع سنة للرجال عند الجمهور."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:125",
+            "h:muslim:1218",
+            "h:bukhari:1597",
+            "h:bukhari:1603",
+            "h:bukhari:1609",
+            "h:bukhari:1613",
+            "h:abu_dawud:1883"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: dawaafku waa rukun (afarta wareeg ee ugu badan; inta kale waa waajib). Dahaaradu waa waajib, ma aha shardi.",
+            "en": "Hanafis: tawaf is a pillar (its greater part, four rounds; the rest is obligatory). Purity is obligatory, not a condition.",
+            "ar": "عند الحنفية الطواف ركن (أكثره أربعة أشواط والباقي واجب)، والطهارة واجبة لا شرط."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_umrah_sai",
+      "stepId": "umrah_sai",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Saciga u dhexeeya Safa iyo Marwa waa rukun: toddoba socod, laga bilaabo Safa, laguna dhammeeyo Marwa. Dahaarad looma shardiyin.",
+            "en": "Sa’i between Safa and Marwah is a pillar: seven passages, starting at Safa and ending at Marwah. Purity is not a condition.",
+            "ar": "السعي بين الصفا والمروة ركن: سبعة أشواط يبدأ بالصفا ويختم بالمروة، ولا تشترط له الطهارة."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: saciga waa waajib; haddii la dayaco waxaa lagu magdhabaa dam.",
+            "en": "Hanafis: sa’i is obligatory; if omitted it is made up with a sacrifice (dam).",
+            "ar": "السعي عند الحنفية واجب يُجبر تركه بدم."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_umrah_hair",
+      "stepId": "umrah_hair",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301",
+            "h:abu_dawud:1985"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xiirashada ama gaabinta waa waajib; xiiriddu ragga way ka fadli badan tahay, haweenkuna way gaabiyaan oo keliya. Markaas ayaa Cumradu dhammaataa.",
+            "en": "Shaving or shortening is obligatory; for men shaving is better, and women only shorten. With it the Umrah is complete.",
+            "ar": "الحلق أو التقصير واجب، والحلق أفضل للرجال، والمرأة تقصّر فقط، وبه تتم العمرة."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301",
+            "h:abu_dawud:1985"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: xiirashada ama gaabintu waa rukun (qaulka la isku halleeyay); Cumradu ma dhammaato la’aanteed.",
+            "en": "Shafi’is: shaving or shortening is a pillar (relied-upon view); the Umrah is not complete without it.",
+            "ar": "الحلق أو التقصير عند الشافعية ركن على المعتمد، لا تتم العمرة إلا به."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position must be checked against its school’s cited work (volume and page) and its evidence."
+          }
+        ]
+      }
     }
   ]
 }

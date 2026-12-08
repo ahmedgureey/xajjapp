@@ -40,47 +40,33 @@ Future<void> _back(WidgetTester tester) async {
 }
 
 void main() {
+  // Phase 08: the Umrah guide reads assets/data/umrah.json (details in
+  // test/features/umrah_guide_test.dart).
   group('Umrah guide', () {
-    testWidgets('lists the six sections in order', (tester) async {
+    testWidgets('lists the eight steps in order, with the draft label', (
+      tester,
+    ) async {
       await pumpApp(tester, initialLocation: AppRoutes.umrah);
-      expect(_key('pending-content'), findsOneWidget);
-      const List<String> titles = [
-        'Miiqaatka',
-        'Ihraamka',
-        'Talbiyada',
-        'Dawaafka',
-        'Saciga',
-        'Xiirashada ama gaabinta timaha',
-      ];
-      for (int i = 0; i < titles.length; i++) {
-        final Finder tile = _key('umrah-step-${AppRoutes.umrahSteps[i]}');
+      expect(_key('draft-content'), findsOneWidget);
+      for (int i = 0; i < AppRoutes.umrahSteps.length; i++) {
+        final Finder tile = _key('step-${AppRoutes.umrahSteps[i]}');
         await _reveal(tester, tile);
-        expect(
-          find.descendant(of: tile, matching: find.text(titles[i])),
-          findsOneWidget,
-        );
         expect(tester.widget<StepTile>(tile).number, i + 1);
       }
     });
 
-    testWidgets('step screen: pending content, next / previous, back', (
-      tester,
-    ) async {
+    testWidgets('step screen: next / previous, back', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.umrah);
-      await _tapKey(tester, 'umrah-step-umrah_tawaf');
+      await _tapKey(tester, 'step-umrah_tawaf');
 
       expect(_screen('S10'), findsOneWidget);
-      expect(find.text('Tallaabada 4 ee 6'), findsOneWidget);
-      expect(_key('pending-content'), findsOneWidget);
-      expect(find.byType(ReviewStatusLabel), findsWidgets);
-      // No evidence or Arabic text is invented.
-      expect(find.byType(EvidenceCard), findsNothing);
-      expect(find.byType(ArabicText), findsNothing);
+      expect(find.text('Tallaabada 6 ee 8'), findsOneWidget);
+      expect(_key('draft-content'), findsOneWidget);
 
       await _tapKey(tester, 'step-next');
-      expect(find.text('Tallaabada 5 ee 6'), findsOneWidget);
+      expect(find.text('Tallaabada 7 ee 8'), findsOneWidget);
       await _tapKey(tester, 'step-previous');
-      expect(find.text('Tallaabada 4 ee 6'), findsOneWidget);
+      expect(find.text('Tallaabada 6 ee 8'), findsOneWidget);
 
       // Next/previous replace the page, so Back returns to the overview.
       await _back(tester);
@@ -88,7 +74,7 @@ void main() {
     });
 
     testWidgets('the first step has no previous button', (tester) async {
-      await pumpApp(tester, initialLocation: '/step/umrah_miqat');
+      await pumpApp(tester, initialLocation: '/step/umrah_prep');
       await _reveal(tester, _key('step-next'));
       expect(_key('step-previous'), findsNothing);
     });
@@ -155,21 +141,16 @@ void main() {
         await _reveal(tester, _key('dua-category-$c'));
       }
 
-      // A category without duas yet shows labelled samples.
+      // Every category now lists draft duas (Phase 08 added the mosque
+      // entry dua to "general"), so no samples are shown.
       await _tapKey(tester, 'dua-category-general');
       expect(_screen('S16'), findsOneWidget);
-      for (int n = 1; n <= 3; n++) {
-        await _reveal(tester, _key('dua-sample-$n'));
-        expect(
-          find.descendant(
-            of: _key('dua-sample-$n'),
-            matching: find.text('TUSAALE — MA AHA NUXUR LA ANSIXIYAY'),
-          ),
-          findsOneWidget,
-        );
-      }
+      expect(_key('dua-dua_masjid_entry'), findsOneWidget);
+      expect(_key('dua-sample-1'), findsNothing);
+    });
 
-      await _tapKey(tester, 'dua-sample-1');
+    testWidgets('a sample dua page stays pending', (tester) async {
+      await pumpApp(tester, initialLocation: AppRoutes.dua('general_sample_1'));
       expect(_screen('S17'), findsOneWidget);
       expect(find.text('Tusaale duco 1'), findsOneWidget);
       expect(_key('pending-content'), findsOneWidget);

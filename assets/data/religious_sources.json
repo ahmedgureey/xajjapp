@@ -450,6 +450,35 @@
           }
         ]
       }
+    },
+    {
+      "id": "src_draft_translation",
+      "kind": "translation",
+      "title": {
+        "so": "Turjumaad qabyo ah (dib-u-eegis sugaysa)",
+        "en": "Draft translation (awaiting review)",
+        "ar": "ترجمة مسودة (بانتظار المراجعة)"
+      },
+      "author": {
+        "en": "Drafted by the development assistant (AI) for review"
+      },
+      "edition": null,
+      "numberingSchemes": [],
+      "selectedNumberingScheme": null,
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Not a published translation. Used only for draft dua meanings until a qualified translator replaces or approves them."
+          }
+        ]
+      }
     }
   ],
   "reviewers": []

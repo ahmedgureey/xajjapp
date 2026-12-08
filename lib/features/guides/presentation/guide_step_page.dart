@@ -9,14 +9,15 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S10 for a Hajj step, from `hajj_<type>.json`: title and position, day
-/// and place, illustration area, instructions, duas, ruling, evidence,
-/// order and timing, common mistakes, warnings, previous / next.
+/// S10 for a guide step (Umrah or one Hajj type), from the content files:
+/// title and position, day and place, illustration area, instructions,
+/// duas, ruling, evidence, order and timing, common mistakes, warnings,
+/// previous / next. The last Umrah step leads to the completion screen.
 ///
 /// Sections without reviewed content show their pending state. Nothing is
 /// filled in by the app itself.
-class HajjStepPage extends StatelessWidget {
-  const HajjStepPage({
+class GuideStepPage extends StatelessWidget {
+  const GuideStepPage({
     super.key,
     required this.ritual,
     required this.step,
@@ -53,6 +54,17 @@ class HajjStepPage extends StatelessWidget {
     ];
     final StepRuling? ruling = content.rulingForStep(step.id);
     final List<Mistake> mistakes = content.mistakesForStep(step.id);
+    // Umrah tawaf and sa'i link to their counters (tools tab).
+    final (String, String)? counter = ritual != 'umrah'
+        ? null
+        : switch (step.icon) {
+            'tawaf_counter' => (
+              AppRoutes.tawafCounter,
+              l10n.screenTawafCounter,
+            ),
+            'sai_counter' => (AppRoutes.saiCounter, l10n.screenSaiCounter),
+            _ => null,
+          };
     final List<Dua> duas = [
       for (final String id in step.duaIds) ?content.dua(id),
     ];
@@ -135,6 +147,15 @@ class HajjStepPage extends StatelessWidget {
               items: actions,
             ),
           ],
+          if (counter != null) ...[
+            const SizedBox(height: AppSpacing.xs),
+            AppListCard(
+              key: const ValueKey('step-counter'),
+              leading: SvgIconBadge(step.icon!),
+              title: counter.$2,
+              onTap: () => context.push(counter.$1),
+            ),
+          ],
         ],
         SectionHeader(title: l10n.sectionDuas),
         if (duas.isEmpty)
@@ -187,7 +208,11 @@ class HajjStepPage extends StatelessWidget {
           const PendingSection()
         else
           for (final Mistake m in mistakes) ...[
-            _MistakeCard(mistake: m, locale: locale),
+            _MistakeCard(
+              key: ValueKey('step-mistake-${m.id}'),
+              mistake: m,
+              locale: locale,
+            ),
             const ListGap(),
           ],
         if (warnings.isNotEmpty) ...[
@@ -216,6 +241,12 @@ class HajjStepPage extends StatelessWidget {
                       label: l10n.nextStep,
                       onPressed: () =>
                           context.replace(AppRoutes.step(steps[index + 1].id)),
+                    )
+                  : ritual == 'umrah' && index == steps.length - 1
+                  ? AppButton(
+                      key: const ValueKey('step-complete'),
+                      label: l10n.finishUmrah,
+                      onPressed: () => context.push(AppRoutes.umrahComplete),
                     )
                   : const SizedBox.shrink(),
             ),
@@ -251,7 +282,7 @@ class _Warning extends StatelessWidget {
 }
 
 class _MistakeCard extends StatelessWidget {
-  const _MistakeCard({required this.mistake, required this.locale});
+  const _MistakeCard({super.key, required this.mistake, required this.locale});
 
   final Mistake mistake;
   final String locale;

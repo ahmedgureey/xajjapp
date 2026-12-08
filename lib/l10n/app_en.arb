@@ -110,7 +110,7 @@
   "evidenceFor": "{ritual, select, umrah{Evidence for Umrah} hajj{Evidence for Hajj} other{Evidence}}",
   "audienceMen": "Men",
   "audienceWomen": "Women",
-  "stepTitle": "{step, select, umrah_miqat{Miqat} umrah_ihram{Ihram} umrah_talbiyah{Talbiyah} umrah_tawaf{Tawaf} umrah_sai{Sa'i} umrah_hair{Shaving or shortening the hair} other{Step}}",
+  "stepTitle": "{step, select, umrah_prep{Preparing for Umrah} umrah_miqat{Miqat} umrah_ihram{Ihram} umrah_talbiyah{Talbiyah} umrah_arrival{Arriving at al-Masjid al-Haram} umrah_tawaf{Tawaf} umrah_sai{Sa'i} umrah_hair{Shaving or shortening the hair} other{Step}}",
   "stepOfTotal": "Step {number} of {total}",
   "previousStep": "Previous step",
   "nextStep": "Next step",
@@ -185,5 +185,11 @@
   "sectionWarnings": "Important warnings",
   "sectionOrderNote": "Order and timing",
   "draftContentNotice": "These instructions are a draft not yet checked by scholars. Confirm with a scholar before relying on them.",
-  "stepDayLocation": "{day} · {location}"
+  "stepDayLocation": "{day} · {location}",
+  "finishUmrah": "Finish Umrah",
+  "umrahCompleteTitle": "Your Umrah is complete",
+  "umrahCompleteBody": "You have gone through all the steps of Umrah in this guide.",
+  "umrahCompleteSteps": "Steps you completed",
+  "umrahCompleteDoubt": "If you are unsure about a step, missed one, or made a mistake, ask a qualified scholar. Guidance on mistakes and special circumstances is linked here.",
+  "backToGuides": "Back to guides"
 }

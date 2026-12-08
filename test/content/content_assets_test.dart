@@ -84,7 +84,9 @@ void main() {
     for (final StepRuling r in b.rulings.values) {
       expect(r.review.status, ReviewStatus.draft, reason: r.id);
     }
-    expect(b.mistakes, isEmpty);
+    for (final Mistake m in b.mistakes.values) {
+      expect(m.review.status, ReviewStatus.draft, reason: m.id);
+    }
     expect(b.circumstances, isEmpty);
     for (final ReviewedItem i in reviewedItems(b)) {
       expect(i.review.status, isNot(ReviewStatus.approved), reason: i.id);
@@ -110,8 +112,8 @@ void main() {
     expect(dev.evidence('q:3:97'), isNotNull);
     expect(dev.needsLabel(dev.evidence('q:3:97')!.review), isTrue);
     expect(dev.contentVersion, '0.2.0-dev');
-    // Not linked to any step yet: the step screens show the pending state.
-    expect(dev.evidenceForRitual('umrah'), isEmpty);
+    // Phase 08: the draft Umrah steps link their evidence (dev only).
+    expect(dev.evidenceForRitual('umrah'), isNotEmpty);
 
     final ContentSnapshot prod = (await tester.runAsync(
       () => ContentRepository(
