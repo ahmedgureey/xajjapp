@@ -44,5 +44,167 @@
       }
     }
   ],
-  "records": []
+  "records": [
+    {
+      "id": "dua_talbiyah",
+      "categoryId": "talbiyah",
+      "title": {
+        "so": "Talbiyada",
+        "en": "The Talbiyah",
+        "ar": "التلبية"
+      },
+      "evidenceIds": [
+        "h:bukhari:1549",
+        "h:muslim:1184"
+      ],
+      "translations": {},
+      "review": {
+        "status": "draft",
+        "revision": 2,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "No wording: hadith text is imported only after verification. Reference AI-drafted from memory; must be verified."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic cut by script from the wording of Bukhari 1549 (hadith-api), words \"لبيك اللهم\" … \"لا شريك لك\". Not typed."
+          }
+        ]
+      },
+      "arabic": {
+        "text": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ"
+      }
+    },
+    {
+      "id": "dua_between_corners",
+      "categoryId": "tawaf",
+      "title": {
+        "so": "Inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow",
+        "en": "Between the Yemeni Corner and the Black Stone",
+        "ar": "بين الركن اليماني والحجر الأسود"
+      },
+      "evidenceIds": [
+        "q:2:201",
+        "h:abu_dawud:1892"
+      ],
+      "arabic": {
+        "text": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ"
+      },
+      "translations": {},
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an excerpt copied by tooling from the Tanzil text of the linked verse. The link between this place and the words, and the hadith reference, are AI-drafted and must be verified. Not tied to any tawaf round."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_maqam",
+      "categoryId": "tawaf",
+      "title": {
+        "so": "Markaad u socoto Maqaamka Ibraahim",
+        "en": "Going to the Station of Ibrahim",
+        "ar": "عند التوجه إلى مقام إبراهيم"
+      },
+      "evidenceIds": [
+        "q:2:125",
+        "h:muslim:1218"
+      ],
+      "arabic": {
+        "text": "وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى"
+      },
+      "translations": {},
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an excerpt copied by tooling from the Tanzil text of the linked verse. The link between this place and the words, and the hadith reference, are AI-drafted and must be verified. Not tied to any tawaf round."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_safa",
+      "categoryId": "safa_marwah",
+      "title": {
+        "so": "Markaad Safa u dhowaato",
+        "en": "Approaching Safa",
+        "ar": "عند الدنو من الصفا"
+      },
+      "evidenceIds": [
+        "q:2:158",
+        "h:muslim:1218"
+      ],
+      "arabic": {
+        "text": "إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ"
+      },
+      "translations": {},
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an excerpt copied by tooling from the Tanzil text of the linked verse. The link between this place and the words, and the hadith reference, are AI-drafted and must be verified. Not tied to any tawaf round."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_arafah",
+      "categoryId": "arafah",
+      "title": {
+        "so": "Ducada ugu fiican maalinta Carafo",
+        "en": "The best supplication on the Day of Arafah",
+        "ar": "خير الدعاء دعاء يوم عرفة"
+      },
+      "evidenceIds": [
+        "h:tirmidhi:3585"
+      ],
+      "translations": {},
+      "review": {
+        "status": "draft",
+        "revision": 2,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "No wording: hadith text is imported only after verification. Reference AI-drafted from memory; must be verified."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic cut by script from the wording of Tirmidhi 3585 (hadith-api), words \"لا إله\" … \"قدير\". Not typed. The hadith’s grading is disputed."
+          }
+        ]
+      },
+      "arabic": {
+        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ"
+      }
+    }
+  ]
 }

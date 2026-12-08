@@ -2,8 +2,16 @@
   "schemaVersion": 1,
   "file": "rulings",
   "contentVersion": "0.2.0-dev",
-  "note": "Ruling classifications (terminology) and per-step rulings. Terminology labels need language review. No step ruling is recorded yet.",
+  "note": "Ruling classifications, schools and per-step rulings. Step rulings are AI-drafted (status draft) and must be checked against each school’s cited work.",
   "classifications": [
+    {
+      "id": "shart",
+      "label": {
+        "so": "Shardi",
+        "en": "Condition (shart)",
+        "ar": "شرط"
+      }
+    },
     {
       "id": "rukn",
       "label": {
@@ -87,5 +95,3099 @@
       }
     }
   ],
-  "records": []
+  "records": [
+    {
+      "id": "rul_tamattu_ihram_umrah",
+      "stepId": "tamattu_ihram_umrah",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562",
+            "h:muslim:1181"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Ixraamku (niyadda gelitaanka cibaadada) waa rukun; la’aantiis cibaadadu ma ansaxdo. Ka-ixraamidda miiqaatka waa waajib.",
+            "en": "Ihram (the intention of entering the rite) is a pillar; without it the rite is not valid. Entering ihram at the miqat is obligatory.",
+            "ar": "الإحرام (نية الدخول في النسك) ركن لا يصح النسك بدونه. والإحرام من الميقات واجب."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562",
+            "h:muslim:1181"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu ixraamka waxay u arkaan shardi ansaxnimo, ee ma aha rukun. Ka-ixraamidda miiqaatka waa waajib.",
+            "en": "Hanafis hold ihram to be a condition of validity, not a pillar. Entering ihram at the miqat is obligatory.",
+            "ar": "الإحرام عند الحنفية شرط لصحة النسك وليس ركنًا. والإحرام من الميقات واجب."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_umrah_tawaf",
+      "stepId": "tamattu_umrah_tawaf",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:196",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafku waa rukunka Cumrada; Cumradu ma dhammaato la’aantiis.",
+            "en": "Tawaf is a pillar of Umrah; the Umrah is not complete without it.",
+            "ar": "الطواف ركن العمرة لا تتم إلا به."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_umrah_sai",
+      "stepId": "tamattu_umrah_sai",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Saciga u dhexeeya Safa iyo Marwa waa rukun.",
+            "en": "Sa’i between Safa and Marwah is a pillar.",
+            "ar": "السعي بين الصفا والمروة ركن."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: saciga waa waajib; haddii la dayaco waxaa lagu magdhabaa dam (xoolo).",
+            "en": "Hanafis: sa’i is obligatory; if omitted it is made up with an animal sacrifice (dam).",
+            "ar": "السعي عند الحنفية واجب يُجبر تركه بدم."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_umrah_hair",
+      "stepId": "tamattu_umrah_hair",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xiirashada ama gaabinta timaha waa waajib. Kadib Cumrada, gaabintu waa la doorbiday si timo uga hadhaan Xajka.",
+            "en": "Shaving or shortening the hair is obligatory. After Umrah, shortening is preferred so that hair remains for Hajj.",
+            "ar": "الحلق أو التقصير واجب. ويستحب التقصير بعد العمرة ليبقى شعر للحج."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: xiirashada ama gaabintu waa rukun (qaulka la isku halleeyay). Kadib Cumrada, gaabintu waa la doorbiday si timo uga hadhaan Xajka.",
+            "en": "Shafi’is: shaving or shortening is a pillar (the relied-upon view). After Umrah, shortening is preferred so that hair remains for Hajj.",
+            "ar": "الحلق أو التقصير عند الشافعية ركن على المعتمد. ويستحب التقصير بعد العمرة ليبقى شعر للحج."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_makkah_stay",
+      "stepId": "tamattu_makkah_stay",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "mubah",
+          "evidenceIds": [
+            "q:2:196",
+            "h:bukhari:1691",
+            "h:muslim:1227"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Kadib Cumrada mutamatticu waa xalaal: waxa ixraamku mamnuuca ka dhigay waa u banaan yihiin ilaa uu Xajka u ixraamo.",
+            "en": "After his Umrah the mutamatti’ is out of ihram: what ihram forbade is permitted until he enters ihram for Hajj.",
+            "ar": "يحل المتمتع بعد عمرته فيباح له ما حرم بالإحرام حتى يحرم بالحج."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_ihram_hajj",
+      "stepId": "tamattu_ihram_hajj",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Ixraamku (niyadda gelitaanka cibaadada) waa rukun; la’aantiis cibaadadu ma ansaxdo. Mutamatticu wuxuu Xajka uga ixraamaa meesha uu joogo; inta badan culimadu waxay doorbideen maalinta 8aad.",
+            "en": "Ihram (the intention of entering the rite) is a pillar; without it the rite is not valid. The mutamatti’ enters ihram for Hajj where he is staying; most scholars preferred the 8th.",
+            "ar": "الإحرام (نية الدخول في النسك) ركن لا يصح النسك بدونه. يحرم المتمتع بالحج من مكانه، واستحب الجمهور أن يكون يوم الثامن."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu ixraamka waxay u arkaan shardi ansaxnimo, ee ma aha rukun. Xanafiyadu waxay doorbideen in hore loogu degdego.",
+            "en": "Hanafis hold ihram to be a condition of validity, not a pillar. Hanafis preferred entering it earlier.",
+            "ar": "الإحرام عند الحنفية شرط لصحة النسك وليس ركنًا. واستحب الحنفية التعجيل به."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_mina8",
+      "stepId": "tamattu_mina8",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Aadidda Minaa maalinta 8aad iyo ku tukashada shanta salaadood waa sunno; ka-tagiddeedu Xajka ma buriso.",
+            "en": "Going to Mina on the 8th and praying the five prayers there is a sunnah; missing it does not invalidate the Hajj.",
+            "ar": "الخروج إلى منى يوم التروية وصلاة الخمس بها سنة، وتركه لا يبطل الحج."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_arafah",
+      "stepId": "tamattu_arafah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Joogitaanka Carafo waa rukun; waqtigiisu waa duhurka 9aad ilaa waaberiga 10aad. Qofkii maalintii joogay, ku sii joogidda ilaa qorrax-dhaca waa waajib.",
+            "en": "Standing at Arafah is a pillar; its time is from midday of the 9th to dawn of the 10th. Whoever stands by day must stay until sunset (obligatory).",
+            "ar": "الوقوف بعرفة ركن، ووقته من زوال التاسع إلى فجر العاشر، ومن وقف نهارًا وجب عليه البقاء إلى الغروب."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: rukunku waa joogitaan qayb ka mid ah habeenka (qorrax-dhaca kadib); joogitaanka maalintii waa waajib.",
+            "en": "Malikis: the pillar is being present for part of the night (after sunset); standing by day is obligatory.",
+            "ar": "عند المالكية الركن الوقوف جزءًا من الليل، والوقوف نهارًا واجب."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: joogitaanku waa rukun (duhurka 9aad ilaa waaberiga 10aad); isku-darka maalinta iyo habeenka waa sunno (qaulka la isku halleeyay).",
+            "en": "Shafi’is: the standing is a pillar (midday of the 9th to dawn of the 10th); joining day and night is a sunnah (the relied-upon view).",
+            "ar": "عند الشافعية الوقوف ركن من الزوال إلى الفجر، والجمع بين الليل والنهار سنة على المعتمد."
+          }
+        },
+        {
+          "schools": [
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xanbaliyadu: joogitaanku waa rukun, waqtigiisuna wuxuu ka bilaabmaa waaberiga 9aad; qofkii maalintii joogay, ilaa qorrax-dhaca waa waajib.",
+            "en": "Hanbalis: the standing is a pillar, and its time starts at dawn of the 9th; whoever stands by day must stay until sunset.",
+            "ar": "عند الحنابلة الوقوف ركن، ووقته من فجر التاسع، ومن وقف نهارًا وجب عليه البقاء إلى الغروب."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_muzdalifah",
+      "stepId": "tamattu_muzdalifah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: waajibku waa joogitaanka Muzdalifa waaberiga kadib ilaa qorrax-ka-soo-baxa; hoyashada habeenku waa sunno. Dadka tabarta yar waa loo fasaxay.",
+            "en": "Hanafis: the obligation is standing at Muzdalifah after dawn until sunrise; spending the night is a sunnah. The weak are excused.",
+            "ar": "عند الحنفية الواجب الوقوف بمزدلفة بعد الفجر إلى الإسفار، والمبيت سنة، ويرخّص للضعفة."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: waajibku waa ku degid inta alaabta la dhigo; hoyashada habeenka oo dhan waa sunno.",
+            "en": "Malikis: the obligation is stopping there long enough to set down one’s things; spending the whole night is a sunnah.",
+            "ar": "عند المالكية الواجب النزول بقدر حط الرحال، والمبيت سنة."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: waajibku waa joogitaan qayb ka mid ah nuskii dambe ee habeenka.",
+            "en": "Shafi’is: the obligation is being present for part of the second half of the night.",
+            "ar": "عند الشافعية الواجب الحضور بمزدلفة لحظة من النصف الثاني من الليل."
+          }
+        },
+        {
+          "schools": [
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xanbaliyadu: waajibku waa hoyasho ilaa saqda dhexe kadib; dadka tabarta yar waa loo fasaxay inay hore u baxaan.",
+            "en": "Hanbalis: the obligation is staying until after midnight; the weak may leave earlier.",
+            "ar": "عند الحنابلة يجب المبيت إلى ما بعد منتصف الليل، ويرخّص للضعفة في الدفع قبل ذلك."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_aqabah",
+      "stepId": "tamattu_aqabah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:muslim:1218",
+            "h:muslim:1306"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista Jamrada Caqabah maalinta 10aad waa waajib. Talbiyada waa la joojiyaa marka tuurista la bilaabo.",
+            "en": "Stoning Jamrat al-Aqabah on the 10th is obligatory. The talbiyah stops when the stoning begins.",
+            "ar": "رمي جمرة العقبة يوم النحر واجب، وتقطع التلبية عند البدء بالرمي."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_hady",
+      "stepId": "tamattu_hady",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:196",
+            "h:bukhari:1691",
+            "h:muslim:1227"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Hadyiga Tamattuca waa waajib. Qofkii aan helin wuxuu soomayaa 3 maalmood Xajka gudihiisa iyo 7 marka uu ku noqdo (Al-Baqarah 196).",
+            "en": "The hady of Tamattu’ is obligatory. Whoever cannot find one fasts 3 days during Hajj and 7 on returning (Al-Baqarah 196).",
+            "ar": "هدي التمتع واجب، فمن لم يجد صام ثلاثة أيام في الحج وسبعة إذا رجع (البقرة ١٩٦)."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:196"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: waa waajib, waxayna ugu yeeraan dam shukri (mahadnaq); qofkii aan helin wuu soomayaa sida aayadda ku timid.",
+            "en": "Hanafis: it is obligatory and is called a sacrifice of gratitude (dam shukr); whoever cannot find one fasts as the verse states.",
+            "ar": "عند الحنفية واجب وهو دم شكر، ومن لم يجد صام كما في الآية."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_hair10",
+      "stepId": "tamattu_hair10",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:196",
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xiirashada ama gaabinta timaha waa waajib. Xiiridda ayaa ka fadli badan gaabinta; haweenku way gaabiyaan oo keliya.",
+            "en": "Shaving or shortening the hair is obligatory. Shaving is better than shortening; women only shorten.",
+            "ar": "الحلق أو التقصير واجب. والحلق أفضل من التقصير، والمرأة تقصّر فقط."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:196",
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: xiirashada ama gaabintu waa rukun (qaulka la isku halleeyay). Xiiridda ayaa ka fadli badan gaabinta; haweenku way gaabiyaan oo keliya.",
+            "en": "Shafi’is: shaving or shortening is a pillar (the relied-upon view). Shaving is better than shortening; women only shorten.",
+            "ar": "الحلق أو التقصير عند الشافعية ركن على المعتمد. والحلق أفضل من التقصير، والمرأة تقصّر فقط."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_ifadah",
+      "stepId": "tamattu_ifadah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Dawaafka Ifaadada waa rukun; waqtigiisu wuxuu ka bilaabmaa waaberiga 10aad.",
+            "en": "Tawaf al-Ifadah is a pillar; its time begins at dawn of the 10th.",
+            "ar": "طواف الإفاضة ركن، ويبدأ وقته من فجر يوم النحر."
+          }
+        },
+        {
+          "schools": [
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Ifaadada waa rukun; waqtigiisu wuxuu ka bilaabmaa nuskii dambe ee habeenka 10aad.",
+            "en": "Tawaf al-Ifadah is a pillar; its time begins in the second half of the night before the 10th.",
+            "ar": "طواف الإفاضة ركن، ويبدأ وقته من منتصف ليلة النحر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_sai_hajj",
+      "stepId": "tamattu_sai_hajj",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Saciga u dhexeeya Safa iyo Marwa waa rukun. Mutamatticu wuxuu sameeyaa saci Xaj oo ka duwan saciga Cumrada. Waxaa la wariyay qaul kale oo Imaam Axmad ah oo ah in saciga Cumradu ku filnaan karo.",
+            "en": "Sa’i between Safa and Marwah is a pillar. The mutamatti’ performs a sa’i for Hajj separate from his Umrah sa’i. Another narration from Imam Ahmad holds that the Umrah sa’i may suffice.",
+            "ar": "السعي بين الصفا والمروة ركن. ويسعى المتمتع للحج سعيًا غير سعي العمرة، وفي رواية عن الإمام أحمد يكفيه سعي العمرة."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: saciga waa waajib; haddii la dayaco waxaa lagu magdhabaa dam (xoolo).",
+            "en": "Hanafis: sa’i is obligatory; if omitted it is made up with an animal sacrifice (dam).",
+            "ar": "السعي عند الحنفية واجب يُجبر تركه بدم."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_mina11",
+      "stepId": "tamattu_mina11",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista saddexda Jamrado iyo hoyashada Minaa habeenada Tashriiqa labaduba waa waajib.",
+            "en": "Stoning the three Jamarat and spending the nights of Tashreeq in Mina are both obligatory.",
+            "ar": "رمي الجمرات الثلاث والمبيت بمنى ليالي التشريق واجبان."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: tuuristu waa waajib; hoyashada Minaa waa sunno.",
+            "en": "Hanafis: stoning is obligatory; spending the nights in Mina is a sunnah.",
+            "ar": "الرمي عند الحنفية واجب، والمبيت بمنى سنة."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_day12",
+      "stepId": "tamattu_day12",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista saddexda Jamrado iyo hoyashada Minaa habeenada Tashriiqa labaduba waa waajib. Qofka degdegaya wuxuu ka bixi karaa 12ka kadib tuurista (Al-Baqarah 203). Qofkii qorraxdu ku dhacdo isagoo Minaa jooga, waa inuu sugaa 13ka.",
+            "en": "Stoning the three Jamarat and spending the nights of Tashreeq in Mina are both obligatory. Whoever hastens may leave on the 12th after stoning (Al-Baqarah 203). Whoever is still in Mina at sunset must stay for the 13th.",
+            "ar": "رمي الجمرات الثلاث والمبيت بمنى ليالي التشريق واجبان. ومن تعجل جاز له النفر في الثاني عشر بعد الرمي (البقرة ٢٠٣). ومن غربت عليه الشمس وهو بمنى لزمه المبيت ورمي الثالث عشر."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: tuuristu waa waajib; hoyashada Minaa waa sunno. Qofka degdegaya wuxuu ka bixi karaa 12ka kadib tuurista (Al-Baqarah 203). Xanafiyadu: wuu bixi karaa ilaa waaberiga 13aad.",
+            "en": "Hanafis: stoning is obligatory; spending the nights in Mina is a sunnah. Whoever hastens may leave on the 12th after stoning (Al-Baqarah 203). Hanafis: he may leave until dawn of the 13th.",
+            "ar": "الرمي عند الحنفية واجب، والمبيت بمنى سنة. ومن تعجل جاز له النفر في الثاني عشر بعد الرمي (البقرة ٢٠٣). وعند الحنفية له النفر ما لم يطلع فجر الثالث عشر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_day13",
+      "stepId": "tamattu_day13",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Qofkii aan Minaa ka bixin 12ka ilaa qorrax-dhaca, waxaa ku waajibay hoyashada iyo tuurista 13ka.",
+            "en": "Whoever has not left Mina by sunset on the 12th must spend the night and stone on the 13th.",
+            "ar": "من لم ينفر قبل غروب الثاني عشر لزمه المبيت ورمي الثالث عشر."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: haddii uu Minaa joogo waaberiga 13aad, tuuristu waa ku waajibaysaa.",
+            "en": "Hanafis: if he is in Mina at dawn of the 13th, stoning becomes obligatory.",
+            "ar": "عند الحنفية إذا طلع فجر الثالث عشر وهو بمنى لزمه الرمي."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_tamattu_farewell",
+      "stepId": "tamattu_farewell",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:bukhari:1755",
+            "h:muslim:1328"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Macsalaamaynta waa waajib ku ah qofka Makka ka tegaya. Haweenka caadada ama nifaaska qaba waa laga dhaafay.",
+            "en": "The Farewell Tawaf is obligatory for one leaving Makkah. Women in menses or postnatal bleeding are excused.",
+            "ar": "طواف الوداع واجب على من أراد الخروج من مكة، ويسقط عن الحائض والنفساء."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:bukhari:1755",
+            "h:muslim:1328"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: Dawaafka Macsalaamaynta waa sunno.",
+            "en": "Malikis: the Farewell Tawaf is a sunnah.",
+            "ar": "طواف الوداع عند المالكية سنة."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_ihram",
+      "stepId": "qiran_ihram",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562",
+            "h:muslim:1181"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Ixraamku (niyadda gelitaanka cibaadada) waa rukun; la’aantiis cibaadadu ma ansaxdo. Ka-ixraamidda miiqaatka waa waajib.",
+            "en": "Ihram (the intention of entering the rite) is a pillar; without it the rite is not valid. Entering ihram at the miqat is obligatory.",
+            "ar": "الإحرام (نية الدخول في النسك) ركن لا يصح النسك بدونه. والإحرام من الميقات واجب."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562",
+            "h:muslim:1181"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu ixraamka waxay u arkaan shardi ansaxnimo, ee ma aha rukun. Ka-ixraamidda miiqaatka waa waajib.",
+            "en": "Hanafis hold ihram to be a condition of validity, not a pillar. Entering ihram at the miqat is obligatory.",
+            "ar": "الإحرام عند الحنفية شرط لصحة النسك وليس ركنًا. والإحرام من الميقات واجب."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_qudum",
+      "stepId": "qiran_qudum",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Qudumka waa sunno.",
+            "en": "The Tawaf of Arrival is a sunnah.",
+            "ar": "طواف القدوم سنة."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: waa waajib ku ah qofka ka yimid meel ka baxsan Makka, haddii aanu waqtigu ka cidhiidhyin.",
+            "en": "Malikis: it is obligatory for one coming from outside Makkah, if time allows.",
+            "ar": "عند المالكية واجب على القادم من خارج مكة إن لم يضق الوقت."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_sai_early",
+      "stepId": "qiran_sai_early",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Saciga u dhexeeya Safa iyo Marwa waa rukun. Waxaa la sameeyaa hal mar: kadib Dawaafka Qudumka ama kadib Dawaafka Ifaadada.",
+            "en": "Sa’i between Safa and Marwah is a pillar. It is done once: after the Tawaf of Arrival or after Tawaf al-Ifadah.",
+            "ar": "السعي بين الصفا والمروة ركن. ويكون مرة واحدة: بعد طواف القدوم أو بعد طواف الإفاضة."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: saciga waa waajib; haddii la dayaco waxaa lagu magdhabaa dam (xoolo). Xanafiyadu: qaarinku wuxuu sameeyaa laba saci, mid Cumrada iyo mid Xajka.",
+            "en": "Hanafis: sa’i is obligatory; if omitted it is made up with an animal sacrifice (dam). Hanafis: the qarin performs two sa’is, one for Umrah and one for Hajj.",
+            "ar": "السعي عند الحنفية واجب يُجبر تركه بدم. وعند الحنفية يسعى القارن سعيين: للعمرة وللحج."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_remain_ihram",
+      "stepId": "qiran_remain_ihram",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "haram",
+          "evidenceIds": [
+            "q:2:197",
+            "q:2:196",
+            "h:bukhari:1542",
+            "h:muslim:1177"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Inta uu ixraamka ku jiro, waxa ixraamku mamnuuca ka dhigay waa xaaraan (sida timo-jarka, cadarka iyo galmada) ilaa maalinta 10aad laga xalaalo.",
+            "en": "While in ihram, what ihram forbids is prohibited (such as cutting hair, perfume and intercourse) until leaving ihram on the 10th.",
+            "ar": "يحرم على المحرم محظورات الإحرام (كأخذ الشعر والطيب والجماع) حتى يتحلل يوم النحر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_mina8",
+      "stepId": "qiran_mina8",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Aadidda Minaa maalinta 8aad iyo ku tukashada shanta salaadood waa sunno; ka-tagiddeedu Xajka ma buriso.",
+            "en": "Going to Mina on the 8th and praying the five prayers there is a sunnah; missing it does not invalidate the Hajj.",
+            "ar": "الخروج إلى منى يوم التروية وصلاة الخمس بها سنة، وتركه لا يبطل الحج."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_arafah",
+      "stepId": "qiran_arafah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Joogitaanka Carafo waa rukun; waqtigiisu waa duhurka 9aad ilaa waaberiga 10aad. Qofkii maalintii joogay, ku sii joogidda ilaa qorrax-dhaca waa waajib.",
+            "en": "Standing at Arafah is a pillar; its time is from midday of the 9th to dawn of the 10th. Whoever stands by day must stay until sunset (obligatory).",
+            "ar": "الوقوف بعرفة ركن، ووقته من زوال التاسع إلى فجر العاشر، ومن وقف نهارًا وجب عليه البقاء إلى الغروب."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: rukunku waa joogitaan qayb ka mid ah habeenka (qorrax-dhaca kadib); joogitaanka maalintii waa waajib.",
+            "en": "Malikis: the pillar is being present for part of the night (after sunset); standing by day is obligatory.",
+            "ar": "عند المالكية الركن الوقوف جزءًا من الليل، والوقوف نهارًا واجب."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: joogitaanku waa rukun (duhurka 9aad ilaa waaberiga 10aad); isku-darka maalinta iyo habeenka waa sunno (qaulka la isku halleeyay).",
+            "en": "Shafi’is: the standing is a pillar (midday of the 9th to dawn of the 10th); joining day and night is a sunnah (the relied-upon view).",
+            "ar": "عند الشافعية الوقوف ركن من الزوال إلى الفجر، والجمع بين الليل والنهار سنة على المعتمد."
+          }
+        },
+        {
+          "schools": [
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xanbaliyadu: joogitaanku waa rukun, waqtigiisuna wuxuu ka bilaabmaa waaberiga 9aad; qofkii maalintii joogay, ilaa qorrax-dhaca waa waajib.",
+            "en": "Hanbalis: the standing is a pillar, and its time starts at dawn of the 9th; whoever stands by day must stay until sunset.",
+            "ar": "عند الحنابلة الوقوف ركن، ووقته من فجر التاسع، ومن وقف نهارًا وجب عليه البقاء إلى الغروب."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_muzdalifah",
+      "stepId": "qiran_muzdalifah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: waajibku waa joogitaanka Muzdalifa waaberiga kadib ilaa qorrax-ka-soo-baxa; hoyashada habeenku waa sunno. Dadka tabarta yar waa loo fasaxay.",
+            "en": "Hanafis: the obligation is standing at Muzdalifah after dawn until sunrise; spending the night is a sunnah. The weak are excused.",
+            "ar": "عند الحنفية الواجب الوقوف بمزدلفة بعد الفجر إلى الإسفار، والمبيت سنة، ويرخّص للضعفة."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: waajibku waa ku degid inta alaabta la dhigo; hoyashada habeenka oo dhan waa sunno.",
+            "en": "Malikis: the obligation is stopping there long enough to set down one’s things; spending the whole night is a sunnah.",
+            "ar": "عند المالكية الواجب النزول بقدر حط الرحال، والمبيت سنة."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: waajibku waa joogitaan qayb ka mid ah nuskii dambe ee habeenka.",
+            "en": "Shafi’is: the obligation is being present for part of the second half of the night.",
+            "ar": "عند الشافعية الواجب الحضور بمزدلفة لحظة من النصف الثاني من الليل."
+          }
+        },
+        {
+          "schools": [
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xanbaliyadu: waajibku waa hoyasho ilaa saqda dhexe kadib; dadka tabarta yar waa loo fasaxay inay hore u baxaan.",
+            "en": "Hanbalis: the obligation is staying until after midnight; the weak may leave earlier.",
+            "ar": "عند الحنابلة يجب المبيت إلى ما بعد منتصف الليل، ويرخّص للضعفة في الدفع قبل ذلك."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_aqabah",
+      "stepId": "qiran_aqabah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:muslim:1218",
+            "h:muslim:1306"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista Jamrada Caqabah maalinta 10aad waa waajib. Talbiyada waa la joojiyaa marka tuurista la bilaabo.",
+            "en": "Stoning Jamrat al-Aqabah on the 10th is obligatory. The talbiyah stops when the stoning begins.",
+            "ar": "رمي جمرة العقبة يوم النحر واجب، وتقطع التلبية عند البدء بالرمي."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_hady",
+      "stepId": "qiran_hady",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:196",
+            "h:bukhari:1691",
+            "h:muslim:1227"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Hadyiga Qiraanka waa waajib. Qofkii aan helin wuxuu soomayaa 3 maalmood Xajka gudihiisa iyo 7 marka uu ku noqdo (Al-Baqarah 196).",
+            "en": "The hady of Qiran is obligatory. Whoever cannot find one fasts 3 days during Hajj and 7 on returning (Al-Baqarah 196).",
+            "ar": "هدي القران واجب، فمن لم يجد صام ثلاثة أيام في الحج وسبعة إذا رجع (البقرة ١٩٦)."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:196"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: waa waajib, waxayna ugu yeeraan dam shukri (mahadnaq); qofkii aan helin wuu soomayaa sida aayadda ku timid.",
+            "en": "Hanafis: it is obligatory and is called a sacrifice of gratitude (dam shukr); whoever cannot find one fasts as the verse states.",
+            "ar": "عند الحنفية واجب وهو دم شكر، ومن لم يجد صام كما في الآية."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_hair10",
+      "stepId": "qiran_hair10",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:196",
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xiirashada ama gaabinta timaha waa waajib. Xiiridda ayaa ka fadli badan gaabinta; haweenku way gaabiyaan oo keliya.",
+            "en": "Shaving or shortening the hair is obligatory. Shaving is better than shortening; women only shorten.",
+            "ar": "الحلق أو التقصير واجب. والحلق أفضل من التقصير، والمرأة تقصّر فقط."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:196",
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: xiirashada ama gaabintu waa rukun (qaulka la isku halleeyay). Xiiridda ayaa ka fadli badan gaabinta; haweenku way gaabiyaan oo keliya.",
+            "en": "Shafi’is: shaving or shortening is a pillar (the relied-upon view). Shaving is better than shortening; women only shorten.",
+            "ar": "الحلق أو التقصير عند الشافعية ركن على المعتمد. والحلق أفضل من التقصير، والمرأة تقصّر فقط."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_ifadah",
+      "stepId": "qiran_ifadah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Dawaafka Ifaadada waa rukun; waqtigiisu wuxuu ka bilaabmaa waaberiga 10aad.",
+            "en": "Tawaf al-Ifadah is a pillar; its time begins at dawn of the 10th.",
+            "ar": "طواف الإفاضة ركن، ويبدأ وقته من فجر يوم النحر."
+          }
+        },
+        {
+          "schools": [
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Ifaadada waa rukun; waqtigiisu wuxuu ka bilaabmaa nuskii dambe ee habeenka 10aad.",
+            "en": "Tawaf al-Ifadah is a pillar; its time begins in the second half of the night before the 10th.",
+            "ar": "طواف الإفاضة ركن، ويبدأ وقته من منتصف ليلة النحر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_sai_late",
+      "stepId": "qiran_sai_late",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Saciga u dhexeeya Safa iyo Marwa waa rukun. Waxaa la sameeyaa hal mar: kadib Dawaafka Qudumka ama kadib Dawaafka Ifaadada.",
+            "en": "Sa’i between Safa and Marwah is a pillar. It is done once: after the Tawaf of Arrival or after Tawaf al-Ifadah.",
+            "ar": "السعي بين الصفا والمروة ركن. ويكون مرة واحدة: بعد طواف القدوم أو بعد طواف الإفاضة."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: saciga waa waajib; haddii la dayaco waxaa lagu magdhabaa dam (xoolo). Xanafiyadu: qaarinku wuxuu sameeyaa laba saci, mid Cumrada iyo mid Xajka.",
+            "en": "Hanafis: sa’i is obligatory; if omitted it is made up with an animal sacrifice (dam). Hanafis: the qarin performs two sa’is, one for Umrah and one for Hajj.",
+            "ar": "السعي عند الحنفية واجب يُجبر تركه بدم. وعند الحنفية يسعى القارن سعيين: للعمرة وللحج."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_mina11",
+      "stepId": "qiran_mina11",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista saddexda Jamrado iyo hoyashada Minaa habeenada Tashriiqa labaduba waa waajib.",
+            "en": "Stoning the three Jamarat and spending the nights of Tashreeq in Mina are both obligatory.",
+            "ar": "رمي الجمرات الثلاث والمبيت بمنى ليالي التشريق واجبان."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: tuuristu waa waajib; hoyashada Minaa waa sunno.",
+            "en": "Hanafis: stoning is obligatory; spending the nights in Mina is a sunnah.",
+            "ar": "الرمي عند الحنفية واجب، والمبيت بمنى سنة."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_day12",
+      "stepId": "qiran_day12",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista saddexda Jamrado iyo hoyashada Minaa habeenada Tashriiqa labaduba waa waajib. Qofka degdegaya wuxuu ka bixi karaa 12ka kadib tuurista (Al-Baqarah 203). Qofkii qorraxdu ku dhacdo isagoo Minaa jooga, waa inuu sugaa 13ka.",
+            "en": "Stoning the three Jamarat and spending the nights of Tashreeq in Mina are both obligatory. Whoever hastens may leave on the 12th after stoning (Al-Baqarah 203). Whoever is still in Mina at sunset must stay for the 13th.",
+            "ar": "رمي الجمرات الثلاث والمبيت بمنى ليالي التشريق واجبان. ومن تعجل جاز له النفر في الثاني عشر بعد الرمي (البقرة ٢٠٣). ومن غربت عليه الشمس وهو بمنى لزمه المبيت ورمي الثالث عشر."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: tuuristu waa waajib; hoyashada Minaa waa sunno. Qofka degdegaya wuxuu ka bixi karaa 12ka kadib tuurista (Al-Baqarah 203). Xanafiyadu: wuu bixi karaa ilaa waaberiga 13aad.",
+            "en": "Hanafis: stoning is obligatory; spending the nights in Mina is a sunnah. Whoever hastens may leave on the 12th after stoning (Al-Baqarah 203). Hanafis: he may leave until dawn of the 13th.",
+            "ar": "الرمي عند الحنفية واجب، والمبيت بمنى سنة. ومن تعجل جاز له النفر في الثاني عشر بعد الرمي (البقرة ٢٠٣). وعند الحنفية له النفر ما لم يطلع فجر الثالث عشر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_day13",
+      "stepId": "qiran_day13",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Qofkii aan Minaa ka bixin 12ka ilaa qorrax-dhaca, waxaa ku waajibay hoyashada iyo tuurista 13ka.",
+            "en": "Whoever has not left Mina by sunset on the 12th must spend the night and stone on the 13th.",
+            "ar": "من لم ينفر قبل غروب الثاني عشر لزمه المبيت ورمي الثالث عشر."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: haddii uu Minaa joogo waaberiga 13aad, tuuristu waa ku waajibaysaa.",
+            "en": "Hanafis: if he is in Mina at dawn of the 13th, stoning becomes obligatory.",
+            "ar": "عند الحنفية إذا طلع فجر الثالث عشر وهو بمنى لزمه الرمي."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_qiran_farewell",
+      "stepId": "qiran_farewell",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:bukhari:1755",
+            "h:muslim:1328"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Macsalaamaynta waa waajib ku ah qofka Makka ka tegaya. Haweenka caadada ama nifaaska qaba waa laga dhaafay.",
+            "en": "The Farewell Tawaf is obligatory for one leaving Makkah. Women in menses or postnatal bleeding are excused.",
+            "ar": "طواف الوداع واجب على من أراد الخروج من مكة، ويسقط عن الحائض والنفساء."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:bukhari:1755",
+            "h:muslim:1328"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: Dawaafka Macsalaamaynta waa sunno.",
+            "en": "Malikis: the Farewell Tawaf is a sunnah.",
+            "ar": "طواف الوداع عند المالكية سنة."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_ihram",
+      "stepId": "ifrad_ihram",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562",
+            "h:muslim:1181"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Ixraamku (niyadda gelitaanka cibaadada) waa rukun; la’aantiis cibaadadu ma ansaxdo. Ka-ixraamidda miiqaatka waa waajib.",
+            "en": "Ihram (the intention of entering the rite) is a pillar; without it the rite is not valid. Entering ihram at the miqat is obligatory.",
+            "ar": "الإحرام (نية الدخول في النسك) ركن لا يصح النسك بدونه. والإحرام من الميقات واجب."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1",
+            "h:muslim:1907",
+            "h:bukhari:1562",
+            "h:muslim:1181"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu ixraamka waxay u arkaan shardi ansaxnimo, ee ma aha rukun. Ka-ixraamidda miiqaatka waa waajib.",
+            "en": "Hanafis hold ihram to be a condition of validity, not a pillar. Entering ihram at the miqat is obligatory.",
+            "ar": "الإحرام عند الحنفية شرط لصحة النسك وليس ركنًا. والإحرام من الميقات واجب."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_qudum",
+      "stepId": "ifrad_qudum",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Qudumka waa sunno.",
+            "en": "The Tawaf of Arrival is a sunnah.",
+            "ar": "طواف القدوم سنة."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: waa waajib ku ah qofka ka yimid meel ka baxsan Makka, haddii aanu waqtigu ka cidhiidhyin.",
+            "en": "Malikis: it is obligatory for one coming from outside Makkah, if time allows.",
+            "ar": "عند المالكية واجب على القادم من خارج مكة إن لم يضق الوقت."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_sai_early",
+      "stepId": "ifrad_sai_early",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Saciga u dhexeeya Safa iyo Marwa waa rukun. Waxaa la sameeyaa hal mar: kadib Dawaafka Qudumka ama kadib Dawaafka Ifaadada.",
+            "en": "Sa’i between Safa and Marwah is a pillar. It is done once: after the Tawaf of Arrival or after Tawaf al-Ifadah.",
+            "ar": "السعي بين الصفا والمروة ركن. ويكون مرة واحدة: بعد طواف القدوم أو بعد طواف الإفاضة."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: saciga waa waajib; haddii la dayaco waxaa lagu magdhabaa dam (xoolo).",
+            "en": "Hanafis: sa’i is obligatory; if omitted it is made up with an animal sacrifice (dam).",
+            "ar": "السعي عند الحنفية واجب يُجبر تركه بدم."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_remain_ihram",
+      "stepId": "ifrad_remain_ihram",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "haram",
+          "evidenceIds": [
+            "q:2:197",
+            "q:2:196",
+            "h:bukhari:1542",
+            "h:muslim:1177"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Inta uu ixraamka ku jiro, waxa ixraamku mamnuuca ka dhigay waa xaaraan (sida timo-jarka, cadarka iyo galmada) ilaa maalinta 10aad laga xalaalo.",
+            "en": "While in ihram, what ihram forbids is prohibited (such as cutting hair, perfume and intercourse) until leaving ihram on the 10th.",
+            "ar": "يحرم على المحرم محظورات الإحرام (كأخذ الشعر والطيب والجماع) حتى يتحلل يوم النحر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_mina8",
+      "stepId": "ifrad_mina8",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Aadidda Minaa maalinta 8aad iyo ku tukashada shanta salaadood waa sunno; ka-tagiddeedu Xajka ma buriso.",
+            "en": "Going to Mina on the 8th and praying the five prayers there is a sunnah; missing it does not invalidate the Hajj.",
+            "ar": "الخروج إلى منى يوم التروية وصلاة الخمس بها سنة، وتركه لا يبطل الحج."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_arafah",
+      "stepId": "ifrad_arafah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Joogitaanka Carafo waa rukun; waqtigiisu waa duhurka 9aad ilaa waaberiga 10aad. Qofkii maalintii joogay, ku sii joogidda ilaa qorrax-dhaca waa waajib.",
+            "en": "Standing at Arafah is a pillar; its time is from midday of the 9th to dawn of the 10th. Whoever stands by day must stay until sunset (obligatory).",
+            "ar": "الوقوف بعرفة ركن، ووقته من زوال التاسع إلى فجر العاشر، ومن وقف نهارًا وجب عليه البقاء إلى الغروب."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: rukunku waa joogitaan qayb ka mid ah habeenka (qorrax-dhaca kadib); joogitaanka maalintii waa waajib.",
+            "en": "Malikis: the pillar is being present for part of the night (after sunset); standing by day is obligatory.",
+            "ar": "عند المالكية الركن الوقوف جزءًا من الليل، والوقوف نهارًا واجب."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: joogitaanku waa rukun (duhurka 9aad ilaa waaberiga 10aad); isku-darka maalinta iyo habeenka waa sunno (qaulka la isku halleeyay).",
+            "en": "Shafi’is: the standing is a pillar (midday of the 9th to dawn of the 10th); joining day and night is a sunnah (the relied-upon view).",
+            "ar": "عند الشافعية الوقوف ركن من الزوال إلى الفجر، والجمع بين الليل والنهار سنة على المعتمد."
+          }
+        },
+        {
+          "schools": [
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:198",
+            "q:2:199",
+            "h:abu_dawud:1949",
+            "h:tirmidhi:889",
+            "h:abu_dawud:1950",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xanbaliyadu: joogitaanku waa rukun, waqtigiisuna wuxuu ka bilaabmaa waaberiga 9aad; qofkii maalintii joogay, ilaa qorrax-dhaca waa waajib.",
+            "en": "Hanbalis: the standing is a pillar, and its time starts at dawn of the 9th; whoever stands by day must stay until sunset.",
+            "ar": "عند الحنابلة الوقوف ركن، ووقته من فجر التاسع، ومن وقف نهارًا وجب عليه البقاء إلى الغروب."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_muzdalifah",
+      "stepId": "ifrad_muzdalifah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: waajibku waa joogitaanka Muzdalifa waaberiga kadib ilaa qorrax-ka-soo-baxa; hoyashada habeenku waa sunno. Dadka tabarta yar waa loo fasaxay.",
+            "en": "Hanafis: the obligation is standing at Muzdalifah after dawn until sunrise; spending the night is a sunnah. The weak are excused.",
+            "ar": "عند الحنفية الواجب الوقوف بمزدلفة بعد الفجر إلى الإسفار، والمبيت سنة، ويرخّص للضعفة."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: waajibku waa ku degid inta alaabta la dhigo; hoyashada habeenka oo dhan waa sunno.",
+            "en": "Malikis: the obligation is stopping there long enough to set down one’s things; spending the whole night is a sunnah.",
+            "ar": "عند المالكية الواجب النزول بقدر حط الرحال، والمبيت سنة."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: waajibku waa joogitaan qayb ka mid ah nuskii dambe ee habeenka.",
+            "en": "Shafi’is: the obligation is being present for part of the second half of the night.",
+            "ar": "عند الشافعية الواجب الحضور بمزدلفة لحظة من النصف الثاني من الليل."
+          }
+        },
+        {
+          "schools": [
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:198",
+            "h:muslim:1218",
+            "h:muslim:1290",
+            "h:abu_dawud:1950"
+          ],
+          "scholarlySourceIds": [
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xanbaliyadu: waajibku waa hoyasho ilaa saqda dhexe kadib; dadka tabarta yar waa loo fasaxay inay hore u baxaan.",
+            "en": "Hanbalis: the obligation is staying until after midnight; the weak may leave earlier.",
+            "ar": "عند الحنابلة يجب المبيت إلى ما بعد منتصف الليل، ويرخّص للضعفة في الدفع قبل ذلك."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_aqabah",
+      "stepId": "ifrad_aqabah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:muslim:1218",
+            "h:muslim:1306"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista Jamrada Caqabah maalinta 10aad waa waajib. Talbiyada waa la joojiyaa marka tuurista la bilaabo.",
+            "en": "Stoning Jamrat al-Aqabah on the 10th is obligatory. The talbiyah stops when the stoning begins.",
+            "ar": "رمي جمرة العقبة يوم النحر واجب، وتقطع التلبية عند البدء بالرمي."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_sacrifice",
+      "stepId": "ifrad_sacrifice",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "q:22:28"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Mufridka hady laguma waajibo; haddii uu qalo waa iskaa wax u qabso (tadawwuc). Udxiyadu waa xukun kale oo culimadu ku kala duwan yihiin.",
+            "en": "No hady is required of the mufrid; if he slaughters, it is voluntary. The Udhiyah is a separate ruling on which scholars differ.",
+            "ar": "لا هدي على المفرد، فإن ذبح فتطوع، والأضحية حكم آخر مختلف فيه."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_hair10",
+      "stepId": "ifrad_hair10",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:196",
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xiirashada ama gaabinta timaha waa waajib. Xiiridda ayaa ka fadli badan gaabinta; haweenku way gaabiyaan oo keliya.",
+            "en": "Shaving or shortening the hair is obligatory. Shaving is better than shortening; women only shorten.",
+            "ar": "الحلق أو التقصير واجب. والحلق أفضل من التقصير، والمرأة تقصّر فقط."
+          }
+        },
+        {
+          "schools": [
+            "shafii"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "q:2:196",
+            "q:48:27",
+            "h:bukhari:1727",
+            "h:muslim:1301"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Shaaficiyadu: xiirashada ama gaabintu waa rukun (qaulka la isku halleeyay). Xiiridda ayaa ka fadli badan gaabinta; haweenku way gaabiyaan oo keliya.",
+            "en": "Shafi’is: shaving or shortening is a pillar (the relied-upon view). Shaving is better than shortening; women only shorten.",
+            "ar": "الحلق أو التقصير عند الشافعية ركن على المعتمد. والحلق أفضل من التقصير، والمرأة تقصّر فقط."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_ifadah",
+      "stepId": "ifrad_ifadah",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Dawaafka Ifaadada waa rukun; waqtigiisu wuxuu ka bilaabmaa waaberiga 10aad.",
+            "en": "Tawaf al-Ifadah is a pillar; its time begins at dawn of the 10th.",
+            "ar": "طواف الإفاضة ركن، ويبدأ وقته من فجر يوم النحر."
+          }
+        },
+        {
+          "schools": [
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:22:29",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Ifaadada waa rukun; waqtigiisu wuxuu ka bilaabmaa nuskii dambe ee habeenka 10aad.",
+            "en": "Tawaf al-Ifadah is a pillar; its time begins in the second half of the night before the 10th.",
+            "ar": "طواف الإفاضة ركن، ويبدأ وقته من منتصف ليلة النحر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_sai_late",
+      "stepId": "ifrad_sai_late",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "rukn",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Saciga u dhexeeya Safa iyo Marwa waa rukun. Waxaa la sameeyaa hal mar: kadib Dawaafka Qudumka ama kadib Dawaafka Ifaadada.",
+            "en": "Sa’i between Safa and Marwah is a pillar. It is done once: after the Tawaf of Arrival or after Tawaf al-Ifadah.",
+            "ar": "السعي بين الصفا والمروة ركن. ويكون مرة واحدة: بعد طواف القدوم أو بعد طواف الإفاضة."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:158",
+            "h:muslim:1218"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: saciga waa waajib; haddii la dayaco waxaa lagu magdhabaa dam (xoolo).",
+            "en": "Hanafis: sa’i is obligatory; if omitted it is made up with an animal sacrifice (dam).",
+            "ar": "السعي عند الحنفية واجب يُجبر تركه بدم."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_mina11",
+      "stepId": "ifrad_mina11",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista saddexda Jamrado iyo hoyashada Minaa habeenada Tashriiqa labaduba waa waajib.",
+            "en": "Stoning the three Jamarat and spending the nights of Tashreeq in Mina are both obligatory.",
+            "ar": "رمي الجمرات الثلاث والمبيت بمنى ليالي التشريق واجبان."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: tuuristu waa waajib; hoyashada Minaa waa sunno.",
+            "en": "Hanafis: stoning is obligatory; spending the nights in Mina is a sunnah.",
+            "ar": "الرمي عند الحنفية واجب، والمبيت بمنى سنة."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_day12",
+      "stepId": "ifrad_day12",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Tuurista saddexda Jamrado iyo hoyashada Minaa habeenada Tashriiqa labaduba waa waajib. Qofka degdegaya wuxuu ka bixi karaa 12ka kadib tuurista (Al-Baqarah 203). Qofkii qorraxdu ku dhacdo isagoo Minaa jooga, waa inuu sugaa 13ka.",
+            "en": "Stoning the three Jamarat and spending the nights of Tashreeq in Mina are both obligatory. Whoever hastens may leave on the 12th after stoning (Al-Baqarah 203). Whoever is still in Mina at sunset must stay for the 13th.",
+            "ar": "رمي الجمرات الثلاث والمبيت بمنى ليالي التشريق واجبان. ومن تعجل جاز له النفر في الثاني عشر بعد الرمي (البقرة ٢٠٣). ومن غربت عليه الشمس وهو بمنى لزمه المبيت ورمي الثالث عشر."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751",
+            "h:muslim:1218",
+            "h:muslim:1315"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: tuuristu waa waajib; hoyashada Minaa waa sunno. Qofka degdegaya wuxuu ka bixi karaa 12ka kadib tuurista (Al-Baqarah 203). Xanafiyadu: wuu bixi karaa ilaa waaberiga 13aad.",
+            "en": "Hanafis: stoning is obligatory; spending the nights in Mina is a sunnah. Whoever hastens may leave on the 12th after stoning (Al-Baqarah 203). Hanafis: he may leave until dawn of the 13th.",
+            "ar": "الرمي عند الحنفية واجب، والمبيت بمنى سنة. ومن تعجل جاز له النفر في الثاني عشر بعد الرمي (البقرة ٢٠٣). وعند الحنفية له النفر ما لم يطلع فجر الثالث عشر."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_day13",
+      "stepId": "ifrad_day13",
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Qofkii aan Minaa ka bixin 12ka ilaa qorrax-dhaca, waxaa ku waajibay hoyashada iyo tuurista 13ka.",
+            "en": "Whoever has not left Mina by sunset on the 12th must spend the night and stone on the 13th.",
+            "ar": "من لم ينفر قبل غروب الثاني عشر لزمه المبيت ورمي الثالث عشر."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:203",
+            "h:bukhari:1751"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: haddii uu Minaa joogo waaberiga 13aad, tuuristu waa ku waajibaysaa.",
+            "en": "Hanafis: if he is in Mina at dawn of the 13th, stoning becomes obligatory.",
+            "ar": "عند الحنفية إذا طلع فجر الثالث عشر وهو بمنى لزمه الرمي."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "rul_ifrad_farewell",
+      "stepId": "ifrad_farewell",
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:bukhari:1755",
+            "h:muslim:1328"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka Macsalaamaynta waa waajib ku ah qofka Makka ka tegaya. Haweenka caadada ama nifaaska qaba waa laga dhaafay.",
+            "en": "The Farewell Tawaf is obligatory for one leaving Makkah. Women in menses or postnatal bleeding are excused.",
+            "ar": "طواف الوداع واجب على من أراد الخروج من مكة، ويسقط عن الحائض والنفساء."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:bukhari:1755",
+            "h:muslim:1328"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyadu: Dawaafka Macsalaamaynta waa sunno.",
+            "en": "Malikis: the Farewell Tawaf is a sunnah.",
+            "ar": "طواف الوداع عند المالكية سنة."
+          }
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge. Each position and note must be checked against the cited work of its school (volume and page) and its evidence by qualified reviewers."
+          }
+        ]
+      }
+    }
+  ]
 }

@@ -21,6 +21,21 @@ The Phase 07 brief asked for complete guides, including rulings, evidence and du
 | Notes that an order or timing is flexible or disputed, without stating the ruling | Consequences of missing a pillar or obligation |
 | | Common mistakes |
 
+### 1.1 Phase 07b: religious drafts (owner's choice "Qabyo + ilo la hubiyay")
+
+After Phase 07 was approved, the owner asked for the rulings, evidence, duas and the tawaf, sa'i and hady comparison rows as well. These were added as drafts:
+
+| Added | How |
+|---|---|
+| 50 step rulings, all four schools, each citing its school's work | AI-drafted from general fiqh knowledge. New class `shart` for the Hanafi view of ihram. |
+| Comparison rows tawaf, sa'i, hady for the three types | AI-drafted summaries of those rulings |
+| 11 Quran verses | Wording copied by script from Tanzil `quran-uthmani`, never typed |
+| 25 hadith | References only (collection, number, edition, narrator, topic), marked "to be verified". No wording. |
+| 5 duas | 3 with Quran wording cut from the Tanzil verse. Talbiyah and the Arafah dhikr are cut from Bukhari 1549 and Tirmidhi 3585, whose wording was imported by script from the hadith-api dataset (Phase 07c). The Tirmidhi grading is disputed and is shown as such. |
+| Dua screens S16 and S17 | Show real duas (Arabic, evidence, draft label). Empty categories keep the labelled samples. |
+
+Details and the checklist for reviewers: HAJJ_VERIFICATION_REPORT.md.
+
 All drafts have `status: draft`, carry the "QABYO — LAMA HUBIN" (DRAFT — NOT REVIEWED) label and a notice in the app, and are **hidden in production** until approved (CONTENT_VERIFICATION_GUIDELINES.md).
 
 ## 2. Completed features
@@ -84,11 +99,13 @@ Main differences: Tamattu' has two ihrams with a period out of ihram, an Umrah t
 |---|---|
 | `dart format .` | done, all files formatted |
 | `flutter analyze` | No issues found |
-| `flutter test` | **243 passed**, 0 failed |
-| `dart run tool/validate_content.dart` | dev: 0 errors, 1 warning (q:3:97 translations). prod: errors for every unapproved record (expected). |
+| `flutter test` | **251 passed**, 0 failed (after Phase 07b) |
+| `dart run tool/validate_content.dart` | dev: 0 errors, 72 warnings (missing translations; hadith without wording or grading). prod: errors for every unapproved record and for hadith without verified wording (expected). |
 
 New tests: `test/content/hajj_content_test.dart` (counts, differences, timeline order, three languages, icons exist, nothing approved or invented, prod hides drafts) and `test/features/hajj_guides_test.dart` (each type's own steps, timeline days, opening a step, all step sections, previous/next inside a type, last step, conditional step, English, Arabic RTL, comparison rows, pending rulings, choosing a type). The overflow test now also covers S08 for all three types, S08c and four Hajj steps at 320×568 with 2× text in so/en/ar, light and dark.
 
+Phase 07b tests: every ritual step has a ruling covering the four schools once, each citing its school's work, with notes in three languages and evidence where required. School differences are kept (e.g. Farewell Tawaf, hair, Qudum). Quran wording comes from Tanzil and Quran duas are exact excerpts. Hadith have no wording. No dua names a tawaf round. Production hides rulings, duas and evidence. On screen: the step ruling and evidence, a difference with two positions, tawaf duas opening with their Quran wording, dua categories listing real duas, and overflow on the new screens.
+
 ## 6. Remaining blockers
 
-See HAJJ_VERIFICATION_REPORT.md §5. In short: no reviewers, no confirmed sources, methodology (D-05) open, all rulings / evidence / duas / mistakes unwritten, illustrations in Phase 09.
+See HAJJ_VERIFICATION_REPORT.md §5. In short: no reviewers, no confirmed sources, methodology (D-05) open, rulings, evidence and duas are AI drafts to verify, hadith wording and translations missing, mistakes unwritten, illustrations in Phase 09.

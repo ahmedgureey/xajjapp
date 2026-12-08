@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
+import 'package:xajjapp/shared/widgets/widgets.dart';
 
 import '../helpers/test_app.dart';
 
@@ -63,7 +64,9 @@ void main() {
   });
 
   group('Hajj step detail', () {
-    testWidgets('shows every section, with pending states', (tester) async {
+    testWidgets('shows every section, with the draft ruling and evidence', (
+      tester,
+    ) async {
       await pumpApp(tester, initialLocation: AppRoutes.step('tamattu_aqabah'));
       expect(_screen('S10'), findsOneWidget);
       expect(find.text('Tallaabada 11 ee 19'), findsOneWidget);
@@ -72,8 +75,8 @@ void main() {
       for (final String k in [
         'step-actions',
         'step-duas-pending',
-        'step-ruling-pending',
-        'evidence-pending',
+        'step-ruling',
+        'evidence-h:muslim:1218',
         'step-order-note',
         'step-next',
         'step-previous',
@@ -81,6 +84,47 @@ void main() {
         await _reveal(tester, _key(k));
         expect(_key(k), findsOneWidget, reason: k);
       }
+    });
+
+    testWidgets('the preparation step has no ruling or evidence yet', (
+      tester,
+    ) async {
+      await pumpApp(tester, initialLocation: AppRoutes.step('ifrad_prep'));
+      for (final String k in ['step-ruling-pending', 'evidence-pending']) {
+        await _reveal(tester, _key(k));
+        expect(_key(k), findsOneWidget, reason: k);
+      }
+    });
+
+    testWidgets('a school difference lists each position', (tester) async {
+      await pumpApp(tester, initialLocation: AppRoutes.step('qiran_farewell'));
+      await _reveal(tester, _key('step-ruling'));
+      expect(
+        find.descendant(
+          of: _key('step-ruling'),
+          matching: find.byType(RulingPositionLine),
+        ),
+        findsNWidgets(2),
+      );
+      expect(
+        find.textContaining('Maalikiyadu: Dawaafka Macsalaamaynta waa sunno.'),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('tawaf duas open with their Quran wording', (tester) async {
+      await pumpApp(
+        tester,
+        initialLocation: AppRoutes.step('tamattu_umrah_tawaf'),
+      );
+      await _reveal(tester, _key('step-dua-dua_between_corners'));
+      await _reveal(tester, _key('step-dua-dua_maqam'));
+      await _tap(tester, 'step-dua-dua_maqam');
+      expect(_screen('S17'), findsOneWidget);
+      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('dua-arabic'), findsOneWidget);
+      await _reveal(tester, _key('evidence-q:2:125'));
+      await _reveal(tester, _key('evidence-h:muslim:1218'));
     });
 
     testWidgets('previous and next stay inside the type', (tester) async {
@@ -150,13 +194,15 @@ void main() {
       }
     });
 
-    testWidgets('rulings show as pending, never filled in', (tester) async {
+    testWidgets('ruling rows show the draft text', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.hajjCompare);
       await _reveal(tester, _key('compare-hady-ifrad'));
       expect(
         find.descendant(
           of: _key('compare-hady-ifrad'),
-          matching: find.text('Xukunka waxaa sugaya dib-u-eegista culimada.'),
+          matching: find.text(
+            'Laguma waajibo; haddii uu qalo waa iskaa wax u qabso.',
+          ),
         ),
         findsOneWidget,
       );

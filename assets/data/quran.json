@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "file": "quran",
   "contentVersion": "0.2.0-dev",
-  "note": "Quran evidence records. Arabic text is imported from the chosen Quran source by tooling, never typed. q:3:97 is copied unchanged from home_hero.json (owner text) and is pending verification against a mushaf edition.",
+  "note": "Quran evidence records. Arabic text is copied unchanged from the Tanzil quran-uthmani text by tooling, never typed. q:3:97 is copied from home_hero.json (owner text) and is pending verification against a mushaf edition.",
   "records": [
     {
       "id": "q:3:97",
@@ -35,6 +35,369 @@
             "date": "2026-12-08",
             "by": "editor:dev-setup",
             "change": "Copied from home_hero.json (owner text). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:125",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 125,
+      "ayahEnd": 125,
+      "arabic": {
+        "text": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 125",
+        "en": "Quran, Surat Al-Baqarah (2), verse 125",
+        "ar": "البقرة: ١٢٥"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:158",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 158,
+      "ayahEnd": 158,
+      "arabic": {
+        "text": "إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًۭا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 158",
+        "en": "Quran, Surat Al-Baqarah (2), verse 158",
+        "ar": "البقرة: ١٥٨"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:196",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 196,
+      "ayahEnd": 196,
+      "arabic": {
+        "text": "وَأَتِمُّوا۟ ٱلْحَجَّ وَٱلْعُمْرَةَ لِلَّهِ ۚ فَإِنْ أُحْصِرْتُمْ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۖ وَلَا تَحْلِقُوا۟ رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ ٱلْهَدْىُ مَحِلَّهُۥ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِۦٓ أَذًۭى مِّن رَّأْسِهِۦ فَفِدْيَةٌۭ مِّن صِيَامٍ أَوْ صَدَقَةٍ أَوْ نُسُكٍۢ ۚ فَإِذَآ أَمِنتُمْ فَمَن تَمَتَّعَ بِٱلْعُمْرَةِ إِلَى ٱلْحَجِّ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَٰثَةِ أَيَّامٍۢ فِى ٱلْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌۭ كَامِلَةٌۭ ۗ ذَٰلِكَ لِمَن لَّمْ يَكُنْ أَهْلُهُۥ حَاضِرِى ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 196",
+        "en": "Quran, Surat Al-Baqarah (2), verse 196",
+        "ar": "البقرة: ١٩٦"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:197",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 197,
+      "ayahEnd": 197,
+      "arabic": {
+        "text": "ٱلْحَجُّ أَشْهُرٌۭ مَّعْلُومَٰتٌۭ ۚ فَمَن فَرَضَ فِيهِنَّ ٱلْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِى ٱلْحَجِّ ۗ وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍۢ يَعْلَمْهُ ٱللَّهُ ۗ وَتَزَوَّدُوا۟ فَإِنَّ خَيْرَ ٱلزَّادِ ٱلتَّقْوَىٰ ۚ وَٱتَّقُونِ يَٰٓأُو۟لِى ٱلْأَلْبَٰبِ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 197",
+        "en": "Quran, Surat Al-Baqarah (2), verse 197",
+        "ar": "البقرة: ١٩٧"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:198",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 198,
+      "ayahEnd": 198,
+      "arabic": {
+        "text": "لَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَبْتَغُوا۟ فَضْلًۭا مِّن رَّبِّكُمْ ۚ فَإِذَآ أَفَضْتُم مِّنْ عَرَفَٰتٍۢ فَٱذْكُرُوا۟ ٱللَّهَ عِندَ ٱلْمَشْعَرِ ٱلْحَرَامِ ۖ وَٱذْكُرُوهُ كَمَا هَدَىٰكُمْ وَإِن كُنتُم مِّن قَبْلِهِۦ لَمِنَ ٱلضَّآلِّينَ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 198",
+        "en": "Quran, Surat Al-Baqarah (2), verse 198",
+        "ar": "البقرة: ١٩٨"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:199",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 199,
+      "ayahEnd": 199,
+      "arabic": {
+        "text": "ثُمَّ أَفِيضُوا۟ مِنْ حَيْثُ أَفَاضَ ٱلنَّاسُ وَٱسْتَغْفِرُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 199",
+        "en": "Quran, Surat Al-Baqarah (2), verse 199",
+        "ar": "البقرة: ١٩٩"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:201",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 201,
+      "ayahEnd": 201,
+      "arabic": {
+        "text": "وَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 201",
+        "en": "Quran, Surat Al-Baqarah (2), verse 201",
+        "ar": "البقرة: ٢٠١"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:203",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 203,
+      "ayahEnd": 203,
+      "arabic": {
+        "text": "وَٱذْكُرُوا۟ ٱللَّهَ فِىٓ أَيَّامٍۢ مَّعْدُودَٰتٍۢ ۚ فَمَن تَعَجَّلَ فِى يَوْمَيْنِ فَلَآ إِثْمَ عَلَيْهِ وَمَن تَأَخَّرَ فَلَآ إِثْمَ عَلَيْهِ ۚ لِمَنِ ٱتَّقَىٰ ۗ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّكُمْ إِلَيْهِ تُحْشَرُونَ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 203",
+        "en": "Quran, Surat Al-Baqarah (2), verse 203",
+        "ar": "البقرة: ٢٠٣"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:22:28",
+      "type": "quran",
+      "surah": 22,
+      "ayahStart": 28,
+      "ayahEnd": 28,
+      "arabic": {
+        "text": "لِّيَشْهَدُوا۟ مَنَٰفِعَ لَهُمْ وَيَذْكُرُوا۟ ٱسْمَ ٱللَّهِ فِىٓ أَيَّامٍۢ مَّعْلُومَٰتٍ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلْأَنْعَٰمِ ۖ فَكُلُوا۟ مِنْهَا وَأَطْعِمُوا۟ ٱلْبَآئِسَ ٱلْفَقِيرَ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Xajj (22), aayadda 28",
+        "en": "Quran, Surat Al-Hajj (22), verse 28",
+        "ar": "الحج: ٢٨"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:22:29",
+      "type": "quran",
+      "surah": 22,
+      "ayahStart": 29,
+      "ayahEnd": 29,
+      "arabic": {
+        "text": "ثُمَّ لْيَقْضُوا۟ تَفَثَهُمْ وَلْيُوفُوا۟ نُذُورَهُمْ وَلْيَطَّوَّفُوا۟ بِٱلْبَيْتِ ٱلْعَتِيقِ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Xajj (22), aayadda 29",
+        "en": "Quran, Surat Al-Hajj (22), verse 29",
+        "ar": "الحج: ٢٩"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:48:27",
+      "type": "quran",
+      "surah": 48,
+      "ayahStart": 27,
+      "ayahEnd": 27,
+      "arabic": {
+        "text": "لَّقَدْ صَدَقَ ٱللَّهُ رَسُولَهُ ٱلرُّءْيَا بِٱلْحَقِّ ۖ لَتَدْخُلُنَّ ٱلْمَسْجِدَ ٱلْحَرَامَ إِن شَآءَ ٱللَّهُ ءَامِنِينَ مُحَلِّقِينَ رُءُوسَكُمْ وَمُقَصِّرِينَ لَا تَخَافُونَ ۖ فَعَلِمَ مَا لَمْ تَعْلَمُوا۟ فَجَعَلَ مِن دُونِ ذَٰلِكَ فَتْحًۭا قَرِيبًا",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Fatx (48), aayadda 27",
+        "en": "Quran, Surat Al-Fath (48), verse 27",
+        "ar": "الفتح: ٢٧"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
           }
         ]
       }

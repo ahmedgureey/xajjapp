@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "file": "religious_sources",
   "contentVersion": "0.2.0-dev",
-  "note": "Source and reviewer registry. Bibliographic entries only. Editions, numbering schemes, translations and reviewers must be chosen and confirmed by the religious board before any text is imported.",
+  "note": "Source and reviewer registry. Bibliographic entries only. Fiqh works are cited per school; editions, volumes and pages are still to be recorded by reviewers.",
   "sources": [
     {
       "id": "src_quran",
@@ -266,6 +266,187 @@
             "date": "2026-12-08",
             "by": "editor:dev-setup",
             "change": "Owner supplied the Home verse on 2026-12-08. Must be checked against the chosen Quran text source."
+          }
+        ]
+      }
+    },
+    {
+      "edition": "quran-uthmani, retrieved 2026-12-08 via api.alquran.cloud",
+      "numberingSchemes": [
+        "kufan"
+      ],
+      "selectedNumberingScheme": "kufan",
+      "license": "Tanzil terms: verbatim copies with attribution (CC BY 3.0); no changes to the text.",
+      "id": "src_tanzil",
+      "kind": "quran_text",
+      "title": {
+        "so": "Qoraalka Qur’aanka ee Tanzil (Cuthmaani)",
+        "en": "Tanzil Quran Text (Uthmani)",
+        "ar": "نص القرآن من مشروع تنزيل (الرسم العثماني)"
+      },
+      "author": {
+        "en": "Tanzil Project",
+        "ar": "مشروع تنزيل"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Digital text, not yet compared with a printed mushaf by a reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "edition": null,
+      "numberingSchemes": [],
+      "selectedNumberingScheme": null,
+      "license": null,
+      "id": "src_badai",
+      "kind": "fiqh_work",
+      "title": {
+        "so": "Badaa’ic as-Sanaa’ic (Xanafi)",
+        "en": "Bada’i’ al-Sana’i’ (Hanafi)",
+        "ar": "بدائع الصنائع في ترتيب الشرائع"
+      },
+      "author": {
+        "en": "Abu Bakr al-Kasani",
+        "ar": "علاء الدين الكاساني"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          }
+        ]
+      }
+    },
+    {
+      "edition": null,
+      "numberingSchemes": [],
+      "selectedNumberingScheme": null,
+      "license": null,
+      "id": "src_sharh_kabir",
+      "kind": "fiqh_work",
+      "title": {
+        "so": "Ash-Sharx al-Kabiir (Maaliki)",
+        "en": "Al-Sharh al-Kabir (Maliki)",
+        "ar": "الشرح الكبير على مختصر خليل"
+      },
+      "author": {
+        "en": "Ahmad al-Dardir",
+        "ar": "أحمد الدردير"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          }
+        ]
+      }
+    },
+    {
+      "edition": null,
+      "numberingSchemes": [],
+      "selectedNumberingScheme": null,
+      "license": null,
+      "id": "src_majmu",
+      "kind": "fiqh_work",
+      "title": {
+        "so": "Al-Majmuuc (Shaafici)",
+        "en": "Al-Majmu’ Sharh al-Muhadhdhab (Shafi’i)",
+        "ar": "المجموع شرح المهذب"
+      },
+      "author": {
+        "en": "Yahya ibn Sharaf al-Nawawi",
+        "ar": "يحيى بن شرف النووي"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          }
+        ]
+      }
+    },
+    {
+      "edition": null,
+      "numberingSchemes": [],
+      "selectedNumberingScheme": null,
+      "license": null,
+      "id": "src_mughni",
+      "kind": "fiqh_work",
+      "title": {
+        "so": "Al-Mughni (Xanbali)",
+        "en": "Al-Mughni (Hanbali)",
+        "ar": "المغني"
+      },
+      "author": {
+        "en": "Ibn Qudamah al-Maqdisi",
+        "ar": "ابن قدامة المقدسي"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_hadith_api",
+      "kind": "hadith_text",
+      "title": {
+        "so": "Xogta Hadith API (fawazahmed0)",
+        "en": "Hadith API dataset (fawazahmed0)",
+        "ar": "بيانات Hadith API"
+      },
+      "author": {
+        "en": "fawazahmed0/hadith-api (GitHub), retrieved via cdn.jsdelivr.net"
+      },
+      "edition": "editions ara-bukhari and ara-tirmidhi, version @1, retrieved 2026-12-08",
+      "numberingSchemes": [],
+      "selectedNumberingScheme": null,
+      "license": "Released by its author for free use (Unlicense); text to be compared with a printed edition.",
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Digital hadith text and gradings, used for Bukhari 1549 and Tirmidhi 3585. Its Sahih Muslim numbering is not Fu’ad Abd al-Baqi’s (its no. 1184 is another hadith), so it was not used for Muslim."
           }
         ]
       }

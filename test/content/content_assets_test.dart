@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/content/content_bundle.dart';
 import 'package:xajjapp/core/content/content_issue.dart';
+import 'package:xajjapp/core/content/content_models.dart';
 import 'package:xajjapp/core/content/content_repository.dart';
 import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/content/content_validator.dart';
@@ -48,8 +49,11 @@ void main() {
       ContentBundle.parse(_realFiles()),
       PublicationChannel.prod,
     ).validate();
+    // Drafts are blocked (C08); hadith references without verified wording
+    // and grading are errors in production (C09).
     expect(r.errors.map((i) => i.code).toSet(), {
       IssueCode.unapprovedInProduction,
+      IssueCode.hadithRules,
     });
     expect(r.statusCounts.containsKey('approved'), isFalse);
   });
@@ -57,12 +61,29 @@ void main() {
   test('no religious text is marked approved and no reviewer is invented', () {
     final ContentBundle b = ContentBundle.parse(_realFiles());
     expect(b.reviewers, isEmpty);
-    expect(b.evidence.keys, ['q:3:97']);
     expect(b.evidence['q:3:97']!.review.status, ReviewStatus.pendingReview);
     expect(b.evidence['q:3:97']!.review.approvals, isEmpty);
-    expect(b.evidence['q:3:97']!.translations, isEmpty);
-    expect(b.duas, isEmpty);
-    expect(b.rulings, isEmpty);
+    for (final Evidence e in b.evidence.values) {
+      expect(e.translations, isEmpty, reason: e.id);
+      expect(e.review.approvals, isEmpty, reason: e.id);
+      if (e.type == EvidenceType.quran && e.id != 'q:3:97') {
+        // Quran wording only from the Tanzil import, never typed.
+        expect(e.arabicSourceId, 'src_tanzil', reason: e.id);
+        expect(e.review.status, ReviewStatus.pendingReview, reason: e.id);
+      }
+      if (e.type == EvidenceType.hadith) {
+        // Wording only when imported by tooling from the hadith dataset.
+        if (e.arabic != null) {
+          expect(e.arabicSourceId, 'src_hadith_api', reason: e.id);
+        }
+        expect(e.review.status, ReviewStatus.draft, reason: e.id);
+      }
+    }
+    expect(b.duas, isNotEmpty);
+    expect(b.rulings, isNotEmpty);
+    for (final StepRuling r in b.rulings.values) {
+      expect(r.review.status, ReviewStatus.draft, reason: r.id);
+    }
     expect(b.mistakes, isEmpty);
     expect(b.circumstances, isEmpty);
     for (final ReviewedItem i in reviewedItems(b)) {

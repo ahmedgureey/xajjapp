@@ -1,19 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/content/content_models.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S16 Duas of one category. Until reviewed texts exist, it shows sample
-/// cards that are labelled "SAMPLE — NOT APPROVED CONTENT" on every card.
+/// S16 Duas of one category. Duas from the content files are listed with
+/// their review label. A category with none yet shows sample cards that
+/// are labelled "SAMPLE — NOT APPROVED CONTENT" on every card.
 class DuaListScreen extends StatelessWidget {
   const DuaListScreen({super.key, required this.category});
 
   final String category;
 
-  /// Number of layout-only sample cards per category.
+  /// Number of layout-only sample cards per empty category.
   static const int sampleCount = 3;
 
   static String sampleId(String category, int number) =>
@@ -22,27 +24,50 @@ class DuaListScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
-    return AppScrollPage(
-      screenId: 'S16',
-      title: l10n.duaCategory(category),
-      children: [
-        const PendingNotice.content(),
-        const SizedBox(height: AppSpacing.md),
-        for (int n = 1; n <= sampleCount; n++) ...[
-          AppListCard(
-            key: ValueKey('dua-sample-$n'),
-            leading: const Icon(AppIcons.duas),
-            title: l10n.duaSampleTitle(n),
-            subtitle: l10n.placeholderSampleLabel,
-            trailing: Icon(
-              AppIcons.audio,
-              color: context.palette.textSecondary,
-            ),
-            onTap: () => context.push(AppRoutes.dua(sampleId(category, n))),
-          ),
-          const ListGap(),
-        ],
-      ],
+    final String locale = Localizations.localeOf(context).languageCode;
+    return ContentBuilder(
+      builder: (context, content) {
+        final List<Dua> duas = content.duasIn(category);
+        return AppScrollPage(
+          screenId: 'S16',
+          title: l10n.duaCategory(category),
+          children: [
+            if (duas.isEmpty)
+              const PendingNotice.content()
+            else
+              const DraftContentNotice(),
+            const SizedBox(height: AppSpacing.md),
+            for (final Dua d in duas) ...[
+              AppListCard(
+                key: ValueKey('dua-${d.id}'),
+                leading: const SvgIconBadge('duas'),
+                title: d.title.pick(locale) ?? d.id,
+                subtitle: content.needsLabel(d.review)
+                    ? l10n.draftNotReviewed
+                    : null,
+                onTap: () => context.push(AppRoutes.dua(d.id)),
+              ),
+              const ListGap(),
+            ],
+            if (duas.isEmpty)
+              for (int n = 1; n <= sampleCount; n++) ...[
+                AppListCard(
+                  key: ValueKey('dua-sample-$n'),
+                  leading: const Icon(AppIcons.duas),
+                  title: l10n.duaSampleTitle(n),
+                  subtitle: l10n.placeholderSampleLabel,
+                  trailing: Icon(
+                    AppIcons.audio,
+                    color: context.palette.textSecondary,
+                  ),
+                  onTap: () =>
+                      context.push(AppRoutes.dua(sampleId(category, n))),
+                ),
+                const ListGap(),
+              ],
+          ],
+        );
+      },
     );
   }
 }

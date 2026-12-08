@@ -155,7 +155,8 @@ void main() {
         await _reveal(tester, _key('dua-category-$c'));
       }
 
-      await _tapKey(tester, 'dua-category-talbiyah');
+      // A category without duas yet shows labelled samples.
+      await _tapKey(tester, 'dua-category-general');
       expect(_screen('S16'), findsOneWidget);
       for (int n = 1; n <= 3; n++) {
         await _reveal(tester, _key('dua-sample-$n'));
@@ -186,6 +187,19 @@ void main() {
         find.ancestor(of: audio, matching: find.byType(IgnorePointer)),
         findsWidgets,
       );
+    });
+  });
+
+  group('Duas from the content files', () {
+    testWidgets('a category lists its draft duas', (tester) async {
+      await pumpApp(tester, initialLocation: AppRoutes.duaCategory('talbiyah'));
+      expect(_key('dua-dua_talbiyah'), findsOneWidget);
+      expect(_key('dua-sample-1'), findsNothing);
+      await _tapKey(tester, 'dua-dua_talbiyah');
+      expect(_screen('S17'), findsOneWidget);
+      // Wording cut by tooling from the imported hadith text.
+      expect(_key('dua-arabic'), findsOneWidget);
+      await _reveal(tester, _key('evidence-h:bukhari:1549'));
     });
   });
 

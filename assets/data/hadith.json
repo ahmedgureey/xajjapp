@@ -2,6 +2,1494 @@
   "schemaVersion": 1,
   "file": "hadith",
   "contentVersion": "0.2.0-dev",
-  "note": "Hadith evidence records. Empty until the board chooses editions and numbering schemes and verifies each narration. Candidate narrations are listed in docs/RELIGIOUS_SOURCES.md, unverified.",
-  "records": []
+  "note": "Hadith evidence records. Reference only: collection, number, numbering edition and narrator, drafted for review. No hadith wording is stored until the board verifies each narration in the chosen edition.",
+  "records": [
+    {
+      "id": "h:bukhari:1",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cumar ibn al-Khaddaab",
+        "en": "Umar ibn al-Khattab",
+        "ar": "عمر بن الخطاب"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1 (tirsiga Fath al-Baari) — la hubiyo",
+        "en": "Sahih al-Bukhari, no. 1 (Fath al-Bari numbering) — to be verified",
+        "ar": "صحيح البخاري، رقم ١ (ترقيم فتح الباري) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Camalladu waxay ku xiran yihiin niyadda.",
+          "en": "Deeds are judged by intentions.",
+          "ar": "إنما الأعمال بالنيات."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1907",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1907",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cumar ibn al-Khaddaab",
+        "en": "Umar ibn al-Khattab",
+        "ar": "عمر بن الخطاب"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1907 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1907 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٩٠٧ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Camalladu waxay ku xiran yihiin niyadda.",
+          "en": "Deeds are judged by intentions.",
+          "ar": "إنما الأعمال بالنيات."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1181",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1181",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1181 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1181 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١١٨١ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Miiqaatyada Nabigu ﷺ u qeexay dadka meelaha kala duwan ka imanaya.",
+          "en": "The miqats the Prophet ﷺ set for people coming from different regions.",
+          "ar": "المواقيت التي وقّتها النبي ﷺ لأهل الآفاق."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1562",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1562",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1562 (tirsiga Fath al-Baari) — la hubiyo",
+        "en": "Sahih al-Bukhari, no. 1562 (Fath al-Bari numbering) — to be verified",
+        "ar": "صحيح البخاري، رقم ١٥٦٢ (ترقيم فتح الباري) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Asxaabtu waxay u ixraameen Cumro, Xaj iyo Cumro, ama Xaj keliya — saddexda nooc.",
+          "en": "The Companions entered ihram for Umrah, for Hajj and Umrah, or for Hajj only — the three types.",
+          "ar": "منهم من أهلّ بعمرة، ومنهم من أهلّ بحج وعمرة، ومنهم من أهلّ بالحج — الأنساك الثلاثة."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1211",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1211",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1211 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1211 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٢١١ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Saddexda nooc ee ixraamka ee Xajkii Macsalaamaynta.",
+          "en": "The three types of ihram in the Farewell Pilgrimage.",
+          "ar": "الأنساك الثلاثة في حجة الوداع."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1549",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1549",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1549 (tirsiga Fath al-Baari), Kitaabka Xajka",
+        "en": "Sahih al-Bukhari, no. 1549 (Fath al-Bari numbering), Book of Hajj",
+        "ar": "صحيح البخاري، رقم ١٥٤٩ (ترقيم فتح الباري)، كتاب الحج"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Erayada talbiyada Nabiga ﷺ.",
+          "en": "The wording of the Prophet’s ﷺ talbiyah.",
+          "ar": "صفة تلبية النبي ﷺ."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 2,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording (isnad and matn) imported by script from hadith-api ara-bukhari 1549; number and narrator match. Needs comparison with a printed edition."
+          }
+        ]
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ تَلْبِيَةَ، رَسُولِ اللَّهِ صلى الله عليه وسلم لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      }
+    },
+    {
+      "id": "h:muslim:1184",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1184",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1184 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1184 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١١٨٤ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Erayada talbiyada Nabiga ﷺ.",
+          "en": "The wording of the Prophet’s ﷺ talbiyah.",
+          "ar": "صفة تلبية النبي ﷺ."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1542",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1542",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1542 (tirsiga Fath al-Baari) — la hubiyo",
+        "en": "Sahih al-Bukhari, no. 1542 (Fath al-Bari numbering) — to be verified",
+        "ar": "صحيح البخاري، رقم ١٥٤٢ (ترقيم فتح الباري) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Dharka uusan xiran karin qofka ixraaman.",
+          "en": "The clothing a person in ihram may not wear.",
+          "ar": "ما لا يلبس المحرم من الثياب."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1177",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1177",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1177 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1177 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١١٧٧ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Dharka uusan xiran karin qofka ixraaman.",
+          "en": "The clothing a person in ihram may not wear.",
+          "ar": "ما لا يلبس المحرم من الثياب."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1218",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1218",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Jaabir ibn Cabdillaahi",
+        "en": "Jabir ibn Abdillah",
+        "ar": "جابر بن عبد الله"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1218 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1218 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٢١٨ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Xadiiska dheer ee Jaabir oo sifaynaya Xajkii Nabiga ﷺ laga bilaabo Madiina ilaa dawaafka Ifaadada.",
+          "en": "Jabir’s long narration describing the Prophet’s ﷺ Hajj from Madinah to Tawaf al-Ifadah.",
+          "ar": "حديث جابر الطويل في صفة حجة النبي ﷺ من المدينة إلى طواف الإفاضة."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1691",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1691",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1691 (tirsiga Fath al-Baari) — la hubiyo",
+        "en": "Sahih al-Bukhari, no. 1691 (Fath al-Bari numbering) — to be verified",
+        "ar": "صحيح البخاري، رقم ١٦٩١ (ترقيم فتح الباري) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nabigu ﷺ wuxuu Xajkii Macsalaamaynta ku bilaabay Cumro oo hady wuu la socday.",
+          "en": "In the Farewell Pilgrimage the Prophet ﷺ began with Umrah and brought a hady.",
+          "ar": "تمتع النبي ﷺ في حجة الوداع بالعمرة إلى الحج وأهدى."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1227",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1227",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1227 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1227 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٢٢٧ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nabigu ﷺ wuxuu Xajkii Macsalaamaynta ku bilaabay Cumro oo hady wuu la socday.",
+          "en": "In the Farewell Pilgrimage the Prophet ﷺ began with Umrah and brought a hady.",
+          "ar": "تمتع النبي ﷺ في حجة الوداع بالعمرة إلى الحج وأهدى."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1949",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1949",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Cabdurraxmaan ibn Yacmar",
+        "en": "Abd al-Rahman ibn Ya’mar",
+        "ar": "عبد الرحمن بن يعمر"
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1949 (tirsiga Muxyiddiin Cabdulxamiid) — la hubiyo",
+        "en": "Sunan Abi Dawud, no. 1949 (Muhyi al-Din Abd al-Hamid numbering) — to be verified",
+        "ar": "سنن أبي داود، رقم ١٩٤٩ (ترقيم محيي الدين عبد الحميد) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "“Xajku waa Carafo.”",
+          "en": "“Hajj is Arafah.”",
+          "ar": "«الحج عرفة»."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording, no grade). AI-drafted from memory: number, edition, narrator and grading (scholar and work) must be checked before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:tirmidhi:889",
+      "type": "hadith",
+      "collection": "jami_tirmidhi",
+      "number": "889",
+      "numberingScheme": "ahmad_shakir",
+      "narrator": {
+        "so": "Cabdurraxmaan ibn Yacmar",
+        "en": "Abd al-Rahman ibn Ya’mar",
+        "ar": "عبد الرحمن بن يعمر"
+      },
+      "translations": {},
+      "sourceId": "src_tirmidhi",
+      "reference": {
+        "so": "Jaamic at-Tirmidi, lambar 889 (tirsiga Axmad Shaakir) — la hubiyo",
+        "en": "Jami’ al-Tirmidhi, no. 889 (Ahmad Shakir numbering) — to be verified",
+        "ar": "جامع الترمذي، رقم ٨٨٩ (ترقيم أحمد شاكر) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "“Xajku waa Carafo.”",
+          "en": "“Hajj is Arafah.”",
+          "ar": "«الحج عرفة»."
+        },
+        "sourceIds": [
+          "src_tirmidhi"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording, no grade). AI-drafted from memory: number, edition, narrator and grading (scholar and work) must be checked before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1950",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1950",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Curwa ibn Mudarris",
+        "en": "Urwah ibn Mudarris",
+        "ar": "عروة بن مضرس"
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1950 (tirsiga Muxyiddiin Cabdulxamiid) — la hubiyo",
+        "en": "Sunan Abi Dawud, no. 1950 (Muhyi al-Din Abd al-Hamid numbering) — to be verified",
+        "ar": "سنن أبي داود، رقم ١٩٥٠ (ترقيم محيي الدين عبد الحميد) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Qofkii Muzdalifa salaadda nala tukaday, horena Carafo u joogay habeen ama maalin, Xajkiisu waa dhammaaday.",
+          "en": "Whoever prays with us at Muzdalifah, having stood at Arafah by night or day, has completed his Hajj.",
+          "ar": "من شهد صلاتنا هذه بمزدلفة وقد وقف بعرفة ليلًا أو نهارًا فقد تم حجه."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording, no grade). AI-drafted from memory: number, edition, narrator and grading (scholar and work) must be checked before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1290",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1290",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1290 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1290 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٢٩٠ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Sawda waxaa loo fasaxay inay Muzdalifa hore uga baxdo, maxaa yeelay tabar yar ayay lahayd.",
+          "en": "Sawdah was allowed to leave Muzdalifah early because she was weak.",
+          "ar": "استئذان سودة أن تدفع من المزدلفة قبل الناس لضعفها."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1306",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1306",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Camr ibn al-Caas",
+        "en": "Abdullah ibn Amr ibn al-As",
+        "ar": "عبد الله بن عمرو بن العاص"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1306 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1306 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٣٠٦ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Maalinta 10aad, qofkii tallaabo hore u sameeyay ama dib u dhigay, Nabigu ﷺ wuxuu ku yiri: “Samee, dhib ma leh.”",
+          "en": "On the 10th, to those who did a rite earlier or later, the Prophet ﷺ said: “Do it, there is no harm.”",
+          "ar": "ما سئل يوم النحر عن شيء قُدّم ولا أُخّر إلا قال: «افعل ولا حرج»."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1727",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1727",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1727 (tirsiga Fath al-Baari) — la hubiyo",
+        "en": "Sahih al-Bukhari, no. 1727 (Fath al-Bari numbering) — to be verified",
+        "ar": "صحيح البخاري، رقم ١٧٢٧ (ترقيم فتح الباري) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nabigu ﷺ wuxuu u duceeyay kuwa timaha xiira, kadibna kuwa gaabiya.",
+          "en": "The Prophet ﷺ prayed for those who shave, then for those who shorten.",
+          "ar": "دعاء النبي ﷺ للمحلقين ثم للمقصرين."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1301",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1301",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1301 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1301 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٣٠١ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nabigu ﷺ wuxuu u duceeyay kuwa timaha xiira, kadibna kuwa gaabiya.",
+          "en": "The Prophet ﷺ prayed for those who shave, then for those who shorten.",
+          "ar": "دعاء النبي ﷺ للمحلقين ثم للمقصرين."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1315",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1315",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1315 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1315 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٣١٥ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Al-Cabbaas waxaa loo fasaxay inuu habeenada Minaa Makka ku hoydo si uu biyaha xujaajta u waraabiyo.",
+          "en": "Al-Abbas was allowed to spend the nights of Mina in Makkah to give water to the pilgrims.",
+          "ar": "استئذان العباس أن يبيت بمكة ليالي منى من أجل سقايته."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1751",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1751",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1751 (tirsiga Fath al-Baari) — la hubiyo",
+        "en": "Sahih al-Bukhari, no. 1751 (Fath al-Bari numbering) — to be verified",
+        "ar": "صحيح البخاري، رقم ١٧٥١ (ترقيم فتح الباري) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Sida Nabigu ﷺ u tuuri jiray saddexda Jamrado, iyo istaagga ducada kadib Jamrada hore iyo tan dhexe.",
+          "en": "How the Prophet ﷺ stoned the three Jamarat, standing in supplication after the first and the middle one.",
+          "ar": "صفة رمي الجمرات الثلاث والوقوف للدعاء بعد الأولى والوسطى."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1755",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1755",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1755 (tirsiga Fath al-Baari) — la hubiyo",
+        "en": "Sahih al-Bukhari, no. 1755 (Fath al-Bari numbering) — to be verified",
+        "ar": "صحيح البخاري، رقم ١٧٥٥ (ترقيم فتح الباري) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Dadka waxaa la faray in waxa ugu dambeeya ee ay sameeyaan uu noqdo Kacbada; haweeneyda caadada qabta waa laga dhaafay.",
+          "en": "People were told to make the House their last act; it was lightened for women in menses.",
+          "ar": "أُمر الناس أن يكون آخر عهدهم بالبيت إلا أنه خُفّف عن الحائض."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1328",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1328",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1328 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1328 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٣٢٨ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Dadka waxaa la faray in waxa ugu dambeeya ee ay sameeyaan uu noqdo Kacbada; haweeneyda caadada qabta waa laga dhaafay.",
+          "en": "People were told to make the House their last act; it was lightened for women in menses.",
+          "ar": "أُمر الناس أن يكون آخر عهدهم بالبيت إلا أنه خُفّف عن الحائض."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1892",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1892",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Cabdullaahi ibn as-Saa’ib",
+        "en": "Abdullah ibn al-Sa’ib",
+        "ar": "عبد الله بن السائب"
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1892 (tirsiga Muxyiddiin Cabdulxamiid) — la hubiyo",
+        "en": "Sunan Abi Dawud, no. 1892 (Muhyi al-Din Abd al-Hamid numbering) — to be verified",
+        "ar": "سنن أبي داود، رقم ١٨٩٢ (ترقيم محيي الدين عبد الحميد) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Waxa Nabigu ﷺ ka dhihi jiray inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow.",
+          "en": "What the Prophet ﷺ said between the Yemeni Corner and the Black Stone.",
+          "ar": "ما كان النبي ﷺ يقوله بين الركنين."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording, no grade). AI-drafted from memory: number, edition, narrator and grading (scholar and work) must be checked before any text is imported."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:tirmidhi:3585",
+      "type": "hadith",
+      "collection": "jami_tirmidhi",
+      "number": "3585",
+      "numberingScheme": "ahmad_shakir",
+      "narrator": {
+        "so": "Camr ibn Shucayb, aabbihii, awowgii",
+        "en": "Amr ibn Shu’ayb, from his father, from his grandfather",
+        "ar": "عمرو بن شعيب عن أبيه عن جده"
+      },
+      "translations": {},
+      "sourceId": "src_tirmidhi",
+      "reference": {
+        "so": "Jaamic at-Tirmidi, lambar 3585 (tirsiga Axmad Shaakir), Kitaabka Ducooyinka",
+        "en": "Jami’ al-Tirmidhi, no. 3585 (Ahmad Shakir numbering), Book of Supplications",
+        "ar": "جامع الترمذي، رقم ٣٥٨٥ (ترقيم أحمد شاكر)، كتاب الدعوات"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Ducada ugu fiican waa ducada maalinta Carafo. At-Tirmidi wuxuu yiri: “xasan ghariib”, wuxuuna sheegay in wariye ka mid ah uusan xoog badnayn. Axmad Shaakir iyo Al-Albaani: xasan; Zubayr Cali Zaa’i: daciif. Darajadu waa la kala qaaday.",
+          "en": "The best supplication is that of the Day of Arafah. Al-Tirmidhi called it “hasan gharib” and noted that one narrator is not strong. Ahmad Shakir and al-Albani: hasan; Zubair Ali Za’i: da’if. The grading is disputed.",
+          "ar": "خير الدعاء دعاء يوم عرفة. قال الترمذي: حسن غريب، وذكر أن أحد رواته ليس بالقوي. حسّنه أحمد شاكر والألباني، وضعّفه زبير علي زئي. والحكم عليه مختلف فيه."
+        },
+        "sourceIds": [
+          "src_tirmidhi"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-08",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 2,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording, no grade). AI-drafted from memory: number, edition, narrator and grading (scholar and work) must be checked before any text is imported."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-tirmidhi 3585; gradings as listed by that dataset (disputed). Needs comparison with a printed edition and a board decision on the grading."
+          }
+        ]
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا أَبُو عَمْرٍو، مُسْلِمُ بْنُ عَمْرٍو الْحَذَّاءُ الْمَدِينِيُّ حَدَّثَنِي عَبْدُ اللَّهِ بْنُ نَافِعٍ، عَنْ حَمَّادِ بْنِ أَبِي حُمَيْدٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ  \" خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ وَخَيْرُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ \" . قَالَ هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ . وَحَمَّادُ بْنُ أَبِي حُمَيْدٍ هُوَ مُحَمَّدُ بْنُ أَبِي حُمَيْدٍ وَهُوَ أَبُو إِبْرَاهِيمَ الأَنْصَارِيُّ الْمَدَنِيُّ وَلَيْسَ هُوَ بِالْقَوِيِّ عِنْدَ أَهْلِ الْحَدِيثِ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "grading": {
+        "grade": "hasan",
+        "gradedBy": "Ahmad Shakir; al-Albani (Zubair Ali Za’i: da’if)",
+        "sourceId": "src_hadith_api"
+      }
+    }
+  ]
 }

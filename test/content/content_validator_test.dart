@@ -21,7 +21,7 @@ void main() {
       expect(b.guides.keys, hasLength(4));
       expect(b.steps.keys, containsAll(['umrah_s1', 'tam_s1']));
       expect(b.rulings['rul_s1']!.hasDifference, isTrue);
-      expect(b.classifications, hasLength(6));
+      expect(b.classifications, hasLength(RulingCategory.values.length));
       expect(b.schools, hasLength(4));
       expect(b.contentVersions.values.toSet(), {'9.9.9-test'});
       expect(b.ritualOfStep('tam_s1'), 'hajj_tamattu');

@@ -53,6 +53,9 @@ class HajjStepPage extends StatelessWidget {
     ];
     final StepRuling? ruling = content.rulingForStep(step.id);
     final List<Mistake> mistakes = content.mistakesForStep(step.id);
+    final List<Dua> duas = [
+      for (final String id in step.duaIds) ?content.dua(id),
+    ];
 
     return AppScrollPage(
       screenId: 'S10',
@@ -134,18 +137,19 @@ class HajjStepPage extends StatelessWidget {
           ],
         ],
         SectionHeader(title: l10n.sectionDuas),
-        if (step.duaIds.isEmpty)
+        if (duas.isEmpty)
           PendingSection(
             key: const ValueKey('step-duas-pending'),
             text: l10n.duasPendingBody,
             icon: AppIcons.duas,
           )
         else
-          for (final String id in step.duaIds) ...[
+          for (final Dua d in duas) ...[
             AppListCard(
-              title: content.bundle.duas[id]?.title.pick(locale) ?? id,
+              key: ValueKey('step-dua-${d.id}'),
+              title: d.title.pick(locale) ?? d.id,
               leading: const SvgIconBadge('duas'),
-              onTap: () => context.push(AppRoutes.dua(id)),
+              onTap: () => context.push(AppRoutes.dua(d.id)),
             ),
             const ListGap(),
           ],

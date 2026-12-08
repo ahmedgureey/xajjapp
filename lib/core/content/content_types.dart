@@ -36,8 +36,11 @@ enum EvidenceType implements WireValue {
 
 /// Ruling classifications. Wire names follow the brief: Rukun (ركن),
 /// Waajib (واجب), Sunnah (سنة), Permissible (مباح), Disliked (مكروه),
-/// Prohibited (حرام).
+/// Prohibited (حرام). `shart` (شرط, condition) records a school that holds
+/// an act to be a condition of validity rather than a pillar (e.g. the
+/// Hanafi view of ihram).
 enum RulingCategory implements WireValue {
+  shart('shart'),
   rukn('rukn'),
   wajib('wajib'),
   sunnah('sunnah'),
@@ -50,7 +53,8 @@ enum RulingCategory implements WireValue {
   final String wire;
 
   /// Categories that must carry evidence before approval.
-  bool get needsEvidence => this == rukn || this == wajib || this == haram;
+  bool get needsEvidence =>
+      this == shart || this == rukn || this == wajib || this == haram;
 
   static RulingCategory? parse(Object? value) => _byWire(values, value);
 }

@@ -150,6 +150,18 @@ class ContentSnapshot {
 
   ReligiousSource? source(String? id) => id == null ? null : bundle.sources[id];
 
+  /// The dua [id], if it may be shown.
+  Dua? dua(String id) {
+    final Dua? d = bundle.duas[id];
+    return d != null && isVisible(d.id, d.review) ? d : null;
+  }
+
+  /// Visible duas of [categoryId], in file order.
+  List<Dua> duasIn(String categoryId) => [
+    for (final Dua d in bundle.duas.values)
+      if (d.categoryId == categoryId && isVisible(d.id, d.review)) d,
+  ];
+
   /// The translation of [e] to show in [locale] (null: none available).
   /// In production a translation with a validation error is skipped (the
   /// Somali fallback may then apply).

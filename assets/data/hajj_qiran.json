@@ -42,9 +42,21 @@
         "en": "Ihram → Tawaf of Arrival → days of Hajj, staying in ihram.",
         "ar": "إحرام ← طواف القدوم ← أيام الحج مع البقاء على الإحرام."
       },
-      "tawaf": null,
-      "sai": null,
-      "hady": null
+      "tawaf": {
+        "so": "Dawaafka Qudumka, Dawaafka Ifaadada (rukun) iyo Macsalaamaynta. Xanafiyadu: qaarinku wuxuu sameeyaa dawaaf Cumro iyo dawaaf Xaj.",
+        "en": "Tawaf of Arrival, Tawaf al-Ifadah (pillar) and the Farewell Tawaf. Hanafis: the qarin performs one tawaf for Umrah and one for Hajj.",
+        "ar": "طواف القدوم، وطواف الإفاضة (ركن)، وطواف الوداع. وعند الحنفية يطوف القارن للعمرة وللحج."
+      },
+      "sai": {
+        "so": "Hal saci, kadib Qudumka ama kadib Ifaadada. Xanafiyadu: laba saci.",
+        "en": "One sa’i, after the Tawaf of Arrival or after Ifadah. Hanafis: two sa’is.",
+        "ar": "سعي واحد بعد طواف القدوم أو بعد الإفاضة. وعند الحنفية سعيان."
+      },
+      "hady": {
+        "so": "Waa waajib (sida Tamattuca). Qofkii aan helin: 3 maalmood Xajka gudihiisa iyo 7 marka uu ku noqdo.",
+        "en": "Obligatory (as in Tamattu’). If none is found: fast 3 days during Hajj and 7 on returning.",
+        "ar": "واجب كالتمتع، فمن لم يجد صام ثلاثة أيام في الحج وسبعة إذا رجع."
+      }
     },
     "sections": [
       {
@@ -307,9 +319,16 @@
             }
           }
         ],
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_ihram",
+        "evidenceIds": [
+          "h:bukhari:1",
+          "h:muslim:1907",
+          "h:bukhari:1562",
+          "h:muslim:1181"
+        ],
+        "duaIds": [
+          "dua_talbiyah"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -373,9 +392,14 @@
             }
           }
         ],
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_qudum",
+        "evidenceIds": [
+          "h:muslim:1218"
+        ],
+        "duaIds": [
+          "dua_between_corners",
+          "dua_maqam"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -449,9 +473,14 @@
           "en": "Qiran: scholars differ on the number of Sa’i; this ruling awaits review.",
           "ar": "القارن: اختلف العلماء في عدد السعي، والحكم بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_sai_early",
+        "evidenceIds": [
+          "q:2:158",
+          "h:muslim:1218"
+        ],
+        "duaIds": [
+          "dua_safa"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -500,8 +529,13 @@
           }
         ],
         "warnings": [],
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_remain_ihram",
+        "evidenceIds": [
+          "q:2:197",
+          "q:2:196",
+          "h:bukhari:1542",
+          "h:muslim:1177"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -566,9 +600,13 @@
             }
           }
         ],
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_mina8",
+        "evidenceIds": [
+          "h:muslim:1218"
+        ],
+        "duaIds": [
+          "dua_talbiyah"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -639,9 +677,18 @@
             }
           }
         ],
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_arafah",
+        "evidenceIds": [
+          "q:2:198",
+          "q:2:199",
+          "h:abu_dawud:1949",
+          "h:tirmidhi:889",
+          "h:abu_dawud:1950",
+          "h:muslim:1218"
+        ],
+        "duaIds": [
+          "dua_arafah"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -710,8 +757,13 @@
           "en": "When one may leave Muzdalifah, especially the weak, is discussed by scholars; awaiting review.",
           "ar": "وقت الدفع من مزدلفة، لا سيما للضعفة، مما بحثه العلماء، وهو بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_muzdalifah",
+        "evidenceIds": [
+          "q:2:198",
+          "h:muslim:1218",
+          "h:muslim:1290",
+          "h:abu_dawud:1950"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -781,8 +833,11 @@
           "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
           "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_aqabah",
+        "evidenceIds": [
+          "h:muslim:1218",
+          "h:muslim:1306"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -837,8 +892,12 @@
           "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
           "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_hady",
+        "evidenceIds": [
+          "q:2:196",
+          "h:bukhari:1691",
+          "h:muslim:1227"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -893,8 +952,14 @@
           "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
           "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_hair10",
+        "evidenceIds": [
+          "q:22:29",
+          "q:2:196",
+          "q:48:27",
+          "h:bukhari:1727",
+          "h:muslim:1301"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -971,9 +1036,15 @@
           "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
           "ar": "يوم النحر: الرمي والنحر والحلق والطواف – ذكر العلماء جواز التقديم والتأخير فيها، والتفصيل والدليل بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_ifadah",
+        "evidenceIds": [
+          "q:22:29",
+          "h:muslim:1218"
+        ],
+        "duaIds": [
+          "dua_between_corners",
+          "dua_maqam"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -1047,9 +1118,14 @@
           "en": "Qiran: scholars differ on the number of Sa’i; this ruling awaits review.",
           "ar": "القارن: اختلف العلماء في عدد السعي، والحكم بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_sai_late",
+        "evidenceIds": [
+          "q:2:158",
+          "h:muslim:1218"
+        ],
+        "duaIds": [
+          "dua_safa"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -1125,8 +1201,13 @@
           "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
           "ar": "أوقات الرمي والإنابة فيه للعاجز مما بحثه العلماء، وهو بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_mina11",
+        "evidenceIds": [
+          "q:2:203",
+          "h:bukhari:1751",
+          "h:muslim:1218",
+          "h:muslim:1315"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -1196,8 +1277,13 @@
           "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
           "ar": "أوقات الرمي والإنابة فيه للعاجز مما بحثه العلماء، وهو بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_day12",
+        "evidenceIds": [
+          "q:2:203",
+          "h:bukhari:1751",
+          "h:muslim:1218",
+          "h:muslim:1315"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -1272,8 +1358,11 @@
           "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
           "ar": "أوقات الرمي والإنابة فيه للعاجز مما بحثه العلماء، وهو بانتظار المراجعة."
         },
-        "rulingId": null,
-        "evidenceIds": [],
+        "rulingId": "rul_qiran_day13",
+        "evidenceIds": [
+          "q:2:203",
+          "h:bukhari:1751"
+        ],
         "duaIds": [],
         "review": {
           "status": "draft",
@@ -1338,9 +1427,14 @@
             }
           }
         ],
-        "rulingId": null,
-        "evidenceIds": [],
-        "duaIds": [],
+        "rulingId": "rul_qiran_farewell",
+        "evidenceIds": [
+          "h:bukhari:1755",
+          "h:muslim:1328"
+        ],
+        "duaIds": [
+          "dua_between_corners"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
