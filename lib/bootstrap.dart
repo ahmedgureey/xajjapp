@@ -1,3 +1,6 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+
 import 'core/data/asset_json_loader.dart';
 import 'core/state/app_scope.dart';
 import 'core/state/settings_controller.dart';
@@ -6,7 +9,22 @@ import 'core/storage/preferences_store.dart';
 /// Creates app services before the first frame, so the stored language
 /// and theme are applied immediately (no flash of the wrong locale).
 Future<AppServices> bootstrap({PreferencesStore? store}) async {
+  _registerFontLicenses();
   final PreferencesStore prefs = store ?? await SharedPreferencesStore.create();
   final SettingsController settings = SettingsController(prefs)..load();
   return AppServices(settings: settings, jsonLoader: AssetJsonLoader());
+}
+
+/// Bundled fonts are SIL OFL 1.1; their licences appear on the Licences page.
+void _registerFontLicenses() {
+  LicenseRegistry.addLicense(() async* {
+    for (final (String font, String file) in const [
+      ('IBM Plex Sans Arabic', 'assets/licenses/OFL-IBMPlexSansArabic.txt'),
+      ('Amiri', 'assets/licenses/OFL-Amiri.txt'),
+    ]) {
+      yield LicenseEntryWithLineBreaks([
+        font,
+      ], await rootBundle.loadString(file));
+    }
+  });
 }

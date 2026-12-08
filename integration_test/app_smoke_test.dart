@@ -15,13 +15,7 @@ void main() {
     await tester.pumpWidget(HagahaApp(services: services));
     await tester.pumpAndSettle();
 
-    for (final String tab in [
-      'Hagaha',
-      'Ducooyinka',
-      'Qalabka',
-      'Wax kale',
-      'Hoyga',
-    ]) {
+    for (final String tab in ['Raadi', 'Kaydi', 'Dejin', 'Hoyga']) {
       await tester.tap(
         find.descendant(
           of: find.byType(NavigationBar),

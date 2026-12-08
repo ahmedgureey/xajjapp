@@ -2,39 +2,220 @@
   "@@locale": "so",
   "@@x-note": "Somali is the template and default language. All Somali strings are placeholders until checked by the Somali language reviewer.",
   "appTitle": "Hagaha Xajka iyo Cumrada",
-  "@appTitle": { "description": "Full app name." },
-  "tabHome": "Hoyga",
-  "@tabHome": { "description": "Bottom tab: Home." },
-  "tabGuides": "Hagaha",
-  "@tabGuides": { "description": "Bottom tab: Guides." },
-  "tabDuas": "Ducooyinka",
-  "@tabDuas": { "description": "Bottom tab: Duas." },
-  "tabTools": "Qalabka",
-  "@tabTools": { "description": "Bottom tab: Tools (counters, checklist, progress)." },
-  "tabMore": "Wax kale",
-  "@tabMore": { "description": "Bottom tab: More (settings, bookmarks, about)." },
+  "@appTitle": {
+    "description": "Full app name."
+  },
   "placeholderNotice": "Shaashad ku meel gaar ah ({screenId}). Naqshadda kama dambaysta ah waxay iman doontaa weji dambe.",
   "@placeholderNotice": {
     "description": "Shown on Phase 02 placeholder screens.",
-    "placeholders": { "screenId": { "type": "String", "example": "S04" } }
+    "placeholders": {
+      "screenId": {
+        "type": "String",
+        "example": "S04"
+      }
+    }
   },
   "settingsTitle": "Dejinta",
-  "@settingsTitle": { "description": "Settings screen title." },
+  "@settingsTitle": {
+    "description": "Settings screen title."
+  },
   "settingsLanguage": "Luqadda",
-  "@settingsLanguage": { "description": "Settings: language section." },
+  "@settingsLanguage": {
+    "description": "Settings: language section."
+  },
   "settingsTheme": "Muuqaalka",
-  "@settingsTheme": { "description": "Settings: light/dark theme section." },
+  "@settingsTheme": {
+    "description": "Settings: light/dark theme section."
+  },
   "themeSystem": "Sida taleefanka",
-  "@themeSystem": { "description": "Theme option: follow the phone setting." },
+  "@themeSystem": {
+    "description": "Theme option: follow the phone setting."
+  },
   "themeLight": "Iftiin",
-  "@themeLight": { "description": "Theme option: light." },
+  "@themeLight": {
+    "description": "Theme option: light."
+  },
   "themeDark": "Mugdi",
-  "@themeDark": { "description": "Theme option: dark." },
+  "@themeDark": {
+    "description": "Theme option: dark."
+  },
   "aboutContentVersion": "Nooca nuxurka: {version}",
   "@aboutContentVersion": {
     "description": "About screen: bundled content version.",
-    "placeholders": { "version": { "type": "String", "example": "1.0.0" } }
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "1.0.0"
+      }
+    }
   },
   "pageNotFound": "Boggan lama helin.",
-  "@pageNotFound": { "description": "Unknown route." }
+  "@pageNotFound": {
+    "description": "Unknown route."
+  },
+  "navHome": "Hoyga",
+  "@navHome": {
+    "description": "Bottom navigation: Home."
+  },
+  "navSearch": "Raadi",
+  "@navSearch": {
+    "description": "Bottom navigation: Search."
+  },
+  "navBookmarks": "Kaydi",
+  "@navBookmarks": {
+    "description": "Bottom navigation: Bookmarks."
+  },
+  "navSettings": "Dejin",
+  "@navSettings": {
+    "description": "Bottom navigation: Settings."
+  },
+  "back": "Dib u noqo",
+  "@back": {
+    "description": "Back button tooltip."
+  },
+  "progressLabel": "Horumarka: {done} / {total} ({percent}%)",
+  "@progressLabel": {
+    "description": "Progress header.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "stepNumber": "Tallaabada {number}",
+  "@stepNumber": {
+    "description": "Semantic label for a step number.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "stepDone": "La dhammeeyay",
+  "@stepDone": {
+    "description": "Step status: completed."
+  },
+  "stepNotDone": "Lama dhammayn",
+  "@stepNotDone": {
+    "description": "Step status: not completed."
+  },
+  "howToDoIt": "Sida loo sameeyo",
+  "@howToDoIt": {
+    "description": "Instruction card title."
+  },
+  "evidenceTitle": "Daliilka",
+  "@evidenceTitle": {
+    "description": "Evidence card title."
+  },
+  "correctWay": "Habka saxda ah",
+  "@correctWay": {
+    "description": "Comparison card: correct."
+  },
+  "wrongWay": "Habka khaldan",
+  "@wrongWay": {
+    "description": "Comparison card: wrong."
+  },
+  "draftNotReviewed": "QABYO — LAMA HUBIN",
+  "@draftNotReviewed": {
+    "description": "Label on unreviewed placeholder content."
+  },
+  "audioPlay": "Daar",
+  "@audioPlay": {
+    "description": "Audio: play."
+  },
+  "audioPause": "Jooji",
+  "@audioPause": {
+    "description": "Audio: pause."
+  },
+  "audioPrevious": "Kii hore",
+  "@audioPrevious": {
+    "description": "Audio: previous."
+  },
+  "audioNext": "Kan xiga",
+  "@audioNext": {
+    "description": "Audio: next."
+  },
+  "audioSpeed": "Xawaaraha {speed}",
+  "@audioSpeed": {
+    "description": "Audio: playback speed.",
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "counterIncrease": "Ku dar hal wareeg",
+  "@counterIncrease": {
+    "description": "Counter: increase."
+  },
+  "counterDecrease": "Ka jar hal wareeg",
+  "@counterDecrease": {
+    "description": "Counter: decrease."
+  },
+  "counterReset": "Dib u bilow",
+  "@counterReset": {
+    "description": "Counter: reset."
+  },
+  "counterValue": "{count} ka mid ah {total}",
+  "@counterValue": {
+    "description": "Counter semantic value.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "searchHint": "Raadi…",
+  "@searchHint": {
+    "description": "Search field hint."
+  },
+  "clearSearch": "Tirtir",
+  "@clearSearch": {
+    "description": "Search field clear button."
+  },
+  "dialogCancel": "Ka noqo",
+  "@dialogCancel": {
+    "description": "Dialog: cancel."
+  },
+  "dialogConfirm": "Haa",
+  "@dialogConfirm": {
+    "description": "Dialog: confirm."
+  },
+  "errorTitle": "Wax baa khaldamay",
+  "@errorTitle": {
+    "description": "Error state title."
+  },
+  "retry": "Isku day mar kale",
+  "@retry": {
+    "description": "Error state action."
+  },
+  "emptyTitle": "Wax lama helin",
+  "@emptyTitle": {
+    "description": "Empty state title."
+  },
+  "pageIndicator": "Bogga {current} ee {total}",
+  "@pageIndicator": {
+    "description": "Page dots semantic label.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "designSystemTitle": "Nidaamka naqshadda (dev)",
+  "@designSystemTitle": {
+    "description": "Dev-only showcase title."
+  }
 }

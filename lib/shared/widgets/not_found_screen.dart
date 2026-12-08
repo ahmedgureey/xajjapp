@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../l10n/l10n.dart';
+import 'app_top_bar.dart';
+import 'state_views.dart';
 
 class NotFoundScreen extends StatelessWidget {
   const NotFoundScreen({super.key});
@@ -8,8 +10,8 @@ class NotFoundScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
-      body: Center(child: Text(context.l10n.pageNotFound)),
+      appBar: const AppTopBar(title: ''),
+      body: EmptyState(title: context.l10n.pageNotFound),
     );
   }
 }

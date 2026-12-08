@@ -1,0 +1,179 @@
+import 'package:flutter/material.dart';
+
+import 'app_colors.dart';
+
+/// Semantic colours of the design system, available through
+/// `context.palette`. Light and dark values live side by side.
+@immutable
+class AppPalette extends ThemeExtension<AppPalette> {
+  const AppPalette({
+    required this.brightness,
+    required this.background,
+    required this.surface,
+    required this.surfaceMuted,
+    required this.border,
+    required this.borderStrong,
+    required this.textPrimary,
+    required this.textSecondary,
+    required this.primary,
+    required this.primaryPressed,
+    required this.onPrimary,
+    required this.primaryContainer,
+    required this.onPrimaryContainer,
+    required this.primaryText,
+    required this.gold,
+    required this.onGold,
+    required this.goldContainer,
+    required this.onGoldContainer,
+    required this.goldText,
+    required this.success,
+    required this.successContainer,
+    required this.error,
+    required this.errorContainer,
+    required this.neutralButton,
+    required this.onNeutralButton,
+    required this.evidenceBackground,
+    required this.evidenceBorder,
+    required this.badgeBackground,
+    required this.onBadge,
+    required this.navSelected,
+    required this.navUnselected,
+    required this.shadow,
+  });
+
+  final Brightness brightness;
+
+  /// Screen background (cream / near-black green).
+  final Color background;
+
+  /// Cards, sheets, list items, navigation bar.
+  final Color surface;
+
+  /// Search field, segmented-control track, progress track.
+  final Color surfaceMuted;
+  final Color border;
+  final Color borderStrong;
+  final Color textPrimary;
+  final Color textSecondary;
+
+  /// Filled buttons, selected items, Xaj tile.
+  final Color primary;
+  final Color primaryPressed;
+  final Color onPrimary;
+  final Color primaryContainer;
+  final Color onPrimaryContainer;
+
+  /// Green used for text and icons on [background]/[surface].
+  final Color primaryText;
+
+  /// Accent: + counter button, gold rings, location pins.
+  final Color gold;
+  final Color onGold;
+
+  /// Cumro tile.
+  final Color goldContainer;
+  final Color onGoldContainer;
+
+  /// Gold used for text and icons on [background]/[surface].
+  final Color goldText;
+  final Color success;
+  final Color successContainer;
+  final Color error;
+  final Color errorContainer;
+
+  /// "Dib u bilow" (reset) style button.
+  final Color neutralButton;
+  final Color onNeutralButton;
+  final Color evidenceBackground;
+  final Color evidenceBorder;
+  final Color badgeBackground;
+  final Color onBadge;
+  final Color navSelected;
+  final Color navUnselected;
+  final Color shadow;
+
+  bool get isDark => brightness == Brightness.dark;
+
+  static const AppPalette light = AppPalette(
+    brightness: Brightness.light,
+    background: AppColors.cream50,
+    surface: AppColors.white,
+    surfaceMuted: AppColors.cream100,
+    border: AppColors.sand200,
+    borderStrong: AppColors.sand300,
+    textPrimary: AppColors.ink900,
+    textSecondary: AppColors.ink600,
+    primary: AppColors.green700,
+    primaryPressed: AppColors.green800,
+    onPrimary: Colors.white,
+    primaryContainer: AppColors.green50,
+    onPrimaryContainer: AppColors.green800,
+    primaryText: AppColors.green700,
+    gold: AppColors.gold600,
+    onGold: Colors.white,
+    goldContainer: AppColors.gold100,
+    onGoldContainer: AppColors.ink900,
+    goldText: AppColors.gold700,
+    success: AppColors.success700,
+    successContainer: AppColors.successTintLight,
+    error: AppColors.error700,
+    errorContainer: AppColors.errorTintLight,
+    neutralButton: AppColors.grey600,
+    onNeutralButton: Colors.white,
+    evidenceBackground: AppColors.parchmentLight,
+    evidenceBorder: AppColors.parchmentBorderLight,
+    badgeBackground: AppColors.badgeLight,
+    onBadge: AppColors.onBadgeLight,
+    navSelected: AppColors.green700,
+    navUnselected: AppColors.ink600,
+    shadow: AppColors.shadowLight,
+  );
+
+  static const AppPalette dark = AppPalette(
+    brightness: Brightness.dark,
+    background: AppColors.night950,
+    surface: AppColors.night900,
+    surfaceMuted: AppColors.night800,
+    border: AppColors.night700,
+    borderStrong: AppColors.night600,
+    textPrimary: AppColors.mist50,
+    textSecondary: AppColors.mist300,
+    primary: AppColors.green600,
+    primaryPressed: AppColors.green700,
+    onPrimary: Colors.white,
+    primaryContainer: AppColors.successTintDark,
+    onPrimaryContainer: AppColors.green300,
+    primaryText: AppColors.green300,
+    gold: AppColors.gold300,
+    onGold: AppColors.night950,
+    goldContainer: AppColors.gold200,
+    onGoldContainer: AppColors.night950,
+    goldText: AppColors.gold300,
+    success: AppColors.success300,
+    successContainer: AppColors.successTintDark,
+    error: AppColors.error300,
+    errorContainer: AppColors.errorTintDark,
+    neutralButton: AppColors.night700,
+    onNeutralButton: AppColors.mist50,
+    evidenceBackground: AppColors.parchmentDark,
+    evidenceBorder: AppColors.parchmentBorderDark,
+    badgeBackground: AppColors.badgeDark,
+    onBadge: AppColors.onBadgeDark,
+    navSelected: AppColors.gold300,
+    navUnselected: AppColors.mist300,
+    shadow: AppColors.transparent,
+  );
+
+  @override
+  AppPalette copyWith() => this;
+
+  /// Palettes switch instantly; no blended in-between colours.
+  @override
+  AppPalette lerp(AppPalette? other, double t) =>
+      (other == null || t < 0.5) ? this : other;
+}
+
+extension AppPaletteContext on BuildContext {
+  AppPalette get palette =>
+      Theme.of(this).extension<AppPalette>() ?? AppPalette.light;
+}

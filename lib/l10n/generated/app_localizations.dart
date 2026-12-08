@@ -106,36 +106,6 @@ abstract class AppLocalizations {
   /// **'Hagaha Xajka iyo Cumrada'**
   String get appTitle;
 
-  /// Bottom tab: Home.
-  ///
-  /// In so, this message translates to:
-  /// **'Hoyga'**
-  String get tabHome;
-
-  /// Bottom tab: Guides.
-  ///
-  /// In so, this message translates to:
-  /// **'Hagaha'**
-  String get tabGuides;
-
-  /// Bottom tab: Duas.
-  ///
-  /// In so, this message translates to:
-  /// **'Ducooyinka'**
-  String get tabDuas;
-
-  /// Bottom tab: Tools (counters, checklist, progress).
-  ///
-  /// In so, this message translates to:
-  /// **'Qalabka'**
-  String get tabTools;
-
-  /// Bottom tab: More (settings, bookmarks, about).
-  ///
-  /// In so, this message translates to:
-  /// **'Wax kale'**
-  String get tabMore;
-
   /// Shown on Phase 02 placeholder screens.
   ///
   /// In so, this message translates to:
@@ -189,6 +159,198 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Boggan lama helin.'**
   String get pageNotFound;
+
+  /// Bottom navigation: Home.
+  ///
+  /// In so, this message translates to:
+  /// **'Hoyga'**
+  String get navHome;
+
+  /// Bottom navigation: Search.
+  ///
+  /// In so, this message translates to:
+  /// **'Raadi'**
+  String get navSearch;
+
+  /// Bottom navigation: Bookmarks.
+  ///
+  /// In so, this message translates to:
+  /// **'Kaydi'**
+  String get navBookmarks;
+
+  /// Bottom navigation: Settings.
+  ///
+  /// In so, this message translates to:
+  /// **'Dejin'**
+  String get navSettings;
+
+  /// Back button tooltip.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u noqo'**
+  String get back;
+
+  /// Progress header.
+  ///
+  /// In so, this message translates to:
+  /// **'Horumarka: {done} / {total} ({percent}%)'**
+  String progressLabel(int done, int total, int percent);
+
+  /// Semantic label for a step number.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabada {number}'**
+  String stepNumber(int number);
+
+  /// Step status: completed.
+  ///
+  /// In so, this message translates to:
+  /// **'La dhammeeyay'**
+  String get stepDone;
+
+  /// Step status: not completed.
+  ///
+  /// In so, this message translates to:
+  /// **'Lama dhammayn'**
+  String get stepNotDone;
+
+  /// Instruction card title.
+  ///
+  /// In so, this message translates to:
+  /// **'Sida loo sameeyo'**
+  String get howToDoIt;
+
+  /// Evidence card title.
+  ///
+  /// In so, this message translates to:
+  /// **'Daliilka'**
+  String get evidenceTitle;
+
+  /// Comparison card: correct.
+  ///
+  /// In so, this message translates to:
+  /// **'Habka saxda ah'**
+  String get correctWay;
+
+  /// Comparison card: wrong.
+  ///
+  /// In so, this message translates to:
+  /// **'Habka khaldan'**
+  String get wrongWay;
+
+  /// Label on unreviewed placeholder content.
+  ///
+  /// In so, this message translates to:
+  /// **'QABYO — LAMA HUBIN'**
+  String get draftNotReviewed;
+
+  /// Audio: play.
+  ///
+  /// In so, this message translates to:
+  /// **'Daar'**
+  String get audioPlay;
+
+  /// Audio: pause.
+  ///
+  /// In so, this message translates to:
+  /// **'Jooji'**
+  String get audioPause;
+
+  /// Audio: previous.
+  ///
+  /// In so, this message translates to:
+  /// **'Kii hore'**
+  String get audioPrevious;
+
+  /// Audio: next.
+  ///
+  /// In so, this message translates to:
+  /// **'Kan xiga'**
+  String get audioNext;
+
+  /// Audio: playback speed.
+  ///
+  /// In so, this message translates to:
+  /// **'Xawaaraha {speed}'**
+  String audioSpeed(String speed);
+
+  /// Counter: increase.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku dar hal wareeg'**
+  String get counterIncrease;
+
+  /// Counter: decrease.
+  ///
+  /// In so, this message translates to:
+  /// **'Ka jar hal wareeg'**
+  String get counterDecrease;
+
+  /// Counter: reset.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u bilow'**
+  String get counterReset;
+
+  /// Counter semantic value.
+  ///
+  /// In so, this message translates to:
+  /// **'{count} ka mid ah {total}'**
+  String counterValue(int count, int total);
+
+  /// Search field hint.
+  ///
+  /// In so, this message translates to:
+  /// **'Raadi…'**
+  String get searchHint;
+
+  /// Search field clear button.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirtir'**
+  String get clearSearch;
+
+  /// Dialog: cancel.
+  ///
+  /// In so, this message translates to:
+  /// **'Ka noqo'**
+  String get dialogCancel;
+
+  /// Dialog: confirm.
+  ///
+  /// In so, this message translates to:
+  /// **'Haa'**
+  String get dialogConfirm;
+
+  /// Error state title.
+  ///
+  /// In so, this message translates to:
+  /// **'Wax baa khaldamay'**
+  String get errorTitle;
+
+  /// Error state action.
+  ///
+  /// In so, this message translates to:
+  /// **'Isku day mar kale'**
+  String get retry;
+
+  /// Empty state title.
+  ///
+  /// In so, this message translates to:
+  /// **'Wax lama helin'**
+  String get emptyTitle;
+
+  /// Page dots semantic label.
+  ///
+  /// In so, this message translates to:
+  /// **'Bogga {current} ee {total}'**
+  String pageIndicator(int current, int total);
+
+  /// Dev-only showcase title.
+  ///
+  /// In so, this message translates to:
+  /// **'Nidaamka naqshadda (dev)'**
+  String get designSystemTitle;
 }
 
 class _AppLocalizationsDelegate

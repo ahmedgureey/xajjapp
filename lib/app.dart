@@ -3,7 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import 'core/constants/app_locales.dart';
 import 'core/state/app_scope.dart';
-import 'core/theme/app_theme.dart';
+import 'core/theme/design_tokens.dart';
 import 'l10n/l10n.dart';
 import 'navigation/app_router.dart';
 
@@ -46,6 +46,11 @@ class _HagahaAppState extends State<HagahaApp> {
           supportedLocales: AppLocales.all,
           localizationsDelegates: appLocalizationsDelegates,
           routerConfig: _router,
+          // Respect system font scaling, capped so layouts stay usable (NFR-A11Y-06).
+          builder: (context, child) => MediaQuery.withClampedTextScaling(
+            maxScaleFactor: AppSizes.maxTextScale,
+            child: child!,
+          ),
         ),
       ),
     );

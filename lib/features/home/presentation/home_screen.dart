@@ -13,12 +13,14 @@ class HomeScreen extends StatelessWidget {
       screenId: 'S04',
       title: 'Home',
       links: [
-        PlaceholderLink('Umrah', AppRoutes.umrah, switchTab: true),
-        PlaceholderLink('Hajj', AppRoutes.hajj, switchTab: true),
+        PlaceholderLink('Guides', AppRoutes.guides),
+        PlaceholderLink('Umrah', AppRoutes.umrah),
+        PlaceholderLink('Hajj', AppRoutes.hajj),
+        PlaceholderLink('Duas', AppRoutes.duas),
+        PlaceholderLink('Tools', AppRoutes.tools),
         PlaceholderLink('Tawaf counter', AppRoutes.tawafCounter),
         PlaceholderLink("Sa'i counter", AppRoutes.saiCounter),
-        PlaceholderLink('Checklist', AppRoutes.checklist, switchTab: true),
-        PlaceholderLink('Search', AppRoutes.search),
+        PlaceholderLink('Checklist', AppRoutes.checklist),
         PlaceholderLink('Onboarding: language', AppRoutes.onboardingLanguage),
       ],
     );

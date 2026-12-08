@@ -1,13 +1,17 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../core/constants/app_locales.dart';
 import '../../../core/state/app_scope.dart';
 import '../../../core/state/settings_controller.dart';
+import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
-import '../../../shared/widgets/placeholder_screen.dart';
+import '../../../navigation/app_routes.dart';
+import '../../../shared/widgets/widgets.dart';
 
-/// S28 placeholder (Phase 02). Language and theme switches are real,
-/// so localisation, RTL and dark mode can be tested. Final UI in Phase 09.
+/// S28 placeholder. Language and theme switches work, so localisation,
+/// RTL and dark mode can be tested. Final layout in Phase 09.
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
@@ -24,66 +28,65 @@ class SettingsScreen extends StatelessWidget {
           ThemeMode.light: l10n.themeLight,
           ThemeMode.dark: l10n.themeDark,
         };
-        return PlaceholderScreen(
-          screenId: 'S28',
-          title: l10n.settingsTitle,
-          children: [
-            _SectionHeader(l10n.settingsLanguage),
-            for (final Locale locale in AppLocales.all)
-              _ChoiceTile(
-                key: ValueKey('locale-${locale.languageCode}'),
-                label: AppLocales.nativeNames[locale.languageCode]!,
-                selected: settings.locale.languageCode == locale.languageCode,
-                onTap: () => settings.setLocale(locale.languageCode),
+        return Scaffold(
+          appBar: AppTopBar(title: l10n.settingsTitle),
+          body: ListView(
+            padding: const EdgeInsetsDirectional.fromSTEB(
+              AppSpacing.screen,
+              0,
+              AppSpacing.screen,
+              AppSpacing.xl,
+            ),
+            children: [
+              Text(
+                l10n.placeholderNotice('S28'),
+                style: Theme.of(context).textTheme.bodyMedium,
               ),
-            _SectionHeader(l10n.settingsTheme),
-            for (final MapEntry<ThemeMode, String> entry in themeLabels.entries)
-              _ChoiceTile(
-                key: ValueKey('theme-${entry.key.name}'),
-                label: entry.value,
-                selected: settings.themeMode == entry.key,
-                onTap: () => settings.setThemeMode(entry.key),
+              SectionHeader(title: l10n.settingsLanguage),
+              for (final Locale locale in AppLocales.all)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+                  child: AppListCard(
+                    key: ValueKey('locale-${locale.languageCode}'),
+                    leading: const Icon(AppIcons.language),
+                    title: AppLocales.nativeNames[locale.languageCode]!,
+                    selected:
+                        settings.locale.languageCode == locale.languageCode,
+                    onTap: () => settings.setLocale(locale.languageCode),
+                  ),
+                ),
+              SectionHeader(title: l10n.settingsTheme),
+              for (final MapEntry<ThemeMode, String> entry
+                  in themeLabels.entries)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+                  child: AppListCard(
+                    key: ValueKey('theme-${entry.key.name}'),
+                    leading: const Icon(AppIcons.theme),
+                    title: entry.value,
+                    selected: settings.themeMode == entry.key,
+                    onTap: () => settings.setThemeMode(entry.key),
+                  ),
+                ),
+              const SizedBox(height: AppSpacing.md),
+              AppListCard(
+                leading: const Icon(AppIcons.about),
+                title: 'About',
+                onTap: () => context.push(AppRoutes.about),
               ),
-          ],
+              if (!kReleaseMode) ...[
+                const SizedBox(height: AppSpacing.sm),
+                AppListCard(
+                  key: const ValueKey('design-system-link'),
+                  leading: const Icon(Icons.palette_outlined),
+                  title: l10n.designSystemTitle,
+                  onTap: () => context.push(AppRoutes.designSystem),
+                ),
+              ],
+            ],
+          ),
         );
       },
-    );
-  }
-}
-
-class _SectionHeader extends StatelessWidget {
-  const _SectionHeader(this.text);
-
-  final String text;
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsetsDirectional.fromSTEB(16, 16, 16, 4),
-      child: Text(text, style: Theme.of(context).textTheme.titleMedium),
-    );
-  }
-}
-
-class _ChoiceTile extends StatelessWidget {
-  const _ChoiceTile({
-    super.key,
-    required this.label,
-    required this.selected,
-    required this.onTap,
-  });
-
-  final String label;
-  final bool selected;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return ListTile(
-      title: Text(label),
-      selected: selected,
-      trailing: selected ? const Icon(Icons.check) : null,
-      onTap: onTap,
     );
   }
 }

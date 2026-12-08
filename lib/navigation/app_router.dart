@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -5,6 +6,7 @@ import '../features/bookmarks/presentation/bookmarks_screen.dart';
 import '../features/checklist/presentation/checklist_screen.dart';
 import '../features/counters/presentation/sai_counter_screen.dart';
 import '../features/counters/presentation/tawaf_counter_screen.dart';
+import '../features/dev/presentation/design_system_screen.dart';
 import '../features/duas/presentation/dua_categories_screen.dart';
 import '../features/duas/presentation/dua_detail_screen.dart';
 import '../features/guided_mode/presentation/guided_session_screen.dart';
@@ -14,7 +16,6 @@ import '../features/guides/presentation/hajj_types_screen.dart';
 import '../features/guides/presentation/step_detail_screen.dart';
 import '../features/guides/presentation/umrah_overview_screen.dart';
 import '../features/home/presentation/home_screen.dart';
-import '../features/more/presentation/more_hub_screen.dart';
 import '../features/onboarding/presentation/language_screen.dart';
 import '../features/progress/presentation/progress_screen.dart';
 import '../features/references/presentation/reference_detail_screen.dart';
@@ -28,7 +29,13 @@ import 'app_routes.dart';
 import 'app_shell.dart';
 
 /// Builds the router. Create it once (not inside `build`).
-GoRouter createAppRouter({String initialLocation = AppRoutes.home}) {
+///
+/// [includeDevRoutes] defaults to "not a release build", so the design
+/// system showcase never ships.
+GoRouter createAppRouter({
+  String initialLocation = AppRoutes.home,
+  bool includeDevRoutes = !kReleaseMode,
+}) {
   final GlobalKey<NavigatorState> rootKey = GlobalKey<NavigatorState>(
     debugLabel: 'root',
   );
@@ -52,88 +59,28 @@ GoRouter createAppRouter({String initialLocation = AppRoutes.home}) {
           StatefulShellBranch(
             routes: [
               GoRoute(
-                path: AppRoutes.guides,
-                builder: (_, _) => const GuidesHubScreen(),
-                routes: [
-                  GoRoute(
-                    path: 'umrah',
-                    builder: (_, _) => const UmrahOverviewScreen(),
-                  ),
-                  GoRoute(
-                    path: 'hajj',
-                    builder: (_, _) => const HajjTypesScreen(),
-                    routes: [
-                      GoRoute(
-                        path: ':type',
-                        redirect: (_, state) =>
-                            AppRoutes.hajjTypes.contains(
-                              state.pathParameters['type'],
-                            )
-                            ? null
-                            : '/not-found',
-                        builder: (_, state) => HajjOverviewScreen(
-                          type: state.pathParameters['type']!,
-                        ),
-                      ),
-                    ],
-                  ),
-                ],
+                path: AppRoutes.search,
+                builder: (_, _) => const SearchScreen(),
               ),
             ],
           ),
           StatefulShellBranch(
             routes: [
               GoRoute(
-                path: AppRoutes.duas,
-                builder: (_, _) => const DuaCategoriesScreen(),
+                path: AppRoutes.bookmarks,
+                builder: (_, _) => const BookmarksScreen(),
               ),
             ],
           ),
           StatefulShellBranch(
             routes: [
               GoRoute(
-                path: AppRoutes.tools,
-                builder: (_, _) => const ToolsHubScreen(),
+                path: AppRoutes.settings,
+                builder: (_, _) => const SettingsScreen(),
                 routes: [
-                  // Focus screens cover the bottom bar (SCREEN_FLOW §1).
-                  GoRoute(
-                    path: 'tawaf',
-                    parentNavigatorKey: rootKey,
-                    builder: (_, _) => const TawafCounterScreen(),
-                  ),
-                  GoRoute(
-                    path: 'sai',
-                    parentNavigatorKey: rootKey,
-                    builder: (_, _) => const SaiCounterScreen(),
-                  ),
-                  GoRoute(
-                    path: 'checklist',
-                    builder: (_, _) => const ChecklistScreen(),
-                  ),
-                  GoRoute(
-                    path: 'progress',
-                    builder: (_, _) => const ProgressScreen(),
-                  ),
-                ],
-              ),
-            ],
-          ),
-          StatefulShellBranch(
-            routes: [
-              GoRoute(
-                path: AppRoutes.more,
-                builder: (_, _) => const MoreHubScreen(),
-                routes: [
-                  GoRoute(
-                    path: 'bookmarks',
-                    builder: (_, _) => const BookmarksScreen(),
-                  ),
-                  GoRoute(
-                    path: 'settings',
-                    builder: (_, _) => const SettingsScreen(),
-                  ),
                   GoRoute(
                     path: 'about',
+                    parentNavigatorKey: rootKey,
                     builder: (_, _) => const AboutScreen(),
                   ),
                 ],
@@ -145,6 +92,48 @@ GoRouter createAppRouter({String initialLocation = AppRoutes.home}) {
       GoRoute(
         path: AppRoutes.onboardingLanguage,
         builder: (_, _) => const LanguageScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.guides,
+        builder: (_, _) => const GuidesHubScreen(),
+        routes: [
+          GoRoute(
+            path: 'umrah',
+            builder: (_, _) => const UmrahOverviewScreen(),
+          ),
+          GoRoute(
+            path: 'hajj',
+            builder: (_, _) => const HajjTypesScreen(),
+            routes: [
+              GoRoute(
+                path: ':type',
+                redirect: (_, state) =>
+                    AppRoutes.hajjTypes.contains(state.pathParameters['type'])
+                    ? null
+                    : '/not-found',
+                builder: (_, state) =>
+                    HajjOverviewScreen(type: state.pathParameters['type']!),
+              ),
+            ],
+          ),
+        ],
+      ),
+      GoRoute(
+        path: AppRoutes.duas,
+        builder: (_, _) => const DuaCategoriesScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.tools,
+        builder: (_, _) => const ToolsHubScreen(),
+        routes: [
+          GoRoute(path: 'tawaf', builder: (_, _) => const TawafCounterScreen()),
+          GoRoute(path: 'sai', builder: (_, _) => const SaiCounterScreen()),
+          GoRoute(
+            path: 'checklist',
+            builder: (_, _) => const ChecklistScreen(),
+          ),
+          GoRoute(path: 'progress', builder: (_, _) => const ProgressScreen()),
+        ],
       ),
       GoRoute(
         path: '/step/:id',
@@ -168,7 +157,11 @@ GoRouter createAppRouter({String initialLocation = AppRoutes.home}) {
         builder: (_, s) =>
             GuidedSessionScreen(sessionId: s.pathParameters['sessionId']!),
       ),
-      GoRoute(path: AppRoutes.search, builder: (_, _) => const SearchScreen()),
+      if (includeDevRoutes)
+        GoRoute(
+          path: AppRoutes.designSystem,
+          builder: (_, _) => const DesignSystemScreen(),
+        ),
       GoRoute(path: '/not-found', builder: (_, _) => const NotFoundScreen()),
     ],
   );

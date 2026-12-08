@@ -1,21 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
+import 'package:xajjapp/core/theme/design_tokens.dart';
 
 import 'helpers/test_app.dart';
 
 void main() {
-  testWidgets('starts on Home in Somali with 5 labelled tabs', (tester) async {
+  testWidgets('starts on Home in Somali with the 4 reference tabs', (
+    tester,
+  ) async {
     await pumpApp(tester);
 
     expect(find.byType(NavigationBar), findsOneWidget);
-    for (final String label in [
-      'Hoyga',
-      'Hagaha',
-      'Ducooyinka',
-      'Qalabka',
-      'Wax kale',
-    ]) {
+    for (final String label in ['Hoyga', 'Raadi', 'Kaydi', 'Dejin']) {
       expect(find.text(label), findsWidgets);
     }
     expect(find.textContaining('S04'), findsOneWidget);
@@ -42,6 +39,7 @@ void main() {
     expect(find.text('Home'), findsWidgets);
     final MaterialApp app = tester.widget(find.byType(MaterialApp));
     expect(app.themeMode, ThemeMode.dark);
-    expect(app.darkTheme?.brightness, Brightness.dark);
+    expect(app.darkTheme?.extension<AppPalette>()?.isDark, isTrue);
+    expect(app.theme?.textTheme.bodyLarge?.fontFamily, AppFonts.ui);
   });
 }

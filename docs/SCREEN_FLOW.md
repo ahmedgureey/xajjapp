@@ -14,12 +14,23 @@ Somali labels are placeholders for the language reviewer. Screen IDs (`S01`…) 
 ## 1. Navigation model
 
 - **Root:** `MaterialApp.router` with `go_router`.
-- **Shell:** a `StatefulShellRoute` with 5 tabs. Each tab keeps its own back stack, so switching tabs does not lose your place.
-- **Full-screen routes** (outside the shell, no bottom bar): onboarding, Guided Mode, counters, illustration viewer, search. These are the "focus" screens, and a big bottom bar would distract or invite mis-taps there.
+- **Shell:** a `StatefulShellRoute` with 4 tabs (changed from 5 in Phase 03, see §1.1). Each tab keeps its own back stack, so switching tabs does not lose your place.
+- **Full-screen routes** (outside the shell, no bottom bar): every non-tab screen — guides, duas, tools, counters, onboarding, Guided Mode, illustration viewer. Search is now a tab (Phase 03). These are the "focus" screens, and a big bottom bar would distract or invite mis-taps there.
 - **Back behaviour:** Back always goes one level up inside the current tab. Back on a tab root goes to Home. Back on Home exits the app (Android). Active counters and Guided Mode ask "Leave? Your progress is saved." before leaving.
 - **Deep links:** none from outside (offline app). Internal links between content use the same routes (`/step/:id`, `/dua/:id`, `/ref/:id`, `/topic/:id`).
 
 ### 1.1 Bottom tabs
+
+> **Changed in Phase 03 (approved 2026-12-08).** The official UI reference (`docs/design/reference_ui_showcase.png`) shows **4** tabs, not the 5 planned in Phase 01. The app now follows the reference. Guides, Duas and Tools are reached from tiles on Home and open as full-screen pages with a back button. The "More" hub (S27) is removed; About, Sources, Licences and Reviewers move under Settings. See `DESIGN_SYSTEM.md` §10.
+
+| # | Tab | Somali | Icon | Root screen |
+|---|---|---|---|---|
+| 1 | Home | Hoyga | home_outlined | S04 |
+| 2 | Search | Raadi | search | S26 |
+| 3 | Saved | Kaydi | bookmark_border | S27b |
+| 4 | Settings | Dejin | settings_outlined | S28 |
+
+<details><summary>Phase 01 plan (superseded)</summary>
 
 | # | Tab | Somali (placeholder) | Icon | Root screen |
 |---|---|---|---|---|
@@ -29,9 +40,13 @@ Somali labels are placeholders for the language reviewer. Screen IDs (`S01`…) 
 | 4 | Tools | Qalabka | touch_app | S18 |
 | 5 | More | Wax kale | more_horiz | S27 |
 
+</details>
+
 ---
 
 ## 2. Navigation hierarchy
+
+> **Phase 03 note.** The tree below is the Phase 01 plan. With the 4-tab nav (§1.1), branches 2 Guides, 3 Duas and 4 Tools hang off Home tiles as full-screen pages instead of tabs; Search is tab 2, Bookmarks tab 3, Settings tab 4 (with About, Sources, Licences, Reviewers under it). Screen IDs and content are unchanged.
 
 ```
 App start
@@ -130,17 +145,17 @@ Full-screen routes
 | S24b | Topic detail | `/topic/:id` | Ruling, explanation, evidence, scholars' difference, "ask a scholar" note | EvidencePanel | FR-SPC-02 |
 | S25 | Common mistakes | `/guides/mistakes` | List: mistake ➝ correct practice | — | FR-SPC-03 |
 | S25b | Mistake detail | `/mistake/:id` | The mistake, why, the correct practice, evidence, link to the step | EvidencePanel | FR-SPC-03 |
-| S26 | Search | `/search` | Search field (autofocus), results grouped: steps, duas, topics, mistakes, glossary | result tiles | FR-SRC |
-| S27 | More hub | `/more` | Bookmarks, Settings, About, Sources, Reviewers, Licences | NavTile | — |
-| S27b | Bookmarks | `/more/bookmarks` | Saved items grouped by type; remove | — | FR-SRC-05 |
-| S28 | Settings | `/more/settings` | Language, theme, text size, profile, transliteration, Arabic text, reduce motion, reset all | settings rows | FR-SET |
-| S28b | Language | `/more/settings/language` | Same as S02 | — | FR-SET-01 |
-| S28c | Profile | `/more/settings/profile` | Same as S03 | — | FR-SET-04 |
-| S29 | Text size & accessibility | `/more/settings/text` | Slider with 4–5 steps and live preview (Somali + Arabic sample), reduce motion, high contrast (S) | — | FR-SET-03 |
-| S30 | About | `/more/about` | App purpose, version, content version, how to report an error | — | FR-SET-08 |
-| S30b | Sources & methodology | `/more/sources` | Baseline methodology statement, Quran text source, translations, hadith editions, grading sources | — | FR-REF-06 |
-| S30c | Licences | `/more/licences` | Fonts, packages, audio, texts | `LicensePage` | — |
-| S31 | Reviewers & approval | `/more/reviewers` | Board members (if they agree to be named), the approval process, content version and date | — | RC-01 |
+| S26 | Search | `/search` (tab 2) | Search field (autofocus), results grouped: steps, duas, topics, mistakes, glossary | result tiles | FR-SRC |
+| ~~S27~~ | ~~More hub~~ (removed in Phase 03) | — | Bookmarks, Settings, About, Sources, Reviewers, Licences | NavTile | — |
+| S27b | Bookmarks | `/bookmarks` (tab 3) | Saved items grouped by type; remove | — | FR-SRC-05 |
+| S28 | Settings | `/settings` (tab 4) | Language, theme, text size, profile, transliteration, Arabic text, reduce motion, reset all | settings rows | FR-SET |
+| S28b | Language | `/settings/language` | Same as S02 | — | FR-SET-01 |
+| S28c | Profile | `/settings/profile` | Same as S03 | — | FR-SET-04 |
+| S29 | Text size & accessibility | `/settings/text` | Slider with 4–5 steps and live preview (Somali + Arabic sample), reduce motion, high contrast (S) | — | FR-SET-03 |
+| S30 | About | `/settings/about` | App purpose, version, content version, how to report an error | — | FR-SET-08 |
+| S30b | Sources & methodology | `/settings/sources` | Baseline methodology statement, Quran text source, translations, hadith editions, grading sources | — | FR-REF-06 |
+| S30c | Licences | `/settings/licences` | Fonts, packages, audio, texts | `LicensePage` | — |
+| S31 | Reviewers & approval | `/settings/reviewers` | Board members (if they agree to be named), the approval process, content version and date | — | RC-01 |
 | S32 | Glossary | `/guides/glossary` | A–Z of terms in 3 languages with short definitions | — | FR-SRC-03 |
 | S33 | Emergency info | `/tools/emergency` | Emergency numbers (to be checked), group leader name and phone (entered by the user, stored locally) | — | FR-SPC-04 |
 
@@ -281,12 +296,17 @@ Every screen must define these states:
 
 ## 8. Route table (implementation reference)
 
+Updated in Phase 03 for the 4-tab navigation. S27 (More hub) is removed.
+
 ```
 /onboarding/language        S02
 /onboarding/profile         S03
 /onboarding/welcome         S03b
 /                           S04        (tab 1)
-/guides                     S05        (tab 2)
+/search                     S26        (tab 2)
+/bookmarks                  S27b       (tab 3)
+/settings                   S28        (tab 4)
+/guides                     S05
 /guides/umrah               S06
 /guides/hajj                S07
 /guides/hajj/compare        S07b
@@ -302,28 +322,25 @@ Every screen must define these states:
 /ref/:id                    S11
 /topic/:id                  S24b
 /mistake/:id                S25b
-/duas                       S15        (tab 3)
+/duas                       S15
 /duas/c/:category           S16
 /dua/:id                    S17
-/tools                      S18        (tab 4)
+/tools                      S18
 /tools/tawaf                S19        (full screen)
 /tools/sai                  S20        (full screen)
 /tools/checklist            S21
 /tools/checklist/edit/:id?  S21b
 /tools/progress             S22
 /tools/emergency            S33
-/more                       S27        (tab 5)
-/more/bookmarks             S27b
-/more/settings              S28
-/more/settings/language     S28b
-/more/settings/profile      S28c
-/more/settings/text         S29
-/more/about                 S30
-/more/sources               S30b
-/more/licences              S30c
-/more/reviewers             S31
+/settings/language          S28b
+/settings/profile           S28c
+/settings/text              S29
+/settings/about             S30
+/settings/sources           S30b
+/settings/licences          S30c
+/settings/reviewers         S31
+/dev/design-system          —          (debug/profile builds only)
 /illustration/:id           S12        (full screen)
 /guided/:sessionId          S13        (full screen)
 /guided/:sessionId/done     S14        (full screen)
-/search                     S26        (full screen)
 ```

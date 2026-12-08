@@ -13,21 +13,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get appTitle => 'Hagaha Xajka iyo Cumrada';
 
   @override
-  String get tabHome => 'Hoyga';
-
-  @override
-  String get tabGuides => 'Hagaha';
-
-  @override
-  String get tabDuas => 'Ducooyinka';
-
-  @override
-  String get tabTools => 'Qalabka';
-
-  @override
-  String get tabMore => 'Wax kale';
-
-  @override
   String placeholderNotice(String screenId) {
     return 'Shaashad ku meel gaar ah ($screenId). Naqshadda kama dambaysta ah waxay iman doontaa weji dambe.';
   }
@@ -57,4 +42,110 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get pageNotFound => 'Boggan lama helin.';
+
+  @override
+  String get navHome => 'Hoyga';
+
+  @override
+  String get navSearch => 'Raadi';
+
+  @override
+  String get navBookmarks => 'Kaydi';
+
+  @override
+  String get navSettings => 'Dejin';
+
+  @override
+  String get back => 'Dib u noqo';
+
+  @override
+  String progressLabel(int done, int total, int percent) {
+    return 'Horumarka: $done / $total ($percent%)';
+  }
+
+  @override
+  String stepNumber(int number) {
+    return 'Tallaabada $number';
+  }
+
+  @override
+  String get stepDone => 'La dhammeeyay';
+
+  @override
+  String get stepNotDone => 'Lama dhammayn';
+
+  @override
+  String get howToDoIt => 'Sida loo sameeyo';
+
+  @override
+  String get evidenceTitle => 'Daliilka';
+
+  @override
+  String get correctWay => 'Habka saxda ah';
+
+  @override
+  String get wrongWay => 'Habka khaldan';
+
+  @override
+  String get draftNotReviewed => 'QABYO — LAMA HUBIN';
+
+  @override
+  String get audioPlay => 'Daar';
+
+  @override
+  String get audioPause => 'Jooji';
+
+  @override
+  String get audioPrevious => 'Kii hore';
+
+  @override
+  String get audioNext => 'Kan xiga';
+
+  @override
+  String audioSpeed(String speed) {
+    return 'Xawaaraha $speed';
+  }
+
+  @override
+  String get counterIncrease => 'Ku dar hal wareeg';
+
+  @override
+  String get counterDecrease => 'Ka jar hal wareeg';
+
+  @override
+  String get counterReset => 'Dib u bilow';
+
+  @override
+  String counterValue(int count, int total) {
+    return '$count ka mid ah $total';
+  }
+
+  @override
+  String get searchHint => 'Raadi…';
+
+  @override
+  String get clearSearch => 'Tirtir';
+
+  @override
+  String get dialogCancel => 'Ka noqo';
+
+  @override
+  String get dialogConfirm => 'Haa';
+
+  @override
+  String get errorTitle => 'Wax baa khaldamay';
+
+  @override
+  String get retry => 'Isku day mar kale';
+
+  @override
+  String get emptyTitle => 'Wax lama helin';
+
+  @override
+  String pageIndicator(int current, int total) {
+    return 'Bogga $current ee $total';
+  }
+
+  @override
+  String get designSystemTitle => 'Nidaamka naqshadda (dev)';
 }

@@ -1,20 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/theme/design_tokens.dart';
 import '../../l10n/l10n.dart';
+import 'app_list_card.dart';
+import 'app_top_bar.dart';
 
-/// A link shown on a placeholder screen.
-/// [switchTab] uses `go` (change tab); otherwise `push` (keep back stack).
+/// A link shown on a placeholder screen. Always pushes, so Back works.
 class PlaceholderLink {
-  const PlaceholderLink(this.label, this.location, {this.switchTab = false});
+  const PlaceholderLink(this.label, this.location);
 
   final String label;
   final String location;
-  final bool switchTab;
 }
 
-/// Temporary screen used in Phase 02 to test navigation.
-/// Replaced feature by feature from Phase 08 onward.
+/// Temporary screen used to test navigation (Phase 02). Uses the design
+/// system components; replaced feature by feature from Phase 08 onward.
 class PlaceholderScreen extends StatelessWidget {
   const PlaceholderScreen({
     super.key,
@@ -32,28 +33,33 @@ class PlaceholderScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(title)),
-      body: ListView(
-        padding: const EdgeInsets.symmetric(vertical: 16),
-        children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Text(
-              context.l10n.placeholderNotice(screenId),
-              style: Theme.of(context).textTheme.bodyLarge,
-            ),
+      appBar: AppTopBar(title: title),
+      body: SafeArea(
+        top: false,
+        child: ListView(
+          padding: const EdgeInsetsDirectional.fromSTEB(
+            AppSpacing.screen,
+            AppSpacing.xs,
+            AppSpacing.screen,
+            AppSpacing.xl,
           ),
-          const SizedBox(height: 8),
-          ...children,
-          for (final PlaceholderLink link in links)
-            ListTile(
-              title: Text(link.label),
-              trailing: const Icon(Icons.chevron_right),
-              onTap: () => link.switchTab
-                  ? context.go(link.location)
-                  : context.push(link.location),
+          children: [
+            Text(
+              context.l10n.placeholderNotice(screenId),
+              style: Theme.of(context).textTheme.bodyMedium,
             ),
-        ],
+            const SizedBox(height: AppSpacing.md),
+            ...children,
+            for (final PlaceholderLink link in links)
+              Padding(
+                padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+                child: AppListCard(
+                  title: link.label,
+                  onTap: () => context.push(link.location),
+                ),
+              ),
+          ],
+        ),
       ),
     );
   }
