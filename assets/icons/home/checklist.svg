@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Travel checklist: suitcase with a check mark -->
+  <path d="M18 15v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/>
+  <rect x="7" y="15" width="34" height="25" rx="4"/>
+  <path d="M13 40v3M35 40v3"/>
+  <path d="M17 27.5l4.5 4.5 9.5-9.5" stroke="#C5A46D" stroke-width="2.8"/>
+</svg>

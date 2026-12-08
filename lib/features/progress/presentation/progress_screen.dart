@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../l10n/l10n.dart';
+
 import '../../../shared/widgets/placeholder_screen.dart';
 
 /// S22 placeholder (Phase 02). See docs/SCREEN_FLOW.md.
@@ -8,9 +10,9 @@ class ProgressScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const PlaceholderScreen(
+    return PlaceholderScreen(
       screenId: 'S22',
-      title: 'My progress',
+      title: context.l10n.screenProgress,
       links: [],
     );
   }

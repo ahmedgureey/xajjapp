@@ -7,23 +7,31 @@ import 'package:flutter/painting.dart';
 abstract final class AppColors {
   // Brand
   static const Color green700 = Color(
-    0xFF1B5B3C,
-  ); // primary (Xaj tile, main buttons)
-  static const Color green800 = Color(0xFF134630); // pressed primary
-  static const Color green600 = Color(0xFF2E7A50); // primary in dark mode
+    0xFF123D32,
+  ); // brand primary (owner palette 2026-12-08)
+  static const Color green800 = Color(0xFF0C2B23); // pressed primary
+  static const Color green600 = Color(
+    0xFF24634F,
+  ); // brand secondary; primary in dark mode
   static const Color green300 = Color(0xFF8CCFA6); // green text/icons on dark
-  static const Color green50 = Color(0xFFE5F0E8); // primary container (light)
+  /// Dark green scrim over hero artwork, for text on images.
+  static const Color scrim = Color(0xFF0B231D);
+  static const Color green50 = Color(0xFFE6EFEA); // primary container (light)
   static const Color gold600 = Color(
-    0xFFB0832F,
-  ); // accent (+ button, rings, pins)
+    0xFFC5A46D,
+  ); // brand accent; decorative or with dark text
   static const Color gold700 = Color(0xFF8A6420); // accent text/icons on light
-  static const Color gold300 = Color(0xFFD9B66B); // accent on dark
+  static const Color gold300 = Color(0xFFC5A46D); // accent on dark
   static const Color gold100 = Color(0xFFF3EAD3); // Cumro tile (light)
   static const Color gold200 = Color(0xFFE7CB95); // Cumro tile (dark mode)
 
   // Neutrals — light
-  static const Color cream50 = Color(0xFFF7F3EA); // screen background
-  static const Color white = Color(0xFFFFFDF8); // cards
+  static const Color cream50 = Color(
+    0xFFF7F5EF,
+  ); // screen background (owner palette)
+  static const Color white = Color(
+    0xFFFFFFFF,
+  ); // cards / surface (owner palette)
   static const Color cream100 = Color(
     0xFFEFEADF,
   ); // search field, segmented track
@@ -31,7 +39,7 @@ abstract final class AppColors {
   static const Color sand300 = Color(
     0xFFC9BEA7,
   ); // strong borders, unchecked boxes
-  static const Color ink900 = Color(0xFF1E2A23); // primary text
+  static const Color ink900 = Color(0xFF202B27); // primary text (owner palette)
   static const Color ink600 = Color(0xFF545E58); // secondary text
   static const Color grey600 = Color(
     0xFF5F6963,

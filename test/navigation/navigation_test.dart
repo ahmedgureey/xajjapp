@@ -17,7 +17,6 @@ void main() {
       'Raadi': 'S26',
       'Kaydi': 'S27b',
       'Dejin': 'S28',
-      'Hoyga': 'S04',
     };
     for (final MapEntry<String, String> entry in tabToScreen.entries) {
       await tester.tap(_tab(entry.key));
@@ -28,6 +27,9 @@ void main() {
         reason: entry.key,
       );
     }
+    await tester.tap(_tab('Hoyga'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('home-screen')), findsOneWidget);
   });
 
   testWidgets('content screens open full screen with a back button', (
@@ -35,14 +37,14 @@ void main() {
   ) async {
     await pumpApp(tester);
 
-    await tester.tap(find.text('Umrah'));
+    await tester.tap(find.byKey(const ValueKey('home-umrah')));
     await tester.pumpAndSettle();
     expect(find.textContaining('S06'), findsOneWidget);
     expect(find.byType(NavigationBar), findsNothing);
 
     await tester.tap(find.byTooltip('Dib u noqo'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('S04'), findsOneWidget);
+    expect(find.byKey(const ValueKey('home-screen')), findsOneWidget);
     expect(find.byType(NavigationBar), findsOneWidget);
   });
 
@@ -67,7 +69,7 @@ void main() {
 
   testWidgets('a valid Hajj type opens', (tester) async {
     await pumpApp(tester, initialLocation: '/guides/hajj/qiran');
-    expect(find.text('Hajj: qiran'), findsOneWidget);
+    expect(find.text('Xajka Qiraan'), findsWidgets);
   });
 
   testWidgets('an unknown Hajj type shows not found', (tester) async {

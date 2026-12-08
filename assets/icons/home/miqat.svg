@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Miqat: location marker with a pilgrim in ihram (cloth over the left shoulder) -->
+  <path d="M24 45s-14-12.4-14-24a14 14 0 0 1 28 0c0 11.6-14 24-14 24z"/>
+  <circle cx="24" cy="14.2" r="2.8"/>
+  <path d="M18.4 29c0-5 2.4-8.6 5.6-8.6s5.6 3.6 5.6 8.6z" fill="#C5A46D" stroke="none" opacity="0.35"/>
+  <path d="M18.4 29c0-5 2.4-8.6 5.6-8.6s5.6 3.6 5.6 8.6z"/>
+  <path d="M20.6 21.6l7.6 7" stroke="#C5A46D"/>
+</svg>

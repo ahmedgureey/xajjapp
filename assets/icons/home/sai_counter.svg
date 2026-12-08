@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Sa'i counter: the hills of Safa and Marwah with the walk between them, both ways -->
+  <path d="M3 36c2.2-6.5 5-10 8-10s5.8 3.5 8 10z" fill="#C5A46D" stroke="none" opacity="0.9"/>
+  <path d="M29 36c2.2-6.5 5-10 8-10s5.8 3.5 8 10z" fill="#C5A46D" stroke="none" opacity="0.9"/>
+  <path d="M3 36c2.2-6.5 5-10 8-10s5.8 3.5 8 10M29 36c2.2-6.5 5-10 8-10s5.8 3.5 8 10"/>
+  <path d="M3 41h42"/>
+  <path d="M15 17h18"/>
+  <path d="M29.5 13.5L33 17l-3.5 3.5M18.5 13.5L15 17l3.5 3.5"/>
+</svg>

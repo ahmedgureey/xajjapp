@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../l10n/l10n.dart';
+
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/placeholder_screen.dart';
 
@@ -9,14 +11,17 @@ class ToolsHubScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const PlaceholderScreen(
+    return PlaceholderScreen(
       screenId: 'S18',
-      title: 'Tools',
+      title: context.l10n.screenTools,
       links: [
-        PlaceholderLink('Tawaf counter', AppRoutes.tawafCounter),
-        PlaceholderLink("Sa'i counter", AppRoutes.saiCounter),
-        PlaceholderLink('Checklist', AppRoutes.checklist),
-        PlaceholderLink('My progress', AppRoutes.progress),
+        PlaceholderLink(
+          context.l10n.screenTawafCounter,
+          AppRoutes.tawafCounter,
+        ),
+        PlaceholderLink(context.l10n.screenSaiCounter, AppRoutes.saiCounter),
+        PlaceholderLink(context.l10n.screenChecklist, AppRoutes.checklist),
+        PlaceholderLink(context.l10n.screenProgress, AppRoutes.progress),
       ],
     );
   }

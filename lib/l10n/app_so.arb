@@ -217,5 +217,224 @@
   "designSystemTitle": "Nidaamka naqshadda (dev)",
   "@designSystemTitle": {
     "description": "Dev-only showcase title."
+  },
+  "screenHome": "Hoyga",
+  "@screenHome": {
+    "description": "Screen title: Home (S04)."
+  },
+  "screenGuides": "Hagaha",
+  "@screenGuides": {
+    "description": "Screen title: Guides hub (S05)."
+  },
+  "screenUmrah": "Cumrada",
+  "@screenUmrah": {
+    "description": "Screen title: Umrah overview (S06)."
+  },
+  "screenHajj": "Xajka",
+  "@screenHajj": {
+    "description": "Screen title: Hajj (S07 entry)."
+  },
+  "screenHajjTypes": "Noocyada Xajka",
+  "@screenHajjTypes": {
+    "description": "Screen title: Hajj types (S07)."
+  },
+  "hajjTypeTitle": "{type, select, tamattu{Xajka Tamattuc} qiran{Xajka Qiraan} ifrad{Xajka Ifraad} other{Xajka}}",
+  "@hajjTypeTitle": {
+    "description": "Name of a Hajj type. Terminology pending religious and language review.",
+    "placeholders": {
+      "type": {
+        "type": "String",
+        "example": "tamattu"
+      }
+    }
+  },
+  "screenDuas": "Ducooyinka",
+  "@screenDuas": {
+    "description": "Screen title: Duas (S15)."
+  },
+  "screenTools": "Qalabka",
+  "@screenTools": {
+    "description": "Screen title: Tools hub (S18)."
+  },
+  "screenTawafCounter": "Tiriyaha Dawaafka",
+  "@screenTawafCounter": {
+    "description": "Screen title: Tawaf counter (S19)."
+  },
+  "screenSaiCounter": "Tiriyaha Saciga",
+  "@screenSaiCounter": {
+    "description": "Screen title: Sa'i counter (S20)."
+  },
+  "screenChecklist": "Liiska diyaargarowga",
+  "@screenChecklist": {
+    "description": "Screen title: Travel checklist (S21)."
+  },
+  "screenProgress": "Horumarkayga",
+  "@screenProgress": {
+    "description": "Screen title: My progress (S22)."
+  },
+  "screenSearch": "Raadi",
+  "@screenSearch": {
+    "description": "Screen title: Search (S26)."
+  },
+  "screenBookmarks": "Waxa aan kaydiyey",
+  "@screenBookmarks": {
+    "description": "Screen title: Saved items (S27b)."
+  },
+  "screenLanguage": "Dooro luqadda",
+  "@screenLanguage": {
+    "description": "Screen title: Choose language (S02)."
+  },
+  "screenAbout": "Ku saabsan",
+  "@screenAbout": {
+    "description": "Screen title: About (S30)."
+  },
+  "screenStep": "Tallaabo: {id}",
+  "@screenStep": {
+    "description": "Placeholder title for a step screen; id is a temporary content id.",
+    "placeholders": {
+      "id": {
+        "type": "String",
+        "example": "sample_step"
+      }
+    }
+  },
+  "screenDua": "Duco: {id}",
+  "@screenDua": {
+    "description": "Placeholder title for a dua screen; id is a temporary content id.",
+    "placeholders": {
+      "id": {
+        "type": "String",
+        "example": "sample_dua"
+      }
+    }
+  },
+  "screenReference": "Tixraac: {id}",
+  "@screenReference": {
+    "description": "Placeholder title for a reference screen.",
+    "placeholders": {
+      "id": {
+        "type": "String",
+        "example": "sample_ref"
+      }
+    }
+  },
+  "screenTopic": "Mawduuc: {id}",
+  "@screenTopic": {
+    "description": "Placeholder title for a topic screen.",
+    "placeholders": {
+      "id": {
+        "type": "String",
+        "example": "sample_topic"
+      }
+    }
+  },
+  "screenGuidedSession": "Hagid tallaabo-tallaabo: {id}",
+  "@screenGuidedSession": {
+    "description": "Placeholder title for a guided session screen.",
+    "placeholders": {
+      "id": {
+        "type": "String",
+        "example": "sample_session"
+      }
+    }
+  },
+  "linkOnboardingLanguage": "Bilowga: luqadda",
+  "@linkOnboardingLanguage": {
+    "description": "Placeholder link to the onboarding language screen."
+  },
+  "sampleStep": "Tallaabo (tusaale)",
+  "@sampleStep": {
+    "description": "Placeholder link to a sample step."
+  },
+  "sampleDua": "Duco (tusaale)",
+  "@sampleDua": {
+    "description": "Placeholder link to a sample dua."
+  },
+  "sampleReference": "Tixraac (tusaale)",
+  "@sampleReference": {
+    "description": "Placeholder link to a sample reference."
+  },
+  "sampleTopic": "Mawduuc (tusaale)",
+  "@sampleTopic": {
+    "description": "Placeholder link to a sample topic."
+  },
+  "sampleGuidedSession": "Hagid (tusaale)",
+  "@sampleGuidedSession": {
+    "description": "Placeholder link to a sample guided session."
+  },
+  "aboutContentChannel": "Kanaalka nuxurka: {channel}",
+  "@aboutContentChannel": {
+    "description": "About screen: content channel (dev, staging or prod).",
+    "placeholders": {
+      "channel": {
+        "type": "String",
+        "example": "prod"
+      }
+    }
+  },
+  "languageSomali": "Soomaali",
+  "@languageSomali": {
+    "description": "Name of the Somali language in the current UI language."
+  },
+  "languageEnglish": "Ingiriisi",
+  "@languageEnglish": {
+    "description": "Name of the English language in the current UI language."
+  },
+  "languageArabic": "Carabi",
+  "@languageArabic": {
+    "description": "Name of the Arabic language in the current UI language."
+  },
+  "languageSelectorHint": "Dooro luqadda aad rabto. Isla markiiba way is beddeshaa.",
+  "@languageSelectorHint": {
+    "description": "Short help text above the language list."
+  },
+  "percentValue": "{percent}%",
+  "@percentValue": {
+    "description": "A percentage value.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "progressRingSemantics": "{label}: {percent}%, {done} ka mid ah {total}",
+  "@progressRingSemantics": {
+    "description": "Screen reader label for a progress ring.",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      },
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "stepCount": "{count, plural, =0{Tallaabo ma jirto} =1{1 tallaabo} other{{count} tallaabo}}",
+  "@stepCount": {
+    "description": "Number of steps.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roundsLeft": "{count, plural, =0{Wareeg kale ma harin} =1{Hal wareeg ayaa haray} other{{count} wareeg ayaa haray}}",
+  "@roundsLeft": {
+    "description": "Counter: rounds still to do (read by screen readers).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeProgressHint": "Eeg tallaabooyinka aad dhammaysay",
+  "@homeProgressHint": {
+    "description": "Home banner under \"My progress\"."
   }
 }

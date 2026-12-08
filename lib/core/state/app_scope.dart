@@ -1,15 +1,23 @@
 import 'package:flutter/widgets.dart';
 
 import '../data/asset_json_loader.dart';
+import '../storage/preferences_store.dart';
 import 'settings_controller.dart';
 
 /// App-wide services created once in `bootstrap()`.
 /// More controllers (progress, bookmarks, counters …) join in Phase 07.
 class AppServices {
-  const AppServices({required this.settings, required this.jsonLoader});
+  const AppServices({
+    required this.settings,
+    required this.jsonLoader,
+    required this.store,
+  });
 
   final SettingsController settings;
   final AssetJsonLoader jsonLoader;
+
+  /// Local key-value storage (settings, progress, bookmarks …).
+  final PreferencesStore store;
 }
 
 /// Exposes [AppServices] to the widget tree without a third-party package

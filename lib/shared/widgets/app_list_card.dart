@@ -19,6 +19,8 @@ class AppListCard extends StatelessWidget {
     this.selected = false,
     this.showChevron = true,
     this.trailing,
+    this.titleLocale,
+    this.isSingleChoice = false,
   });
 
   final String title;
@@ -34,6 +36,15 @@ class AppListCard extends StatelessWidget {
   final bool showChevron;
   final Widget? trailing;
 
+  /// Language of [title] when it differs from the UI language (e.g. the
+  /// Arabic name "العربية" in a Somali list), for correct shaping and
+  /// screen-reader pronunciation.
+  final Locale? titleLocale;
+
+  /// Part of a pick-one list (language, theme): screen readers announce
+  /// the row as selected or not selected.
+  final bool isSingleChoice;
+
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
@@ -43,6 +54,8 @@ class AppListCard extends StatelessWidget {
 
     return AppSurface(
       onTap: onTap,
+      semanticSelected: isSingleChoice ? selected : null,
+      inMutuallyExclusiveGroup: isSingleChoice ? true : null,
       color: selected ? p.primary : null,
       borderColor: selected ? p.primary : null,
       padding: const EdgeInsetsDirectional.symmetric(
@@ -69,7 +82,11 @@ class AppListCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(title, style: t.titleMedium!.copyWith(color: fg)),
+                  Text(
+                    title,
+                    locale: titleLocale,
+                    style: t.titleMedium!.copyWith(color: fg),
+                  ),
                   if (subtitle != null)
                     Text(
                       subtitle!,

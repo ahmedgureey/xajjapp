@@ -28,6 +28,12 @@ abstract final class AppIcons {
   static const IconData checklist =
       Icons.fact_check_outlined; // Liis-diyaargarow
   static const IconData guided = Icons.flag_outlined; // Guided mode
+  static const IconData hajj = Icons.terrain_outlined; // Arafat
+  static const IconData tools = Icons.grid_view_rounded;
+  static const IconData tawafCounter = Icons.exposure_plus_1_rounded;
+  static const IconData saiCounter = Icons.directions_walk_rounded;
+  static const IconData progress = Icons.insights_rounded;
+  static const IconData offline = Icons.cloud_off_rounded;
   static const IconData location = Icons.location_on_outlined; // Miqat pins
   static const IconData language = Icons.language_rounded;
   static const IconData theme = Icons.dark_mode_outlined;

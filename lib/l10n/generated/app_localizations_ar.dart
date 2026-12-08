@@ -148,4 +148,163 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get designSystemTitle => 'نظام التصميم (للمطورين)';
+
+  @override
+  String get screenHome => 'الرئيسية';
+
+  @override
+  String get screenGuides => 'الأدلة';
+
+  @override
+  String get screenUmrah => 'العمرة';
+
+  @override
+  String get screenHajj => 'الحج';
+
+  @override
+  String get screenHajjTypes => 'أنواع الحج';
+
+  @override
+  String hajjTypeTitle(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'حج التمتع',
+      'qiran': 'حج القِران',
+      'ifrad': 'حج الإفراد',
+      'other': 'الحج',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get screenDuas => 'الأدعية';
+
+  @override
+  String get screenTools => 'الأدوات';
+
+  @override
+  String get screenTawafCounter => 'عدّاد الطواف';
+
+  @override
+  String get screenSaiCounter => 'عدّاد السعي';
+
+  @override
+  String get screenChecklist => 'قائمة التجهيز';
+
+  @override
+  String get screenProgress => 'تقدّمي';
+
+  @override
+  String get screenSearch => 'البحث';
+
+  @override
+  String get screenBookmarks => 'المحفوظات';
+
+  @override
+  String get screenLanguage => 'اختر اللغة';
+
+  @override
+  String get screenAbout => 'حول التطبيق';
+
+  @override
+  String screenStep(String id) {
+    return 'خطوة: $id';
+  }
+
+  @override
+  String screenDua(String id) {
+    return 'دعاء: $id';
+  }
+
+  @override
+  String screenReference(String id) {
+    return 'مرجع: $id';
+  }
+
+  @override
+  String screenTopic(String id) {
+    return 'موضوع: $id';
+  }
+
+  @override
+  String screenGuidedSession(String id) {
+    return 'جلسة إرشاد: $id';
+  }
+
+  @override
+  String get linkOnboardingLanguage => 'البداية: اللغة';
+
+  @override
+  String get sampleStep => 'خطوة (مثال)';
+
+  @override
+  String get sampleDua => 'دعاء (مثال)';
+
+  @override
+  String get sampleReference => 'مرجع (مثال)';
+
+  @override
+  String get sampleTopic => 'موضوع (مثال)';
+
+  @override
+  String get sampleGuidedSession => 'جلسة إرشاد (مثال)';
+
+  @override
+  String aboutContentChannel(String channel) {
+    return 'قناة المحتوى: $channel';
+  }
+
+  @override
+  String get languageSomali => 'الصومالية';
+
+  @override
+  String get languageEnglish => 'الإنجليزية';
+
+  @override
+  String get languageArabic => 'العربية';
+
+  @override
+  String get languageSelectorHint => 'اختر لغتك. يتغيّر التطبيق فورًا.';
+
+  @override
+  String percentValue(int percent) {
+    return '$percent٪';
+  }
+
+  @override
+  String progressRingSemantics(String label, int percent, int done, int total) {
+    return '$label: $percent٪، $done من $total';
+  }
+
+  @override
+  String stepCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count خطوة',
+      many: '$count خطوة',
+      few: '$count خطوات',
+      two: 'خطوتان',
+      one: 'خطوة واحدة',
+      zero: 'لا توجد خطوات',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String roundsLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'بقي $count شوط',
+      many: 'بقي $count شوطًا',
+      few: 'بقيت $count أشواط',
+      two: 'بقي شوطان',
+      one: 'بقي شوط واحد',
+      zero: 'لم يبقَ أي شوط',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeProgressHint => 'اطّلع على الخطوات التي أكملتها';
 }

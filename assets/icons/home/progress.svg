@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Progress: circular progress ring with a check -->
+  <circle cx="24" cy="24" r="17" opacity="0.25" stroke-width="4.5"/>
+  <path d="M24 7a17 17 0 1 1-16.2 22.2" stroke="#C5A46D" stroke-width="4.5"/>
+  <path d="M17.5 24.5l4.5 4.5 8.5-8.5" stroke-width="2.8"/>
+</svg>

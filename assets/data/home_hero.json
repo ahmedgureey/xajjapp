@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hero_quran_3_97",
+  "type": "quran",
+  "surah": 3,
+  "ayahFrom": 97,
+  "ayahTo": 97,
+  "partial": true,
+  "textAr": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا",
+  "referenceAr": "آل عمران: ٩٧",
+  "source": {
+    "kind": "owner_provided",
+    "note": "Text supplied word for word by the project owner on 2026-12-08 for the Home hero. Shown unchanged. To be checked against the approved Quran text source (content track C1) by the religious board."
+  },
+  "review": {
+    "status": "owner_approved",
+    "boardVerified": false
+  },
+  "translations": {}
+}

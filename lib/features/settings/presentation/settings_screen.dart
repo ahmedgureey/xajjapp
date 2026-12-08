@@ -2,7 +2,6 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../core/constants/app_locales.dart';
 import '../../../core/state/app_scope.dart';
 import '../../../core/state/settings_controller.dart';
 import '../../../core/theme/design_tokens.dart';
@@ -43,18 +42,10 @@ class SettingsScreen extends StatelessWidget {
                 style: Theme.of(context).textTheme.bodyMedium,
               ),
               SectionHeader(title: l10n.settingsLanguage),
-              for (final Locale locale in AppLocales.all)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: AppSpacing.sm),
-                  child: AppListCard(
-                    key: ValueKey('locale-${locale.languageCode}'),
-                    leading: const Icon(AppIcons.language),
-                    title: AppLocales.nativeNames[locale.languageCode]!,
-                    selected:
-                        settings.locale.languageCode == locale.languageCode,
-                    onTap: () => settings.setLocale(locale.languageCode),
-                  ),
-                ),
+              LanguageSelector(
+                selectedCode: settings.locale.languageCode,
+                onSelected: settings.setLocale,
+              ),
               SectionHeader(title: l10n.settingsTheme),
               for (final MapEntry<ThemeMode, String> entry
                   in themeLabels.entries)
@@ -65,13 +56,15 @@ class SettingsScreen extends StatelessWidget {
                     leading: const Icon(AppIcons.theme),
                     title: entry.value,
                     selected: settings.themeMode == entry.key,
+                    isSingleChoice: true,
+                    showChevron: false,
                     onTap: () => settings.setThemeMode(entry.key),
                   ),
                 ),
               const SizedBox(height: AppSpacing.md),
               AppListCard(
                 leading: const Icon(AppIcons.about),
-                title: 'About',
+                title: l10n.screenAbout,
                 onTap: () => context.push(AppRoutes.about),
               ),
               if (!kReleaseMode) ...[

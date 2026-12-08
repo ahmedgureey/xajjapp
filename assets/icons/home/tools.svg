@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Pilgrimage tools: compass for direction with tool marks -->
+  <circle cx="24" cy="24" r="18"/>
+  <path d="M24 9v3M24 36v3M9 24h3M36 24h3" opacity="0.6"/>
+  <path d="M29.5 18.5l-3.4 7.6-7.6 3.4 3.4-7.6z" fill="#C5A46D" stroke="#C5A46D"/>
+  <circle cx="24" cy="24" r="1.6" fill="currentColor" stroke="none"/>
+</svg>

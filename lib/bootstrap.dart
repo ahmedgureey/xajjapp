@@ -12,7 +12,11 @@ Future<AppServices> bootstrap({PreferencesStore? store}) async {
   _registerFontLicenses();
   final PreferencesStore prefs = store ?? await SharedPreferencesStore.create();
   final SettingsController settings = SettingsController(prefs)..load();
-  return AppServices(settings: settings, jsonLoader: AssetJsonLoader());
+  return AppServices(
+    settings: settings,
+    jsonLoader: AssetJsonLoader(),
+    store: prefs,
+  );
 }
 
 /// Bundled fonts are SIL OFL 1.1; their licences appear on the Licences page.

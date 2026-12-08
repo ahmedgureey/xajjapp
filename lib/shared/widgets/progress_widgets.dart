@@ -62,8 +62,9 @@ class ProgressRing extends StatelessWidget {
     final TextTheme t = Theme.of(context).textTheme;
     final int percent = _percent(done, total);
     final Color color = tone == ProgressTone.green ? p.success : p.gold;
+    final AppLocalizations l10n = context.l10n;
     return Semantics(
-      label: '$label $percent%, $done / $total',
+      label: l10n.progressRingSemantics(label, percent, done, total),
       excludeSemantics: true,
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -88,7 +89,7 @@ class ProgressRing extends StatelessWidget {
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Text(label, style: t.titleMedium),
-                        Text('$percent%', style: t.titleLarge),
+                        Text(l10n.percentValue(percent), style: t.titleLarge),
                       ],
                     ),
                   ),

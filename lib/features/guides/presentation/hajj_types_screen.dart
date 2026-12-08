@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../l10n/l10n.dart';
+
 import '../../../shared/widgets/placeholder_screen.dart';
 
 /// S07 placeholder (Phase 02). See docs/SCREEN_FLOW.md.
@@ -8,13 +10,22 @@ class HajjTypesScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const PlaceholderScreen(
+    return PlaceholderScreen(
       screenId: 'S07',
-      title: 'Hajj types',
+      title: context.l10n.screenHajjTypes,
       links: [
-        PlaceholderLink("Tamattu'", '/guides/hajj/tamattu'),
-        PlaceholderLink('Qiraan', '/guides/hajj/qiran'),
-        PlaceholderLink('Ifraad', '/guides/hajj/ifrad'),
+        PlaceholderLink(
+          context.l10n.hajjTypeTitle('tamattu'),
+          '/guides/hajj/tamattu',
+        ),
+        PlaceholderLink(
+          context.l10n.hajjTypeTitle('qiran'),
+          '/guides/hajj/qiran',
+        ),
+        PlaceholderLink(
+          context.l10n.hajjTypeTitle('ifrad'),
+          '/guides/hajj/ifrad',
+        ),
       ],
     );
   }

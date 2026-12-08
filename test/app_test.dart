@@ -15,7 +15,7 @@ void main() {
     for (final String label in ['Hoyga', 'Raadi', 'Kaydi', 'Dejin']) {
       expect(find.text(label), findsWidgets);
     }
-    expect(find.textContaining('S04'), findsOneWidget);
+    expect(find.byKey(const ValueKey('home-screen')), findsOneWidget);
     expect(directionOf(tester, find.byType(NavigationBar)), TextDirection.ltr);
   });
 

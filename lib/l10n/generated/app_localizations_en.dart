@@ -148,4 +148,158 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get designSystemTitle => 'Design system (dev)';
+
+  @override
+  String get screenHome => 'Home';
+
+  @override
+  String get screenGuides => 'Guides';
+
+  @override
+  String get screenUmrah => 'Umrah';
+
+  @override
+  String get screenHajj => 'Hajj';
+
+  @override
+  String get screenHajjTypes => 'Hajj types';
+
+  @override
+  String hajjTypeTitle(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'Tamattu\' Hajj',
+      'qiran': 'Qiran Hajj',
+      'ifrad': 'Ifrad Hajj',
+      'other': 'Hajj',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get screenDuas => 'Duas';
+
+  @override
+  String get screenTools => 'Tools';
+
+  @override
+  String get screenTawafCounter => 'Tawaf counter';
+
+  @override
+  String get screenSaiCounter => 'Sa\'i counter';
+
+  @override
+  String get screenChecklist => 'Checklist';
+
+  @override
+  String get screenProgress => 'My progress';
+
+  @override
+  String get screenSearch => 'Search';
+
+  @override
+  String get screenBookmarks => 'Saved';
+
+  @override
+  String get screenLanguage => 'Choose language';
+
+  @override
+  String get screenAbout => 'About';
+
+  @override
+  String screenStep(String id) {
+    return 'Step: $id';
+  }
+
+  @override
+  String screenDua(String id) {
+    return 'Dua: $id';
+  }
+
+  @override
+  String screenReference(String id) {
+    return 'Reference: $id';
+  }
+
+  @override
+  String screenTopic(String id) {
+    return 'Topic: $id';
+  }
+
+  @override
+  String screenGuidedSession(String id) {
+    return 'Guided session: $id';
+  }
+
+  @override
+  String get linkOnboardingLanguage => 'Onboarding: language';
+
+  @override
+  String get sampleStep => 'Step (sample)';
+
+  @override
+  String get sampleDua => 'Dua (sample)';
+
+  @override
+  String get sampleReference => 'Reference (sample)';
+
+  @override
+  String get sampleTopic => 'Topic (sample)';
+
+  @override
+  String get sampleGuidedSession => 'Guided session (sample)';
+
+  @override
+  String aboutContentChannel(String channel) {
+    return 'Content channel: $channel';
+  }
+
+  @override
+  String get languageSomali => 'Somali';
+
+  @override
+  String get languageEnglish => 'English';
+
+  @override
+  String get languageArabic => 'Arabic';
+
+  @override
+  String get languageSelectorHint =>
+      'Choose your language. It changes right away.';
+
+  @override
+  String percentValue(int percent) {
+    return '$percent%';
+  }
+
+  @override
+  String progressRingSemantics(String label, int percent, int done, int total) {
+    return '$label: $percent%, $done of $total';
+  }
+
+  @override
+  String stepCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count steps',
+      one: '1 step',
+      zero: 'No steps',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String roundsLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rounds left',
+      one: '1 round left',
+      zero: 'No rounds left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeProgressHint => 'See the steps you have completed';
 }

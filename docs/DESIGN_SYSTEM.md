@@ -33,6 +33,8 @@ Raw colours live in `AppColors` (`app_colors.dart`). Widgets never use `AppColor
 | green700 | `#1B5B3C` | **brand primary** (sampled from reference) |
 | green600 | `#2E7A50` | dark-mode primary |
 | green300 | `#8CCFA6` | dark-mode green text |
+| heroGreen | `#2F8954` | Home header card, banner and grid icons (owner choice, 2026-12-08) |
+| heroGreenDeep | `#246F43` | small-text pills on the Home header |
 | green50 | `#E5F0E8` | green tint |
 | gold700 | `#8A6420` | gold text on light |
 | gold600 | `#B0832F` | **brand gold** (sampled ~`#AB8842`/`#C69A34`) |
@@ -87,6 +89,8 @@ Raw colours live in `AppColors` (`app_colors.dart`). Widgets never use `AppColor
 | evidenceBackground / Border | parchmentLight / parchmentBorderLight | parchmentDark / parchmentBorderDark |
 | badgeBackground / onBadge | badgeLight / onBadgeLight | badgeDark / onBadgeDark |
 | navSelected / navUnselected | green700 / ink600 | gold300 / mist300 |
+| hero / onHero / heroAccent | heroGreen / white / heroGreenDeep | same |
+| featureIcon / featureIconBackground | heroGreen / green50 | green300 / successTintDark |
 
 ### 2.3 Measured contrast (WCAG 2.x)
 
@@ -292,6 +296,8 @@ What follows the reference: brand green and gold, cream background and cards, th
 | D8 | Arabic text from the reference evidence card was not used. | It does not read as correct Arabic. Religious text will come only from verified sources (content track). | — |
 | D9 | Amiri is a temporary font for Arabic religious text. The final Quran font depends on the chosen Quran text source. | Content decision not yet made. | — |
 | D10 | Dark-mode Cumro tile stays light gold. | Matches the reference. | Make it dark. |
+
+**Change on 2026-12-08 (requested by the project owner):** Home (S04) uses a new layout: a green header card (app name, tagline, Xaj / Cumro quick links, offline badge), a 3-column icon grid (`FeatureGrid` / `FeatureTile`, 2 columns on small phones, 1 at very large text) and a green progress banner, in the owner-chosen green `#2F8954`. White on `#2F8954` is 4.35:1, so only large bold text (≥19 px bold) sits directly on it; small text uses `#246F43` pills (6.1:1). The entries are the same as before. The rest of the app keeps `#1B5B3C`.
 
 Open item carried from Phase 02: whether to keep the `ACCESS_NETWORK_STATE` permission (not used by the app).
 

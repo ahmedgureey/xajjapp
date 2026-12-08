@@ -18,20 +18,22 @@ class AboutScreen extends StatelessWidget {
         .loadObject(AssetPaths.manifest);
     return PlaceholderScreen(
       screenId: 'S30',
-      title: 'About',
+      title: context.l10n.screenAbout,
       children: [
         FutureBuilder<Map<String, Object?>>(
           future: manifest,
           builder: (context, snapshot) {
             final Object? version = snapshot.data?['contentVersion'];
             final String text = snapshot.hasError
-                ? snapshot.error.toString()
+                ? context.l10n.errorTitle
                 : context.l10n.aboutContentVersion(
                     version is String ? version : '…',
                   );
             return ListTile(
               title: Text(text),
-              subtitle: Text('channel: ${AppConfig.contentChannel.name}'),
+              subtitle: Text(
+                context.l10n.aboutContentChannel(AppConfig.contentChannel.name),
+              ),
             );
           },
         ),

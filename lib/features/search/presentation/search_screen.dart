@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../l10n/l10n.dart';
+
 import '../../../shared/widgets/placeholder_screen.dart';
 
 /// S26 placeholder (Phase 02). See docs/SCREEN_FLOW.md.
@@ -8,6 +10,6 @@ class SearchScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const PlaceholderScreen(screenId: 'S26', title: 'Search', links: []);
+    return PlaceholderScreen(screenId: 'S26', title: context.l10n.screenSearch);
   }
 }

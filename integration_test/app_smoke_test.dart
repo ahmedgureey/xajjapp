@@ -24,6 +24,6 @@ void main() {
       );
       await tester.pumpAndSettle();
     }
-    expect(find.textContaining('S04'), findsOneWidget);
+    expect(find.byKey(const ValueKey('home-screen')), findsOneWidget);
   });
 }

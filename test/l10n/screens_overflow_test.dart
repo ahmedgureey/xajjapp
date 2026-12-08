@@ -1,0 +1,72 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:xajjapp/app.dart';
+import 'package:xajjapp/bootstrap.dart';
+import 'package:xajjapp/core/state/app_scope.dart';
+import 'package:xajjapp/core/storage/preferences_store.dart';
+import 'package:xajjapp/navigation/app_routes.dart';
+
+/// Every screen, in every language, both themes, on a small phone at
+/// 200% text. Any overflow or exception fails.
+void main() {
+  const List<String> routes = [
+    AppRoutes.home,
+    AppRoutes.search,
+    AppRoutes.bookmarks,
+    AppRoutes.settings,
+    AppRoutes.about,
+    AppRoutes.onboardingLanguage,
+    AppRoutes.guides,
+    AppRoutes.umrah,
+    AppRoutes.hajj,
+    '/guides/hajj/tamattu',
+    AppRoutes.duas,
+    '/dua/sample_dua',
+    AppRoutes.tools,
+    AppRoutes.tawafCounter,
+    AppRoutes.saiCounter,
+    AppRoutes.checklist,
+    AppRoutes.progress,
+    '/step/sample_step',
+    '/ref/sample_ref',
+    '/topic/sample_topic',
+    '/guided/sample_session',
+    '/not-found',
+  ];
+
+  for (final String code in ['so', 'en', 'ar']) {
+    for (final String theme in ['light', 'dark']) {
+      testWidgets('all screens fit: $code, $theme, 320x568, text 2.0x', (
+        tester,
+      ) async {
+        tester.view.physicalSize = const Size(320, 568);
+        tester.view.devicePixelRatio = 1;
+        tester.platformDispatcher.textScaleFactorTestValue = 2.0;
+        addTearDown(tester.view.reset);
+        addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+
+        for (final String route in routes) {
+          final AppServices services = await bootstrap(
+            store: InMemoryPreferencesStore({
+              'settings.v1': '{"v":1,"locale":"$code","theme":"$theme"}',
+            }),
+          );
+          await tester.pumpWidget(const SizedBox());
+          await tester.pumpWidget(
+            HagahaApp(services: services, initialLocation: route),
+          );
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull, reason: route);
+
+          // Lay out the rest of long screens too.
+          final Finder scrollable = find.byType(Scrollable);
+          if (scrollable.evaluate().isNotEmpty) {
+            await tester.drag(scrollable.first, const Offset(0, -2000));
+            await tester.pumpAndSettle();
+            expect(tester.takeException(), isNull, reason: route);
+          }
+        }
+      });
+    }
+  }
+}

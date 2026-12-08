@@ -14,6 +14,8 @@ class AppSurface extends StatelessWidget {
     this.borderColor,
     this.radius = AppRadius.lgAll,
     this.semanticLabel,
+    this.semanticSelected,
+    this.inMutuallyExclusiveGroup,
   });
 
   final Widget child;
@@ -24,6 +26,10 @@ class AppSurface extends StatelessWidget {
   final BorderRadius radius;
   final String? semanticLabel;
 
+  /// Selected state for screen readers (radio-style option lists).
+  final bool? semanticSelected;
+  final bool? inMutuallyExclusiveGroup;
+
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
@@ -31,6 +37,8 @@ class AppSurface extends StatelessWidget {
     return Semantics(
       label: semanticLabel,
       button: onTap != null,
+      selected: semanticSelected,
+      inMutuallyExclusiveGroup: inMutuallyExclusiveGroup,
       container: true,
       child: DecoratedBox(
         decoration: BoxDecoration(

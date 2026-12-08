@@ -43,7 +43,9 @@ class CounterPanel extends StatelessWidget {
             children: [
               Semantics(
                 liveRegion: true,
-                label: l10n.counterValue(count, total),
+                label:
+                    '${l10n.counterValue(count, total)}. '
+                    '${l10n.roundsLeft((total - count).clamp(0, total))}',
                 excludeSemantics: true,
                 child: Directionality(
                   textDirection: TextDirection.ltr,

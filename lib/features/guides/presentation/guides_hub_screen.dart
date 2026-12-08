@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../l10n/l10n.dart';
+
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/placeholder_screen.dart';
 
@@ -9,12 +11,12 @@ class GuidesHubScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const PlaceholderScreen(
+    return PlaceholderScreen(
       screenId: 'S05',
-      title: 'Guides',
+      title: context.l10n.screenGuides,
       links: [
-        PlaceholderLink('Umrah', AppRoutes.umrah),
-        PlaceholderLink('Hajj', AppRoutes.hajj),
+        PlaceholderLink(context.l10n.screenUmrah, AppRoutes.umrah),
+        PlaceholderLink(context.l10n.screenHajj, AppRoutes.hajj),
       ],
     );
   }

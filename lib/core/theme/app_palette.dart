@@ -38,6 +38,8 @@ class AppPalette extends ThemeExtension<AppPalette> {
     required this.onBadge,
     required this.navSelected,
     required this.navUnselected,
+    required this.scrim,
+    required this.featureIcon,
     required this.shadow,
   });
 
@@ -90,6 +92,12 @@ class AppPalette extends ThemeExtension<AppPalette> {
   final Color onBadge;
   final Color navSelected;
   final Color navUnselected;
+
+  /// Overlay colour for text placed on artwork (Home hero, Xaj/Cumro cards).
+  final Color scrim;
+
+  /// Main colour of the Home feature icons (SVG currentColor).
+  final Color featureIcon;
   final Color shadow;
 
   bool get isDark => brightness == Brightness.dark;
@@ -107,10 +115,10 @@ class AppPalette extends ThemeExtension<AppPalette> {
     primaryPressed: AppColors.green800,
     onPrimary: Colors.white,
     primaryContainer: AppColors.green50,
-    onPrimaryContainer: AppColors.green800,
-    primaryText: AppColors.green700,
+    onPrimaryContainer: AppColors.green700,
+    primaryText: AppColors.green600,
     gold: AppColors.gold600,
-    onGold: Colors.white,
+    onGold: AppColors.ink900,
     goldContainer: AppColors.gold100,
     onGoldContainer: AppColors.ink900,
     goldText: AppColors.gold700,
@@ -126,6 +134,8 @@ class AppPalette extends ThemeExtension<AppPalette> {
     onBadge: AppColors.onBadgeLight,
     navSelected: AppColors.green700,
     navUnselected: AppColors.ink600,
+    scrim: AppColors.scrim,
+    featureIcon: AppColors.green700,
     shadow: AppColors.shadowLight,
   );
 
@@ -161,6 +171,8 @@ class AppPalette extends ThemeExtension<AppPalette> {
     onBadge: AppColors.onBadgeDark,
     navSelected: AppColors.gold300,
     navUnselected: AppColors.mist300,
+    scrim: AppColors.scrim,
+    featureIcon: AppColors.green300,
     shadow: AppColors.transparent,
   );
 

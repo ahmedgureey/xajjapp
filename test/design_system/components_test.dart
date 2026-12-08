@@ -64,7 +64,10 @@ void main() {
     await tester.tap(find.bySemanticsLabel('Ku dar hal wareeg'));
     await tester.pump();
     expect(find.text('4 / 7'), findsOneWidget);
-    expect(find.bySemanticsLabel('4 ka mid ah 7'), findsOneWidget);
+    expect(
+      find.bySemanticsLabel('4 ka mid ah 7. 3 wareeg ayaa haray'),
+      findsOneWidget,
+    );
     expect(
       tester.getSize(find.byType(CounterButton).first).width,
       greaterThanOrEqualTo(AppSizes.counterButton),

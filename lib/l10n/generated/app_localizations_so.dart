@@ -148,4 +148,158 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get designSystemTitle => 'Nidaamka naqshadda (dev)';
+
+  @override
+  String get screenHome => 'Hoyga';
+
+  @override
+  String get screenGuides => 'Hagaha';
+
+  @override
+  String get screenUmrah => 'Cumrada';
+
+  @override
+  String get screenHajj => 'Xajka';
+
+  @override
+  String get screenHajjTypes => 'Noocyada Xajka';
+
+  @override
+  String hajjTypeTitle(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'Xajka Tamattuc',
+      'qiran': 'Xajka Qiraan',
+      'ifrad': 'Xajka Ifraad',
+      'other': 'Xajka',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get screenDuas => 'Ducooyinka';
+
+  @override
+  String get screenTools => 'Qalabka';
+
+  @override
+  String get screenTawafCounter => 'Tiriyaha Dawaafka';
+
+  @override
+  String get screenSaiCounter => 'Tiriyaha Saciga';
+
+  @override
+  String get screenChecklist => 'Liiska diyaargarowga';
+
+  @override
+  String get screenProgress => 'Horumarkayga';
+
+  @override
+  String get screenSearch => 'Raadi';
+
+  @override
+  String get screenBookmarks => 'Waxa aan kaydiyey';
+
+  @override
+  String get screenLanguage => 'Dooro luqadda';
+
+  @override
+  String get screenAbout => 'Ku saabsan';
+
+  @override
+  String screenStep(String id) {
+    return 'Tallaabo: $id';
+  }
+
+  @override
+  String screenDua(String id) {
+    return 'Duco: $id';
+  }
+
+  @override
+  String screenReference(String id) {
+    return 'Tixraac: $id';
+  }
+
+  @override
+  String screenTopic(String id) {
+    return 'Mawduuc: $id';
+  }
+
+  @override
+  String screenGuidedSession(String id) {
+    return 'Hagid tallaabo-tallaabo: $id';
+  }
+
+  @override
+  String get linkOnboardingLanguage => 'Bilowga: luqadda';
+
+  @override
+  String get sampleStep => 'Tallaabo (tusaale)';
+
+  @override
+  String get sampleDua => 'Duco (tusaale)';
+
+  @override
+  String get sampleReference => 'Tixraac (tusaale)';
+
+  @override
+  String get sampleTopic => 'Mawduuc (tusaale)';
+
+  @override
+  String get sampleGuidedSession => 'Hagid (tusaale)';
+
+  @override
+  String aboutContentChannel(String channel) {
+    return 'Kanaalka nuxurka: $channel';
+  }
+
+  @override
+  String get languageSomali => 'Soomaali';
+
+  @override
+  String get languageEnglish => 'Ingiriisi';
+
+  @override
+  String get languageArabic => 'Carabi';
+
+  @override
+  String get languageSelectorHint =>
+      'Dooro luqadda aad rabto. Isla markiiba way is beddeshaa.';
+
+  @override
+  String percentValue(int percent) {
+    return '$percent%';
+  }
+
+  @override
+  String progressRingSemantics(String label, int percent, int done, int total) {
+    return '$label: $percent%, $done ka mid ah $total';
+  }
+
+  @override
+  String stepCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tallaabo',
+      one: '1 tallaabo',
+      zero: 'Tallaabo ma jirto',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String roundsLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count wareeg ayaa haray',
+      one: 'Hal wareeg ayaa haray',
+      zero: 'Wareeg kale ma harin',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeProgressHint => 'Eeg tallaabooyinka aad dhammaysay';
 }
