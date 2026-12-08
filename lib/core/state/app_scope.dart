@@ -1,0 +1,32 @@
+import 'package:flutter/widgets.dart';
+
+import '../data/asset_json_loader.dart';
+import 'settings_controller.dart';
+
+/// App-wide services created once in `bootstrap()`.
+/// More controllers (progress, bookmarks, counters …) join in Phase 07.
+class AppServices {
+  const AppServices({required this.settings, required this.jsonLoader});
+
+  final SettingsController settings;
+  final AssetJsonLoader jsonLoader;
+}
+
+/// Exposes [AppServices] to the widget tree without a third-party package
+/// (decision D-04). Widgets listen to individual controllers with
+/// `ListenableBuilder`.
+class AppScope extends InheritedWidget {
+  const AppScope({super.key, required this.services, required super.child});
+
+  final AppServices services;
+
+  static AppServices of(BuildContext context) {
+    final AppScope? scope = context
+        .dependOnInheritedWidgetOfExactType<AppScope>();
+    assert(scope != null, 'AppScope not found in the widget tree');
+    return scope!.services;
+  }
+
+  @override
+  bool updateShouldNotify(AppScope oldWidget) => services != oldWidget.services;
+}

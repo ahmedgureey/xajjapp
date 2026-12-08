@@ -1,0 +1,18 @@
+{
+  "@@locale": "ar",
+  "appTitle": "دليل الحج والعمرة",
+  "tabHome": "الرئيسية",
+  "tabGuides": "الأدلة",
+  "tabDuas": "الأدعية",
+  "tabTools": "الأدوات",
+  "tabMore": "المزيد",
+  "placeholderNotice": "شاشة مؤقتة ({screenId}). سيأتي التصميم النهائي في مرحلة لاحقة.",
+  "settingsTitle": "الإعدادات",
+  "settingsLanguage": "اللغة",
+  "settingsTheme": "المظهر",
+  "themeSystem": "حسب الهاتف",
+  "themeLight": "فاتح",
+  "themeDark": "داكن",
+  "aboutContentVersion": "إصدار المحتوى: {version}",
+  "pageNotFound": "الصفحة غير موجودة."
+}

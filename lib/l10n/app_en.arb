@@ -1,0 +1,18 @@
+{
+  "@@locale": "en",
+  "appTitle": "Hajj and Umrah Guide",
+  "tabHome": "Home",
+  "tabGuides": "Guides",
+  "tabDuas": "Duas",
+  "tabTools": "Tools",
+  "tabMore": "More",
+  "placeholderNotice": "Placeholder screen ({screenId}). The final design comes in a later phase.",
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsTheme": "Appearance",
+  "themeSystem": "Same as phone",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "aboutContentVersion": "Content version: {version}",
+  "pageNotFound": "Page not found."
+}

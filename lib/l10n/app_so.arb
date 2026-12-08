@@ -1,0 +1,40 @@
+{
+  "@@locale": "so",
+  "@@x-note": "Somali is the template and default language. All Somali strings are placeholders until checked by the Somali language reviewer.",
+  "appTitle": "Hagaha Xajka iyo Cumrada",
+  "@appTitle": { "description": "Full app name." },
+  "tabHome": "Hoyga",
+  "@tabHome": { "description": "Bottom tab: Home." },
+  "tabGuides": "Hagaha",
+  "@tabGuides": { "description": "Bottom tab: Guides." },
+  "tabDuas": "Ducooyinka",
+  "@tabDuas": { "description": "Bottom tab: Duas." },
+  "tabTools": "Qalabka",
+  "@tabTools": { "description": "Bottom tab: Tools (counters, checklist, progress)." },
+  "tabMore": "Wax kale",
+  "@tabMore": { "description": "Bottom tab: More (settings, bookmarks, about)." },
+  "placeholderNotice": "Shaashad ku meel gaar ah ({screenId}). Naqshadda kama dambaysta ah waxay iman doontaa weji dambe.",
+  "@placeholderNotice": {
+    "description": "Shown on Phase 02 placeholder screens.",
+    "placeholders": { "screenId": { "type": "String", "example": "S04" } }
+  },
+  "settingsTitle": "Dejinta",
+  "@settingsTitle": { "description": "Settings screen title." },
+  "settingsLanguage": "Luqadda",
+  "@settingsLanguage": { "description": "Settings: language section." },
+  "settingsTheme": "Muuqaalka",
+  "@settingsTheme": { "description": "Settings: light/dark theme section." },
+  "themeSystem": "Sida taleefanka",
+  "@themeSystem": { "description": "Theme option: follow the phone setting." },
+  "themeLight": "Iftiin",
+  "@themeLight": { "description": "Theme option: light." },
+  "themeDark": "Mugdi",
+  "@themeDark": { "description": "Theme option: dark." },
+  "aboutContentVersion": "Nooca nuxurka: {version}",
+  "@aboutContentVersion": {
+    "description": "About screen: bundled content version.",
+    "placeholders": { "version": { "type": "String", "example": "1.0.0" } }
+  },
+  "pageNotFound": "Boggan lama helin.",
+  "@pageNotFound": { "description": "Unknown route." }
+}
