@@ -106,12 +106,6 @@ abstract class AppLocalizations {
   /// **'Hagaha Xajka iyo Cumrada'**
   String get appTitle;
 
-  /// Shown on Phase 02 placeholder screens.
-  ///
-  /// In so, this message translates to:
-  /// **'Shaashad ku meel gaar ah ({screenId}). Naqshadda kama dambaysta ah waxay iman doontaa weji dambe.'**
-  String placeholderNotice(String screenId);
-
   /// Settings screen title.
   ///
   /// In so, this message translates to:
@@ -391,7 +385,7 @@ abstract class AppLocalizations {
   /// Screen title: Duas (S15).
   ///
   /// In so, this message translates to:
-  /// **'Ducooyinka'**
+  /// **'Ducooyinka & Adkaarta'**
   String get screenDuas;
 
   /// Screen title: Tools hub (S18).
@@ -573,6 +567,462 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Eeg tallaabooyinka aad dhammaysay'**
   String get homeProgressHint;
+
+  /// Badge on a feature that arrives in a later update.
+  ///
+  /// In so, this message translates to:
+  /// **'Dhawaan'**
+  String get comingSoon;
+
+  /// Title on a screen whose feature is built in a later phase.
+  ///
+  /// In so, this message translates to:
+  /// **'Qaybtan weli diyaar ma aha'**
+  String get pendingFeatureTitle;
+
+  /// Body on a screen whose feature is built in a later phase.
+  ///
+  /// In so, this message translates to:
+  /// **'Waxaa lagu dari doonaa cusboonaysiin dambe. Waxa hadda halkan ka muuqda waa naqshad keliya.'**
+  String get pendingFeatureBody;
+
+  /// Title of the notice shown where religious content is not yet approved.
+  ///
+  /// In so, this message translates to:
+  /// **'Nuxurka waa la sugayaa'**
+  String get contentPendingTitle;
+
+  /// Body of the notice shown where religious content is not yet approved.
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaamaha iyo daliilada waxaa lagu dari doonaa kaddib marka ay culimadu hubiyaan. Halkan lagama soo bandhigin tilmaam diini ah.'**
+  String get contentPendingBody;
+
+  /// Marker on sample cards that only show the layout.
+  ///
+  /// In so, this message translates to:
+  /// **'TUSAALE — MA AHA NUXUR LA ANSIXIYAY'**
+  String get placeholderSampleLabel;
+
+  /// Button that finishes onboarding and opens Home.
+  ///
+  /// In so, this message translates to:
+  /// **'Sii wad'**
+  String get onboardingContinue;
+
+  /// Big Home card: Hajj.
+  ///
+  /// In so, this message translates to:
+  /// **'Xaj'**
+  String get homeCardHajj;
+
+  /// Big Home card: Umrah.
+  ///
+  /// In so, this message translates to:
+  /// **'Cumro'**
+  String get homeCardUmrah;
+
+  /// Subtitle of the Hajj card on Home.
+  ///
+  /// In so, this message translates to:
+  /// **'Noocyada iyo tallaabooyinka'**
+  String get homeCardHajjHint;
+
+  /// Subtitle of the Umrah card on Home.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyinka Cumrada'**
+  String get homeCardUmrahHint;
+
+  /// Home card that resumes the last guide.
+  ///
+  /// In so, this message translates to:
+  /// **'Sii wad barashada'**
+  String get homeContinueTitle;
+
+  /// Name of a guide, used on the Continue card.
+  ///
+  /// In so, this message translates to:
+  /// **'{ritual, select, umrah{Cumrada} hajj{Xajka} hajj_tamattu{Xajka Tamattuc} hajj_qiran{Xajka Qiraan} hajj_ifrad{Xajka Ifraad} other{Hagaha}}'**
+  String ritualName(String ritual);
+
+  /// How many steps of a guide are done.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =0{Tallaabo lama dhammayn} =1{1 tallaabo ayaa la dhammeeyay} other{{count} tallaabo ayaa la dhammeeyay}}'**
+  String stepsDone(int count);
+
+  /// Home section with the two ways to use the guides.
+  ///
+  /// In so, this message translates to:
+  /// **'Dooro habka'**
+  String get homeModesTitle;
+
+  /// Learning mode name.
+  ///
+  /// In so, this message translates to:
+  /// **'Habka barashada'**
+  String get modeLearning;
+
+  /// Learning mode description.
+  ///
+  /// In so, this message translates to:
+  /// **'Akhri tallaabooyinka iyo daliilada si aad u barato'**
+  String get modeLearningHint;
+
+  /// Guided mode name.
+  ///
+  /// In so, this message translates to:
+  /// **'Habka hagidda'**
+  String get modeGuided;
+
+  /// Guided mode description.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabo-tallaabo ayaa laguu hagayaa inta aad gudanayso'**
+  String get modeGuidedHint;
+
+  /// Home section with shortcuts.
+  ///
+  /// In so, this message translates to:
+  /// **'Gelitaan degdeg ah'**
+  String get homeQuickTitle;
+
+  /// Hajj screen title.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagaha Xajka'**
+  String get hajjGuideTitle;
+
+  /// Umrah screen title.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagaha Cumrada'**
+  String get umrahGuideTitle;
+
+  /// Arabic name of a Hajj type. Same in every language.
+  ///
+  /// In so, this message translates to:
+  /// **'{type, select, tamattu{التمتّع} qiran{القِران} ifrad{الإفراد} other{الحج}}'**
+  String hajjTypeArabic(String type);
+
+  /// Section: overview.
+  ///
+  /// In so, this message translates to:
+  /// **'Guudmar'**
+  String get sectionOverview;
+
+  /// Section: the steps of a rite.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyinka'**
+  String get sectionSteps;
+
+  /// Section: more guidance links.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagitaan dheeraad ah'**
+  String get sectionMore;
+
+  /// Guidance for men and women (screen and link).
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaamaha ragga iyo dumarka'**
+  String get guidanceMenWomen;
+
+  /// Common mistakes (screen and link).
+  ///
+  /// In so, this message translates to:
+  /// **'Khaladaadka caadiga ah'**
+  String get commonMistakes;
+
+  /// Special circumstances (screen and link).
+  ///
+  /// In so, this message translates to:
+  /// **'Xaaladaha gaarka ah'**
+  String get specialCircumstances;
+
+  /// Evidence screen title for a rite.
+  ///
+  /// In so, this message translates to:
+  /// **'{ritual, select, umrah{Daliilada Cumrada} hajj{Daliilada Xajka} other{Daliilada}}'**
+  String evidenceFor(String ritual);
+
+  /// Guidance group: men.
+  ///
+  /// In so, this message translates to:
+  /// **'Ragga'**
+  String get audienceMen;
+
+  /// Guidance group: women.
+  ///
+  /// In so, this message translates to:
+  /// **'Dumarka'**
+  String get audienceWomen;
+
+  /// Title of a known step. Unknown ids use "Tallaabo".
+  ///
+  /// In so, this message translates to:
+  /// **'{step, select, umrah_miqat{Miiqaatka} umrah_ihram{Ihraamka} umrah_talbiyah{Talbiyada} umrah_tawaf{Dawaafka} umrah_sai{Saciga} umrah_hair{Xiirashada ama gaabinta timaha} other{Tallaabo}}'**
+  String stepTitle(String step);
+
+  /// Overline on a step screen.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabada {number} ee {total}'**
+  String stepOfTotal(int number, int total);
+
+  /// Button: previous step.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabadii hore'**
+  String get previousStep;
+
+  /// Button: next step.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabada xigta'**
+  String get nextStep;
+
+  /// Placeholder text inside an illustration frame.
+  ///
+  /// In so, this message translates to:
+  /// **'Sawirka waxbarashada waa la sugayaa'**
+  String get illustrationPending;
+
+  /// Screen-reader label of an empty illustration frame.
+  ///
+  /// In so, this message translates to:
+  /// **'Meesha sawirka: {title}'**
+  String illustrationPlaceholderLabel(String title);
+
+  /// Shown where evidence will appear.
+  ///
+  /// In so, this message translates to:
+  /// **'Daliilka (aayad ama xadiis) waxaa lagu dari doonaa marka la hubiyo isha iyo qoraalka.'**
+  String get evidencePendingBody;
+
+  /// Intro on the Guided mode screen (describes the app feature).
+  ///
+  /// In so, this message translates to:
+  /// **'Habkan wuxuu kuu muujin doonaa hal tallaabo markiiba inta aad gudanayso, isagoo aan internet u baahnayn.'**
+  String get guidedModeIntro;
+
+  /// Guided mode: pick what to perform.
+  ///
+  /// In so, this message translates to:
+  /// **'Maxaad gudanaysaa?'**
+  String get guidedChooseRitual;
+
+  /// Duas screen: list of categories.
+  ///
+  /// In so, this message translates to:
+  /// **'Qaybaha'**
+  String get duaCategoriesSection;
+
+  /// Name of a dua category.
+  ///
+  /// In so, this message translates to:
+  /// **'{category, select, talbiyah{Talbiyada} tawaf{Ducooyinka Dawaafka} safa_marwah{Ducada Safa iyo Marwa} arafah{Ducada Carafo} general{Adkaarta guud} other{Ducooyin}}'**
+  String duaCategory(String category);
+
+  /// Title of a sample (layout-only) dua card.
+  ///
+  /// In so, this message translates to:
+  /// **'Tusaale duco {number}'**
+  String duaSampleTitle(int number);
+
+  /// Section: Arabic text.
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraalka Carabiga'**
+  String get arabicTextLabel;
+
+  /// Shown where the Arabic dua text will appear.
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraalka Carabiga waxaa lagu dari doonaa kaddib hubinta.'**
+  String get duaArabicPending;
+
+  /// Section: translation.
+  ///
+  /// In so, this message translates to:
+  /// **'Turjumaadda'**
+  String get translationLabel;
+
+  /// Shown where a translation will appear.
+  ///
+  /// In so, this message translates to:
+  /// **'Turjumaadda waa la sugayaa.'**
+  String get translationPending;
+
+  /// Section: source reference.
+  ///
+  /// In so, this message translates to:
+  /// **'Tixraaca'**
+  String get referenceLabel;
+
+  /// Shown where a source reference will appear.
+  ///
+  /// In so, this message translates to:
+  /// **'Tixraaca waa la sugayaa.'**
+  String get referencePending;
+
+  /// Note under disabled audio controls.
+  ///
+  /// In so, this message translates to:
+  /// **'Codka waxaa lagu dari doonaa cusboonaysiin dambe.'**
+  String get audioPendingNote;
+
+  /// Tooltip of the disabled bookmark button.
+  ///
+  /// In so, this message translates to:
+  /// **'Kaydintu dhawaan ayay iman doontaa'**
+  String get bookmarkComingSoon;
+
+  /// Search filter chip.
+  ///
+  /// In so, this message translates to:
+  /// **'{filter, select, all{Dhammaan} guides{Hagaha} duas{Ducooyinka} tools{Qalabka} settings{Dejinta} other{Dhammaan}}'**
+  String searchFilter(String filter);
+
+  /// Search screen before typing.
+  ///
+  /// In so, this message translates to:
+  /// **'Maxaad raadinaysaa?'**
+  String get searchStartTitle;
+
+  /// Search screen before typing: what can be searched now.
+  ///
+  /// In so, this message translates to:
+  /// **'Hadda waxaad raadin kartaa magacyada boggaga. Raadinta nuxurka oo dhan waxay iman doontaa cusboonaysiin dambe.'**
+  String get searchStartBody;
+
+  /// Search: nothing matches.
+  ///
+  /// In so, this message translates to:
+  /// **'Natiijo lama helin'**
+  String get searchNoResultsTitle;
+
+  /// Search: nothing matches the query.
+  ///
+  /// In so, this message translates to:
+  /// **'Ma jiro bog u dhigma “{query}”. Isku day eray kale ama shaandhayn kale.'**
+  String searchNoResultsBody(String query);
+
+  /// Number of search results.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =0{Natiijo ma jirto} =1{1 natiijo} other{{count} natiijo}}'**
+  String searchResultsCount(int count);
+
+  /// Search: main pages listed before typing.
+  ///
+  /// In so, this message translates to:
+  /// **'Boggaga muhiimka ah'**
+  String get searchSuggestions;
+
+  /// Bookmarks filter chip.
+  ///
+  /// In so, this message translates to:
+  /// **'{filter, select, all{Dhammaan} duas{Ducooyinka} evidence{Daliilada} hajj{Xajka} umrah{Cumrada} other{Dhammaan}}'**
+  String bookmarkFilter(String filter);
+
+  /// Bookmarks: nothing saved.
+  ///
+  /// In so, this message translates to:
+  /// **'Weli wax ma kaydin'**
+  String get bookmarksEmptyTitle;
+
+  /// Bookmarks: what will appear here.
+  ///
+  /// In so, this message translates to:
+  /// **'Ducooyinka, daliilada iyo tallaabooyinka aad kaydiso halkan ayay ka muuqan doonaan. Kaydintu waxay furmi doontaa marka nuxurka lagu daro.'**
+  String get bookmarksEmptyBody;
+
+  /// Settings: text size.
+  ///
+  /// In so, this message translates to:
+  /// **'Cabbirka qoraalka'**
+  String get settingsTextSize;
+
+  /// Settings: audio.
+  ///
+  /// In so, this message translates to:
+  /// **'Codka'**
+  String get settingsAudio;
+
+  /// Settings section: about and privacy.
+  ///
+  /// In so, this message translates to:
+  /// **'Macluumaad'**
+  String get settingsInfo;
+
+  /// Privacy screen title.
+  ///
+  /// In so, this message translates to:
+  /// **'Asturnaanta'**
+  String get screenPrivacy;
+
+  /// Guided mode screen title.
+  ///
+  /// In so, this message translates to:
+  /// **'Habka hagidda'**
+  String get screenGuidedMode;
+
+  /// Privacy: offline.
+  ///
+  /// In so, this message translates to:
+  /// **'Internet la’aan ayuu ku shaqeeyaa'**
+  String get privacyOfflineTitle;
+
+  /// Privacy: offline (detail).
+  ///
+  /// In so, this message translates to:
+  /// **'Nuxurka oo dhan wuxuu ku jiraa app-ka. App-ku internet uma baahna.'**
+  String get privacyOfflineBody;
+
+  /// Privacy: no account.
+  ///
+  /// In so, this message translates to:
+  /// **'Akoon looma baahna'**
+  String get privacyNoAccountTitle;
+
+  /// Privacy: no account (detail).
+  ///
+  /// In so, this message translates to:
+  /// **'Ma jiro is-diiwaangelin ama gelitaan.'**
+  String get privacyNoAccountBody;
+
+  /// Privacy: no tracking.
+  ///
+  /// In so, this message translates to:
+  /// **'Raadraac ma jiro'**
+  String get privacyNoTrackingTitle;
+
+  /// Privacy: no tracking (detail).
+  ///
+  /// In so, this message translates to:
+  /// **'App-ku ma ururiyo, mana diro xog adiga kugu saabsan, mana isticmaalo falanqayn.'**
+  String get privacyNoTrackingBody;
+
+  /// Privacy: data on the device.
+  ///
+  /// In so, this message translates to:
+  /// **'Dejintaadu taleefankaaga ayay ku jiraan'**
+  String get privacyLocalTitle;
+
+  /// Privacy: data on the device (detail).
+  ///
+  /// In so, this message translates to:
+  /// **'Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan oo keliya, waana la tirtiraa marka app-ka la saaro.'**
+  String get privacyLocalBody;
+
+  /// Section that is not written yet.
+  ///
+  /// In so, this message translates to:
+  /// **'Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.'**
+  String get sectionPending;
 }
 
 class _AppLocalizationsDelegate

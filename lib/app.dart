@@ -12,7 +12,7 @@ class HagahaApp extends StatefulWidget {
 
   final AppServices services;
 
-  /// For tests; defaults to Home.
+  /// Defaults to Home (tests); `main` starts at the splash screen.
   final String? initialLocation;
 
   @override

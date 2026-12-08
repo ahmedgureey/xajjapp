@@ -29,24 +29,23 @@ Raw colours live in `AppColors` (`app_colors.dart`). Widgets never use `AppColor
 
 | Token | HEX | Use |
 |---|---|---|
-| green800 | `#134630` | pressed primary, text on green tint |
-| green700 | `#1B5B3C` | **brand primary** (sampled from reference) |
-| green600 | `#2E7A50` | dark-mode primary |
+| green800 | `#0C2B23` | pressed primary, text on green tint |
+| green700 | `#123D32` | **brand primary** (owner palette, 2026-12-08) |
+| green600 | `#24634F` | secondary; dark-mode primary (owner palette) |
 | green300 | `#8CCFA6` | dark-mode green text |
-| heroGreen | `#2F8954` | Home header card, banner and grid icons (owner choice, 2026-12-08) |
-| heroGreenDeep | `#246F43` | small-text pills on the Home header |
-| green50 | `#E5F0E8` | green tint |
+| scrim | `#0B231D` | dark gradient under labels on Home image cards and the splash |
+| green50 | `#E6EFEA` | green tint |
 | gold700 | `#8A6420` | gold text on light |
-| gold600 | `#B0832F` | **brand gold** (sampled ~`#AB8842`/`#C69A34`) |
-| gold300 | `#D9B66B` | dark-mode gold, dark nav selected |
+| gold600 | `#C5A46D` | **brand gold / accent** (owner palette) |
+| gold300 | `#C5A46D` | dark-mode gold, dark nav selected (same accent) |
 | gold200 | `#E7CB95` | dark-mode Cumro tile (sampled) |
 | gold100 | `#F3EAD3` | Cumro tile light (sampled `#F4ECD8`) |
-| cream50 | `#F7F3EA` | light background (sampled `#F7F4EC`) |
-| white | `#FFFDF8` | light surface / cards (sampled `#FDFBF7`) |
+| cream50 | `#F7F5EF` | light background (owner palette) |
+| white | `#FFFFFF` | light surface / cards (owner palette) |
 | cream100 | `#EFEADF` | muted surface, search field |
 | sand200 | `#E5DDCC` | border |
 | sand300 | `#C9BEA7` | strong border |
-| ink900 | `#1E2A23` | primary text light |
+| ink900 | `#202B27` | primary text light (owner palette) |
 | ink600 | `#545E58` | secondary text light |
 | grey600 | `#5F6963` | neutral button (reset) |
 | grey400 | `#8E9A93` | decorative only |
@@ -89,8 +88,8 @@ Raw colours live in `AppColors` (`app_colors.dart`). Widgets never use `AppColor
 | evidenceBackground / Border | parchmentLight / parchmentBorderLight | parchmentDark / parchmentBorderDark |
 | badgeBackground / onBadge | badgeLight / onBadgeLight | badgeDark / onBadgeDark |
 | navSelected / navUnselected | green700 / ink600 | gold300 / mist300 |
-| hero / onHero / heroAccent | heroGreen / white / heroGreenDeep | same |
-| featureIcon / featureIconBackground | heroGreen / green50 | green300 / successTintDark |
+| scrim | scrim | scrim |
+| featureIcon | green700 | green300 |
 
 ### 2.3 Measured contrast (WCAG 2.x)
 
@@ -297,7 +296,12 @@ What follows the reference: brand green and gold, cream background and cards, th
 | D9 | Amiri is a temporary font for Arabic religious text. The final Quran font depends on the chosen Quran text source. | Content decision not yet made. | — |
 | D10 | Dark-mode Cumro tile stays light gold. | Matches the reference. | Make it dark. |
 
-**Change on 2026-12-08 (requested by the project owner):** Home (S04) uses a new layout: a green header card (app name, tagline, Xaj / Cumro quick links, offline badge), a 3-column icon grid (`FeatureGrid` / `FeatureTile`, 2 columns on small phones, 1 at very large text) and a green progress banner, in the owner-chosen green `#2F8954`. White on `#2F8954` is 4.35:1, so only large bold text (≥19 px bold) sits directly on it; small text uses `#246F43` pills (6.1:1). The entries are the same as before. The rest of the app keeps `#1B5B3C`.
+**Changes on 2026-12-08 (requested by the project owner):**
+
+1. Owner palette applied app-wide: primary `#123D32`, secondary `#24634F`, accent `#C5A46D`, background `#F7F5EF`, surface `#FFFFFF`, text `#202B27`. The earlier `#2F8954` header green is gone. All contrast tests pass with the new values.
+2. Home header: a green card with the app name in small type and the verse آل عمران: ٩٧ (the user's own text, stored unchanged in `assets/data/home_hero.json`) in Amiri, right-to-left, with the reference in gold.
+
+**Phase 05 (Home and screens):** Home = verse header, two big image cards (Xaj, Cumro; original bundled SVG scenes, never mirrored), "Continue learning" (only when `progress.v1` has progress), the two modes, and a 6-tile quick-access grid with bundled line icons (`assets/icons/home`, `AssetSvgIcon`). New shared components: `AppScrollPage` (standard page, scaffold key `screen-<ID>`), `PendingNotice.content` / `.feature`, `PendingSection`, `ComingSoonBadge`, `FilterChips`, `SvgIconBadge`, `WordSafeText` (grid labels shrink, down to 75 %, instead of breaking inside a word). `AppListCard` gained `badge`.
 
 Open item carried from Phase 02: whether to keep the `ACCESS_NETWORK_STATE` permission (not used by the app).
 

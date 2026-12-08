@@ -4,22 +4,25 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
+import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/core/theme/design_tokens.dart';
 import 'package:xajjapp/shared/widgets/widgets.dart';
 
 import '../helpers/test_app.dart';
 
-const List<String> _tiles = [
-  'home-guides',
-  'home-umrah',
-  'home-hajj',
-  'home-duas',
-  'home-tools',
-  'home-tawaf',
-  'home-sai',
-  'home-checklist',
-  'home-language',
-];
+/// Every Home entry and the screen it opens.
+const Map<String, String> _entries = {
+  'home-hajj': 'screen-S07',
+  'home-umrah': 'screen-S06',
+  'home-mode-learning': 'screen-S05',
+  'home-mode-guided': 'screen-S13a',
+  'home-duas': 'screen-S15',
+  'home-tawaf': 'screen-S19',
+  'home-sai': 'screen-S20',
+  'home-checklist': 'screen-S21',
+  'home-progress': 'screen-S22',
+  'home-tools': 'screen-S18',
+};
 
 void main() {
   testWidgets('header shows the verse from the content file, RTL', (
@@ -37,69 +40,74 @@ void main() {
     final Text widget = tester.widget(verse);
     expect(widget.style?.fontFamily, AppFonts.arabicText);
     expect(widget.locale, const Locale('ar'));
-    // Removed: tagline, quick-link pills and offline badge.
-    expect(find.text('Hagahaaga Xajka iyo Cumrada'), findsNothing);
-    expect(find.byKey(const ValueKey('home-chip-umrah')), findsNothing);
   });
 
-  testWidgets('Home shows the header, all 9 entries and the banner', (
+  testWidgets('every Home entry opens its screen and Back returns', (
     tester,
   ) async {
     await pumpApp(tester);
+    for (final MapEntry<String, String> e in _entries.entries) {
+      final Finder entry = find.byKey(ValueKey(e.key));
+      await tester.scrollUntilVisible(entry, 200);
+      await tester.ensureVisible(entry);
+      await tester.pumpAndSettle();
+      await tester.tap(entry);
+      await tester.pumpAndSettle();
+      expect(find.byKey(ValueKey(e.value)), findsOneWidget, reason: e.key);
 
-    expect(find.byKey(const ValueKey('home-header')), findsOneWidget);
-    expect(find.text('Hagaha Xajka iyo Cumrada'), findsOneWidget);
-    for (final String key in _tiles) {
-      await tester.scrollUntilVisible(find.byKey(ValueKey(key)), 200);
-      expect(find.byKey(ValueKey(key)), findsOneWidget, reason: key);
+      await tester.tap(find.byTooltip('Dib u noqo'));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('screen-S04')), findsOneWidget);
     }
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('home-progress')),
-      200,
-    );
   });
 
-  testWidgets('tiles and header chips open their screens', (tester) async {
+  testWidgets('Continue learning is hidden without progress', (tester) async {
     await pumpApp(tester);
-
-    await tester.tap(find.byKey(const ValueKey('home-hajj')));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('S07'), findsOneWidget);
-
-    await tester.tap(find.byTooltip('Dib u noqo'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('home-umrah')));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('S06'), findsOneWidget);
+    expect(find.byKey(const ValueKey('home-continue')), findsNothing);
   });
 
-  testWidgets('grid uses 3 columns on a phone, fewer at large text', (
+  testWidgets('Continue learning shows saved progress and opens the guide', (
     tester,
   ) async {
+    await pumpApp(
+      tester,
+      store: InMemoryPreferencesStore({
+        'progress.v1':
+            '{"v":1,"rituals":{"hajj_qiran":{"a":"done","b":"done"}}}',
+      }),
+    );
+    final Finder card = find.byKey(const ValueKey('home-continue'));
+    await tester.scrollUntilVisible(card, 200);
+    expect(
+      find.descendant(of: card, matching: find.text('Xajka Qiraan')),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: card,
+        matching: find.text('2 tallaabo ayaa la dhammeeyay'),
+      ),
+      findsOneWidget,
+    );
+    await tester.tap(card);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('screen-S08')), findsOneWidget);
+  });
+
+  testWidgets('quick access grid uses 3 columns on a phone', (tester) async {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await pumpApp(tester);
-
-    double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
-    // Guides, Umrah, Hajj share the first row.
-    expect(y('home-umrah'), y('home-guides'));
-    expect(y('home-hajj'), y('home-guides'));
-    expect(y('home-duas'), greaterThan(y('home-guides')));
-
-    tester.platformDispatcher.textScaleFactorTestValue = 2.0;
-    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-    await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('home-guides')),
+      find.byKey(const ValueKey('home-tools')),
       200,
     );
-    // One column: tiles switch to a row layout so long words stay whole.
-    final FeatureTile tile = tester.widget(
-      find.byKey(const ValueKey('home-guides')),
-    );
-    expect(tile.horizontal, isTrue);
-    expect(tester.takeException(), isNull);
+
+    double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
+    expect(y('home-tawaf'), y('home-duas'));
+    expect(y('home-sai'), y('home-duas'));
+    expect(y('home-checklist'), greaterThan(y('home-duas')));
   });
 
   testWidgets('Home mirrors in Arabic and labels are translated', (
@@ -110,13 +118,17 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('دليل الحج والعمرة'), findsOneWidget);
-    expect(find.text('الأدلة'), findsOneWidget);
-    // First tile starts on the right in RTL.
-    final double width =
-        tester.view.physicalSize.width / tester.view.devicePixelRatio;
-    expect(
-      tester.getCenter(find.byKey(const ValueKey('home-guides'))).dx,
-      greaterThan(width / 2),
+    // Xaj card comes first, so in RTL it sits on the right.
+    final double hajj = tester
+        .getCenter(find.byKey(const ValueKey('home-hajj')))
+        .dx;
+    final double umrah = tester
+        .getCenter(find.byKey(const ValueKey('home-umrah')))
+        .dx;
+    expect(hajj, greaterThan(umrah));
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('home-tools')),
+      200,
     );
     expect(find.byType(FeatureTile), findsWidgets);
   });

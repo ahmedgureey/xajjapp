@@ -13,11 +13,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get appTitle => 'Hagaha Xajka iyo Cumrada';
 
   @override
-  String placeholderNotice(String screenId) {
-    return 'Shaashad ku meel gaar ah ($screenId). Naqshadda kama dambaysta ah waxay iman doontaa weji dambe.';
-  }
-
-  @override
   String get settingsTitle => 'Dejinta';
 
   @override
@@ -176,7 +171,7 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get screenDuas => 'Ducooyinka';
+  String get screenDuas => 'Ducooyinka & Adkaarta';
 
   @override
   String get screenTools => 'Qalabka';
@@ -302,4 +297,338 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get homeProgressHint => 'Eeg tallaabooyinka aad dhammaysay';
+
+  @override
+  String get comingSoon => 'Dhawaan';
+
+  @override
+  String get pendingFeatureTitle => 'Qaybtan weli diyaar ma aha';
+
+  @override
+  String get pendingFeatureBody =>
+      'Waxaa lagu dari doonaa cusboonaysiin dambe. Waxa hadda halkan ka muuqda waa naqshad keliya.';
+
+  @override
+  String get contentPendingTitle => 'Nuxurka waa la sugayaa';
+
+  @override
+  String get contentPendingBody =>
+      'Tilmaamaha iyo daliilada waxaa lagu dari doonaa kaddib marka ay culimadu hubiyaan. Halkan lagama soo bandhigin tilmaam diini ah.';
+
+  @override
+  String get placeholderSampleLabel => 'TUSAALE — MA AHA NUXUR LA ANSIXIYAY';
+
+  @override
+  String get onboardingContinue => 'Sii wad';
+
+  @override
+  String get homeCardHajj => 'Xaj';
+
+  @override
+  String get homeCardUmrah => 'Cumro';
+
+  @override
+  String get homeCardHajjHint => 'Noocyada iyo tallaabooyinka';
+
+  @override
+  String get homeCardUmrahHint => 'Tallaabooyinka Cumrada';
+
+  @override
+  String get homeContinueTitle => 'Sii wad barashada';
+
+  @override
+  String ritualName(String ritual) {
+    String _temp0 = intl.Intl.selectLogic(ritual, {
+      'umrah': 'Cumrada',
+      'hajj': 'Xajka',
+      'hajj_tamattu': 'Xajka Tamattuc',
+      'hajj_qiran': 'Xajka Qiraan',
+      'hajj_ifrad': 'Xajka Ifraad',
+      'other': 'Hagaha',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String stepsDone(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tallaabo ayaa la dhammeeyay',
+      one: '1 tallaabo ayaa la dhammeeyay',
+      zero: 'Tallaabo lama dhammayn',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeModesTitle => 'Dooro habka';
+
+  @override
+  String get modeLearning => 'Habka barashada';
+
+  @override
+  String get modeLearningHint =>
+      'Akhri tallaabooyinka iyo daliilada si aad u barato';
+
+  @override
+  String get modeGuided => 'Habka hagidda';
+
+  @override
+  String get modeGuidedHint =>
+      'Tallaabo-tallaabo ayaa laguu hagayaa inta aad gudanayso';
+
+  @override
+  String get homeQuickTitle => 'Gelitaan degdeg ah';
+
+  @override
+  String get hajjGuideTitle => 'Hagaha Xajka';
+
+  @override
+  String get umrahGuideTitle => 'Hagaha Cumrada';
+
+  @override
+  String hajjTypeArabic(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'التمتّع',
+      'qiran': 'القِران',
+      'ifrad': 'الإفراد',
+      'other': 'الحج',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get sectionOverview => 'Guudmar';
+
+  @override
+  String get sectionSteps => 'Tallaabooyinka';
+
+  @override
+  String get sectionMore => 'Hagitaan dheeraad ah';
+
+  @override
+  String get guidanceMenWomen => 'Tilmaamaha ragga iyo dumarka';
+
+  @override
+  String get commonMistakes => 'Khaladaadka caadiga ah';
+
+  @override
+  String get specialCircumstances => 'Xaaladaha gaarka ah';
+
+  @override
+  String evidenceFor(String ritual) {
+    String _temp0 = intl.Intl.selectLogic(ritual, {
+      'umrah': 'Daliilada Cumrada',
+      'hajj': 'Daliilada Xajka',
+      'other': 'Daliilada',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get audienceMen => 'Ragga';
+
+  @override
+  String get audienceWomen => 'Dumarka';
+
+  @override
+  String stepTitle(String step) {
+    String _temp0 = intl.Intl.selectLogic(step, {
+      'umrah_miqat': 'Miiqaatka',
+      'umrah_ihram': 'Ihraamka',
+      'umrah_talbiyah': 'Talbiyada',
+      'umrah_tawaf': 'Dawaafka',
+      'umrah_sai': 'Saciga',
+      'umrah_hair': 'Xiirashada ama gaabinta timaha',
+      'other': 'Tallaabo',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String stepOfTotal(int number, int total) {
+    return 'Tallaabada $number ee $total';
+  }
+
+  @override
+  String get previousStep => 'Tallaabadii hore';
+
+  @override
+  String get nextStep => 'Tallaabada xigta';
+
+  @override
+  String get illustrationPending => 'Sawirka waxbarashada waa la sugayaa';
+
+  @override
+  String illustrationPlaceholderLabel(String title) {
+    return 'Meesha sawirka: $title';
+  }
+
+  @override
+  String get evidencePendingBody =>
+      'Daliilka (aayad ama xadiis) waxaa lagu dari doonaa marka la hubiyo isha iyo qoraalka.';
+
+  @override
+  String get guidedModeIntro =>
+      'Habkan wuxuu kuu muujin doonaa hal tallaabo markiiba inta aad gudanayso, isagoo aan internet u baahnayn.';
+
+  @override
+  String get guidedChooseRitual => 'Maxaad gudanaysaa?';
+
+  @override
+  String get duaCategoriesSection => 'Qaybaha';
+
+  @override
+  String duaCategory(String category) {
+    String _temp0 = intl.Intl.selectLogic(category, {
+      'talbiyah': 'Talbiyada',
+      'tawaf': 'Ducooyinka Dawaafka',
+      'safa_marwah': 'Ducada Safa iyo Marwa',
+      'arafah': 'Ducada Carafo',
+      'general': 'Adkaarta guud',
+      'other': 'Ducooyin',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String duaSampleTitle(int number) {
+    return 'Tusaale duco $number';
+  }
+
+  @override
+  String get arabicTextLabel => 'Qoraalka Carabiga';
+
+  @override
+  String get duaArabicPending =>
+      'Qoraalka Carabiga waxaa lagu dari doonaa kaddib hubinta.';
+
+  @override
+  String get translationLabel => 'Turjumaadda';
+
+  @override
+  String get translationPending => 'Turjumaadda waa la sugayaa.';
+
+  @override
+  String get referenceLabel => 'Tixraaca';
+
+  @override
+  String get referencePending => 'Tixraaca waa la sugayaa.';
+
+  @override
+  String get audioPendingNote =>
+      'Codka waxaa lagu dari doonaa cusboonaysiin dambe.';
+
+  @override
+  String get bookmarkComingSoon => 'Kaydintu dhawaan ayay iman doontaa';
+
+  @override
+  String searchFilter(String filter) {
+    String _temp0 = intl.Intl.selectLogic(filter, {
+      'all': 'Dhammaan',
+      'guides': 'Hagaha',
+      'duas': 'Ducooyinka',
+      'tools': 'Qalabka',
+      'settings': 'Dejinta',
+      'other': 'Dhammaan',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get searchStartTitle => 'Maxaad raadinaysaa?';
+
+  @override
+  String get searchStartBody =>
+      'Hadda waxaad raadin kartaa magacyada boggaga. Raadinta nuxurka oo dhan waxay iman doontaa cusboonaysiin dambe.';
+
+  @override
+  String get searchNoResultsTitle => 'Natiijo lama helin';
+
+  @override
+  String searchNoResultsBody(String query) {
+    return 'Ma jiro bog u dhigma “$query”. Isku day eray kale ama shaandhayn kale.';
+  }
+
+  @override
+  String searchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count natiijo',
+      one: '1 natiijo',
+      zero: 'Natiijo ma jirto',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get searchSuggestions => 'Boggaga muhiimka ah';
+
+  @override
+  String bookmarkFilter(String filter) {
+    String _temp0 = intl.Intl.selectLogic(filter, {
+      'all': 'Dhammaan',
+      'duas': 'Ducooyinka',
+      'evidence': 'Daliilada',
+      'hajj': 'Xajka',
+      'umrah': 'Cumrada',
+      'other': 'Dhammaan',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksEmptyTitle => 'Weli wax ma kaydin';
+
+  @override
+  String get bookmarksEmptyBody =>
+      'Ducooyinka, daliilada iyo tallaabooyinka aad kaydiso halkan ayay ka muuqan doonaan. Kaydintu waxay furmi doontaa marka nuxurka lagu daro.';
+
+  @override
+  String get settingsTextSize => 'Cabbirka qoraalka';
+
+  @override
+  String get settingsAudio => 'Codka';
+
+  @override
+  String get settingsInfo => 'Macluumaad';
+
+  @override
+  String get screenPrivacy => 'Asturnaanta';
+
+  @override
+  String get screenGuidedMode => 'Habka hagidda';
+
+  @override
+  String get privacyOfflineTitle => 'Internet la’aan ayuu ku shaqeeyaa';
+
+  @override
+  String get privacyOfflineBody =>
+      'Nuxurka oo dhan wuxuu ku jiraa app-ka. App-ku internet uma baahna.';
+
+  @override
+  String get privacyNoAccountTitle => 'Akoon looma baahna';
+
+  @override
+  String get privacyNoAccountBody => 'Ma jiro is-diiwaangelin ama gelitaan.';
+
+  @override
+  String get privacyNoTrackingTitle => 'Raadraac ma jiro';
+
+  @override
+  String get privacyNoTrackingBody =>
+      'App-ku ma ururiyo, mana diro xog adiga kugu saabsan, mana isticmaalo falanqayn.';
+
+  @override
+  String get privacyLocalTitle => 'Dejintaadu taleefankaaga ayay ku jiraan';
+
+  @override
+  String get privacyLocalBody =>
+      'Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan oo keliya, waana la tirtiraa marka app-ka la saaro.';
+
+  @override
+  String get sectionPending =>
+      'Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.';
 }

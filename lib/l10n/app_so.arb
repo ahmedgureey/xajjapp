@@ -5,16 +5,6 @@
   "@appTitle": {
     "description": "Full app name."
   },
-  "placeholderNotice": "Shaashad ku meel gaar ah ({screenId}). Naqshadda kama dambaysta ah waxay iman doontaa weji dambe.",
-  "@placeholderNotice": {
-    "description": "Shown on Phase 02 placeholder screens.",
-    "placeholders": {
-      "screenId": {
-        "type": "String",
-        "example": "S04"
-      }
-    }
-  },
   "settingsTitle": "Dejinta",
   "@settingsTitle": {
     "description": "Settings screen title."
@@ -248,7 +238,7 @@
       }
     }
   },
-  "screenDuas": "Ducooyinka",
+  "screenDuas": "Ducooyinka & Adkaarta",
   "@screenDuas": {
     "description": "Screen title: Duas (S15)."
   },
@@ -436,5 +426,377 @@
   "homeProgressHint": "Eeg tallaabooyinka aad dhammaysay",
   "@homeProgressHint": {
     "description": "Home banner under \"My progress\"."
+  },
+  "comingSoon": "Dhawaan",
+  "@comingSoon": {
+    "description": "Badge on a feature that arrives in a later update."
+  },
+  "pendingFeatureTitle": "Qaybtan weli diyaar ma aha",
+  "@pendingFeatureTitle": {
+    "description": "Title on a screen whose feature is built in a later phase."
+  },
+  "pendingFeatureBody": "Waxaa lagu dari doonaa cusboonaysiin dambe. Waxa hadda halkan ka muuqda waa naqshad keliya.",
+  "@pendingFeatureBody": {
+    "description": "Body on a screen whose feature is built in a later phase."
+  },
+  "contentPendingTitle": "Nuxurka waa la sugayaa",
+  "@contentPendingTitle": {
+    "description": "Title of the notice shown where religious content is not yet approved."
+  },
+  "contentPendingBody": "Tilmaamaha iyo daliilada waxaa lagu dari doonaa kaddib marka ay culimadu hubiyaan. Halkan lagama soo bandhigin tilmaam diini ah.",
+  "@contentPendingBody": {
+    "description": "Body of the notice shown where religious content is not yet approved."
+  },
+  "placeholderSampleLabel": "TUSAALE — MA AHA NUXUR LA ANSIXIYAY",
+  "@placeholderSampleLabel": {
+    "description": "Marker on sample cards that only show the layout."
+  },
+  "onboardingContinue": "Sii wad",
+  "@onboardingContinue": {
+    "description": "Button that finishes onboarding and opens Home."
+  },
+  "homeCardHajj": "Xaj",
+  "@homeCardHajj": {
+    "description": "Big Home card: Hajj."
+  },
+  "homeCardUmrah": "Cumro",
+  "@homeCardUmrah": {
+    "description": "Big Home card: Umrah."
+  },
+  "homeCardHajjHint": "Noocyada iyo tallaabooyinka",
+  "@homeCardHajjHint": {
+    "description": "Subtitle of the Hajj card on Home."
+  },
+  "homeCardUmrahHint": "Tallaabooyinka Cumrada",
+  "@homeCardUmrahHint": {
+    "description": "Subtitle of the Umrah card on Home."
+  },
+  "homeContinueTitle": "Sii wad barashada",
+  "@homeContinueTitle": {
+    "description": "Home card that resumes the last guide."
+  },
+  "ritualName": "{ritual, select, umrah{Cumrada} hajj{Xajka} hajj_tamattu{Xajka Tamattuc} hajj_qiran{Xajka Qiraan} hajj_ifrad{Xajka Ifraad} other{Hagaha}}",
+  "@ritualName": {
+    "description": "Name of a guide, used on the Continue card.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      }
+    }
+  },
+  "stepsDone": "{count, plural, =0{Tallaabo lama dhammayn} =1{1 tallaabo ayaa la dhammeeyay} other{{count} tallaabo ayaa la dhammeeyay}}",
+  "@stepsDone": {
+    "description": "How many steps of a guide are done.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeModesTitle": "Dooro habka",
+  "@homeModesTitle": {
+    "description": "Home section with the two ways to use the guides."
+  },
+  "modeLearning": "Habka barashada",
+  "@modeLearning": {
+    "description": "Learning mode name."
+  },
+  "modeLearningHint": "Akhri tallaabooyinka iyo daliilada si aad u barato",
+  "@modeLearningHint": {
+    "description": "Learning mode description."
+  },
+  "modeGuided": "Habka hagidda",
+  "@modeGuided": {
+    "description": "Guided mode name."
+  },
+  "modeGuidedHint": "Tallaabo-tallaabo ayaa laguu hagayaa inta aad gudanayso",
+  "@modeGuidedHint": {
+    "description": "Guided mode description."
+  },
+  "homeQuickTitle": "Gelitaan degdeg ah",
+  "@homeQuickTitle": {
+    "description": "Home section with shortcuts."
+  },
+  "hajjGuideTitle": "Hagaha Xajka",
+  "@hajjGuideTitle": {
+    "description": "Hajj screen title."
+  },
+  "umrahGuideTitle": "Hagaha Cumrada",
+  "@umrahGuideTitle": {
+    "description": "Umrah screen title."
+  },
+  "hajjTypeArabic": "{type, select, tamattu{التمتّع} qiran{القِران} ifrad{الإفراد} other{الحج}}",
+  "@hajjTypeArabic": {
+    "description": "Arabic name of a Hajj type. Same in every language.",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionOverview": "Guudmar",
+  "@sectionOverview": {
+    "description": "Section: overview."
+  },
+  "sectionSteps": "Tallaabooyinka",
+  "@sectionSteps": {
+    "description": "Section: the steps of a rite."
+  },
+  "sectionMore": "Hagitaan dheeraad ah",
+  "@sectionMore": {
+    "description": "Section: more guidance links."
+  },
+  "guidanceMenWomen": "Tilmaamaha ragga iyo dumarka",
+  "@guidanceMenWomen": {
+    "description": "Guidance for men and women (screen and link)."
+  },
+  "commonMistakes": "Khaladaadka caadiga ah",
+  "@commonMistakes": {
+    "description": "Common mistakes (screen and link)."
+  },
+  "specialCircumstances": "Xaaladaha gaarka ah",
+  "@specialCircumstances": {
+    "description": "Special circumstances (screen and link)."
+  },
+  "evidenceFor": "{ritual, select, umrah{Daliilada Cumrada} hajj{Daliilada Xajka} other{Daliilada}}",
+  "@evidenceFor": {
+    "description": "Evidence screen title for a rite.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      }
+    }
+  },
+  "audienceMen": "Ragga",
+  "@audienceMen": {
+    "description": "Guidance group: men."
+  },
+  "audienceWomen": "Dumarka",
+  "@audienceWomen": {
+    "description": "Guidance group: women."
+  },
+  "stepTitle": "{step, select, umrah_miqat{Miiqaatka} umrah_ihram{Ihraamka} umrah_talbiyah{Talbiyada} umrah_tawaf{Dawaafka} umrah_sai{Saciga} umrah_hair{Xiirashada ama gaabinta timaha} other{Tallaabo}}",
+  "@stepTitle": {
+    "description": "Title of a known step. Unknown ids use \"Tallaabo\".",
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "stepOfTotal": "Tallaabada {number} ee {total}",
+  "@stepOfTotal": {
+    "description": "Overline on a step screen.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "previousStep": "Tallaabadii hore",
+  "@previousStep": {
+    "description": "Button: previous step."
+  },
+  "nextStep": "Tallaabada xigta",
+  "@nextStep": {
+    "description": "Button: next step."
+  },
+  "illustrationPending": "Sawirka waxbarashada waa la sugayaa",
+  "@illustrationPending": {
+    "description": "Placeholder text inside an illustration frame."
+  },
+  "illustrationPlaceholderLabel": "Meesha sawirka: {title}",
+  "@illustrationPlaceholderLabel": {
+    "description": "Screen-reader label of an empty illustration frame.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "evidencePendingBody": "Daliilka (aayad ama xadiis) waxaa lagu dari doonaa marka la hubiyo isha iyo qoraalka.",
+  "@evidencePendingBody": {
+    "description": "Shown where evidence will appear."
+  },
+  "guidedModeIntro": "Habkan wuxuu kuu muujin doonaa hal tallaabo markiiba inta aad gudanayso, isagoo aan internet u baahnayn.",
+  "@guidedModeIntro": {
+    "description": "Intro on the Guided mode screen (describes the app feature)."
+  },
+  "guidedChooseRitual": "Maxaad gudanaysaa?",
+  "@guidedChooseRitual": {
+    "description": "Guided mode: pick what to perform."
+  },
+  "duaCategoriesSection": "Qaybaha",
+  "@duaCategoriesSection": {
+    "description": "Duas screen: list of categories."
+  },
+  "duaCategory": "{category, select, talbiyah{Talbiyada} tawaf{Ducooyinka Dawaafka} safa_marwah{Ducada Safa iyo Marwa} arafah{Ducada Carafo} general{Adkaarta guud} other{Ducooyin}}",
+  "@duaCategory": {
+    "description": "Name of a dua category.",
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "duaSampleTitle": "Tusaale duco {number}",
+  "@duaSampleTitle": {
+    "description": "Title of a sample (layout-only) dua card.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "arabicTextLabel": "Qoraalka Carabiga",
+  "@arabicTextLabel": {
+    "description": "Section: Arabic text."
+  },
+  "duaArabicPending": "Qoraalka Carabiga waxaa lagu dari doonaa kaddib hubinta.",
+  "@duaArabicPending": {
+    "description": "Shown where the Arabic dua text will appear."
+  },
+  "translationLabel": "Turjumaadda",
+  "@translationLabel": {
+    "description": "Section: translation."
+  },
+  "translationPending": "Turjumaadda waa la sugayaa.",
+  "@translationPending": {
+    "description": "Shown where a translation will appear."
+  },
+  "referenceLabel": "Tixraaca",
+  "@referenceLabel": {
+    "description": "Section: source reference."
+  },
+  "referencePending": "Tixraaca waa la sugayaa.",
+  "@referencePending": {
+    "description": "Shown where a source reference will appear."
+  },
+  "audioPendingNote": "Codka waxaa lagu dari doonaa cusboonaysiin dambe.",
+  "@audioPendingNote": {
+    "description": "Note under disabled audio controls."
+  },
+  "bookmarkComingSoon": "Kaydintu dhawaan ayay iman doontaa",
+  "@bookmarkComingSoon": {
+    "description": "Tooltip of the disabled bookmark button."
+  },
+  "searchFilter": "{filter, select, all{Dhammaan} guides{Hagaha} duas{Ducooyinka} tools{Qalabka} settings{Dejinta} other{Dhammaan}}",
+  "@searchFilter": {
+    "description": "Search filter chip.",
+    "placeholders": {
+      "filter": {
+        "type": "String"
+      }
+    }
+  },
+  "searchStartTitle": "Maxaad raadinaysaa?",
+  "@searchStartTitle": {
+    "description": "Search screen before typing."
+  },
+  "searchStartBody": "Hadda waxaad raadin kartaa magacyada boggaga. Raadinta nuxurka oo dhan waxay iman doontaa cusboonaysiin dambe.",
+  "@searchStartBody": {
+    "description": "Search screen before typing: what can be searched now."
+  },
+  "searchNoResultsTitle": "Natiijo lama helin",
+  "@searchNoResultsTitle": {
+    "description": "Search: nothing matches."
+  },
+  "searchNoResultsBody": "Ma jiro bog u dhigma “{query}”. Isku day eray kale ama shaandhayn kale.",
+  "@searchNoResultsBody": {
+    "description": "Search: nothing matches the query.",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchResultsCount": "{count, plural, =0{Natiijo ma jirto} =1{1 natiijo} other{{count} natiijo}}",
+  "@searchResultsCount": {
+    "description": "Number of search results.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchSuggestions": "Boggaga muhiimka ah",
+  "@searchSuggestions": {
+    "description": "Search: main pages listed before typing."
+  },
+  "bookmarkFilter": "{filter, select, all{Dhammaan} duas{Ducooyinka} evidence{Daliilada} hajj{Xajka} umrah{Cumrada} other{Dhammaan}}",
+  "@bookmarkFilter": {
+    "description": "Bookmarks filter chip.",
+    "placeholders": {
+      "filter": {
+        "type": "String"
+      }
+    }
+  },
+  "bookmarksEmptyTitle": "Weli wax ma kaydin",
+  "@bookmarksEmptyTitle": {
+    "description": "Bookmarks: nothing saved."
+  },
+  "bookmarksEmptyBody": "Ducooyinka, daliilada iyo tallaabooyinka aad kaydiso halkan ayay ka muuqan doonaan. Kaydintu waxay furmi doontaa marka nuxurka lagu daro.",
+  "@bookmarksEmptyBody": {
+    "description": "Bookmarks: what will appear here."
+  },
+  "settingsTextSize": "Cabbirka qoraalka",
+  "@settingsTextSize": {
+    "description": "Settings: text size."
+  },
+  "settingsAudio": "Codka",
+  "@settingsAudio": {
+    "description": "Settings: audio."
+  },
+  "settingsInfo": "Macluumaad",
+  "@settingsInfo": {
+    "description": "Settings section: about and privacy."
+  },
+  "screenPrivacy": "Asturnaanta",
+  "@screenPrivacy": {
+    "description": "Privacy screen title."
+  },
+  "screenGuidedMode": "Habka hagidda",
+  "@screenGuidedMode": {
+    "description": "Guided mode screen title."
+  },
+  "privacyOfflineTitle": "Internet la’aan ayuu ku shaqeeyaa",
+  "@privacyOfflineTitle": {
+    "description": "Privacy: offline."
+  },
+  "privacyOfflineBody": "Nuxurka oo dhan wuxuu ku jiraa app-ka. App-ku internet uma baahna.",
+  "@privacyOfflineBody": {
+    "description": "Privacy: offline (detail)."
+  },
+  "privacyNoAccountTitle": "Akoon looma baahna",
+  "@privacyNoAccountTitle": {
+    "description": "Privacy: no account."
+  },
+  "privacyNoAccountBody": "Ma jiro is-diiwaangelin ama gelitaan.",
+  "@privacyNoAccountBody": {
+    "description": "Privacy: no account (detail)."
+  },
+  "privacyNoTrackingTitle": "Raadraac ma jiro",
+  "@privacyNoTrackingTitle": {
+    "description": "Privacy: no tracking."
+  },
+  "privacyNoTrackingBody": "App-ku ma ururiyo, mana diro xog adiga kugu saabsan, mana isticmaalo falanqayn.",
+  "@privacyNoTrackingBody": {
+    "description": "Privacy: no tracking (detail)."
+  },
+  "privacyLocalTitle": "Dejintaadu taleefankaaga ayay ku jiraan",
+  "@privacyLocalTitle": {
+    "description": "Privacy: data on the device."
+  },
+  "privacyLocalBody": "Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan oo keliya, waana la tirtiraa marka app-ka la saaro.",
+  "@privacyLocalBody": {
+    "description": "Privacy: data on the device (detail)."
+  },
+  "sectionPending": "Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.",
+  "@sectionPending": {
+    "description": "Section that is not written yet."
   }
 }

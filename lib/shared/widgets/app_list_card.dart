@@ -21,7 +21,12 @@ class AppListCard extends StatelessWidget {
     this.trailing,
     this.titleLocale,
     this.isSingleChoice = false,
+    this.badge,
   });
+
+  /// Small widget under the text, e.g. a "Coming soon" pill. Placed in the
+  /// text column (not at the end) so it never squeezes the title.
+  final Widget? badge;
 
   final String title;
 
@@ -98,6 +103,10 @@ class AppListCard extends StatelessWidget {
                       description!,
                       style: t.bodyMedium!.copyWith(color: fgSecondary),
                     ),
+                  ],
+                  if (badge != null) ...[
+                    const SizedBox(height: AppSpacing.xxs),
+                    badge!,
                   ],
                 ],
               ),

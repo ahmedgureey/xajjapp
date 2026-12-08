@@ -1,31 +1,43 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
+import '../../../navigation/app_routes.dart';
+import '../../../shared/widgets/widgets.dart';
+import 'guide_links.dart';
 
-import '../../../shared/widgets/placeholder_screen.dart';
-
-/// S07 placeholder (Phase 02). See docs/SCREEN_FLOW.md.
+/// S07 Hajj guide: the three types (Tamattu', Qiraan, Ifraad) with their
+/// Arabic names, the overview, and links to guidance, mistakes and
+/// evidence. Layout only: no ruling or step text until it is reviewed.
 class HajjTypesScreen extends StatelessWidget {
   const HajjTypesScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return PlaceholderScreen(
+    final AppLocalizations l10n = context.l10n;
+    return AppScrollPage(
       screenId: 'S07',
-      title: context.l10n.screenHajjTypes,
-      links: [
-        PlaceholderLink(
-          context.l10n.hajjTypeTitle('tamattu'),
-          '/guides/hajj/tamattu',
-        ),
-        PlaceholderLink(
-          context.l10n.hajjTypeTitle('qiran'),
-          '/guides/hajj/qiran',
-        ),
-        PlaceholderLink(
-          context.l10n.hajjTypeTitle('ifrad'),
-          '/guides/hajj/ifrad',
-        ),
+      title: l10n.hajjGuideTitle,
+      children: [
+        const PendingNotice.content(),
+        SectionHeader(title: l10n.screenHajjTypes),
+        for (final String type in AppRoutes.hajjTypes) ...[
+          AppListCard(
+            key: ValueKey('hajj-type-$type'),
+            leading: KaabaIcon(
+              size: AppSizes.iconLg,
+              bandColor: context.palette.gold,
+            ),
+            title: l10n.hajjTypeTitle(type),
+            subtitle: l10n.hajjTypeArabic(type),
+            onTap: () => context.push(AppRoutes.hajjType(type)),
+          ),
+          const ListGap(),
+        ],
+        SectionHeader(title: l10n.sectionOverview),
+        const PendingSection(),
+        const GuideMoreLinks(ritual: 'hajj'),
       ],
     );
   }

@@ -4,11 +4,15 @@ import '../constants/app_locales.dart';
 import '../constants/storage_keys.dart';
 import '../storage/preferences_store.dart';
 
-/// User preferences. Phase 02 holds language and theme only;
-/// the rest of `settings.v1` is added in Phases 07 and 09.
+/// User preferences: language, theme and whether onboarding is done.
+/// Text size and audio settings are added in a later phase.
 @immutable
 class AppSettings {
-  const AppSettings({required this.localeCode, required this.themeMode});
+  const AppSettings({
+    required this.localeCode,
+    required this.themeMode,
+    this.onboarded = false,
+  });
 
   static const int version = 1;
   static const AppSettings defaults = AppSettings(
@@ -18,6 +22,9 @@ class AppSettings {
 
   final String localeCode;
   final ThemeMode themeMode;
+
+  /// True once the user has finished the first-launch language screen.
+  final bool onboarded;
 
   /// Unknown or invalid values fall back to the defaults, field by field.
   factory AppSettings.fromJson(Map<String, Object?> json) {
@@ -31,6 +38,7 @@ class AppSettings {
         (m) => m.name == theme,
         orElse: () => defaults.themeMode,
       ),
+      onboarded: json['onboarded'] == true,
     );
   }
 
@@ -38,13 +46,18 @@ class AppSettings {
     'v': version,
     'locale': localeCode,
     'theme': themeMode.name,
+    'onboarded': onboarded,
   };
 
-  AppSettings copyWith({String? localeCode, ThemeMode? themeMode}) =>
-      AppSettings(
-        localeCode: localeCode ?? this.localeCode,
-        themeMode: themeMode ?? this.themeMode,
-      );
+  AppSettings copyWith({
+    String? localeCode,
+    ThemeMode? themeMode,
+    bool? onboarded,
+  }) => AppSettings(
+    localeCode: localeCode ?? this.localeCode,
+    themeMode: themeMode ?? this.themeMode,
+    onboarded: onboarded ?? this.onboarded,
+  );
 }
 
 class SettingsController extends ChangeNotifier {
@@ -56,6 +69,7 @@ class SettingsController extends ChangeNotifier {
   AppSettings get settings => _settings;
   Locale get locale => Locale(_settings.localeCode);
   ThemeMode get themeMode => _settings.themeMode;
+  bool get onboarded => _settings.onboarded;
 
   /// Reads stored settings (synchronous). Call before `runApp`
   /// so the first frame already uses the right language and theme.
@@ -74,6 +88,11 @@ class SettingsController extends ChangeNotifier {
   Future<void> setThemeMode(ThemeMode mode) async {
     if (mode == _settings.themeMode) return;
     await _update(_settings.copyWith(themeMode: mode));
+  }
+
+  Future<void> completeOnboarding() async {
+    if (_settings.onboarded) return;
+    await _update(_settings.copyWith(onboarded: true));
   }
 
   Future<void> _update(AppSettings next) async {

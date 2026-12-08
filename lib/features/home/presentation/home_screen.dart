@@ -1,83 +1,69 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/data/asset_paths.dart';
 import '../../../core/state/app_scope.dart';
+import '../../../core/state/progress_summary.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S04 Home: verse header card, feature grid, progress banner.
-///
-/// Layout and verse requested by the project owner on 2026-12-08. The grid
-/// entries are the same as the Phase 02/04 Home links.
+/// S04 Home (Phase 05): verse header, big Xaj / Cumro cards, "Continue
+/// learning" (only when there is saved progress), the two modes and a
+/// quick-access grid. Every entry opens a real route.
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
-    final AppPalette p = context.palette;
+    final MapEntry<String, int>? latest = ProgressSummary.read(
+      AppScope.of(context).store,
+    ).latest;
 
-    final List<FeatureItem> features = [
-      FeatureItem(
-        key: const ValueKey('home-guides'),
-        label: l10n.screenGuides,
-        icon: AppIcons.learn,
-        onTap: () => context.push(AppRoutes.guides),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-umrah'),
-        label: l10n.screenUmrah,
-        iconWidget: KaabaIcon(size: AppSizes.iconLg, bandColor: p.gold),
-        onTap: () => context.push(AppRoutes.umrah),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-hajj'),
-        label: l10n.screenHajj,
-        icon: AppIcons.hajj,
-        onTap: () => context.push(AppRoutes.hajj),
-      ),
+    final List<FeatureItem> quick = [
       FeatureItem(
         key: const ValueKey('home-duas'),
         label: l10n.screenDuas,
-        icon: AppIcons.duas,
+        iconWidget: const AssetSvgIcon('duas'),
         onTap: () => context.push(AppRoutes.duas),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-tools'),
-        label: l10n.screenTools,
-        icon: AppIcons.tools,
-        onTap: () => context.push(AppRoutes.tools),
       ),
       FeatureItem(
         key: const ValueKey('home-tawaf'),
         label: l10n.screenTawafCounter,
-        icon: AppIcons.tawafCounter,
+        iconWidget: const AssetSvgIcon('tawaf_counter'),
         onTap: () => context.push(AppRoutes.tawafCounter),
       ),
       FeatureItem(
         key: const ValueKey('home-sai'),
         label: l10n.screenSaiCounter,
-        icon: AppIcons.saiCounter,
+        iconWidget: const AssetSvgIcon('sai_counter'),
         onTap: () => context.push(AppRoutes.saiCounter),
       ),
       FeatureItem(
         key: const ValueKey('home-checklist'),
         label: l10n.screenChecklist,
-        icon: AppIcons.checklist,
+        iconWidget: const AssetSvgIcon('checklist'),
         onTap: () => context.push(AppRoutes.checklist),
       ),
       FeatureItem(
-        key: const ValueKey('home-language'),
-        label: l10n.linkOnboardingLanguage,
-        icon: AppIcons.language,
-        onTap: () => context.push(AppRoutes.onboardingLanguage),
+        key: const ValueKey('home-progress'),
+        label: l10n.screenProgress,
+        iconWidget: const AssetSvgIcon('progress'),
+        onTap: () => context.push(AppRoutes.progress),
+      ),
+      FeatureItem(
+        key: const ValueKey('home-tools'),
+        label: l10n.screenTools,
+        iconWidget: const AssetSvgIcon('tools'),
+        onTap: () => context.push(AppRoutes.tools),
       ),
     ];
 
     return Scaffold(
+      key: const ValueKey('screen-S04'),
       body: SafeArea(
         bottom: false,
         child: Center(
@@ -95,12 +81,162 @@ class HomeScreen extends StatelessWidget {
               ),
               children: [
                 const _HomeHeader(),
-                const SizedBox(height: AppSpacing.lg),
-                FeatureGrid(items: features),
-                const SizedBox(height: AppSpacing.lg),
-                _ProgressBanner(onTap: () => context.push(AppRoutes.progress)),
+                const SizedBox(height: AppSpacing.md),
+                IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Expanded(
+                        child: _RitualCard(
+                          key: const ValueKey('home-hajj'),
+                          label: l10n.homeCardHajj,
+                          hint: l10n.homeCardHajjHint,
+                          scene: 'hajj_scene',
+                          onTap: () => context.push(AppRoutes.hajj),
+                        ),
+                      ),
+                      const SizedBox(width: AppSpacing.sm),
+                      Expanded(
+                        child: _RitualCard(
+                          key: const ValueKey('home-umrah'),
+                          label: l10n.homeCardUmrah,
+                          hint: l10n.homeCardUmrahHint,
+                          scene: 'umrah_scene',
+                          onTap: () => context.push(AppRoutes.umrah),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                if (latest != null) ...[
+                  SectionHeader(title: l10n.homeContinueTitle),
+                  AppListCard(
+                    key: const ValueKey('home-continue'),
+                    leading: const SvgIconBadge('guide'),
+                    title: l10n.ritualName(latest.key),
+                    subtitle: l10n.stepsDone(latest.value),
+                    onTap: () => context.push(_continueRoute(latest.key)),
+                  ),
+                ],
+                SectionHeader(title: l10n.homeModesTitle),
+                AppListCard(
+                  key: const ValueKey('home-mode-learning'),
+                  leading: const SvgIconBadge('guide'),
+                  title: l10n.modeLearning,
+                  description: l10n.modeLearningHint,
+                  onTap: () => context.push(AppRoutes.guides),
+                ),
+                const ListGap(),
+                AppListCard(
+                  key: const ValueKey('home-mode-guided'),
+                  leading: const SvgIconBadge('miqat'),
+                  title: l10n.modeGuided,
+                  description: l10n.modeGuidedHint,
+                  onTap: () => context.push(AppRoutes.guidedMode),
+                ),
+                SectionHeader(title: l10n.homeQuickTitle),
+                FeatureGrid(items: quick),
               ],
             ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// Where "Continue learning" goes for a ritual id from `progress.v1`.
+  static String _continueRoute(String ritual) {
+    const String prefix = 'hajj_';
+    if (ritual.startsWith(prefix)) {
+      final String type = ritual.substring(prefix.length);
+      if (AppRoutes.hajjTypes.contains(type)) return AppRoutes.hajjType(type);
+      return AppRoutes.hajj;
+    }
+    return AppRoutes.umrah;
+  }
+}
+
+/// Big image card for Xaj / Cumro: original illustration (bundled SVG,
+/// not a photo) with the label on a dark gradient for contrast.
+///
+/// The picture is never mirrored in Arabic: the Umrah scene shows the
+/// counter-clockwise direction of Tawaf.
+class _RitualCard extends StatelessWidget {
+  const _RitualCard({
+    super.key,
+    required this.label,
+    required this.hint,
+    required this.scene,
+    required this.onTap,
+  });
+
+  final String label;
+  final String hint;
+  final String scene;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    return Semantics(
+      button: true,
+      label: label,
+      hint: hint,
+      excludeSemantics: true,
+      child: Material(
+        color: p.scrim,
+        borderRadius: AppRadius.xlAll,
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Stack(
+            children: [
+              Positioned.fill(
+                child: SvgPicture.asset(
+                  AssetPaths.homeImage(scene),
+                  fit: BoxFit.cover,
+                  alignment: Alignment.topCenter,
+                ),
+              ),
+              Positioned.fill(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      stops: const [0.25, 0.85],
+                      colors: [
+                        p.scrim.withValues(alpha: 0),
+                        p.scrim.withValues(alpha: 0.92),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              Container(
+                constraints: const BoxConstraints(minHeight: 176),
+                alignment: AlignmentDirectional.bottomStart,
+                padding: const EdgeInsets.all(AppSpacing.md),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      label,
+                      style: t.headlineSmall!.copyWith(
+                        color: p.onPrimary,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    Text(
+                      hint,
+                      style: t.bodyMedium!.copyWith(color: p.onPrimary),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
       ),
@@ -195,67 +331,6 @@ class _HomeHeader extends StatelessWidget {
               );
             },
           ),
-        ],
-      ),
-    );
-  }
-}
-
-/// Wide green banner linking to My progress.
-class _ProgressBanner extends StatelessWidget {
-  const _ProgressBanner({required this.onTap});
-
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final AppPalette p = context.palette;
-    final TextTheme t = Theme.of(context).textTheme;
-    final AppLocalizations l10n = context.l10n;
-    return AppSurface(
-      key: const ValueKey('home-progress'),
-      onTap: onTap,
-      color: p.primary,
-      borderColor: p.primary,
-      radius: AppRadius.xlAll,
-      padding: const EdgeInsets.all(AppSpacing.lg),
-      child: Row(
-        children: [
-          ExcludeSemantics(
-            child: Container(
-              width: FeatureTile.iconCircle,
-              height: FeatureTile.iconCircle,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: p.primaryPressed,
-              ),
-              child: Icon(
-                AppIcons.progress,
-                color: p.onPrimary,
-                size: AppSizes.iconLg,
-              ),
-            ),
-          ),
-          const SizedBox(width: AppSpacing.md),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  l10n.screenProgress,
-                  style: t.titleLarge!.copyWith(color: p.onPrimary),
-                ),
-                Text(
-                  l10n.homeProgressHint,
-                  style: t.titleMedium!.copyWith(
-                    color: p.onPrimary,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          Icon(AppIcons.chevron, color: p.onPrimary),
         ],
       ),
     );

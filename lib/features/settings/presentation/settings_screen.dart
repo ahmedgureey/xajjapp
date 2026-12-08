@@ -9,8 +9,8 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S28 placeholder. Language and theme switches work, so localisation,
-/// RTL and dark mode can be tested. Final layout in Phase 09.
+/// S28 Settings. Language and theme (Light / Dark / System) work and are
+/// saved. Text size and audio are shown as "Coming soon" (Phase 16).
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
@@ -23,61 +23,71 @@ class SettingsScreen extends StatelessWidget {
       listenable: settings,
       builder: (context, _) {
         final Map<ThemeMode, String> themeLabels = {
-          ThemeMode.system: l10n.themeSystem,
           ThemeMode.light: l10n.themeLight,
           ThemeMode.dark: l10n.themeDark,
+          ThemeMode.system: l10n.themeSystem,
         };
-        return Scaffold(
-          appBar: AppTopBar(title: l10n.settingsTitle),
-          body: ListView(
-            padding: const EdgeInsetsDirectional.fromSTEB(
-              AppSpacing.screen,
-              0,
-              AppSpacing.screen,
-              AppSpacing.xl,
+        return AppScrollPage(
+          screenId: 'S28',
+          title: l10n.settingsTitle,
+          children: [
+            SectionHeader(title: l10n.settingsLanguage),
+            LanguageSelector(
+              selectedCode: settings.locale.languageCode,
+              onSelected: settings.setLocale,
             ),
-            children: [
-              Text(
-                l10n.placeholderNotice('S28'),
-                style: Theme.of(context).textTheme.bodyMedium,
-              ),
-              SectionHeader(title: l10n.settingsLanguage),
-              LanguageSelector(
-                selectedCode: settings.locale.languageCode,
-                onSelected: settings.setLocale,
-              ),
-              SectionHeader(title: l10n.settingsTheme),
-              for (final MapEntry<ThemeMode, String> entry
-                  in themeLabels.entries)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: AppSpacing.sm),
-                  child: AppListCard(
-                    key: ValueKey('theme-${entry.key.name}'),
-                    leading: const Icon(AppIcons.theme),
-                    title: entry.value,
-                    selected: settings.themeMode == entry.key,
-                    isSingleChoice: true,
-                    showChevron: false,
-                    onTap: () => settings.setThemeMode(entry.key),
-                  ),
-                ),
-              const SizedBox(height: AppSpacing.md),
+            SectionHeader(title: l10n.settingsTheme),
+            for (final MapEntry<ThemeMode, String> entry
+                in themeLabels.entries) ...[
               AppListCard(
-                leading: const Icon(AppIcons.about),
-                title: l10n.screenAbout,
-                onTap: () => context.push(AppRoutes.about),
+                key: ValueKey('theme-${entry.key.name}'),
+                leading: const Icon(AppIcons.theme),
+                title: entry.value,
+                selected: settings.themeMode == entry.key,
+                isSingleChoice: true,
+                showChevron: false,
+                onTap: () => settings.setThemeMode(entry.key),
               ),
-              if (!kReleaseMode) ...[
-                const SizedBox(height: AppSpacing.sm),
-                AppListCard(
-                  key: const ValueKey('design-system-link'),
-                  leading: const Icon(Icons.palette_outlined),
-                  title: l10n.designSystemTitle,
-                  onTap: () => context.push(AppRoutes.designSystem),
-                ),
-              ],
+              const ListGap(),
             ],
-          ),
+            const SizedBox(height: AppSpacing.sm),
+            AppListCard(
+              key: const ValueKey('settings-text-size'),
+              leading: const Icon(AppIcons.textSize),
+              title: l10n.settingsTextSize,
+              badge: const ComingSoonBadge(),
+            ),
+            const ListGap(),
+            AppListCard(
+              key: const ValueKey('settings-audio'),
+              leading: const Icon(AppIcons.audio),
+              title: l10n.settingsAudio,
+              badge: const ComingSoonBadge(),
+            ),
+            SectionHeader(title: l10n.settingsInfo),
+            AppListCard(
+              key: const ValueKey('settings-about'),
+              leading: const Icon(AppIcons.about),
+              title: l10n.screenAbout,
+              onTap: () => context.push(AppRoutes.about),
+            ),
+            const ListGap(),
+            AppListCard(
+              key: const ValueKey('settings-privacy'),
+              leading: const Icon(AppIcons.privacy),
+              title: l10n.screenPrivacy,
+              onTap: () => context.push(AppRoutes.privacy),
+            ),
+            if (!kReleaseMode) ...[
+              const ListGap(),
+              AppListCard(
+                key: const ValueKey('design-system-link'),
+                leading: const Icon(Icons.palette_outlined),
+                title: l10n.designSystemTitle,
+                onTap: () => context.push(AppRoutes.designSystem),
+              ),
+            ],
+          ],
         );
       },
     );

@@ -50,7 +50,7 @@ Somali labels are placeholders for the language reviewer. Screen IDs (`S01`…) 
 
 ```
 App start
-└─ S01 Splash (native launch screen, no Flutter screen)
+└─ S01 Splash (native launch colour + one Flutter frame with logo and name; no delay)
    ├─ [first launch] S02 Language ─▶ S03 Profile (optional) ─▶ S03b Welcome ─▶ S04
    └─ [returning]    S04 Home
 
@@ -113,7 +113,7 @@ Full-screen routes
 
 | ID | Screen | Route | Purpose | Key components | Reqs |
 |---|---|---|---|---|---|
-| S01 | Splash | — (native) | Launch screen with the app logo; no delay added | native launch assets | NFR-PERF-01 |
+| S01 | Splash | `/splash` | Native launch colour, then one Flutter frame with logo and name; moves on right after the first frame (no delay) | native launch assets | NFR-PERF-01 |
 | S02 | Choose language | `/onboarding/language` | 3 big buttons, each in its own language and script: "Soomaali", "English", "العربية" | BigActionButton | FR-ONB-01 |
 | S03 | Profile (optional) | `/onboarding/profile` | Man / Woman / Show both; planned Hajj type or "Not sure"; Skip | choice cards | FR-GEN-01 |
 | S03b | Welcome | `/onboarding/welcome` | 3 short points: offline, Learning vs Guided, text size; "Start" | — | FR-ONB-01 |
@@ -296,51 +296,55 @@ Every screen must define these states:
 
 ## 8. Route table (implementation reference)
 
-Updated in Phase 03 for the 4-tab navigation. S27 (More hub) is removed.
+Updated in Phase 03 for the 4-tab navigation (S27 More hub removed) and in Phase 05. Routes marked ✓ are registered in `lib/navigation/app_router.dart`; the rest are planned. An invalid path parameter always opens `/not-found`.
 
 ```
-/onboarding/language        S02
+/splash                     S01        ✓ first frame, then S02 or S04 (no delay)
+/onboarding/language        S02  ✓
 /onboarding/profile         S03
 /onboarding/welcome         S03b
-/                           S04        (tab 1)
-/search                     S26        (tab 2)
-/bookmarks                  S27b       (tab 3)
-/settings                   S28        (tab 4)
-/guides                     S05
-/guides/umrah               S06
-/guides/hajj                S07
+/                           S04        (tab 1)  ✓
+/search                     S26        (tab 2)  ✓
+/bookmarks                  S27b       (tab 3)  ✓
+/settings                   S28        (tab 4)  ✓
+/guides                     S05  ✓
+/guides/umrah               S06  ✓
+/guides/hajj                S07  ✓
 /guides/hajj/compare        S07b
 /guides/hajj/helper         S07c
-/guides/hajj/:type          S08        type ∈ {tamattu, qiran, ifrad}
+/guides/hajj/:type          S08        type ∈ {tamattu, qiran, ifrad}  ✓
 /guides/hajj/:type/days     S09
 /guides/hajj/:type/days/:d  S09b       d ∈ {8..13}
-/guides/audience            S23
-/guides/special             S24
-/guides/mistakes            S25
+/guides/audience            S23  ✓
+/guides/special             S24  ✓
+/guides/mistakes            S25  ✓
+/guides/evidence/:ritual    S11b       ✓ ritual ∈ {umrah, hajj}
 /guides/glossary            S32
-/step/:id                   S10        (pushed on the current tab)
-/ref/:id                    S11
-/topic/:id                  S24b
+/step/:id                   S10        (pushed on the current tab)  ✓
+/ref/:id                    S11  ✓
+/topic/:id                  S24b  ✓
 /mistake/:id                S25b
-/duas                       S15
-/duas/c/:category           S16
-/dua/:id                    S17
-/tools                      S18
-/tools/tawaf                S19        (full screen)
-/tools/sai                  S20        (full screen)
-/tools/checklist            S21
+/duas                       S15  ✓
+/duas/c/:category           S16  ✓
+/dua/:id                    S17  ✓
+/tools                      S18  ✓
+/tools/tawaf                S19        (full screen)  ✓
+/tools/sai                  S20        (full screen)  ✓
+/tools/checklist            S21  ✓
 /tools/checklist/edit/:id?  S21b
-/tools/progress             S22
+/tools/progress             S22  ✓
 /tools/emergency            S33
 /settings/language          S28b
 /settings/profile           S28c
 /settings/text              S29
-/settings/about             S30
+/settings/privacy           S30d       ✓
+/settings/about             S30  ✓
 /settings/sources           S30b
 /settings/licences          S30c
 /settings/reviewers         S31
-/dev/design-system          —          (debug/profile builds only)
+/dev/design-system          —          (debug/profile builds only)  ✓
 /illustration/:id           S12        (full screen)
-/guided/:sessionId          S13        (full screen)
+/guided                     S13a       ✓ Guided mode: pick Umrah or Hajj
+/guided/:sessionId          S13        (full screen)  ✓
 /guided/:sessionId/done     S14        (full screen)
 ```

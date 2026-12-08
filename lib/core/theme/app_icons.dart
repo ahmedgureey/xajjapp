@@ -44,6 +44,13 @@ abstract final class AppIcons {
   static const IconData evidence = Icons.bookmark_rounded;
   static const IconData favorite = Icons.favorite_border_rounded;
   static const IconData illustration = Icons.image_outlined;
+  static const IconData pendingReview = Icons.hourglass_empty_rounded;
+  static const IconData pendingFeature = Icons.construction_rounded;
+  static const IconData privacy = Icons.shield_outlined;
+  static const IconData account = Icons.person_off_outlined;
+  static const IconData phone = Icons.phone_android_rounded;
+  static const IconData audience = Icons.people_outline_rounded;
+  static const IconData special = Icons.medical_services_outlined;
 
   static const IconData play = Icons.play_arrow_rounded;
   static const IconData pause = Icons.pause_rounded;

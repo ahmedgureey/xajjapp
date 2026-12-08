@@ -13,11 +13,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appTitle => 'Hajj and Umrah Guide';
 
   @override
-  String placeholderNotice(String screenId) {
-    return 'Placeholder screen ($screenId). The final design comes in a later phase.';
-  }
-
-  @override
   String get settingsTitle => 'Settings';
 
   @override
@@ -176,7 +171,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get screenDuas => 'Duas';
+  String get screenDuas => 'Duas & Adhkar';
 
   @override
   String get screenTools => 'Tools';
@@ -302,4 +297,336 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeProgressHint => 'See the steps you have completed';
+
+  @override
+  String get comingSoon => 'Coming soon';
+
+  @override
+  String get pendingFeatureTitle => 'This section is not ready yet';
+
+  @override
+  String get pendingFeatureBody =>
+      'It will be added in a later update. What you see here for now is layout only.';
+
+  @override
+  String get contentPendingTitle => 'Content awaiting review';
+
+  @override
+  String get contentPendingBody =>
+      'Instructions and evidence will be added after scholars review them. No religious instructions are shown here.';
+
+  @override
+  String get placeholderSampleLabel => 'SAMPLE — NOT APPROVED CONTENT';
+
+  @override
+  String get onboardingContinue => 'Continue';
+
+  @override
+  String get homeCardHajj => 'Hajj';
+
+  @override
+  String get homeCardUmrah => 'Umrah';
+
+  @override
+  String get homeCardHajjHint => 'Types and steps';
+
+  @override
+  String get homeCardUmrahHint => 'Steps of Umrah';
+
+  @override
+  String get homeContinueTitle => 'Continue learning';
+
+  @override
+  String ritualName(String ritual) {
+    String _temp0 = intl.Intl.selectLogic(ritual, {
+      'umrah': 'Umrah',
+      'hajj': 'Hajj',
+      'hajj_tamattu': 'Hajj Tamattu',
+      'hajj_qiran': 'Hajj Qiran',
+      'hajj_ifrad': 'Hajj Ifrad',
+      'other': 'Guide',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String stepsDone(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count steps done',
+      one: '1 step done',
+      zero: 'No steps done',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeModesTitle => 'Choose a mode';
+
+  @override
+  String get modeLearning => 'Learning mode';
+
+  @override
+  String get modeLearningHint => 'Read the steps and their evidence to learn';
+
+  @override
+  String get modeGuided => 'Guided mode';
+
+  @override
+  String get modeGuidedHint =>
+      'Step-by-step guidance while you perform the rites';
+
+  @override
+  String get homeQuickTitle => 'Quick access';
+
+  @override
+  String get hajjGuideTitle => 'Hajj guide';
+
+  @override
+  String get umrahGuideTitle => 'Umrah guide';
+
+  @override
+  String hajjTypeArabic(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'tamattu': 'التمتّع',
+      'qiran': 'القِران',
+      'ifrad': 'الإفراد',
+      'other': 'الحج',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get sectionOverview => 'Overview';
+
+  @override
+  String get sectionSteps => 'Steps';
+
+  @override
+  String get sectionMore => 'More guidance';
+
+  @override
+  String get guidanceMenWomen => 'Guidance for men and women';
+
+  @override
+  String get commonMistakes => 'Common mistakes';
+
+  @override
+  String get specialCircumstances => 'Special circumstances';
+
+  @override
+  String evidenceFor(String ritual) {
+    String _temp0 = intl.Intl.selectLogic(ritual, {
+      'umrah': 'Evidence for Umrah',
+      'hajj': 'Evidence for Hajj',
+      'other': 'Evidence',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get audienceMen => 'Men';
+
+  @override
+  String get audienceWomen => 'Women';
+
+  @override
+  String stepTitle(String step) {
+    String _temp0 = intl.Intl.selectLogic(step, {
+      'umrah_miqat': 'Miqat',
+      'umrah_ihram': 'Ihram',
+      'umrah_talbiyah': 'Talbiyah',
+      'umrah_tawaf': 'Tawaf',
+      'umrah_sai': 'Sa\'i',
+      'umrah_hair': 'Shaving or shortening the hair',
+      'other': 'Step',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String stepOfTotal(int number, int total) {
+    return 'Step $number of $total';
+  }
+
+  @override
+  String get previousStep => 'Previous step';
+
+  @override
+  String get nextStep => 'Next step';
+
+  @override
+  String get illustrationPending => 'Illustration awaiting review';
+
+  @override
+  String illustrationPlaceholderLabel(String title) {
+    return 'Illustration placeholder: $title';
+  }
+
+  @override
+  String get evidencePendingBody =>
+      'The evidence (a verse or hadith) will be added once its source and text are verified.';
+
+  @override
+  String get guidedModeIntro =>
+      'This mode will show you one step at a time while you perform the rites, without needing the internet.';
+
+  @override
+  String get guidedChooseRitual => 'What are you performing?';
+
+  @override
+  String get duaCategoriesSection => 'Categories';
+
+  @override
+  String duaCategory(String category) {
+    String _temp0 = intl.Intl.selectLogic(category, {
+      'talbiyah': 'Talbiyah',
+      'tawaf': 'Duas of Tawaf',
+      'safa_marwah': 'At Safa and Marwah',
+      'arafah': 'Day of Arafah',
+      'general': 'General adhkar',
+      'other': 'Duas',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String duaSampleTitle(int number) {
+    return 'Sample dua $number';
+  }
+
+  @override
+  String get arabicTextLabel => 'Arabic text';
+
+  @override
+  String get duaArabicPending =>
+      'The Arabic text will be added after verification.';
+
+  @override
+  String get translationLabel => 'Translation';
+
+  @override
+  String get translationPending => 'Translation pending.';
+
+  @override
+  String get referenceLabel => 'Reference';
+
+  @override
+  String get referencePending => 'Reference pending.';
+
+  @override
+  String get audioPendingNote => 'Audio will be added in a later update.';
+
+  @override
+  String get bookmarkComingSoon => 'Bookmarking is coming soon';
+
+  @override
+  String searchFilter(String filter) {
+    String _temp0 = intl.Intl.selectLogic(filter, {
+      'all': 'All',
+      'guides': 'Guides',
+      'duas': 'Duas',
+      'tools': 'Tools',
+      'settings': 'Settings',
+      'other': 'All',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get searchStartTitle => 'What are you looking for?';
+
+  @override
+  String get searchStartBody =>
+      'For now you can search page names. Searching all content comes in a later update.';
+
+  @override
+  String get searchNoResultsTitle => 'No results';
+
+  @override
+  String searchNoResultsBody(String query) {
+    return 'No page matches “$query”. Try another word or filter.';
+  }
+
+  @override
+  String searchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count results',
+      one: '1 result',
+      zero: 'No results',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get searchSuggestions => 'Main pages';
+
+  @override
+  String bookmarkFilter(String filter) {
+    String _temp0 = intl.Intl.selectLogic(filter, {
+      'all': 'All',
+      'duas': 'Duas',
+      'evidence': 'Evidence',
+      'hajj': 'Hajj',
+      'umrah': 'Umrah',
+      'other': 'All',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksEmptyTitle => 'Nothing saved yet';
+
+  @override
+  String get bookmarksEmptyBody =>
+      'Duas, evidence and steps you save will appear here. Saving becomes available once content is added.';
+
+  @override
+  String get settingsTextSize => 'Text size';
+
+  @override
+  String get settingsAudio => 'Audio';
+
+  @override
+  String get settingsInfo => 'Information';
+
+  @override
+  String get screenPrivacy => 'Privacy';
+
+  @override
+  String get screenGuidedMode => 'Guided mode';
+
+  @override
+  String get privacyOfflineTitle => 'Works fully offline';
+
+  @override
+  String get privacyOfflineBody =>
+      'All content is inside the app. The app does not need the internet.';
+
+  @override
+  String get privacyNoAccountTitle => 'No account';
+
+  @override
+  String get privacyNoAccountBody => 'There is no sign-up or sign-in.';
+
+  @override
+  String get privacyNoTrackingTitle => 'No tracking';
+
+  @override
+  String get privacyNoTrackingBody =>
+      'The app does not collect or send any data about you and uses no analytics.';
+
+  @override
+  String get privacyLocalTitle => 'Your settings stay on your phone';
+
+  @override
+  String get privacyLocalBody =>
+      'Language, theme and progress are stored only on this device and are removed when you uninstall the app.';
+
+  @override
+  String get sectionPending =>
+      'This section will be added after scholarly review.';
 }

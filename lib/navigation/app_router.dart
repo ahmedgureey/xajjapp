@@ -9,7 +9,10 @@ import '../features/counters/presentation/tawaf_counter_screen.dart';
 import '../features/dev/presentation/design_system_screen.dart';
 import '../features/duas/presentation/dua_categories_screen.dart';
 import '../features/duas/presentation/dua_detail_screen.dart';
+import '../features/duas/presentation/dua_list_screen.dart';
+import '../features/guided_mode/presentation/guided_mode_screen.dart';
 import '../features/guided_mode/presentation/guided_session_screen.dart';
+import '../features/guides/presentation/guidance_screens.dart';
 import '../features/guides/presentation/guides_hub_screen.dart';
 import '../features/guides/presentation/hajj_overview_screen.dart';
 import '../features/guides/presentation/hajj_types_screen.dart';
@@ -21,12 +24,20 @@ import '../features/progress/presentation/progress_screen.dart';
 import '../features/references/presentation/reference_detail_screen.dart';
 import '../features/search/presentation/search_screen.dart';
 import '../features/settings/presentation/about_screen.dart';
+import '../features/settings/presentation/privacy_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
+import '../features/splash/presentation/splash_screen.dart';
 import '../features/tools/presentation/tools_hub_screen.dart';
 import '../features/topics/presentation/topic_detail_screen.dart';
 import '../shared/widgets/not_found_screen.dart';
 import 'app_routes.dart';
 import 'app_shell.dart';
+
+/// Sends an invalid path parameter to the not-found screen, so no route
+/// can open with an unknown Hajj type, dua category, etc.
+GoRouterRedirect _only(String param, List<String> allowed) =>
+    (_, state) =>
+        allowed.contains(state.pathParameters[param]) ? null : '/not-found';
 
 /// Builds the router. Create it once (not inside `build`).
 ///
@@ -83,12 +94,18 @@ GoRouter createAppRouter({
                     parentNavigatorKey: rootKey,
                     builder: (_, _) => const AboutScreen(),
                   ),
+                  GoRoute(
+                    path: 'privacy',
+                    parentNavigatorKey: rootKey,
+                    builder: (_, _) => const PrivacyScreen(),
+                  ),
                 ],
               ),
             ],
           ),
         ],
       ),
+      GoRoute(path: AppRoutes.splash, builder: (_, _) => const SplashScreen()),
       GoRoute(
         path: AppRoutes.onboardingLanguage,
         builder: (_, _) => const LanguageScreen(),
@@ -107,20 +124,43 @@ GoRouter createAppRouter({
             routes: [
               GoRoute(
                 path: ':type',
-                redirect: (_, state) =>
-                    AppRoutes.hajjTypes.contains(state.pathParameters['type'])
-                    ? null
-                    : '/not-found',
+                redirect: _only('type', AppRoutes.hajjTypes),
                 builder: (_, state) =>
                     HajjOverviewScreen(type: state.pathParameters['type']!),
               ),
             ],
+          ),
+          GoRoute(
+            path: 'audience',
+            builder: (_, _) => const AudienceGuidanceScreen(),
+          ),
+          GoRoute(
+            path: 'special',
+            builder: (_, _) => const SpecialCircumstancesScreen(),
+          ),
+          GoRoute(
+            path: 'mistakes',
+            builder: (_, _) => const CommonMistakesScreen(),
+          ),
+          GoRoute(
+            path: 'evidence/:ritual',
+            redirect: _only('ritual', AppRoutes.evidenceRituals),
+            builder: (_, s) =>
+                EvidenceListScreen(ritual: s.pathParameters['ritual']!),
           ),
         ],
       ),
       GoRoute(
         path: AppRoutes.duas,
         builder: (_, _) => const DuaCategoriesScreen(),
+        routes: [
+          GoRoute(
+            path: 'c/:category',
+            redirect: _only('category', AppRoutes.duaCategories),
+            builder: (_, s) =>
+                DuaListScreen(category: s.pathParameters['category']!),
+          ),
+        ],
       ),
       GoRoute(
         path: AppRoutes.tools,
@@ -153,9 +193,16 @@ GoRouter createAppRouter({
         builder: (_, s) => TopicDetailScreen(topicId: s.pathParameters['id']!),
       ),
       GoRoute(
-        path: '/guided/:sessionId',
-        builder: (_, s) =>
-            GuidedSessionScreen(sessionId: s.pathParameters['sessionId']!),
+        path: AppRoutes.guidedMode,
+        builder: (_, _) => const GuidedModeScreen(),
+        routes: [
+          GoRoute(
+            path: ':sessionId',
+            redirect: _only('sessionId', AppRoutes.guidedSessions),
+            builder: (_, s) =>
+                GuidedSessionScreen(sessionId: s.pathParameters['sessionId']!),
+          ),
+        ],
       ),
       if (includeDevRoutes)
         GoRoute(

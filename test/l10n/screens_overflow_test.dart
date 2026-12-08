@@ -6,7 +6,7 @@ import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
-/// Every screen, in every language, both themes, on a small phone at
+/// Every screen (Phase 05 routes included), in every language, both themes, on a small phone at
 /// 200% text. Any overflow or exception fails.
 void main() {
   const List<String> routes = [
@@ -30,7 +30,16 @@ void main() {
     '/step/sample_step',
     '/ref/sample_ref',
     '/topic/sample_topic',
-    '/guided/sample_session',
+    AppRoutes.guidedMode,
+    '/guided/umrah',
+    AppRoutes.audience,
+    AppRoutes.special,
+    AppRoutes.mistakes,
+    '/guides/evidence/umrah',
+    '/duas/c/talbiyah',
+    '/dua/talbiyah_sample_1',
+    '/step/umrah_tawaf',
+    AppRoutes.privacy,
     '/not-found',
   ];
 
