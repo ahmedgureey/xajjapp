@@ -28,6 +28,13 @@ class GuidesHubScreen extends StatelessWidget {
         AppRoutes.audience,
       ),
       (
+        'prohibitions',
+        const Icon(AppIcons.warning),
+        l10n.ihramProhibitions,
+        AppRoutes.prohibitions,
+      ),
+      ('fidya', const Icon(AppIcons.info), l10n.fidyaDamHady, AppRoutes.fidya),
+      (
         'special',
         const Icon(AppIcons.special),
         l10n.specialCircumstances,

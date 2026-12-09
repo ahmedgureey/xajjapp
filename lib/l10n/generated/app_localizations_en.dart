@@ -818,4 +818,103 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sectionIllustrations => 'Educational illustrations';
+
+  @override
+  String get guidanceMen => 'Guidance for men';
+
+  @override
+  String get guidanceWomen => 'Guidance for women';
+
+  @override
+  String get ihramProhibitions => 'Ihram prohibitions';
+
+  @override
+  String get fidyaDamHady => 'Fidya, dam and hady';
+
+  @override
+  String get guidanceIntro =>
+      'This guidance is a draft not yet reviewed by scholars. Where the schools differ, each view is shown.';
+
+  @override
+  String get sectionPracticalGuidance => 'Practical guidance';
+
+  @override
+  String get sectionRelatedSteps => 'Related steps';
+
+  @override
+  String get askScholarNote =>
+      'This is general guidance. For your own case, ask a scholar qualified in Hajj.';
+
+  @override
+  String get tagAskScholar => 'Ask a scholar';
+
+  @override
+  String get tagGeneralGuidance => 'General guidance';
+
+  @override
+  String guidanceDetail(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'applies_to': 'Who it applies to',
+      'conditions': 'Conditions',
+      'exceptions': 'Exceptions',
+      'consequence': 'Consequence and compensation',
+      'deliberate': 'If done deliberately',
+      'forgetful': 'If done forgetfully',
+      'ignorance': 'If done out of ignorance',
+      'necessity': 'In case of necessity',
+      'differences': 'Scholarly differences',
+      'other': 'Details',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String mistakeCategory(String category) {
+    String _temp0 = intl.Intl.selectLogic(category, {
+      'miqat': 'Miqat',
+      'ihram': 'Ihram',
+      'talbiyah': 'Talbiyah',
+      'tawaf': 'Tawaf',
+      'sai': 'Sa’i',
+      'arafah': 'Arafah',
+      'muzdalifah': 'Muzdalifah',
+      'mina': 'Mina',
+      'jamarat': 'Jamarat',
+      'hair': 'Hair',
+      'other': 'Other',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String riteName(String rite) {
+    String _temp0 = intl.Intl.selectLogic(rite, {
+      'umrah': 'Umrah',
+      'tamattu': 'Tamattu’',
+      'qiran': 'Qiran',
+      'ifrad': 'Ifrad',
+      'other': 'Hajj',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String mistakeAppliesTo(String rites) {
+    return 'Applies to: $rites';
+  }
+
+  @override
+  String get mistakeWhy => 'Why';
+
+  @override
+  String get mistakesIntro =>
+      'A recognised scholarly opinion is not counted as a mistake just because another opinion differs.';
+
+  @override
+  String get topicUnavailable => 'This topic is not available.';
+
+  @override
+  String topicEvidenceHeader(int count) {
+    return 'Evidence ($count)';
+  }
 }

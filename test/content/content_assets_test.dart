@@ -87,7 +87,10 @@ void main() {
     for (final Mistake m in b.mistakes.values) {
       expect(m.review.status, ReviewStatus.draft, reason: m.id);
     }
-    expect(b.circumstances, isEmpty);
+    for (final GuidanceTopic t in b.topics.values) {
+      expect(t.review.status, ReviewStatus.draft, reason: t.id);
+      expect(t.review.approvals, isEmpty, reason: t.id);
+    }
     for (final ReviewedItem i in reviewedItems(b)) {
       expect(i.review.status, isNot(ReviewStatus.approved), reason: i.id);
     }

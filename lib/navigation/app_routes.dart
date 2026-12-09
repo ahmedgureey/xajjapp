@@ -25,6 +25,10 @@ abstract final class AppRoutes {
   static const String audience = '/guides/audience'; // S23
   static const String special = '/guides/special'; // S24
   static const String mistakes = '/guides/mistakes'; // S25
+  static const String menGuidance = '/guides/men'; // S23m
+  static const String womenGuidance = '/guides/women'; // S23w
+  static const String prohibitions = '/guides/prohibitions'; // S24p
+  static const String fidya = '/guides/fidya'; // S24f
   static String evidence(String ritual) => '/guides/evidence/$ritual'; // S11b
 
   // Guided mode (full screen)

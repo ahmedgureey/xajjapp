@@ -822,4 +822,103 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get sectionIllustrations => 'Sawirro waxbarasho';
+
+  @override
+  String get guidanceMen => 'Tilmaamaha ragga';
+
+  @override
+  String get guidanceWomen => 'Tilmaamaha dumarka';
+
+  @override
+  String get ihramProhibitions => 'Mamnuucaadka ixraamka';
+
+  @override
+  String get fidyaDamHady => 'Fidyo, dam iyo hady';
+
+  @override
+  String get guidanceIntro =>
+      'Tilmaamahan waa qabyo aan weli culimo dib u eegin. Meesha uu madhab ku kala duwan yahay, aragti kasta waa la muujiyay.';
+
+  @override
+  String get sectionPracticalGuidance => 'Tilmaam ficil ah';
+
+  @override
+  String get sectionRelatedSteps => 'Tallaabooyinka la xiriira';
+
+  @override
+  String get askScholarNote =>
+      'Kani waa tilmaam guud. Xaaladdaada gaarka ah culimo khibrad u leh Xajka waydii.';
+
+  @override
+  String get tagAskScholar => 'Culimo waydii';
+
+  @override
+  String get tagGeneralGuidance => 'Tilmaam guud';
+
+  @override
+  String guidanceDetail(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'applies_to': 'Cidda ay khusayso',
+      'conditions': 'Shuruudaha',
+      'exceptions': 'Ka-reebitaannada',
+      'consequence': 'Cawaaqibka iyo magdhawga',
+      'deliberate': 'Haddii ula kac loo sameeyo',
+      'forgetful': 'Haddii illow lagu sameeyo',
+      'ignorance': 'Haddii jahli lagu sameeyo',
+      'necessity': 'Marka daruuro jirto',
+      'differences': 'Kala duwanaanshaha culimada',
+      'other': 'Faahfaahin',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String mistakeCategory(String category) {
+    String _temp0 = intl.Intl.selectLogic(category, {
+      'miqat': 'Miiqaatka',
+      'ihram': 'Ixraamka',
+      'talbiyah': 'Talbiyada',
+      'tawaf': 'Dawaafka',
+      'sai': 'Saciga',
+      'arafah': 'Carafo',
+      'muzdalifah': 'Muzdalifa',
+      'mina': 'Minaa',
+      'jamarat': 'Jamaraadka',
+      'hair': 'Timaha',
+      'other': 'Kale',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String riteName(String rite) {
+    String _temp0 = intl.Intl.selectLogic(rite, {
+      'umrah': 'Cumro',
+      'tamattu': 'Tamattuc',
+      'qiran': 'Qiraan',
+      'ifrad': 'Ifraad',
+      'other': 'Xaj',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String mistakeAppliesTo(String rites) {
+    return 'Khuseeya: $rites';
+  }
+
+  @override
+  String get mistakeWhy => 'Sababta';
+
+  @override
+  String get mistakesIntro =>
+      'Aragti culimo la aqoonsan yahay khalad looma tirinayo sababtoo ah aragti kale ayaa ka duwan.';
+
+  @override
+  String get topicUnavailable => 'Mawduucan lama heli karo.';
+
+  @override
+  String topicEvidenceHeader(int count) {
+    return 'Caddeynta ($count)';
+  }
 }

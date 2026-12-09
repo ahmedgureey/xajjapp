@@ -2,6 +2,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../core/content/content_models.dart';
+
 import '../features/bookmarks/presentation/bookmarks_screen.dart';
 import '../features/checklist/presentation/checklist_screen.dart';
 import '../features/counters/presentation/sai_counter_screen.dart';
@@ -147,6 +149,16 @@ GoRouter createAppRouter({
             path: 'audience',
             builder: (_, _) => const AudienceGuidanceScreen(),
           ),
+          for (final (String path, GuidanceSection section) in const [
+            ('men', GuidanceSection.men),
+            ('women', GuidanceSection.women),
+            ('prohibitions', GuidanceSection.prohibitions),
+            ('fidya', GuidanceSection.fidya),
+          ])
+            GoRoute(
+              path: path,
+              builder: (_, _) => GuidanceListScreen(section: section),
+            ),
           GoRoute(
             path: 'special',
             builder: (_, _) => const SpecialCircumstancesScreen(),

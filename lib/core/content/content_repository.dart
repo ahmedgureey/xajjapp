@@ -152,6 +152,35 @@ class ContentSnapshot {
     return list;
   }
 
+  /// Visible guidance topics of a section, in file order.
+  List<GuidanceTopic> topicsOf(GuidanceSection section) {
+    final List<GuidanceTopic> list = [
+      for (final GuidanceTopic t in bundle.topics.values)
+        if (t.section == section && isVisible(t.id, t.review)) t,
+    ]..sort((a, b) => a.order.compareTo(b.order));
+    return list;
+  }
+
+  /// A visible guidance topic, or null.
+  GuidanceTopic? topic(String id) {
+    final GuidanceTopic? t = bundle.topics[id];
+    return t != null && isVisible(t.id, t.review) ? t : null;
+  }
+
+  /// Visible mistakes, optionally of one category, in file order.
+  List<Mistake> mistakes({String? category}) => [
+    for (final Mistake m in bundle.mistakes.values)
+      if ((category == null || m.category == category) &&
+          isVisible(m.id, m.review))
+        m,
+  ];
+
+  /// A visible illustration by id, or null.
+  Illustration? illustration(String id) {
+    final Illustration? i = bundle.illustrations[id];
+    return i != null && isVisible(i.id, i.review) ? i : null;
+  }
+
   List<Mistake> mistakesForStep(String stepId) => [
     for (final Mistake m in bundle.mistakes.values)
       if (m.stepIds.contains(stepId) && isVisible(m.id, m.review)) m,

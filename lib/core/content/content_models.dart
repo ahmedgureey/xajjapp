@@ -862,15 +862,49 @@ class StepRuling {
   bool get hasDifference => positions.map((p) => p.category).toSet().length > 1;
 }
 
-// ------------------------------------------------- mistakes, circumstances
+// ------------------------------------------------- mistakes, guidance
+
+/// Category of a common mistake (Phase 10), in display order.
+abstract final class MistakeCategory {
+  static const List<String> all = [
+    'miqat',
+    'ihram',
+    'talbiyah',
+    'tawaf',
+    'sai',
+    'arafah',
+    'muzdalifah',
+    'mina',
+    'jamarat',
+    'hair',
+  ];
+}
+
+/// Who a mistake or guidance topic is for.
+abstract final class Audience {
+  static const String all = 'all';
+  static const String men = 'men';
+  static const String women = 'women';
+  static const List<String> values = [all, men, women];
+}
+
+/// The rites a mistake applies to.
+abstract final class Rite {
+  static const List<String> values = ['umrah', 'tamattu', 'qiran', 'ifrad'];
+}
 
 class Mistake {
   const Mistake({
     required this.id,
+    required this.category,
     required this.stepIds,
+    required this.rites,
+    required this.audience,
     required this.mistake,
     required this.correct,
+    required this.explanation,
     required this.evidenceIds,
+    required this.illustrationIds,
     required this.review,
   });
 
@@ -878,55 +912,184 @@ class Mistake {
     final String id = r.string(m, 'id', required: true) ?? '?';
     return Mistake(
       id: id,
+      category: r.string(m, 'category', id: id),
       stepIds: r.strings(m, 'stepIds', id: id),
+      rites: r.strings(m, 'rites', id: id),
+      audience: r.string(m, 'audience', id: id) ?? Audience.all,
       mistake: r.text(m, 'mistake', id: id),
       correct: r.text(m, 'correct', id: id),
+      explanation: r.text(m, 'explanation', id: id),
       evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      illustrationIds: r.strings(m, 'illustrationIds', id: id),
       review: Review.read(r, m['review'], id),
     );
   }
 
   final String id;
+
+  /// One of [MistakeCategory.all].
+  final String? category;
   final List<String> stepIds;
+
+  /// Hajj or Umrah types it applies to ([Rite.values]).
+  final List<String> rites;
+  final String audience;
   final LocalizedText mistake;
   final LocalizedText correct;
+  final LocalizedText explanation;
   final List<String> evidenceIds;
+  final List<String> illustrationIds;
   final Review review;
 }
 
-class SpecialCircumstance {
-  const SpecialCircumstance({
+/// The Phase 10 guidance areas; each has its own file.
+enum GuidanceSection {
+  men('men_guidance.json'),
+  women('women_guidance.json'),
+  prohibitions('ihram_prohibitions.json'),
+  special('special_circumstances.json'),
+  fidya('fidya_rulings.json');
+
+  const GuidanceSection(this.file);
+  final String file;
+
+  static GuidanceSection? parse(String? name) {
+    for (final GuidanceSection s in values) {
+      if (s.name == name) return s;
+    }
+    return null;
+  }
+}
+
+/// A labelled part of a guidance topic (who it applies to, exceptions,
+/// consequence, deliberate / forgetful / ignorance / necessity cases,
+/// scholarly differences, conditions).
+class GuidanceDetail {
+  const GuidanceDetail({required this.kind, required this.text});
+
+  factory GuidanceDetail.read(JsonReader r, Map<String, Object?> m, String id) {
+    final String kind = r.string(m, 'kind', id: id, required: true) ?? '?';
+    if (!kinds.contains(kind)) {
+      r.problem(
+        'unknown detail kind "$kind"',
+        id: id,
+        code: IssueCode.invalidValue,
+      );
+    }
+    return GuidanceDetail(
+      kind: kind,
+      text: r.text(m, 'text', id: id),
+    );
+  }
+
+  static const List<String> kinds = [
+    'applies_to',
+    'conditions',
+    'exceptions',
+    'consequence',
+    'deliberate',
+    'forgetful',
+    'ignorance',
+    'necessity',
+    'differences',
+  ];
+
+  final String kind;
+  final LocalizedText text;
+}
+
+/// One guidance topic (men, women, ihram prohibitions, special
+/// circumstances, fidya): practical points, labelled details, ruling
+/// positions per school, warnings and links.
+class GuidanceTopic {
+  const GuidanceTopic({
     required this.id,
+    required this.section,
+    required this.order,
     required this.title,
-    required this.body,
-    required this.relatedStepIds,
+    required this.summary,
+    required this.audience,
+    required this.points,
+    required this.details,
+    required this.positions,
+    required this.warnings,
     required this.evidenceIds,
+    required this.relatedStepIds,
+    required this.illustrationIds,
+    required this.mistakeIds,
     required this.askScholar,
     required this.review,
   });
 
-  factory SpecialCircumstance.read(JsonReader r, Map<String, Object?> m) {
+  factory GuidanceTopic.read(
+    JsonReader r,
+    Map<String, Object?> m,
+    GuidanceSection section,
+  ) {
     final String id = r.string(m, 'id', required: true) ?? '?';
-    return SpecialCircumstance(
+    List<LocalizedText> texts(String key) => [
+      for (final Map<String, Object?> v in r.objects(m[key], key, id: id))
+        r.text({'t': v}, 't', id: id),
+    ];
+    return GuidanceTopic(
       id: id,
+      section: section,
+      order: r.integer(m, 'order', id: id) ?? 0,
       title: r.text(m, 'title', id: id),
-      body: r.text(m, 'body', id: id),
-      relatedStepIds: r.strings(m, 'relatedStepIds', id: id),
+      summary: r.text(m, 'summary', id: id),
+      audience: r.string(m, 'audience', id: id) ?? Audience.all,
+      points: texts('points'),
+      details: [
+        for (final Map<String, Object?> d in r.objects(
+          m['details'],
+          'details',
+          id: id,
+        ))
+          GuidanceDetail.read(r, d, id),
+      ],
+      positions: [
+        for (final Map<String, Object?> p in r.objects(
+          m['positions'],
+          'positions',
+          id: id,
+        ))
+          RulingPosition.read(r, p, id),
+      ],
+      warnings: texts('warnings'),
       evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      relatedStepIds: r.strings(m, 'relatedStepIds', id: id),
+      illustrationIds: r.strings(m, 'illustrationIds', id: id),
+      mistakeIds: r.strings(m, 'mistakeIds', id: id),
       askScholar: r.flag(m, 'askScholar', id: id),
       review: Review.read(r, m['review'], id),
     );
   }
 
   final String id;
+  final GuidanceSection section;
+  final int order;
   final LocalizedText title;
-  final LocalizedText body;
-  final List<String> relatedStepIds;
+  final LocalizedText summary;
+  final String audience;
+
+  /// Concise practical guidance.
+  final List<LocalizedText> points;
+  final List<GuidanceDetail> details;
+
+  /// Classification per school, with evidence and the works cited.
+  final List<RulingPosition> positions;
+  final List<LocalizedText> warnings;
   final List<String> evidenceIds;
+  final List<String> relatedStepIds;
+  final List<String> illustrationIds;
+  final List<String> mistakeIds;
 
   /// Show "ask a qualified scholar about your own case".
   final bool askScholar;
   final Review review;
+
+  /// Stable key for saving the topic as a bookmark.
+  String get bookmarkKey => 'topic:$id';
 }
 
 // ------------------------------------------------------------- illustrations

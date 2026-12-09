@@ -433,13 +433,13 @@
       "author": {
         "en": "fawazahmed0/hadith-api (GitHub), retrieved via cdn.jsdelivr.net"
       },
-      "edition": "editions ara-bukhari and ara-tirmidhi, version @1, retrieved 2026-12-08",
+      "edition": "editions ara-bukhari, ara-abudawud, ara-tirmidhi and ara-ibnmajah, version @1, retrieved 2026-12-08 and 2026-12-09",
       "numberingSchemes": [],
       "selectedNumberingScheme": null,
       "license": "Released by its author for free use (Unlicense); text to be compared with a printed edition.",
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -447,6 +447,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Digital hadith text and gradings, used for Bukhari 1549 and Tirmidhi 3585. Its Sahih Muslim numbering is not Fu’ad Abd al-Baqi’s (its no. 1184 is another hadith), so it was not used for Muslim."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: more hadith imported from ara-bukhari, ara-abudawud, ara-tirmidhi and ara-ibnmajah."
           }
         ]
       }

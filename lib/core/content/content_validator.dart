@@ -93,6 +93,7 @@ class ContentValidator {
     _translations();
     _rulings();
     _illustrations();
+    _guidance();
     _reviewers();
     for (final ReviewedItem i in items) {
       _review(i);
@@ -275,21 +276,47 @@ class ContentValidator {
         _ref(ContentFiles.duas, d.id, 'evidenceIds', ev, isEvidence);
       }
     }
+    bool isIllustration(String s) => bundle.illustrations.containsKey(s);
     for (final Mistake m in bundle.mistakes.values) {
+      const String file = ContentFiles.mistakes;
       for (final String s in m.stepIds) {
-        _ref(ContentFiles.mistakes, m.id, 'stepIds', s, isStep);
+        _ref(file, m.id, 'stepIds', s, isStep);
       }
       for (final String ev in m.evidenceIds) {
-        _ref(ContentFiles.mistakes, m.id, 'evidenceIds', ev, isEvidence);
+        _ref(file, m.id, 'evidenceIds', ev, isEvidence);
+      }
+      for (final String i in m.illustrationIds) {
+        _ref(file, m.id, 'illustrationIds', i, isIllustration);
+      }
+      _ref(file, m.id, 'category', m.category, MistakeCategory.all.contains);
+      _ref(file, m.id, 'audience', m.audience, Audience.values.contains);
+      for (final String rite in m.rites) {
+        _ref(file, m.id, 'rites', rite, Rite.values.contains);
       }
     }
-    for (final SpecialCircumstance c in bundle.circumstances.values) {
-      for (final String s in c.relatedStepIds) {
-        _ref(ContentFiles.circumstances, c.id, 'relatedStepIds', s, isStep);
+    for (final GuidanceTopic t in bundle.topics.values) {
+      final String file = t.section.file;
+      for (final String s in t.relatedStepIds) {
+        _ref(file, t.id, 'relatedStepIds', s, isStep);
       }
-      for (final String ev in c.evidenceIds) {
-        _ref(ContentFiles.circumstances, c.id, 'evidenceIds', ev, isEvidence);
+      for (final String ev in [
+        ...t.evidenceIds,
+        for (final RulingPosition p in t.positions) ...p.evidenceIds,
+      ]) {
+        _ref(file, t.id, 'evidenceIds', ev, isEvidence);
       }
+      for (final RulingPosition p in t.positions) {
+        for (final String src in p.scholarlySourceIds) {
+          _ref(file, t.id, 'scholarlySourceIds', src, isSource);
+        }
+      }
+      for (final String i in t.illustrationIds) {
+        _ref(file, t.id, 'illustrationIds', i, isIllustration);
+      }
+      for (final String m in t.mistakeIds) {
+        _ref(file, t.id, 'mistakeIds', m, bundle.mistakes.containsKey);
+      }
+      _ref(file, t.id, 'audience', t.audience, Audience.values.contains);
     }
   }
 
@@ -534,6 +561,79 @@ class ContentValidator {
             'with several positions, each must name its schools',
           );
         }
+      }
+    }
+  }
+
+  // ------------------------------------------------- C05, C09 (guidance)
+
+  /// Guidance topics and mistakes: text in every language, evidence, and
+  /// the scholarly work behind each position.
+  void _guidance() {
+    void needs(String file, String id, LocalizedText t, String what, Review r) {
+      for (final String l in ContentLocales.all) {
+        if (!t.has(l)) {
+          _add(
+            IssueCode.missingTranslation,
+            file,
+            id,
+            '$what has no "$l" text',
+            error: _strict(r),
+          );
+        }
+      }
+    }
+
+    // A gap blocks approval; unapproved records are already kept out of
+    // production by C08.
+    void noEvidence(String file, String id, String what, Review r) => _add(
+      IssueCode.rulingEvidence,
+      file,
+      id,
+      what,
+      error: r.status == ReviewStatus.approved,
+    );
+
+    for (final GuidanceTopic t in bundle.topics.values) {
+      final String file = t.section.file;
+      needs(file, t.id, t.title, 'title', t.review);
+      needs(file, t.id, t.summary, 'summary', t.review);
+      for (final LocalizedText p in [...t.points, ...t.warnings]) {
+        needs(file, t.id, p, 'point', t.review);
+      }
+      for (final GuidanceDetail d in t.details) {
+        needs(file, t.id, d.text, d.kind, t.review);
+      }
+      for (final RulingPosition p in t.positions) {
+        needs(file, t.id, p.note, 'position note', t.review);
+        if (p.scholarlySourceIds.isEmpty) {
+          noEvidence(
+            file,
+            t.id,
+            'position must cite the scholarly work that documents it',
+            t.review,
+          );
+        }
+        if (t.positions.length > 1 && p.schools.isEmpty) {
+          noEvidence(
+            file,
+            t.id,
+            'with several positions, each must name its schools',
+            t.review,
+          );
+        }
+      }
+      if (t.evidenceIds.isEmpty) {
+        noEvidence(file, t.id, 'topic has no evidence', t.review);
+      }
+    }
+    for (final Mistake m in bundle.mistakes.values) {
+      const String file = ContentFiles.mistakes;
+      needs(file, m.id, m.mistake, 'mistake', m.review);
+      needs(file, m.id, m.correct, 'correct', m.review);
+      needs(file, m.id, m.explanation, 'explanation', m.review);
+      if (m.evidenceIds.isEmpty) {
+        noEvidence(file, m.id, 'mistake has no evidence', m.review);
       }
     }
   }
@@ -797,8 +897,8 @@ List<ReviewedItem> reviewedItems(ContentBundle b) {
   for (final Mistake m in b.mistakes.values) {
     add(ContentFiles.mistakes, m.id, 'mistake', m.review);
   }
-  for (final SpecialCircumstance c in b.circumstances.values) {
-    add(ContentFiles.circumstances, c.id, 'circumstance', c.review);
+  for (final GuidanceTopic t in b.topics.values) {
+    add(t.section.file, t.id, 'guidance', t.review);
   }
   for (final Illustration i in b.illustrations.values) {
     add(ContentFiles.illustrations, i.id, 'illustration', i.review);

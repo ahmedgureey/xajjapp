@@ -1281,6 +1281,114 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Sawirro waxbarasho'**
   String get sectionIllustrations;
+
+  /// Title of the men’s guidance list (S23m).
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaamaha ragga'**
+  String get guidanceMen;
+
+  /// Title of the women’s guidance list (S23w).
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaamaha dumarka'**
+  String get guidanceWomen;
+
+  /// Title of the ihram prohibitions list (S24p).
+  ///
+  /// In so, this message translates to:
+  /// **'Mamnuucaadka ixraamka'**
+  String get ihramProhibitions;
+
+  /// Title of the fidya, dam and hady list (S24f).
+  ///
+  /// In so, this message translates to:
+  /// **'Fidyo, dam iyo hady'**
+  String get fidyaDamHady;
+
+  /// Intro on every Phase 10 guidance list.
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaamahan waa qabyo aan weli culimo dib u eegin. Meesha uu madhab ku kala duwan yahay, aragti kasta waa la muujiyay.'**
+  String get guidanceIntro;
+
+  /// Section header for a topic’s practical points.
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaam ficil ah'**
+  String get sectionPracticalGuidance;
+
+  /// Section header for links to guide steps.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyinka la xiriira'**
+  String get sectionRelatedSteps;
+
+  /// Note on topics that need individual scholarly advice.
+  ///
+  /// In so, this message translates to:
+  /// **'Kani waa tilmaam guud. Xaaladdaada gaarka ah culimo khibrad u leh Xajka waydii.'**
+  String get askScholarNote;
+
+  /// Chip: the topic needs individual scholarly advice.
+  ///
+  /// In so, this message translates to:
+  /// **'Culimo waydii'**
+  String get tagAskScholar;
+
+  /// Chip: general guidance.
+  ///
+  /// In so, this message translates to:
+  /// **'Tilmaam guud'**
+  String get tagGeneralGuidance;
+
+  /// Label of a labelled detail of a guidance topic.
+  ///
+  /// In so, this message translates to:
+  /// **'{kind, select, applies_to{Cidda ay khusayso} conditions{Shuruudaha} exceptions{Ka-reebitaannada} consequence{Cawaaqibka iyo magdhawga} deliberate{Haddii ula kac loo sameeyo} forgetful{Haddii illow lagu sameeyo} ignorance{Haddii jahli lagu sameeyo} necessity{Marka daruuro jirto} differences{Kala duwanaanshaha culimada} other{Faahfaahin}}'**
+  String guidanceDetail(String kind);
+
+  /// Category heading on the common mistakes screen.
+  ///
+  /// In so, this message translates to:
+  /// **'{category, select, miqat{Miiqaatka} ihram{Ixraamka} talbiyah{Talbiyada} tawaf{Dawaafka} sai{Saciga} arafah{Carafo} muzdalifah{Muzdalifa} mina{Minaa} jamarat{Jamaraadka} hair{Timaha} other{Kale}}'**
+  String mistakeCategory(String category);
+
+  /// Short name of a rite a mistake applies to.
+  ///
+  /// In so, this message translates to:
+  /// **'{rite, select, umrah{Cumro} tamattu{Tamattuc} qiran{Qiraan} ifrad{Ifraad} other{Xaj}}'**
+  String riteName(String rite);
+
+  /// Rites a mistake applies to.
+  ///
+  /// In so, this message translates to:
+  /// **'Khuseeya: {rites}'**
+  String mistakeAppliesTo(String rites);
+
+  /// Label before the explanation of a mistake.
+  ///
+  /// In so, this message translates to:
+  /// **'Sababta'**
+  String get mistakeWhy;
+
+  /// Intro on the common mistakes screen.
+  ///
+  /// In so, this message translates to:
+  /// **'Aragti culimo la aqoonsan yahay khalad looma tirinayo sababtoo ah aragti kale ayaa ka duwan.'**
+  String get mistakesIntro;
+
+  /// Topic detail for an unknown or hidden topic.
+  ///
+  /// In so, this message translates to:
+  /// **'Mawduucan lama heli karo.'**
+  String get topicUnavailable;
+
+  /// Expandable evidence header on a topic.
+  ///
+  /// In so, this message translates to:
+  /// **'Caddeynta ({count})'**
+  String topicEvidenceHeader(int count);
 }
 
 class _AppLocalizationsDelegate

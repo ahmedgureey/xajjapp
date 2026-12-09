@@ -21,6 +21,10 @@
     "rulings.json",
     "common_mistakes.json",
     "special_circumstances.json",
-    "illustrations.json"
+    "illustrations.json",
+    "men_guidance.json",
+    "women_guidance.json",
+    "ihram_prohibitions.json",
+    "fidya_rulings.json"
   ]
 }

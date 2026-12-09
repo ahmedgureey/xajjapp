@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "file": "fidya_rulings",
+  "contentVersion": "0.2.0-dev",
+  "note": "Phase 10 draft guidance. AI-drafted for review; hidden in production until a qualified scholar approves each record.",
+  "records": [
+    {
+      "id": "fid_fidya",
+      "title": {
+        "so": "Fidyo — الفدية",
+        "en": "Fidya — الفدية",
+        "ar": "الفدية"
+      },
+      "summary": {
+        "so": "Fidyada doorashada waxaa la bixiyaa marka mamnuuc raaxo ah (timo, ciddi, cadar, dhar, dabool) la sameeyo.",
+        "en": "The fidya of choice is due when a prohibition of comfort (hair, nails, perfume, clothing, covering) is committed.",
+        "ar": "فدية التخيير تجب بارتكاب محظور من محظورات الترفه كالحلق والتقليم والطيب واللبس والتغطية."
+      },
+      "audience": "all",
+      "points": [
+        {
+          "so": "Saddex doorasho: saddex maalmood oo soon, lix masaakiin oo la quudiyo (masakiin kasta nus saac), ama ido la gowraco.",
+          "en": "Three choices: fast three days, feed six poor people (half a sa’ each), or sacrifice a sheep.",
+          "ar": "ثلاثة خيارات: صيام ثلاثة أيام أو إطعام ستة مساكين لكل مسكين نصف صاع أو ذبح شاة."
+        }
+      ],
+      "details": [
+        {
+          "kind": "conditions",
+          "text": {
+            "so": "Sababta: mamnuuc ixraam oo raaxo ah, ula kac ama daruuro.",
+            "en": "Cause: an ihram prohibition of comfort, deliberate or by necessity.",
+            "ar": "السبب: ارتكاب محظور من محظورات الترفه عمدًا أو لضرورة."
+          }
+        },
+        {
+          "kind": "exceptions",
+          "text": {
+            "so": "Illow iyo jahli: eeg “Mamnuucaadka ixraamka”.",
+            "en": "Forgetfulness and ignorance: see “Ihram prohibitions”.",
+            "ar": "النسيان والجهل: انظر «محظورات الإحرام»."
+          }
+        },
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Xanafiyada: doorashadu waa daruuro oo kaliya; ula kac daruuro la’aan waa dam (ama sadaqo haddii wax yar).",
+            "en": "Hanafis: the choice applies only with necessity; deliberately without need it is a dam (or a charity if minor).",
+            "ar": "الحنفية: التخيير عند العذر فقط، والعامد بلا عذر يتعين عليه الدم أو الصدقة فيما دون ذلك."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:196",
+            "h:bukhari:1814"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Fidyadu waa waajib marka sababteeda dhacdo.",
+            "en": "The fidya is obligatory when its cause occurs.",
+            "ar": "تجب الفدية بوجود سببها."
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
+          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+        }
+      ],
+      "evidenceIds": [
+        "q:2:196",
+        "h:bukhari:1814"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 1
+    },
+    {
+      "id": "fid_dam",
+      "title": {
+        "so": "Dam — الدم",
+        "en": "Dam — الدم",
+        "ar": "الدم"
+      },
+      "summary": {
+        "so": "Dam waa xayawaan (ido) la gowraco marka waajib laga tago ama mamnuuc qaarkood la sameeyo.",
+        "en": "A dam is an animal (a sheep) slaughtered for leaving an obligation or for some prohibitions.",
+        "ar": "الدم شاة تُذبح لترك واجب أو لارتكاب بعض المحظورات."
+      },
+      "audience": "all",
+      "points": [
+        {
+          "so": "Xaramka ayaa lagu gowracaa, masaakiinta Xaramka ayaana la siiyaa.",
+          "en": "It is slaughtered in the Haram and given to the poor of the Haram.",
+          "ar": "يُذبح في الحرم ويُعطى لفقرائه."
+        },
+        {
+          "so": "Qofka gowracan qaadan karin wuxuu soomaa toban maalmood (inta badan, qiyaas ahaan).",
+          "en": "One who cannot afford it fasts ten days (majority, by analogy).",
+          "ar": "من لم يجد صام عشرة أيام عند الجمهور قياسًا."
+        }
+      ],
+      "details": [
+        {
+          "kind": "conditions",
+          "text": {
+            "so": "Sababta: ka tagidda waajib (sida miiqaatka, Muzdalifa, tuurista, habeennada Minaa) sida madhabku u xisaabiyo.",
+            "en": "Cause: leaving an obligation (such as the miqat, Muzdalifah, stoning, the nights of Mina) as each school counts them.",
+            "ar": "السبب: ترك واجب كالإحرام من الميقات والمبيت بمزدلفة ومنى والرمي، على حسب عدّ كل مذهب."
+          }
+        },
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Liiska waajibaadka madhab kasta wuu ka duwan yahay; sidaas darteed dam-ku qofba qof ayuu ka duwanaan karaa.",
+            "en": "Each school lists the obligations differently, so whether a dam is due can differ.",
+            "ar": "تختلف المذاهب في عدّ الواجبات فيختلف لزوم الدم."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:196"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Ka tagidda waajib waxaa lagu bixiyaa dam.",
+            "en": "Leaving an obligation is made up with a dam.",
+            "ar": "ترك الواجب يُجبر بدم."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyada: ka tagidda waajib cudurdaar la’aan dam; cudurdaar jira wax ma laha marmar.",
+            "en": "Hanafis: leaving an obligation without excuse requires a dam; with an excuse sometimes nothing is due.",
+            "ar": "الحنفية: ترك الواجب بلا عذر فيه دم، ومع العذر قد يسقط."
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
+          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+        },
+        {
+          "so": "Dam ha u qorin naftaada adigoon culimo waydiin.",
+          "en": "Do not assign yourself a dam without asking a scholar.",
+          "ar": "لا تُلزم نفسك بدم دون سؤال عالم."
+        }
+      ],
+      "evidenceIds": [
+        "q:2:196"
+      ],
+      "relatedStepIds": [],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 2
+    },
+    {
+      "id": "fid_hady",
+      "title": {
+        "so": "Hady — الهدي",
+        "en": "Hady — الهدي",
+        "ar": "الهدي"
+      },
+      "summary": {
+        "so": "Hadyiga Tamattuca iyo Qiraanka waa xayawaan la gowraco shukri ahaan; Ifraadka waa ikhtiyaari.",
+        "en": "The hady of Tamattu’ and Qiran is an animal sacrificed in gratitude; in Ifrad it is voluntary.",
+        "ar": "هدي التمتع والقران نسيكة شكر واجبة، وفي الإفراد تطوع."
+      },
+      "audience": "all",
+      "points": [
+        {
+          "so": "Qofka aan helin: saddex maalmood Xajka dhexdiisa iyo toddoba markuu ku noqdo.",
+          "en": "One who cannot find it fasts three days during Hajj and seven on returning.",
+          "ar": "من لم يجد صام ثلاثة أيام في الحج وسبعة إذا رجع."
+        },
+        {
+          "so": "Waqtigiisu waa maalinta 10aad iyo maalmaha Tashriiqa (inta badan).",
+          "en": "Its time is the 10th and the days of Tashreeq (majority).",
+          "ar": "وقته يوم النحر وأيام التشريق عند الجمهور."
+        }
+      ],
+      "details": [
+        {
+          "kind": "applies_to",
+          "text": {
+            "so": "Tamattuc iyo Qiraan (aan reer Xaram ahayn).",
+            "en": "Tamattu’ and Qiran (for those not residents of the Haram).",
+            "ar": "المتمتع والقارن من غير حاضري المسجد الحرام."
+          }
+        },
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Xanafiyada: waa dam shukri, wuu ka cuni karaa. Kuwa kale: waa dam waajib; ka cunistu waa banaan inta badan.",
+            "en": "Hanafis: it is a sacrifice of gratitude and he may eat from it. Others: an obligatory sacrifice; eating from it is allowed for most.",
+            "ar": "الحنفية: دم شكر يأكل منه، وغيرهم: دم واجب ويجوز الأكل منه عند الأكثر."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:196",
+            "q:22:28"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Hadyigu waa waajib Tamattuca iyo Qiraanka.",
+            "en": "The hady is obligatory in Tamattu’ and Qiran.",
+            "ar": "الهدي واجب على المتمتع والقارن."
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
+          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+        }
+      ],
+      "evidenceIds": [
+        "q:2:196",
+        "q:22:28",
+        "h:muslim:1218"
+      ],
+      "relatedStepIds": [
+        "tamattu_hady",
+        "qiran_hady",
+        "ifrad_sacrifice"
+      ],
+      "illustrationIds": [
+        "ill_hady",
+        "ill_ihram_tamattu",
+        "ill_ihram_qiran"
+      ],
+      "mistakeIds": [],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 3
+    },
+    {
+      "id": "fid_hunting",
+      "title": {
+        "so": "Jazaa’ga ugaarta",
+        "en": "Compensation for hunting (jaza’)",
+        "ar": "جزاء الصيد"
+      },
+      "summary": {
+        "so": "Ugaarsiga ixraamka dhexdiisa waxaa lagu bixiyaa wax la mid ah, ama qiimihiisa cunto, ama soon.",
+        "en": "Hunting during ihram is compensated by a like animal, its value in food, or fasting.",
+        "ar": "جزاء الصيد مثله من النعم أو قيمته طعامًا أو عدله صيامًا."
+      },
+      "audience": "all",
+      "points": [
+        {
+          "so": "Laba qof oo caadil ah ayaa go’aamiya waxa la mid ah.",
+          "en": "Two just persons judge what is equivalent.",
+          "ar": "يحكم بالمثل ذوا عدل."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:5:95"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Jazaa’gu waa waajib.",
+            "en": "The compensation is obligatory.",
+            "ar": "الجزاء واجب."
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
+          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+        }
+      ],
+      "evidenceIds": [
+        "q:5:95"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 4
+    },
+    {
+      "id": "fid_intimacy",
+      "title": {
+        "so": "Kafaarada galmada",
+        "en": "Compensation for intercourse",
+        "ar": "كفارة الجماع"
+      },
+      "summary": {
+        "so": "Galmada ixraamka dhexdiisa xukun gaar ah ayay leedahay (badana ama ido), sida waqtiga ay dhacday.",
+        "en": "Intercourse during ihram has its own ruling (a badanah or a sheep), depending on when it happened.",
+        "ar": "للجماع في الإحرام حكم خاص (بدنة أو شاة) بحسب وقته."
+      },
+      "audience": "all",
+      "points": [
+        {
+          "so": "Faahfaahinta ka eeg “Mamnuucaadka ixraamka — Galmada”.",
+          "en": "See “Ihram prohibitions — Sexual relations” for the details.",
+          "ar": "انظر التفصيل في «محظورات الإحرام — الجماع»."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "q:2:197"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Kafaaradu waa waajib; nooceeda madhabyadu way ku kala duwan yihiin.",
+            "en": "Compensation is obligatory; its kind differs between the schools.",
+            "ar": "تجب الكفارة ويختلف نوعها بين المذاهب."
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
+          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+        }
+      ],
+      "evidenceIds": [
+        "q:2:197"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 5
+    }
+  ]
+}

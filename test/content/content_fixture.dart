@@ -256,6 +256,16 @@ Map<String, Object?> fixtureFiles() {
     ContentFiles.illustrations: _envelope('illustrations', {
       'records': <Object?>[],
     }),
+    ContentFiles.menGuidance: _envelope('men_guidance', {
+      'records': <Object?>[],
+    }),
+    ContentFiles.womenGuidance: _envelope('women_guidance', {
+      'records': <Object?>[],
+    }),
+    ContentFiles.prohibitions: _envelope('ihram_prohibitions', {
+      'records': <Object?>[],
+    }),
+    ContentFiles.fidya: _envelope('fidya_rulings', {'records': <Object?>[]}),
     ContentFiles.homeHero: {
       'schemaVersion': 1,
       'surah': 2,

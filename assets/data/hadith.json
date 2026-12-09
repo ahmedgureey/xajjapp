@@ -2204,6 +2204,1547 @@
           }
         ]
       }
+    },
+    {
+      "id": "h:bukhari:1838",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1838",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ، حَدَّثَنَا اللَّيْثُ، حَدَّثَنَا نَافِعٌ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ قَامَ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ مَاذَا تَأْمُرُنَا أَنْ نَلْبَسَ مِنَ الثِّيَابِ فِي الإِحْرَامِ فَقَالَ النَّبِيُّ صلى الله عليه وسلم \" لاَ تَلْبَسُوا الْقَمِيصَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْعَمَائِمَ، وَلاَ الْبَرَانِسَ إِلاَّ أَنْ يَكُونَ أَحَدٌ لَيْسَتْ لَهُ نَعْلاَنِ، فَلْيَلْبَسِ الْخُفَّيْنِ، وَلْيَقْطَعْ أَسْفَلَ مِنَ الْكَعْبَيْنِ، وَلاَ تَلْبَسُوا شَيْئًا مَسَّهُ زَعْفَرَانٌ، وَلاَ الْوَرْسُ، وَلاَ تَنْتَقِبِ الْمَرْأَةُ الْمُحْرِمَةُ وَلاَ تَلْبَسِ الْقُفَّازَيْنِ \". تَابَعَهُ مُوسَى بْنُ عُقْبَةَ وَإِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ بْنِ عُقْبَةَ وَجُوَيْرِيَةُ وَابْنُ إِسْحَاقَ فِي النِّقَابِ وَالْقُفَّازَيْنِ. وَقَالَ عُبَيْدُ اللَّهِ وَلاَ وَرْسٌ وَكَانَ يَقُولُ لاَ تَتَنَقَّبِ الْمُحْرِمَةُ، وَلاَ تَلْبَسِ الْقُفَّازَيْنِ. وَقَالَ مَالِكٌ عَنْ نَافِعٍ عَنِ ابْنِ عُمَرَ لاَ تَتَنَقَّبِ الْمُحْرِمَةُ. وَتَابَعَهُ لَيْثُ بْنُ أَبِي سُلَيْمٍ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1838 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1838 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٨٣٨ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Dharka uusan xiran karin qofka ixraamsan: shaati, surwaal, cimaamad iyo burnus; kabo la’aan khuf la gooyay; wax sacfaraan ama wars taabtay; haweenka ixraamsanna ma xirtaan niqaab iyo galoofis.",
+          "en": "What the muhrim may not wear: shirts, trousers, turbans, hooded cloaks; cut-down leather socks only if he has no sandals; nothing touched by saffron or wars; and the woman in ihram does not wear a face veil or gloves.",
+          "ar": "ما لا يلبسه المحرم: القميص والسراويلات والعمائم والبرانس، والخفان المقطوعان لمن لم يجد نعلين، ولا ما مسّه زعفران أو ورس، ولا تنتقب المرأة المحرمة ولا تلبس القفازين."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1838; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1814",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1814",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Kacb ibn Cujra",
+        "en": "Ka’b ibn Ujrah",
+        "ar": "كعب بن عجرة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ حُمَيْدِ بْنِ قَيْسٍ، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ كَعْبِ بْنِ عُجْرَةَ ـ رضى الله عنه ـ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّهُ قَالَ \" لَعَلَّكَ آذَاكَ هَوَامُّكَ \". قَالَ نَعَمْ يَا رَسُولَ اللَّهِ. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" احْلِقْ رَأْسَكَ وَصُمْ ثَلاَثَةَ أَيَّامٍ، أَوْ أَطْعِمْ سِتَّةَ مَسَاكِينَ، أَوِ انْسُكْ بِشَاةٍ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1814 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1814 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٨١٤ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Kacb oo injir madaxa ka dhibaysay: Nabigu ﷺ wuxuu u oggolaaday inuu madaxa xiirto, kadibna saddex maalmood soonto, ama lix masaakiin quudiso, ama ido gowraco.",
+          "en": "Ka’b, troubled by lice in his head: the Prophet ﷺ allowed him to shave and then fast three days, feed six poor people, or sacrifice a sheep.",
+          "ar": "كعب وقد آذته هوام رأسه: أذن له النبي ﷺ أن يحلق ويصوم ثلاثة أيام أو يطعم ستة مساكين أو ينسك شاة."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1814; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1265",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1265",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَيُّوبَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهم ـ قَالَ بَيْنَمَا رَجُلٌ وَاقِفٌ بِعَرَفَةَ إِذْ وَقَعَ عَنْ رَاحِلَتِهِ فَوَقَصَتْهُ ـ أَوْ قَالَ فَأَوْقَصَتْهُ ـ قَالَ النَّبِيُّ صلى الله عليه وسلم \" اغْسِلُوهُ بِمَاءٍ وَسِدْرٍ، وَكَفِّنُوهُ فِي ثَوْبَيْنِ، وَلاَ تُحَنِّطُوهُ وَلاَ تُخَمِّرُوا رَأْسَهُ، فَإِنَّهُ يُبْعَثُ يَوْمَ الْقِيَامَةِ مُلَبِّيًا \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1265 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1265 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٢٦٥ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nin ixraamsan oo Carafo ku dhintay: cadar lama marin, madaxana lama daboolin, maxaa yeelay wuxuu soo bixi doonaa isagoo talbiyaynaya.",
+          "en": "A man in ihram who died at Arafah: he is not perfumed and his head is not covered, for he will be raised saying the talbiyah.",
+          "ar": "رجل محرم مات بعرفة: لا يُحنَّط ولا يُخمَّر رأسه فإنه يُبعث يوم القيامة ملبيًا."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1265; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1650",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1650",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ أَنَّهَا قَالَتْ قَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ، وَلَمْ أَطُفْ بِالْبَيْتِ، وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ، قَالَتْ فَشَكَوْتُ ذَلِكَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ \" افْعَلِي كَمَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1650 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1650 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٦٥٠ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Caa’isha oo xayd ku jirtay: samee wixii xujeeyduhu sameeyo, dawaafka Kacbada mooyee, ilaa aad ka daahirto.",
+          "en": "Aishah, menstruating: do all that the pilgrim does, except the tawaf of the House, until you are pure.",
+          "ar": "عائشة وهي حائض: افعلي ما يفعل الحاج غير ألا تطوفي بالبيت حتى تطهري."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1650; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1680",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1680",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، أَخْبَرَنَا سُفْيَانُ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ ـ هُوَ ابْنُ الْقَاسِمِ ـ عَنِ الْقَاسِمِ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتِ اسْتَأْذَنَتْ سَوْدَةُ النَّبِيَّ صلى الله عليه وسلم لَيْلَةَ جَمْعٍ وَكَانَتْ ثَقِيلَةً ثَبْطَةً فَأَذِنَ لَهَا",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1680 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1680 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٦٨٠ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Sawda oo culus oo tartiib socota ayaa Nabiga ﷺ fasax ka codsatay inay Muzdalifa goor hore ka dhaqaaqdo, wuuna u oggolaaday.",
+          "en": "Sawdah, who was heavy and slow, asked the Prophet ﷺ to leave Muzdalifah early, and he allowed her.",
+          "ar": "استأذنت سودة النبي ﷺ ليلة جمع وكانت ثقيلة ثبطة فأذن لها."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1680; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1678",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1678",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَلِيٌّ، حَدَّثَنَا سُفْيَانُ، قَالَ أَخْبَرَنِي عُبَيْدُ اللَّهِ بْنُ أَبِي يَزِيدَ، سَمِعَ ابْنَ عَبَّاسٍ ـ رضى الله عنهما ـ يَقُولُ أَنَا مِمَّنْ، قَدَّمَ النَّبِيُّ صلى الله عليه وسلم لَيْلَةَ الْمُزْدَلِفَةِ فِي ضَعَفَةِ أَهْلِهِ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1678 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1678 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٦٧٨ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Ibn Cabbaas wuxuu ka mid ahaa dadka daciifka ah ee qoyska Nabiga ﷺ ee habeenka Muzdalifa hore loo diray.",
+          "en": "Ibn Abbas was among the weak members of the Prophet’s ﷺ family sent ahead on the night of Muzdalifah.",
+          "ar": "كان ابن عباس ممن قدّم النبي ﷺ ليلة المزدلفة في ضعفة أهله."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1678; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1736",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1736",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Camr",
+        "en": "Abdullah ibn Amr",
+        "ar": "عبد الله بن عمرو"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ عِيسَى بْنِ طَلْحَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم وَقَفَ فِي حَجَّةِ الْوَدَاعِ، فَجَعَلُوا يَسْأَلُونَهُ، فَقَالَ رَجُلٌ لَمْ أَشْعُرْ فَحَلَقْتُ قَبْلَ أَنْ أَذْبَحَ. قَالَ \" اذْبَحْ وَلاَ حَرَجَ \". فَجَاءَ آخَرُ فَقَالَ لَمْ أَشْعُرْ فَنَحَرْتُ قَبْلَ أَنْ أَرْمِيَ. قَالَ \" ارْمِ وَلاَ حَرَجَ \". فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَىْءٍ قُدِّمَ وَلاَ أُخِّرَ إِلاَّ قَالَ افْعَلْ وَلاَ حَرَجَ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1736 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1736 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٧٣٦ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Maalintii Nafaha, kuwii aan ogeyn ee hore u xiiray ama hore u gowracay: “Samee, dhib ma leh.”",
+          "en": "On the Day of Sacrifice, to those who unknowingly shaved or slaughtered out of order: “Do it, there is no harm.”",
+          "ar": "يوم النحر لمن قدّم أو أخّر جاهلًا: افعل ولا حرج."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1736; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1513",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1513",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ كَانَ الْفَضْلُ رَدِيفَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَجَاءَتِ امْرَأَةٌ مِنْ خَثْعَمَ، فَجَعَلَ الْفَضْلُ يَنْظُرُ إِلَيْهَا وَتَنْظُرُ إِلَيْهِ، وَجَعَلَ النَّبِيُّ صلى الله عليه وسلم يَصْرِفُ وَجْهَ الْفَضْلِ إِلَى الشِّقِّ الآخَرِ فَقَالَتْ يَا رَسُولَ اللَّهِ إِنَّ فَرِيضَةَ اللَّهِ عَلَى عِبَادِهِ فِي الْحَجِّ أَدْرَكَتْ أَبِي شَيْخًا كَبِيرًا، لاَ يَثْبُتُ عَلَى الرَّاحِلَةِ، أَفَأَحُجُّ عَنْهُ قَالَ \" نَعَمْ \". وَذَلِكَ فِي حَجَّةِ الْوَدَاعِ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1513 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1513 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٥١٣ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Haweeney reer Khathcam ah oo aabbeheed oday ah uusan rarka ku fadhiisan karin: Nabigu ﷺ wuxuu u oggolaaday inay xajka uga dhigto.",
+          "en": "A woman of Khath’am whose aged father could not sit on a mount: the Prophet ﷺ allowed her to perform Hajj on his behalf.",
+          "ar": "امرأة من خثعم أدركت أباها شيخًا كبيرًا لا يثبت على الراحلة: أذن لها النبي ﷺ أن تحج عنه."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1513; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1619",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1619",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Umm Salama",
+        "en": "Umm Salamah",
+        "ar": "أم سلمة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا إِسْمَاعِيلُ، حَدَّثَنَا مَالِكٌ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ نَوْفَلٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ زَيْنَبَ بِنْتِ أَبِي سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ ـ رضى الله عنها ـ زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ شَكَوْتُ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم أَنِّي أَشْتَكِي. فَقَالَ \" طُوفِي مِنْ وَرَاءِ النَّاسِ، وَأَنْتِ رَاكِبَةٌ \". فَطُفْتُ وَرَسُولُ اللَّهِ صلى الله عليه وسلم حِينَئِذٍ يُصَلِّي إِلَى جَنْبِ الْبَيْتِ، وَهْوَ يَقْرَأُ {وَالطُّورِ * وَكِتَابٍ مَسْطُورٍ}",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1619 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1619 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٦١٩ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Umm Salama oo bukaan ahayd: Nabigu ﷺ wuxuu u sheegay inay dawaafto iyadoo raacsan, dadka gadaashooda.",
+          "en": "Umm Salamah, who was ill: the Prophet ﷺ told her to perform tawaf riding, behind the people.",
+          "ar": "أم سلمة وهي شاكية: قال لها النبي ﷺ طوفي من وراء الناس وأنت راكبة."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1619; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:5089",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "5089",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عُبَيْدُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ دَخَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَلَى ضُبَاعَةَ بِنْتِ الزُّبَيْرِ فَقَالَ لَهَا \" لَعَلَّكِ أَرَدْتِ الْحَجَّ \". قَالَتْ وَاللَّهِ لاَ أَجِدُنِي إِلاَّ وَجِعَةً. فَقَالَ لَهَا \" حُجِّي وَاشْتَرِطِي، قُولِي اللَّهُمَّ مَحِلِّي حَيْثُ حَبَسْتَنِي \". وَكَانَتْ تَحْتَ الْمِقْدَادِ بْنِ الأَسْوَدِ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 5089 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 5089 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ٥٠٨٩ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Dubaaca bint az-Zubayr oo bukaan ahayd: Nabigu ﷺ wuxuu u sheegay inay xajjto oo shardi ku xirto ixraamkeeda.",
+          "en": "Duba’ah bint al-Zubayr, who was unwell: the Prophet ﷺ told her to perform Hajj and make a condition in her ihram.",
+          "ar": "ضباعة بنت الزبير وهي وجعة: قال لها النبي ﷺ حجّي واشترطي."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 5089; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1862",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1862",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَمْرٍو، عَنْ أَبِي مَعْبَدٍ، مَوْلَى ابْنِ عَبَّاسٍ عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم \" لاَ تُسَافِرِ الْمَرْأَةُ إِلاَّ مَعَ ذِي مَحْرَمٍ، وَلاَ يَدْخُلُ عَلَيْهَا رَجُلٌ إِلاَّ وَمَعَهَا مَحْرَمٌ \". فَقَالَ رَجُلٌ يَا رَسُولَ اللَّهِ إِنِّي أُرِيدُ أَنْ أَخْرُجَ فِي جَيْشِ كَذَا وَكَذَا، وَامْرَأَتِي تُرِيدُ الْحَجَّ. فَقَالَ \" اخْرُجْ مَعَهَا \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1862 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1862 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٨٦٢ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Haweeneydu ha safrin maxram la’aan; nin xaaskiisu xajka u baxayso wuxuu la faray inuu la raaco.",
+          "en": "A woman should not travel without a mahram; a man whose wife was going for Hajj was told to go with her.",
+          "ar": "لا تسافر المرأة إلا مع ذي محرم، وأُمر رجل امرأته تريد الحج أن يخرج معها."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1862; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1809",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1809",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُحَمَّدٌ، قَالَ حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ، حَدَّثَنَا مُعَاوِيَةُ بْنُ سَلاَّمٍ، حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، قَالَ قَالَ ابْنُ عَبَّاسٍ ـ رضى الله عنهما ـ قَدْ أُحْصِرَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَحَلَقَ رَأْسَهُ وَجَامَعَ نِسَاءَهُ، وَنَحَرَ هَدْيَهُ، حَتَّى اعْتَمَرَ عَامًا قَابِلاً",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1809 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1809 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٨٠٩ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Markii Nabiga ﷺ laga celiyay (ixsaar), wuxuu xiiray madaxa, gowracay hadyigiisa, sannadka xigana Cumro ayuu sameeyay.",
+          "en": "When the Prophet ﷺ was prevented (ihsar), he shaved his head, slaughtered his hady and performed Umrah the following year.",
+          "ar": "أُحصر النبي ﷺ فحلق رأسه ونحر هديه حتى اعتمر عامًا قابلًا."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1809; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1536",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1536",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Yacla ibn Umayya",
+        "en": "Ya’la ibn Umayyah",
+        "ar": "يعلى بن أمية"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "قَالَ أَبُو عَاصِمٍ أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي عَطَاءٌ، أَنَّ صَفْوَانَ بْنَ يَعْلَى، أَخْبَرَهُ أَنَّ يَعْلَى قَالَ لِعُمَرَ ـ رضى الله عنه ـ أَرِنِي النَّبِيَّ صلى الله عليه وسلم حِينَ يُوحَى إِلَيْهِ قَالَ فَبَيْنَمَا النَّبِيُّ صلى الله عليه وسلم بِالْجِعْرَانَةِ، وَمَعَهُ نَفَرٌ مِنْ أَصْحَابِهِ، جَاءَهُ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ كَيْفَ تَرَى فِي رَجُلٍ أَحْرَمَ بِعُمْرَةٍ، وَهْوَ مُتَضَمِّخٌ بِطِيبٍ فَسَكَتَ النَّبِيُّ صلى الله عليه وسلم سَاعَةً فَجَاءَهُ الْوَحْىُ، فَأَشَارَ عُمَرُ ـ رضى الله عنه ـ إِلَى يَعْلَى، فَجَاءَ يَعْلَى، وَعَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم ثَوْبٌ قَدْ أُظِلَّ بِهِ فَأَدْخَلَ رَأْسَهُ، فَإِذَا رَسُولُ اللَّهِ صلى الله عليه وسلم مُحْمَرُّ الْوَجْهِ، وَهُوَ يَغِطُّ ثُمَّ سُرِّيَ عَنْهُ فَقَالَ \" أَيْنَ الَّذِي سَأَلَ عَنِ الْعُمْرَةِ \" فَأُتِيَ بِرَجُلٍ فَقَالَ \" اغْسِلِ الطِّيبَ الَّذِي بِكَ ثَلاَثَ مَرَّاتٍ، وَانْزِعْ عَنْكَ الْجُبَّةَ، وَاصْنَعْ فِي عُمْرَتِكَ كَمَا تَصْنَعُ فِي حَجَّتِكَ \". قُلْتُ لِعَطَاءٍ أَرَادَ الإِنْقَاءَ حِينَ أَمَرَهُ أَنْ يَغْسِلَ ثَلاَثَ مَرَّاتٍ قَالَ نَعَمْ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1536 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1536 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٥٣٦ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nin Cumro u ixraamay isagoo cadar ku jiro oo jubbad xiran: waxaa la faray inuu cadarka maydho oo jubbadda iska bixiyo.",
+          "en": "A man who entered ihram for Umrah perfumed and wearing a cloak: he was told to wash off the perfume and remove the cloak.",
+          "ar": "رجل أحرم بعمرة وهو متضمّخ بطيب وعليه جبة: أُمر أن يغسل الطيب وينزع الجبة."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1536; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1821",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1821",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Abii Qataada",
+        "en": "Abdullah ibn Abi Qatadah",
+        "ar": "عبد الله بن أبي قتادة"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، قَالَ انْطَلَقَ أَبِي عَامَ الْحُدَيْبِيَةِ فَأَحْرَمَ أَصْحَابُهُ، وَلَمْ يُحْرِمْ، وَحُدِّثَ النَّبِيُّ صلى الله عليه وسلم أَنَّ عَدُوًّا يَغْزُوهُ، فَانْطَلَقَ النَّبِيُّ صلى الله عليه وسلم، فَبَيْنَمَا أَنَا مَعَ أَصْحَابِهِ يَضْحَكُ بَعْضُهُمْ إِلَى بَعْضٍ، فَنَظَرْتُ فَإِذَا أَنَا بِحِمَارِ وَحْشٍ، فَحَمَلْتُ عَلَيْهِ، فَطَعَنْتُهُ، فَأَثْبَتُّهُ، وَاسْتَعَنْتُ بِهِمْ، فَأَبَوْا أَنْ يُعِينُونِي، فَأَكَلْنَا مِنْ لَحْمِهِ، وَخَشِينَا أَنْ نُقْتَطَعَ، فَطَلَبْتُ النَّبِيَّ صلى الله عليه وسلم أَرْفَعُ فَرَسِي شَأْوًا، وَأَسِيرُ شَأْوًا، فَلَقِيتُ رَجُلاً مِنْ بَنِي غِفَارٍ فِي جَوْفِ اللَّيْلِ قُلْتُ أَيْنَ تَرَكْتَ النَّبِيَّ صلى الله عليه وسلم قَالَ تَرَكْتُهُ بِتَعْهِنَ، وَهُوَ قَائِلٌ السُّقْيَا. فَقُلْتُ يَا رَسُولَ اللَّهِ إِنَّ أَهْلَكَ يَقْرَءُونَ عَلَيْكَ السَّلاَمَ وَرَحْمَةَ اللَّهِ، إِنَّهُمْ قَدْ خَشُوا أَنْ يُقْتَطَعُوا دُونَكَ، فَانْتَظِرْهُمْ قُلْتُ يَا رَسُولَ اللَّهِ أَصَبْتُ حِمَارَ وَحْشٍ، وَعِنْدِي مِنْهُ فَاضِلَةٌ. فَقَالَ لِلْقَوْمِ \" كُلُوا \" وَهُمْ مُحْرِمُونَ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1821 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1821 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٨٢١ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Abuu Qataada oo aan ixraamsanayn ayaa ugaarsaday dameer duurjoog ah; asxaabtii ixraamsanayd ma caawin.",
+          "en": "Abu Qatadah, who was not in ihram, hunted a wild donkey; his Companions who were in ihram did not help him.",
+          "ar": "صاد أبو قتادة وهو غير محرم حمار وحش ولم يُعِنه أصحابه المحرمون."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1821; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:401",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "401",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Mascuud",
+        "en": "Abdullah ibn Mas’ud",
+        "ar": "عبد الله بن مسعود"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عُثْمَانُ، قَالَ حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، قَالَ قَالَ عَبْدُ اللَّهِ صَلَّى النَّبِيُّ صلى الله عليه وسلم ـ قَالَ إِبْرَاهِيمُ لاَ أَدْرِي زَادَ أَوْ نَقَصَ ـ فَلَمَّا سَلَّمَ قِيلَ لَهُ يَا رَسُولَ اللَّهِ، أَحَدَثَ فِي الصَّلاَةِ شَىْءٌ قَالَ \" وَمَا ذَاكَ \". قَالُوا صَلَّيْتَ كَذَا وَكَذَا. فَثَنَى رِجْلَيْهِ وَاسْتَقْبَلَ الْقِبْلَةَ، وَسَجَدَ سَجْدَتَيْنِ ثُمَّ سَلَّمَ، فَلَمَّا أَقْبَلَ عَلَيْنَا بِوَجْهِهِ قَالَ \" إِنَّهُ لَوْ حَدَثَ فِي الصَّلاَةِ شَىْءٌ لَنَبَّأْتُكُمْ بِهِ، وَلَكِنْ إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ، أَنْسَى كَمَا تَنْسَوْنَ، فَإِذَا نَسِيتُ فَذَكِّرُونِي، وَإِذَا شَكَّ أَحَدُكُمْ فِي صَلاَتِهِ فَلْيَتَحَرَّى الصَّوَابَ، فَلْيُتِمَّ عَلَيْهِ ثُمَّ يُسَلِّمْ، ثُمَّ يَسْجُدْ سَجْدَتَيْنِ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 401 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 401 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ٤٠١ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Ilowga salaadda: Nabigu ﷺ wuxuu sheegay inuu isagu bini’aadam yahay oo illoobo, wuxuuna sujuud labadii sahwi sameeyay.",
+          "en": "Forgetfulness in prayer: the Prophet ﷺ said he is human and forgets, and he made the two prostrations of forgetfulness.",
+          "ar": "السهو في الصلاة: قال النبي ﷺ إنما أنا بشر أنسى، وسجد سجدتين."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 401; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1669",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1669",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Usaama ibn Zayd",
+        "en": "Usamah ibn Zayd",
+        "ar": "أسامة بن زيد"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ أَبِي حَرْمَلَةَ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ عَنْ أُسَامَةَ بْنِ زَيْدٍ ـ رضى الله عنهما ـ أَنَّهُ قَالَ رَدِفْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم مِنْ عَرَفَاتٍ فَلَمَّا بَلَغَ رَسُولُ اللَّهِ صلى الله عليه وسلم الشِّعْبَ الأَيْسَرَ الَّذِي دُونَ الْمُزْدَلِفَةِ أَنَاخَ، فَبَالَ ثُمَّ جَاءَ فَصَبَبْتُ عَلَيْهِ الْوَضُوءَ، فَتَوَضَّأَ وُضُوءًا خَفِيفًا. فَقُلْتُ الصَّلاَةَ يَا رَسُولَ اللَّهِ. قَالَ \" الصَّلاَةُ أَمَامَكَ \". فَرَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى أَتَى الْمُزْدَلِفَةَ، فَصَلَّى ثُمَّ رَدِفَ الْفَضْلُ رَسُولَ اللَّهِ صلى الله عليه وسلم غَدَاةَ جَمْعٍ. قَالَ كُرَيْبٌ فَأَخْبَرَنِي عَبْدُ اللَّهِ بْنُ عَبَّاسٍ ـ رضى الله عنهما ـ عَنِ الْفَضْلِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم لَمْ يَزَلْ يُلَبِّي حَتَّى بَلَغَ الْجَمْرَةَ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1669 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1669 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٦٦٩ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Jidka Carafo ilaa Muzdalifa: markii salaadda la xusuusiyay, Nabigu ﷺ wuxuu yiri: “Salaaddu horteeda ayay ku jirtaa.”",
+          "en": "On the way from Arafah to Muzdalifah, when reminded of the prayer, the Prophet ﷺ said: “The prayer is ahead of you.”",
+          "ar": "في الطريق من عرفات إلى المزدلفة: قال النبي ﷺ الصلاة أمامك."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1669; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1634",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1634",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ أَبِي الأَسْوَدِ، حَدَّثَنَا أَبُو ضَمْرَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ اسْتَأْذَنَ الْعَبَّاسُ بْنُ عَبْدِ الْمُطَّلِبِ ـ رضى الله عنه ـ رَسُولَ اللَّهِ صلى الله عليه وسلم أَنْ يَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ، فَأَذِنَ لَهُ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1634 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1634 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٦٣٤ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Al-Cabbaas wuxuu Nabiga ﷺ fasax ka qaatay inuu habeennada Minaa Makka ku seexdo, waraabinta xujeeyda darteed.",
+          "en": "Al-Abbas asked the Prophet ﷺ for permission to spend the nights of Mina in Makkah for his water-giving duty, and was allowed.",
+          "ar": "استأذن العباس النبي ﷺ أن يبيت بمكة ليالي منى من أجل سقايته فأذن له."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1634; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1750",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1750",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdurraxmaan ibn Yaziid",
+        "en": "Abd al-Rahman ibn Yazid",
+        "ar": "عبد الرحمن بن يزيد"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُسَدَّدٌ، عَنْ عَبْدِ الْوَاحِدِ، حَدَّثَنَا الأَعْمَشُ، قَالَ سَمِعْتُ الْحَجَّاجَ، يَقُولُ عَلَى الْمِنْبَرِ السُّورَةُ الَّتِي يُذْكَرُ فِيهَا الْبَقَرَةُ، وَالسُّورَةُ الَّتِي يُذْكَرُ فِيهَا آلُ عِمْرَانَ، وَالسُّورَةُ الَّتِي يُذْكَرُ فِيهَا النِّسَاءُ. قَالَ فَذَكَرْتُ ذَلِكَ لإِبْرَاهِيمَ، فَقَالَ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ يَزِيدَ أَنَّهُ كَانَ مَعَ ابْنِ مَسْعُودٍ ـ رضى الله عنه ـ حِينَ رَمَى جَمْرَةَ الْعَقَبَةِ، فَاسْتَبْطَنَ الْوَادِيَ، حَتَّى إِذَا حَاذَى بِالشَّجَرَةِ اعْتَرَضَهَا، فَرَمَى بِسَبْعِ حَصَيَاتٍ، يُكَبِّرُ مَعَ كُلِّ حَصَاةٍ، ثُمَّ قَالَ مِنْ هَا هُنَا وَالَّذِي لاَ إِلَهَ غَيْرُهُ قَامَ الَّذِي أُنْزِلَتْ عَلَيْهِ سُورَةُ الْبَقَرَةِ صلى الله عليه وسلم",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1750 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1750 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٧٥٠ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Ibn Mascuud wuxuu Jamrada Cuqba ku tuuray toddoba quruurux, takbiir buu la jiray mid kasta.",
+          "en": "Ibn Mas’ud stoned Jamrat al-Aqabah with seven pebbles, saying takbir with each.",
+          "ar": "رمى ابن مسعود جمرة العقبة بسبع حصيات يكبّر مع كل حصاة."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1750; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1743",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1743",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Shuaib Al Arnaut: Sahih; Zubair Ali Zai: Sahih Muslim (1209)",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللَّهِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ نُفِسَتْ أَسْمَاءُ بِنْتُ عُمَيْسٍ بِمُحَمَّدِ بْنِ أَبِي بَكْرٍ بِالشَّجَرَةِ فَأَمَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَبَا بَكْرٍ أَنْ تَغْتَسِلَ فَتُهِلَّ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1743 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 1743 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ١٧٤٣ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Asmaa’ bint Cumays oo ku dhashay ash-Shajara (Dul-Xulayfa): waxaa la faray inay qubaysato oo ixraamto.",
+          "en": "Asma’ bint Umays gave birth at al-Shajarah (Dhul-Hulayfah): she was told to bathe and enter ihram.",
+          "ar": "نفست أسماء بنت عميس بالشجرة فأُمرت أن تغتسل وتُهلّ."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 1743; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1744",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1744",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Shuaib Al Arnaut: Sahih Lighairihi; Zubair Ali Zai: Daif (disputed)",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُحَمَّدُ بْنُ عِيسَى، وَإِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ أَبُو مَعْمَرٍ، قَالاَ حَدَّثَنَا مَرْوَانُ بْنُ شُجَاعٍ، عَنْ خُصَيْفٍ، عَنْ عِكْرِمَةَ، وَمُجَاهِدٍ، وَعَطَاءٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ \" الْحَائِضُ وَالنُّفَسَاءُ إِذَا أَتَتَا عَلَى الْوَقْتِ تَغْتَسِلاَنِ وَتُحْرِمَانِ وَتَقْضِيَانِ الْمَنَاسِكَ كُلَّهَا غَيْرَ الطَّوَافِ بِالْبَيْتِ \" . قَالَ أَبُو مَعْمَرٍ فِي حَدِيثِهِ حَتَّى تَطْهُرَ وَلَمْ يَذْكُرِ ابْنُ عِيسَى عِكْرِمَةَ وَمُجَاهِدًا قَالَ عَنْ عَطَاءٍ عَنِ ابْنِ عَبَّاسٍ وَلَمْ يَقُلِ ابْنُ عِيسَى \" كُلَّهَا \" . قَالَ \" الْمَنَاسِكَ إِلاَّ الطَّوَافَ بِالْبَيْتِ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1744 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 1744 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ١٧٤٤ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Haweeneyda xayd ama nifaas qabta marka ay miiqaatka timaado way qubaysataa, way ixraamtaa, cibaadooyinka oo dhanna way gudataa, dawaafka mooyee.",
+          "en": "A woman menstruating or in postpartum bleeding who reaches the miqat bathes, enters ihram and does all the rites except the tawaf.",
+          "ar": "الحائض والنفساء إذا أتتا على الوقت تغتسلان وتحرمان وتقضيان المناسك غير الطواف."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 1744; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1833",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1833",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "daif",
+        "gradedBy": "Al-Albani: Daif; Muhammad Muhyi Al-Din Abdul Hamid: Daif; Zubair Ali Zai: Daif",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا أَحْمَدُ بْنُ حَنْبَلٍ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا يَزِيدُ بْنُ أَبِي زِيَادٍ، عَنْ مُجَاهِدٍ، عَنْ عَائِشَةَ، قَالَتْ كَانَ الرُّكْبَانُ يَمُرُّونَ بِنَا وَنَحْنُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم مُحْرِمَاتٌ فَإِذَا حَاذَوْا بِنَا سَدَلَتْ إِحْدَانَا جِلْبَابَهَا مِنْ رَأْسِهَا إِلَى وَجْهِهَا فَإِذَا جَاوَزُونَا كَشَفْنَاهُ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1833 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 1833 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ١٨٣٣ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Haweenkii ixraamsanaa marka raacayaal soo ag maraan waxay jilbaabka madaxa uga soo dejin jireen wejiga, markay dhaafaanna way ka qaadi jireen.",
+          "en": "Women in ihram lowered their outer garment from the head over the face when riders passed, and uncovered it once they had passed.",
+          "ar": "كانت المحرمات يسدلن الجلباب من الرأس على الوجه إذا حاذاهن الركبان فإذا جاوزوهن كشفنه."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 1833; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:tirmidhi:927",
+      "type": "hadith",
+      "collection": "jami_tirmidhi",
+      "number": "927",
+      "numberingScheme": "ahmad_shakir",
+      "narrator": {
+        "so": "Jaabir ibn Cabdillaah",
+        "en": "Jabir ibn Abdillah",
+        "ar": "جابر بن عبد الله"
+      },
+      "grading": {
+        "grade": "daif",
+        "gradedBy": "Ahmad Muhammad Shakir: Daif; Al-Albani: Daif; Zubair Ali Zai: Daif",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْوَاسِطِيُّ، قَالَ سَمِعْتُ ابْنَ نُمَيْرٍ، عَنْ أَشْعَثَ بْنِ سَوَّارٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ كُنَّا إِذَا حَجَجْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم فَكُنَّا نُلَبِّي عَنِ النِّسَاءِ وَنَرْمِي عَنِ الصِّبْيَانِ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ . وَقَدْ أَجْمَعَ أَهْلُ الْعِلْمِ عَلَى أَنَّ الْمَرْأَةَ لاَ يُلَبِّي عَنْهَا غَيْرُهَا بَلْ هِيَ تُلَبِّي عَنْ نَفْسِهَا وَيُكْرَهُ لَهَا رَفْعُ الصَّوْتِ بِالتَّلْبِيَةِ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_tirmidhi",
+      "reference": {
+        "so": "Jaamic at-Tirmidi, lambar 927 (tirsiga Axmad Shaakir)",
+        "en": "Jami’ al-Tirmidhi, no. 927 (Ahmad Shakir numbering)",
+        "ar": "جامع الترمذي، رقم ٩٢٧ (ترقيم أحمد شاكر)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Ilmaha waa loo tuuri jiray. At-Tirmidi wuxuu sheegay in culimadu isku raaceen in haweeneyda talbiyada iyadu sheegto, codkana aanay kor u qaadin.",
+          "en": "Stoning was done on behalf of children. Al-Tirmidhi notes scholarly agreement that a woman says the talbiyah herself and does not raise her voice.",
+          "ar": "كانوا يرمون عن الصبيان. ونقل الترمذي إجماع أهل العلم على أن المرأة تلبي عن نفسها ويُكره لها رفع الصوت."
+        },
+        "sourceIds": [
+          "src_tirmidhi"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-tirmidhi 927; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:ibn_majah:2045",
+      "type": "hadith",
+      "collection": "sunan_ibn_majah",
+      "number": "2045",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cabbaas",
+        "en": "Abdullah ibn Abbas",
+        "ar": "عبد الله بن عباس"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Fouad Abd al-Baqi: Sahih; Shuaib Al Arnaut: Sahih; Zubair Ali Zai: Sahih",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ عَطَاءٍ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ \" إِنَّ اللَّهَ وَضَعَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_ibn_majah",
+      "reference": {
+        "so": "Sunan Ibn Maajah, lambar 2045 (tirsiga Fu’aad Cabdulbaaqi)",
+        "en": "Sunan Ibn Majah, no. 2045 (Fu’ad Abd al-Baqi numbering)",
+        "ar": "سنن ابن ماجه، رقم ٢٠٤٥ (ترقيم محمد فؤاد عبد الباقي)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Alle wuxuu ummaddan ka cafiyay qaladka, ilowga iyo wixii lagu qasbo.",
+          "en": "Allah has pardoned this nation for mistakes, forgetfulness and what they are forced into.",
+          "ar": "إن الله وضع عن أمتي الخطأ والنسيان وما استُكرهوا عليه."
+        },
+        "sourceIds": [
+          "src_ibn_majah"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-ibnmajah 2045; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:muslim:1409",
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "number": "1409",
+      "numberingScheme": "fuad_abdulbaqi",
+      "narrator": {
+        "so": "Cuthmaan ibn Caffaan",
+        "en": "Uthman ibn Affan",
+        "ar": "عثمان بن عفان"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "translations": {},
+      "sourceId": "src_muslim",
+      "reference": {
+        "so": "Saxiix Muslim, lambar 1409 (tirsiga Fu’aad Cabdulbaaqi) — la hubiyo",
+        "en": "Sahih Muslim, no. 1409 (Fu’ad Abd al-Baqi numbering) — to be verified",
+        "ar": "صحيح مسلم، رقم ١٤٠٩ (ترقيم محمد فؤاد عبد الباقي) — يُتحقق منه"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Qofka ixraamsan ma guursado, lama guursiiyo, mana doonto.",
+          "en": "The muhrim does not marry, is not married off, and does not propose.",
+          "ar": "لا يَنكح المحرم ولا يُنكح ولا يخطب."
+        },
+        "sourceIds": [
+          "src_muslim"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Reference only (no wording). AI-drafted from memory (Phase 10): number, edition and narrator must be checked in the book before any text is imported."
+          }
+        ]
+      }
     }
   ]
 }

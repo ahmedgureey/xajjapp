@@ -23,6 +23,10 @@ abstract final class ContentFiles {
   static const String rulings = 'rulings.json';
   static const String mistakes = 'common_mistakes.json';
   static const String circumstances = 'special_circumstances.json';
+  static const String menGuidance = 'men_guidance.json';
+  static const String womenGuidance = 'women_guidance.json';
+  static const String prohibitions = 'ihram_prohibitions.json';
+  static const String fidya = 'fidya_rulings.json';
   static const String illustrations = 'illustrations.json';
 
   /// Not a content file; checked for consistency with `quran.json` (C12).
@@ -58,6 +62,10 @@ abstract final class ContentFiles {
     mistakes,
     circumstances,
     illustrations,
+    menGuidance,
+    womenGuidance,
+    prohibitions,
+    fidya,
   ];
 
   static String path(String name) => '$dir/$name';
@@ -82,7 +90,7 @@ class ContentBundle {
     required this.schools,
     required this.rulings,
     required this.mistakes,
-    required this.circumstances,
+    required this.topics,
     required this.illustrations,
     required this.homeHero,
     required this.parseIssues,
@@ -275,16 +283,15 @@ class ContentBundle {
         seen(x.id, r.file);
       }
     }
-    final Map<String, SpecialCircumstance> circumstances = {};
-    final Map<String, Object?>? sc = root(ContentFiles.circumstances);
-    if (sc != null) {
-      final JsonReader r = JsonReader(ContentFiles.circumstances, issues);
-      for (final Map<String, Object?> m in r.objects(
-        sc['records'],
-        'records',
-      )) {
-        final SpecialCircumstance x = SpecialCircumstance.read(r, m);
-        circumstances[x.id] = x;
+    // Guidance (Phase 10): men, women, prohibitions, special, fidya
+    final Map<String, GuidanceTopic> topics = {};
+    for (final GuidanceSection section in GuidanceSection.values) {
+      final Map<String, Object?>? g = root(section.file);
+      if (g == null) continue;
+      final JsonReader r = JsonReader(section.file, issues);
+      for (final Map<String, Object?> m in r.objects(g['records'], 'records')) {
+        final GuidanceTopic x = GuidanceTopic.read(r, m, section);
+        topics[x.id] = x;
         seen(x.id, r.file);
       }
     }
@@ -317,7 +324,7 @@ class ContentBundle {
       schools: schools,
       rulings: rulings,
       mistakes: mistakes,
-      circumstances: circumstances,
+      topics: topics,
       illustrations: illustrations,
       homeHero: hero is Map<String, Object?> ? hero : null,
       parseIssues: issues,
@@ -339,7 +346,9 @@ class ContentBundle {
   final List<LabelledItem> schools;
   final Map<String, StepRuling> rulings;
   final Map<String, Mistake> mistakes;
-  final Map<String, SpecialCircumstance> circumstances;
+
+  /// Guidance topics of every [GuidanceSection], by id.
+  final Map<String, GuidanceTopic> topics;
   final Map<String, Illustration> illustrations;
   final Map<String, Object?>? homeHero;
 

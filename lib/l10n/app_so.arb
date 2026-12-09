@@ -1043,5 +1043,102 @@
   "sectionIllustrations": "Sawirro waxbarasho",
   "@sectionIllustrations": {
     "description": "Section header for a step's other illustrations."
+  },
+  "guidanceMen": "Tilmaamaha ragga",
+  "@guidanceMen": {
+    "description": "Title of the men’s guidance list (S23m)."
+  },
+  "guidanceWomen": "Tilmaamaha dumarka",
+  "@guidanceWomen": {
+    "description": "Title of the women’s guidance list (S23w)."
+  },
+  "ihramProhibitions": "Mamnuucaadka ixraamka",
+  "@ihramProhibitions": {
+    "description": "Title of the ihram prohibitions list (S24p)."
+  },
+  "fidyaDamHady": "Fidyo, dam iyo hady",
+  "@fidyaDamHady": {
+    "description": "Title of the fidya, dam and hady list (S24f)."
+  },
+  "guidanceIntro": "Tilmaamahan waa qabyo aan weli culimo dib u eegin. Meesha uu madhab ku kala duwan yahay, aragti kasta waa la muujiyay.",
+  "@guidanceIntro": {
+    "description": "Intro on every Phase 10 guidance list."
+  },
+  "sectionPracticalGuidance": "Tilmaam ficil ah",
+  "@sectionPracticalGuidance": {
+    "description": "Section header for a topic’s practical points."
+  },
+  "sectionRelatedSteps": "Tallaabooyinka la xiriira",
+  "@sectionRelatedSteps": {
+    "description": "Section header for links to guide steps."
+  },
+  "askScholarNote": "Kani waa tilmaam guud. Xaaladdaada gaarka ah culimo khibrad u leh Xajka waydii.",
+  "@askScholarNote": {
+    "description": "Note on topics that need individual scholarly advice."
+  },
+  "tagAskScholar": "Culimo waydii",
+  "@tagAskScholar": {
+    "description": "Chip: the topic needs individual scholarly advice."
+  },
+  "tagGeneralGuidance": "Tilmaam guud",
+  "@tagGeneralGuidance": {
+    "description": "Chip: general guidance."
+  },
+  "guidanceDetail": "{kind, select, applies_to{Cidda ay khusayso} conditions{Shuruudaha} exceptions{Ka-reebitaannada} consequence{Cawaaqibka iyo magdhawga} deliberate{Haddii ula kac loo sameeyo} forgetful{Haddii illow lagu sameeyo} ignorance{Haddii jahli lagu sameeyo} necessity{Marka daruuro jirto} differences{Kala duwanaanshaha culimada} other{Faahfaahin}}",
+  "@guidanceDetail": {
+    "description": "Label of a labelled detail of a guidance topic.",
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "mistakeCategory": "{category, select, miqat{Miiqaatka} ihram{Ixraamka} talbiyah{Talbiyada} tawaf{Dawaafka} sai{Saciga} arafah{Carafo} muzdalifah{Muzdalifa} mina{Minaa} jamarat{Jamaraadka} hair{Timaha} other{Kale}}",
+  "@mistakeCategory": {
+    "description": "Category heading on the common mistakes screen.",
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "riteName": "{rite, select, umrah{Cumro} tamattu{Tamattuc} qiran{Qiraan} ifrad{Ifraad} other{Xaj}}",
+  "@riteName": {
+    "description": "Short name of a rite a mistake applies to.",
+    "placeholders": {
+      "rite": {
+        "type": "String"
+      }
+    }
+  },
+  "mistakeAppliesTo": "Khuseeya: {rites}",
+  "@mistakeAppliesTo": {
+    "description": "Rites a mistake applies to.",
+    "placeholders": {
+      "rites": {
+        "type": "String"
+      }
+    }
+  },
+  "mistakeWhy": "Sababta",
+  "@mistakeWhy": {
+    "description": "Label before the explanation of a mistake."
+  },
+  "mistakesIntro": "Aragti culimo la aqoonsan yahay khalad looma tirinayo sababtoo ah aragti kale ayaa ka duwan.",
+  "@mistakesIntro": {
+    "description": "Intro on the common mistakes screen."
+  },
+  "topicUnavailable": "Mawduucan lama heli karo.",
+  "@topicUnavailable": {
+    "description": "Topic detail for an unknown or hidden topic."
+  },
+  "topicEvidenceHeader": "Caddeynta ({count})",
+  "@topicEvidenceHeader": {
+    "description": "Expandable evidence header on a topic.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

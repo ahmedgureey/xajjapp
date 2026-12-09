@@ -828,4 +828,103 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sectionIllustrations => 'رسوم تعليمية';
+
+  @override
+  String get guidanceMen => 'إرشادات الرجال';
+
+  @override
+  String get guidanceWomen => 'إرشادات النساء';
+
+  @override
+  String get ihramProhibitions => 'محظورات الإحرام';
+
+  @override
+  String get fidyaDamHady => 'الفدية والدم والهدي';
+
+  @override
+  String get guidanceIntro =>
+      'هذه الإرشادات مسودة لم يراجعها العلماء بعد، وحيث اختلفت المذاهب عُرض كل رأي.';
+
+  @override
+  String get sectionPracticalGuidance => 'الإرشاد العملي';
+
+  @override
+  String get sectionRelatedSteps => 'الخطوات ذات الصلة';
+
+  @override
+  String get askScholarNote =>
+      'هذا إرشاد عام، فاسأل في حالتك الخاصة عالمًا متخصصًا بالمناسك.';
+
+  @override
+  String get tagAskScholar => 'اسأل عالمًا';
+
+  @override
+  String get tagGeneralGuidance => 'إرشاد عام';
+
+  @override
+  String guidanceDetail(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'applies_to': 'على من ينطبق',
+      'conditions': 'الشروط',
+      'exceptions': 'الاستثناءات',
+      'consequence': 'الأثر والجزاء',
+      'deliberate': 'إن فُعل عمدًا',
+      'forgetful': 'إن فُعل نسيانًا',
+      'ignorance': 'إن فُعل جهلًا',
+      'necessity': 'عند الضرورة',
+      'differences': 'الخلاف الفقهي',
+      'other': 'تفاصيل',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String mistakeCategory(String category) {
+    String _temp0 = intl.Intl.selectLogic(category, {
+      'miqat': 'الميقات',
+      'ihram': 'الإحرام',
+      'talbiyah': 'التلبية',
+      'tawaf': 'الطواف',
+      'sai': 'السعي',
+      'arafah': 'عرفة',
+      'muzdalifah': 'مزدلفة',
+      'mina': 'منى',
+      'jamarat': 'الجمرات',
+      'hair': 'الحلق والتقصير',
+      'other': 'أخرى',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String riteName(String rite) {
+    String _temp0 = intl.Intl.selectLogic(rite, {
+      'umrah': 'العمرة',
+      'tamattu': 'التمتع',
+      'qiran': 'القران',
+      'ifrad': 'الإفراد',
+      'other': 'الحج',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String mistakeAppliesTo(String rites) {
+    return 'ينطبق على: $rites';
+  }
+
+  @override
+  String get mistakeWhy => 'التعليل';
+
+  @override
+  String get mistakesIntro =>
+      'لا يُعدّ الرأي الفقهي المعتبر خطأً لمجرد مخالفة رأي آخر له.';
+
+  @override
+  String get topicUnavailable => 'هذا الموضوع غير متاح.';
+
+  @override
+  String topicEvidenceHeader(int count) {
+    return 'الأدلة ($count)';
+  }
 }

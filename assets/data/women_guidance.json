@@ -1,0 +1,1211 @@
+{
+  "schemaVersion": 1,
+  "file": "women_guidance",
+  "contentVersion": "0.2.0-dev",
+  "note": "Phase 10 draft guidance. AI-drafted for review; hidden in production until a qualified scholar approves each record.",
+  "records": [
+    {
+      "id": "women_ihram_clothing",
+      "title": {
+        "so": "Dharka ixraamka haweenka",
+        "en": "Ihram clothing for women",
+        "ar": "لباس الإحرام للمرأة"
+      },
+      "summary": {
+        "so": "Haweenku waxay xirtaan dharkooda caadiga ah ee asturan, midab kasta; dhar gaar ah uma baahna.",
+        "en": "Women wear their usual modest clothing in any colour; no special garment is needed.",
+        "ar": "تلبس المرأة ثيابها الساترة المعتادة بأي لون، ولا يلزمها لباس خاص."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Dharku ha noqdo mid asturan, aan qurux bandhig ahayn, aan cadar lahayn.",
+          "en": "Clothing should be covering, not for display, and unperfumed.",
+          "ar": "ليكن اللباس ساترًا غير متبرَّج به ولا مطيَّب."
+        },
+        {
+          "so": "Sharabaadyada iyo kabaha xiran waa u banaan yihiin haweenka.",
+          "en": "Socks and closed shoes are allowed for women.",
+          "ar": "يجوز للمرأة الجوارب والأحذية المغلقة."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "mubah",
+          "evidenceIds": [
+            "h:bukhari:1838"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Haweenku dharka la tolay way xiran karaan; niqaabka iyo galoofisyada mooyee.",
+            "en": "Women may wear sewn clothing, except the face veil (niqab) and gloves.",
+            "ar": "يجوز للمرأة المخيط إلا النقاب والقفازين."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:bukhari:1838"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "illustrationIds": [
+        "ill_ihram_women"
+      ],
+      "mistakeIds": [
+        "mis_umrah_women_clothing"
+      ],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 1
+    },
+    {
+      "id": "women_entering_ihram",
+      "title": {
+        "so": "Gelitaanka ixraamka",
+        "en": "Entering the state of ihram",
+        "ar": "الدخول في الإحرام"
+      },
+      "summary": {
+        "so": "Haweenku sida raggoo kale ayay miiqaatka uga ixraamaan; xayd ama nifaas ixraamka kama celiyaan.",
+        "en": "Women enter ihram at the miqat as men do; menstruation or postpartum bleeding does not prevent ihram.",
+        "ar": "تحرم المرأة من الميقات كالرجل، ولا يمنعها الحيض أو النفاس من الإحرام."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Qubayso, xitaa haddii aad xayd qabto, kadibna niyadda gal oo talbiyee.",
+          "en": "Bathe, even if menstruating, then make the intention and say the talbiyah.",
+          "ar": "اغتسلي ولو كنتِ حائضًا، ثم انوي ولبّي."
+        },
+        {
+          "so": "Haddii aad ka cabsato in caqabad ku hor timaado, culimo waydii ixraamka shardi ku xidhka.",
+          "en": "If you fear an obstacle, ask a scholar about making a condition in your ihram.",
+          "ar": "إن خشيتِ عائقًا فاسألي عن الاشتراط في الإحرام."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:abu_dawud:1743",
+            "h:abu_dawud:1744"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Haweeneyda xayd ama nifaas qabta qubeyska ixraamka waa u sunno.",
+            "en": "Bathing for ihram is a sunnah for a woman who is menstruating or in postpartum bleeding.",
+            "ar": "يُسن الاغتسال للإحرام للحائض والنفساء."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:abu_dawud:1743",
+        "h:abu_dawud:1744",
+        "h:bukhari:1526"
+      ],
+      "relatedStepIds": [
+        "umrah_miqat",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram"
+      ],
+      "illustrationIds": [
+        "ill_miqat_crossing"
+      ],
+      "mistakeIds": [],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 2
+    },
+    {
+      "id": "women_face_gloves",
+      "title": {
+        "so": "Daboolka wejiga iyo galoofisyada",
+        "en": "Face covering and gloves",
+        "ar": "تغطية الوجه والقفازان"
+      },
+      "summary": {
+        "so": "Haweeneyda ixraamsan ma xirato niqaab iyo galoofis; wejiga way ka dabooli kartaa ragga shisheeye maro korka ka soo dhacda.",
+        "en": "A woman in ihram does not wear a niqab or gloves; she may cover her face from unrelated men with a cloth let down from above.",
+        "ar": "لا تنتقب المحرمة ولا تلبس القفازين، ولها أن تسدل على وجهها من فوق رأسها عند الرجال الأجانب."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Niqaabka la tolay ama la xiray ha xiran.",
+          "en": "Do not wear a sewn or tied face veil.",
+          "ar": "لا تلبسي النقاب المخيط أو المربوط."
+        },
+        {
+          "so": "Gacmaha ku dabool goombo ama maro, ha xiran galoofis.",
+          "en": "Cover the hands with the outer garment or a cloth, not gloves.",
+          "ar": "استري يديك بالجلباب أو ثوب لا بالقفازين."
+        }
+      ],
+      "details": [
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Xadiiska Abuu Daawuud 1833 darajadiisu waa lagu kala duwan yahay; culimadu waxay ku saleeyeen arrinta caddaymo kale iyo qawlka asxaabta.",
+            "en": "The grading of Abu Dawud 1833 is disputed; scholars base this point on other evidence and the reports of the Companions.",
+            "ar": "في درجة حديث أبي داود ١٨٣٣ خلاف، ويعتمد العلماء في المسألة على أدلة أخرى وآثار الصحابة."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "haram",
+          "evidenceIds": [
+            "h:bukhari:1838"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Niqaabku waa mamnuuc haweenka ixraamsan.",
+            "en": "The niqab is prohibited for a woman in ihram.",
+            "ar": "يحرم النقاب على المحرمة."
+          }
+        },
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "haram",
+          "evidenceIds": [
+            "h:bukhari:1838"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Galoofisyadu waa mamnuuc.",
+            "en": "Gloves are prohibited.",
+            "ar": "يحرم لبس القفازين."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "mubah",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: galoofisyadu waa banaan haweenka.",
+            "en": "Hanafis: gloves are permitted for women.",
+            "ar": "عند الحنفية يجوز للمرأة لبس القفازين."
+          }
+        },
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "mubah",
+          "evidenceIds": [
+            "h:abu_dawud:1833"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Maro madaxa ka soo dhacda oo wejiga daboosha marka rag shisheeye joogaan waa banaan.",
+            "en": "Letting a cloth down from the head over the face in front of unrelated men is permitted.",
+            "ar": "السدل على الوجه من فوق الرأس عند الأجانب جائز."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:bukhari:1838",
+        "h:abu_dawud:1833"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "illustrationIds": [
+        "ill_ihram_women"
+      ],
+      "mistakeIds": [],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 3
+    },
+    {
+      "id": "women_talbiyah",
+      "title": {
+        "so": "Talbiyada haweenka",
+        "en": "The talbiyah for women",
+        "ar": "تلبية المرأة"
+      },
+      "summary": {
+        "so": "Haweenku talbiyada iyagaa sheega, cod hoose oo ay iyagu iyo kuwa u dhow maqlaan.",
+        "en": "Women say the talbiyah themselves in a low voice heard by themselves and those near them.",
+        "ar": "تلبي المرأة بنفسها بصوت تُسمع به نفسها ومن قرب منها."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Codka ha kor u qaadin meel rag shisheeye joogaan.",
+          "en": "Do not raise the voice where unrelated men are present.",
+          "ar": "لا ترفعي صوتك بحضرة الرجال الأجانب."
+        }
+      ],
+      "details": [
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Xadiiska At-Tirmidi 927 waa daciif; qodobkan waxaa lagu saleeyay ijmaaca uu At-Tirmidi ka sheegay culimada.",
+            "en": "Al-Tirmidhi 927 is weak; this point rests on the scholarly agreement al-Tirmidhi reports.",
+            "ar": "حديث الترمذي ٩٢٧ ضعيف، والعمدة في المسألة الإجماع الذي نقله الترمذي."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "makruh",
+          "evidenceIds": [
+            "h:tirmidhi:927"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Haweeneyda kor u qaadidda codka talbiyada waa karaahiyo.",
+            "en": "Raising the voice in the talbiyah is disliked for women.",
+            "ar": "يُكره للمرأة رفع الصوت بالتلبية."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:tirmidhi:927",
+        "h:bukhari:1549"
+      ],
+      "relatedStepIds": [
+        "umrah_talbiyah"
+      ],
+      "illustrationIds": [
+        "ill_talbiyah"
+      ],
+      "mistakeIds": [
+        "mis_talbiyah_women_loud"
+      ],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 4
+    },
+    {
+      "id": "women_tawaf_sai",
+      "title": {
+        "so": "Dawaafka iyo saciga",
+        "en": "Tawaf and sa’i",
+        "ar": "الطواف والسعي"
+      },
+      "summary": {
+        "so": "Haweenku sida raggoo kale ayay u dawaafaan oo u saciyaan, ramal, idtibaac iyo dhaqsasho la’aan.",
+        "en": "Women perform tawaf and sa’i as men do, without ramal, idtiba’ or hastening.",
+        "ar": "تطوف المرأة وتسعى كالرجل بلا رمل ولا اضطباع ولا سعي شديد."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Dawaafka daahirnimo ayaa loo baahan yahay; saciga looma baahna.",
+          "en": "Tawaf requires purity; sa’i does not.",
+          "ar": "يُشترط للطواف الطهارة ولا تُشترط للسعي."
+        },
+        {
+          "so": "Ka fogow ciriiriga ragga; dawaafku dadka gadaashooda waa ansax.",
+          "en": "Avoid crowding among men; tawaf behind the crowd is valid.",
+          "ar": "تجنّبي مزاحمة الرجال، والطواف من وراء الناس صحيح."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1650"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Daahirnimadu waa shardi ansaxnimada dawaafka.",
+            "en": "Purity is a condition for the validity of tawaf.",
+            "ar": "الطهارة شرط لصحة الطواف."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyadu: daahirnimadu waa waajib, ma aha shardi; dawaafka la’aanteed waa ansax, dam ayaana waajib.",
+            "en": "Hanafis: purity is obligatory, not a condition; tawaf without it is valid but a dam is due.",
+            "ar": "عند الحنفية الطهارة واجبة لا شرط، فيصح الطواف بدونها ويلزم دم."
+          }
+        },
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "sunnah",
+          "evidenceIds": [
+            "h:bukhari:1650"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Daahirnimadu saciga waa sunno, ma aha shardi.",
+            "en": "Purity for sa’i is a sunnah, not a condition.",
+            "ar": "الطهارة للسعي سنة لا شرط."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:bukhari:1650",
+        "h:muslim:1218"
+      ],
+      "relatedStepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah",
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "qiran_sai_early",
+        "ifrad_sai_early",
+        "tamattu_sai_hajj",
+        "qiran_sai_late",
+        "ifrad_sai_late"
+      ],
+      "illustrationIds": [
+        "ill_tawaf_top_view",
+        "ill_safa_marwah"
+      ],
+      "mistakeIds": [
+        "mis_umrah_women_run"
+      ],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 5
+    },
+    {
+      "id": "women_hair",
+      "title": {
+        "so": "Gaabinta timaha",
+        "en": "Shortening the hair",
+        "ar": "تقصير الشعر"
+      },
+      "summary": {
+        "so": "Haweenku timaha way gaabiyaan, madaxa ma xiiraan.",
+        "en": "Women shorten their hair; they do not shave the head.",
+        "ar": "تقصّر المرأة شعرها ولا تحلق."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Darafyada timaha ka jar qiyaas fartii fiinteeda (qiyaastii 2 sm).",
+          "en": "Cut from the ends of the hair about a fingertip’s length (about 2 cm).",
+          "ar": "تأخذ من أطراف شعرها قدر أنملة."
+        },
+        {
+          "so": "Meel asturan ku samee, maxram ama haweeney ayaa kuu jari kara.",
+          "en": "Do it in private; a mahram or another woman may cut it.",
+          "ar": "افعليه في مكان مستور، ويقصّ لك محرم أو امرأة."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:abu_dawud:1985"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Haweenka waxaa loo sharciyeeyay gaabin, ma aha xiirasho.",
+            "en": "Shortening, not shaving, is what is legislated for women.",
+            "ar": "المشروع للمرأة التقصير لا الحلق."
+          }
+        },
+        {
+          "schools": [
+            "hanafi",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "makruh",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xiirashadu haweenka waa karaahiyo.",
+            "en": "Shaving is disliked for women.",
+            "ar": "يُكره الحلق للمرأة."
+          }
+        },
+        {
+          "schools": [
+            "maliki"
+          ],
+          "category": "haram",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_sharh_kabir"
+          ],
+          "note": {
+            "so": "Maalikiyada: xiirashadu haweenka waa xaaraan.",
+            "en": "Malikis: shaving is prohibited for women.",
+            "ar": "عند المالكية يحرم الحلق على المرأة."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:abu_dawud:1985"
+      ],
+      "relatedStepIds": [
+        "umrah_hair",
+        "tamattu_umrah_hair",
+        "tamattu_hair10",
+        "qiran_hair10",
+        "ifrad_hair10"
+      ],
+      "illustrationIds": [
+        "ill_hair_women",
+        "ill_cm_hair_women"
+      ],
+      "mistakeIds": [
+        "mis_hair_women_shave"
+      ],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 6
+    },
+    {
+      "id": "women_menstruation",
+      "title": {
+        "so": "Xayd — الحيض",
+        "en": "Menstruation — الحيض",
+        "ar": "الحيض"
+      },
+      "summary": {
+        "so": "Haweeneyda xayd qabta waxay gudataa cibaadooyinka oo dhan, dawaafka mooyee, ilaa ay ka daahirto.",
+        "en": "A menstruating woman performs all the rites except tawaf until she becomes pure.",
+        "ar": "تؤدي الحائض المناسك كلها إلا الطواف حتى تطهر."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Carafo, Muzdalifa, Minaa iyo tuurista waad gudan kartaa.",
+          "en": "You may perform Arafah, Muzdalifah, Mina and the stoning.",
+          "ar": "يجوز لك الوقوف بعرفة والمبيت بمزدلفة ومنى والرمي."
+        },
+        {
+          "so": "Dawaafka Ifaada sug ilaa aad daahirto, kadib qubayso oo dawaaf.",
+          "en": "Wait for purity for Tawaf al-Ifadah, then bathe and perform it.",
+          "ar": "انتظري الطهر لطواف الإفاضة ثم اغتسلي وطوفي."
+        },
+        {
+          "so": "Dawaafka macsalaamaynta waa laga dhaafay haweeneyda xayd qabta.",
+          "en": "The farewell tawaf is waived for a menstruating woman.",
+          "ar": "يسقط طواف الوداع عن الحائض."
+        }
+      ],
+      "details": [
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Xanafiyadu: dawaafka xayd la sameeyay waa ansax laakiin dembi iyo badana ayaa ku waajib ah. Culimo qaar (sida Ibn Taymiyya) waxay u oggolaadeen daruuro adag. Inta badan: ma ansaxo.",
+            "en": "Hanafis: a tawaf performed while menstruating is valid but sinful and requires a badanah. Some scholars (such as Ibn Taymiyyah) allowed it in severe necessity. The majority: it is not valid.",
+            "ar": "عند الحنفية يصح طواف الحائض مع الإثم ولزوم بدنة، وأجازه بعض العلماء كابن تيمية للضرورة الشديدة، والجمهور على عدم صحته."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "haram",
+          "evidenceIds": [
+            "h:bukhari:1650"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Haweeneyda xayd qabta dawaafku uma bannaana, mana ansaxo.",
+            "en": "Tawaf is not permitted for a menstruating woman and is not valid.",
+            "ar": "لا يجوز للحائض الطواف ولا يصح منها."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "haram",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Xanafiyada: waa xaaraan, laakiin hadduu dhaco waa ansax oo kafaaro ayaa waajib ah.",
+            "en": "Hanafis: it is prohibited, but if done it is valid and compensation is due.",
+            "ar": "عند الحنفية يحرم، فإن فعلت صح ولزمها الجزاء."
+          }
+        },
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "mubah",
+          "evidenceIds": [
+            "h:bukhari:1755"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Dawaafka macsalaamaynta waa laga dhaafay haweeneyda xayd qabta, dam la’aan.",
+            "en": "The farewell tawaf is waived for a menstruating woman, with no dam.",
+            "ar": "يسقط طواف الوداع عن الحائض بلا دم."
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "so": "Haddii aadan sugi karin (safarka oo dhaqso ah), culimo khaas ah waydii kahor intaadan go’aan qaadan.",
+          "en": "If you cannot wait (an early departure), ask a qualified scholar before deciding.",
+          "ar": "إن لم تستطيعي الانتظار لسفر عاجل فاسألي عالمًا قبل أن تقرّري."
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1650",
+        "h:bukhari:1755",
+        "h:abu_dawud:1744"
+      ],
+      "relatedStepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah",
+        "tamattu_farewell",
+        "qiran_farewell",
+        "ifrad_farewell"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 7
+    },
+    {
+      "id": "women_postpartum",
+      "title": {
+        "so": "Nifaas — النفاس",
+        "en": "Postpartum bleeding — النفاس",
+        "ar": "النفاس"
+      },
+      "summary": {
+        "so": "Nifaasku xukunka xaydka ayuu leeyahay: ixraam iyo cibaadooyinka oo dhan, dawaafka mooyee.",
+        "en": "Postpartum bleeding has the ruling of menstruation: ihram and all rites except tawaf.",
+        "ar": "النفاس حكمه حكم الحيض: تحرم وتؤدي المناسك إلا الطواف."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Asmaa’ bint Cumays waxay ku dhashay miiqaatka, waxaana la faray inay qubaysato oo ixraamto.",
+          "en": "Asma’ bint Umays gave birth at the miqat and was told to bathe and enter ihram.",
+          "ar": "نفست أسماء بنت عميس بالميقات فأُمرت أن تغتسل وتحرم."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "haram",
+          "evidenceIds": [
+            "h:abu_dawud:1744"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Haweeneyda nifaas qabta xukunka dawaafka waa sida haweeneyda xayd qabta.",
+            "en": "For tawaf, a woman in postpartum bleeding has the ruling of a menstruating woman.",
+            "ar": "النفساء في الطواف كالحائض."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:abu_dawud:1743",
+        "h:abu_dawud:1744"
+      ],
+      "relatedStepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah",
+        "tamattu_farewell",
+        "qiran_farewell",
+        "ifrad_farewell"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 8
+    },
+    {
+      "id": "women_purification",
+      "title": {
+        "so": "Daahirsanaanta",
+        "en": "Purification",
+        "ar": "الطهارة"
+      },
+      "summary": {
+        "so": "Marka dhiigu joogsado, qubayso, kadibna dawaafka gud.",
+        "en": "When the bleeding stops, bathe, then perform the tawaf.",
+        "ar": "إذا انقطع الدم فاغتسلي ثم طوفي."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Calaamadaha daahirnimada (joogsashada dhiigga) hubi kahor qubeyska.",
+          "en": "Make sure of the signs of purity (the end of bleeding) before bathing.",
+          "ar": "تحقّقي من علامات الطهر قبل الاغتسال."
+        },
+        {
+          "so": "Dawaarooyinka xaydka dib u dhiga: culimo iyo dhakhtar la tasho.",
+          "en": "Medication that delays menstruation: consult a scholar and a doctor.",
+          "ar": "أدوية تأخير الحيض: استشيري عالمًا وطبيبًا."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:bukhari:1650"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Qubeysku waa waajib marka xaydka ama nifaaska laga daahiro.",
+            "en": "Bathing is obligatory on becoming pure from menstruation or postpartum bleeding.",
+            "ar": "يجب الغسل عند الطهر من الحيض والنفاس."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:bukhari:1650",
+        "h:abu_dawud:1744"
+      ],
+      "relatedStepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 9
+    },
+    {
+      "id": "women_delayed_rituals",
+      "title": {
+        "so": "Cibaadooyin dib u dhacay ama aan dhammaystirnayn",
+        "en": "Delayed or incomplete rituals",
+        "ar": "المناسك المتأخرة أو الناقصة"
+      },
+      "summary": {
+        "so": "Haddii xaydku ka hor istaago dawaafka Cumrada ee Tamattuca ilaa Carafo, culimadu waxay sheegeen siyaabo kala duwan.",
+        "en": "If menstruation prevents the Umrah tawaf of Tamattu’ before Arafah, scholars give different ways forward.",
+        "ar": "إن منع الحيض المتمتعة من طواف العمرة قبل عرفة فللعلماء في ذلك أقوال."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Caa’isha waxay ku jirtay xaaladdan, Nabiguna ﷺ wuxuu u sheegay inay Xajka ku darto.",
+          "en": "Aishah was in this situation, and the Prophet ﷺ told her to join the Hajj to her Umrah.",
+          "ar": "وقعت عائشة في هذا فأمرها النبي ﷺ أن تُدخل الحج على العمرة."
+        }
+      ],
+      "details": [
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Inta badan (Maalikiyada, Shaaficiyada, Xanbaliyada): Xajka ayay Cumrada ku daraysaa oo waxay noqonaysaa Qaarin. Xanafiyada: Cumrada way ka tagaysaa (rafd), dam ayay bixinaysaa, kadibna way soo gudanaysaa.",
+            "en": "The majority (Malikis, Shafi’is, Hanbalis): she joins Hajj to her Umrah and becomes qarin. Hanafis: she abandons the Umrah (rafd), offers a dam and makes it up later.",
+            "ar": "الجمهور: تُدخل الحج على العمرة فتصير قارنة. والحنفية: ترفض العمرة وعليها دم وقضاؤها."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "mubah",
+          "evidenceIds": [
+            "h:muslim:1211"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Xajka ayay ku daraysaa oo Qaarin ayay noqonaysaa.",
+            "en": "She joins the Hajj and becomes qarin.",
+            "ar": "تُدخل الحج فتصير قارنة."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "wajib",
+          "evidenceIds": [
+            "h:muslim:1211"
+          ],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Cumrada way ka tagaysaa, dam ayaa waajib, waana soo gudanaysaa.",
+            "en": "She abandons the Umrah; a dam is due and she makes it up.",
+            "ar": "ترفض العمرة وعليها دم وقضاؤها."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:muslim:1211",
+        "h:bukhari:1650"
+      ],
+      "relatedStepIds": [
+        "tamattu_umrah_tawaf",
+        "tamattu_arafah"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 10
+    },
+    {
+      "id": "women_mahram",
+      "title": {
+        "so": "Maxramka",
+        "en": "The mahram",
+        "ar": "المحرم"
+      },
+      "summary": {
+        "so": "Culimadu way ku kala duwan yihiin in maxram shardi u yahay Xajka waajibka ah ee haweeneyda.",
+        "en": "Scholars differ on whether a mahram is a condition for a woman’s obligatory Hajj.",
+        "ar": "اختلف العلماء في اشتراط المحرم لحج المرأة الواجب."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Xaaladdaada culimo khaas ah waydii, adigoo ku xisaabtamaya madhabkaaga iyo amniga safarka.",
+          "en": "Ask a qualified scholar about your case, considering your school and the safety of the journey.",
+          "ar": "اسألي عالمًا عن حالك مراعيةً مذهبك وأمن السفر."
+        }
+      ],
+      "details": [],
+      "positions": [
+        {
+          "schools": [
+            "hanafi",
+            "hanbali"
+          ],
+          "category": "shart",
+          "evidenceIds": [
+            "h:bukhari:1862"
+          ],
+          "scholarlySourceIds": [
+            "src_badai",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Maxram (ama nin) waa shardi waajibnimada ama gudashada Xajka haweeneyda.",
+            "en": "A mahram (or husband) is a condition for a woman’s Hajj to be obligatory or to be performed.",
+            "ar": "المحرم أو الزوج شرط لوجوب الحج على المرأة أو لأدائه."
+          }
+        },
+        {
+          "schools": [
+            "maliki",
+            "shafii"
+          ],
+          "category": "mubah",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu"
+          ],
+          "note": {
+            "so": "Xajka waajibka ah: haweeney waxay la safri kartaa koox haween ah oo aamin ah ama raacayaal aamin ah, maxram la’aan.",
+            "en": "For the obligatory Hajj, a woman may travel with trustworthy women or a safe company without a mahram.",
+            "ar": "في الحج الواجب يجوز لها السفر مع نسوة ثقات أو رفقة مأمونة بلا محرم."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:bukhari:1862"
+      ],
+      "relatedStepIds": [
+        "umrah_prep",
+        "tamattu_prep",
+        "qiran_prep",
+        "ifrad_prep"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": true,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 11
+    },
+    {
+      "id": "women_mistakes",
+      "title": {
+        "so": "Khaladaadka haweenka u gaarka ah",
+        "en": "Common mistakes specific to women",
+        "ar": "أخطاء خاصة بالنساء"
+      },
+      "summary": {
+        "so": "Khaladaadka haweenka badankood waxay la xiriiraan dharka, codka iyo timaha.",
+        "en": "Most mistakes specific to women concern clothing, the voice and the hair.",
+        "ar": "أكثر أخطاء النساء تتعلق باللباس والصوت والشعر."
+      },
+      "audience": "women",
+      "points": [
+        {
+          "so": "Hoos ka eeg khalad kasta, saxdiisa iyo caddayntiisa.",
+          "en": "See each mistake below with its correction and evidence.",
+          "ar": "انظري كل خطأ مع تصويبه ودليله أدناه."
+        }
+      ],
+      "details": [],
+      "positions": [],
+      "warnings": [],
+      "evidenceIds": [
+        "h:bukhari:1838"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "illustrationIds": [
+        "ill_cm_hair_women"
+      ],
+      "mistakeIds": [
+        "mis_umrah_women_clothing",
+        "mis_talbiyah_women_loud",
+        "mis_umrah_women_run",
+        "mis_hair_women_shave"
+      ],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          }
+        ]
+      },
+      "order": 12
+    }
+  ]
+}

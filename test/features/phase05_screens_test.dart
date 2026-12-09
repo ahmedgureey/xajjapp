@@ -20,7 +20,7 @@ Future<void> _reveal(WidgetTester tester, Finder f) async {
   if (f.evaluate().isEmpty) {
     await tester.scrollUntilVisible(
       f,
-      200,
+      400,
       scrollable: find.byType(Scrollable).first,
     );
   }
@@ -113,7 +113,10 @@ void main() {
       ]) {
         await _tapKey(tester, link);
         expect(_screen(screen), findsOneWidget, reason: link);
-        expect(_key('pending-content'), findsOneWidget, reason: link);
+        // Phase 10 filled S23, S24 and S25 with draft guidance.
+        if (screen == 'S11b') {
+          expect(_key('pending-content'), findsOneWidget, reason: link);
+        }
         await _back(tester);
       }
     });

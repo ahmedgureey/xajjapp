@@ -401,6 +401,138 @@
           }
         ]
       }
+    },
+    {
+      "id": "q:5:95",
+      "type": "quran",
+      "surah": 5,
+      "ayahStart": 95,
+      "ayahEnd": 95,
+      "arabic": {
+        "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْتُلُوا۟ ٱلصَّيْدَ وَأَنتُمْ حُرُمٌۭ ۚ وَمَن قَتَلَهُۥ مِنكُم مُّتَعَمِّدًۭا فَجَزَآءٌۭ مِّثْلُ مَا قَتَلَ مِنَ ٱلنَّعَمِ يَحْكُمُ بِهِۦ ذَوَا عَدْلٍۢ مِّنكُمْ هَدْيًۢا بَٰلِغَ ٱلْكَعْبَةِ أَوْ كَفَّٰرَةٌۭ طَعَامُ مَسَٰكِينَ أَوْ عَدْلُ ذَٰلِكَ صِيَامًۭا لِّيَذُوقَ وَبَالَ أَمْرِهِۦ ۗ عَفَا ٱللَّهُ عَمَّا سَلَفَ ۚ وَمَنْ عَادَ فَيَنتَقِمُ ٱللَّهُ مِنْهُ ۗ وَٱللَّهُ عَزِيزٌۭ ذُو ٱنتِقَامٍ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Maa’ida (5), aayadda 95",
+        "en": "Quran, Surat Al-Ma’idah (5), verse 95",
+        "ar": "المائدة: ٩٥"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:5:96",
+      "type": "quran",
+      "surah": 5,
+      "ayahStart": 96,
+      "ayahEnd": 96,
+      "arabic": {
+        "text": "أُحِلَّ لَكُمْ صَيْدُ ٱلْبَحْرِ وَطَعَامُهُۥ مَتَٰعًۭا لَّكُمْ وَلِلسَّيَّارَةِ ۖ وَحُرِّمَ عَلَيْكُمْ صَيْدُ ٱلْبَرِّ مَا دُمْتُمْ حُرُمًۭا ۗ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِىٓ إِلَيْهِ تُحْشَرُونَ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Maa’ida (5), aayadda 96",
+        "en": "Quran, Surat Al-Ma’idah (5), verse 96",
+        "ar": "المائدة: ٩٦"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:2:286",
+      "type": "quran",
+      "surah": 2,
+      "ayahStart": 286,
+      "ayahEnd": 286,
+      "arabic": {
+        "text": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 286",
+        "en": "Quran, Surat Al-Baqarah (2), verse 286",
+        "ar": "البقرة: ٢٨٦"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
+    },
+    {
+      "id": "q:64:16",
+      "type": "quran",
+      "surah": 64,
+      "ayahStart": 16,
+      "ayahEnd": 16,
+      "arabic": {
+        "text": "فَٱتَّقُوا۟ ٱللَّهَ مَا ٱسْتَطَعْتُمْ وَٱسْمَعُوا۟ وَأَطِيعُوا۟ وَأَنفِقُوا۟ خَيْرًۭا لِّأَنفُسِكُمْ ۗ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+        "sourceId": "src_tanzil",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_quran",
+      "reference": {
+        "so": "Qur’aanka, Suuradda At-Taghaabun (64), aayadda 16",
+        "en": "Quran, Surat At-Taghabun (64), verse 16",
+        "ar": "التغابن: ١٦"
+      },
+      "relatedStepIds": [],
+      "review": {
+        "status": "pending_review",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          }
+        ]
+      }
     }
   ]
 }

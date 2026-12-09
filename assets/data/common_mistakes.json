@@ -5,9 +5,17 @@
   "records": [
     {
       "id": "mis_umrah_plane_miqat",
+      "category": "miqat",
       "stepIds": [
         "umrah_miqat"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
       "mistake": {
         "so": "Diyaaradda in laga dhaafo miiqaatka iyadoo aan la ixraamin, kadibna Jidda laga ixraamo.",
         "en": "Flying over the miqat without ihram and entering ihram in Jeddah.",
@@ -18,12 +26,20 @@
         "en": "Put on the clothing before the flight and make the intention before or when the plane is announced to be level with the miqat.",
         "ar": "البس ملابس الإحرام قبل الرحلة وانوِ قبل محاذاة الميقات أو عندها."
       },
+      "explanation": {
+        "so": "Miiqaatku waa xad; qofka cibaado doonaya ixraam la’aan ma dhaafo.",
+        "en": "The miqat is a boundary that one intending a rite may not pass without ihram.",
+        "ar": "الميقات حدٌّ لا يتجاوزه مريد النسك إلا محرمًا."
+      },
       "evidenceIds": [
         "h:bukhari:1526"
       ],
+      "illustrationIds": [
+        "ill_miqat_map"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -31,15 +47,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_clothes_only",
+      "category": "ihram",
       "stepIds": [
         "umrah_ihram"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
       "mistake": {
         "so": "In loo maleeyo in xirashada dharka ixraamka ay tahay ixraamka laftiisa.",
         "en": "Thinking that wearing the ihram clothing is the ihram itself.",
@@ -50,12 +80,20 @@
         "en": "Ihram is the intention of entering Umrah; the clothing is preparation. The prohibitions begin with the intention.",
         "ar": "الإحرام نية الدخول في النسك، واللباس استعداد، وتبدأ المحظورات بالنية."
       },
+      "explanation": {
+        "so": "Ixraamku waa niyad; dharku diyaargarow buu yahay.",
+        "en": "Ihram is an intention; the clothing is preparation for it.",
+        "ar": "الإحرام نية واللباس تهيئة له."
+      },
       "evidenceIds": [
         "h:bukhari:1"
       ],
+      "illustrationIds": [
+        "ill_ihram_men"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -63,15 +101,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_women_clothing",
+      "category": "ihram",
       "stepIds": [
         "umrah_ihram"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "women",
       "mistake": {
         "so": "In loo maleeyo in haweenku ay leeyihiin midab ama dhar gaar ah oo ixraam.",
         "en": "Thinking women have a special colour or garment for ihram.",
@@ -82,10 +134,20 @@
         "en": "Women wear their normal modest clothing; they avoid the face veil (niqab) and gloves.",
         "ar": "تلبس المرأة ثيابها المعتادة الساترة، وتجتنب النقاب والقفازين."
       },
-      "evidenceIds": [],
+      "explanation": {
+        "so": "Haweenka laguma soo rogin midab ama dhar gaar ah; waxa laga reebay waa niqaabka iyo galoofisyada.",
+        "en": "No colour or garment is prescribed for women; only the niqab and gloves are excluded.",
+        "ar": "لم يُشرع للمرأة لون أو لباس خاص، وإنما مُنعت النقاب والقفازين."
+      },
+      "evidenceIds": [
+        "h:bukhari:1838"
+      ],
+      "illustrationIds": [
+        "ill_ihram_women"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -93,15 +155,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added; evidence h:bukhari:1838 linked. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_round_duas",
+      "category": "tawaf",
       "stepIds": [
         "umrah_tawaf"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
       "mistake": {
         "so": "In wareeg kasta loo qoondeeyo duco gaar ah oo buug laga akhriyo.",
         "en": "Assigning a set supplication to each round, read from a booklet.",
@@ -112,12 +188,20 @@
         "en": "No set supplication for each round is established. Remember Allah and supplicate in any language; between the Yemeni Corner and the Black Stone “Rabbana atina…” is reported.",
         "ar": "لم يثبت دعاء خاص لكل شوط، فاذكر الله وادعه بما شئت، ويُروى بين الركنين: «ربنا آتنا…»."
       },
+      "explanation": {
+        "so": "Dawaafka ducooyin go’an oo wareeg kasta loo qoray lama soo xusin; xusidda Alle iyo duco kasta waa banaan.",
+        "en": "No fixed supplication per round is reported; any remembrance and supplication is allowed.",
+        "ar": "لم يثبت دعاء مخصوص لكل شوط، والذكر والدعاء بما تيسر جائز."
+      },
       "evidenceIds": [
         "h:abu_dawud:1892"
       ],
+      "illustrationIds": [
+        "ill_tawaf_top_view"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -125,15 +209,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_tawaf_count",
+      "category": "tawaf",
       "stepIds": [
         "umrah_tawaf"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
       "mistake": {
         "so": "In wareegga laga bilaabo meel aan ahayn Dhagaxa Madow, ama in shakiga lagu dhiso tirada badan.",
         "en": "Starting the round somewhere other than the Black Stone, or resolving doubt with the higher number.",
@@ -144,10 +242,20 @@
         "en": "Every round starts and ends at the line of the Black Stone. If in doubt, build on the number you are sure of (the lower). The tawaf counter can help.",
         "ar": "كل شوط يبدأ وينتهي بمحاذاة الحجر الأسود، وعند الشك يبني على الأقل المتيقَّن."
       },
-      "evidenceIds": [],
+      "explanation": {
+        "so": "Wareeg kasta xariiqda Dhagaxa Madow ayuu ka bilaabmaa; shakigana waxaa lagu dhisaa yaqiinta.",
+        "en": "Each round begins at the Black Stone line, and doubt is resolved by certainty.",
+        "ar": "يبدأ كل شوط من خط الحجر الأسود، ويُبنى عند الشك على اليقين."
+      },
+      "evidenceIds": [
+        "h:bukhari:401"
+      ],
+      "illustrationIds": [
+        "ill_cm_tawaf_count"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -155,15 +263,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added; evidence h:bukhari:401 linked. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_crowd_stone",
+      "category": "tawaf",
       "stepIds": [
         "umrah_tawaf"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
       "mistake": {
         "so": "In dadka la riixo si loo dhunkado Dhagaxa Madow.",
         "en": "Pushing people to kiss the Black Stone.",
@@ -174,12 +296,20 @@
         "en": "If it is difficult, point to it from a distance and say takbir; avoid harming others.",
         "ar": "إن شق ذلك فأشر إليه من بعيد وكبّر، واجتنب أذى الناس."
       },
+      "explanation": {
+        "so": "Dhunkashadu waa sunno, dhibaatada dadkana waa xaaraan; sunnadu waxay ku dhammaataa tilmaam.",
+        "en": "Kissing is a sunnah while harming people is prohibited; the sunnah is fulfilled by pointing.",
+        "ar": "التقبيل سنة وإيذاء الناس حرام، وتتحقق السنة بالإشارة."
+      },
       "evidenceIds": [
         "h:bukhari:1613"
       ],
+      "illustrationIds": [
+        "ill_black_stone_yemeni"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -187,16 +317,30 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_idtiba_always",
+      "category": "ihram",
       "stepIds": [
         "umrah_tawaf",
         "umrah_sai"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "men",
       "mistake": {
         "so": "In garabka midig la qaawiyo ixraamka oo dhan ama saciga.",
         "en": "Uncovering the right shoulder throughout ihram or during sa’i.",
@@ -207,10 +351,20 @@
         "en": "Idtiba’ is only during the tawaf (men); cover the shoulder afterwards, especially for prayer.",
         "ar": "الاضطباع في الطواف فقط للرجال، ثم يغطي كتفه خاصة في الصلاة."
       },
-      "evidenceIds": [],
+      "explanation": {
+        "so": "Idtibaacu wuxuu ku gaar yahay dawaafka; ixraamka intiisa kale garabka waa la daboolaa.",
+        "en": "Idtiba’ belongs to the tawaf; for the rest of ihram the shoulder is covered.",
+        "ar": "الاضطباع خاص بالطواف، ويُغطى الكتف في سائر الإحرام."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:1883"
+      ],
+      "illustrationIds": [
+        "ill_idtiba_ramal"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -218,15 +372,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added; evidence h:abu_dawud:1883 linked. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_sai_count",
+      "category": "sai",
       "stepIds": [
         "umrah_sai"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
       "mistake": {
         "so": "In Safa ilaa Safa loo tiriyo hal socod (oo 14 socod la sameeyo).",
         "en": "Counting Safa to Safa as one passage (doing 14 passages).",
@@ -237,13 +405,21 @@
         "en": "Safa to Marwah is one passage and Marwah to Safa the second; the seventh ends at Marwah.",
         "ar": "من الصفا إلى المروة شوط، ومن المروة إلى الصفا شوط ثانٍ، والسابع ينتهي بالمروة."
       },
+      "explanation": {
+        "so": "Socod kasta hal jiho ayuu yahay; Safa ilaa Marwa waa hal.",
+        "en": "Each passage is one way; Safa to Marwah is one.",
+        "ar": "كل شوط في اتجاه واحد، فمن الصفا إلى المروة شوط."
+      },
       "evidenceIds": [
         "q:2:158",
         "h:muslim:1218"
       ],
+      "illustrationIds": [
+        "ill_cm_sai_count"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -251,15 +427,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_women_run",
+      "category": "sai",
       "stepIds": [
         "umrah_sai"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "women",
       "mistake": {
         "so": "Haweenka oo orda inta u dhexeysa calaamadaha cagaaran.",
         "en": "Women running between the green markers.",
@@ -270,10 +460,18 @@
         "en": "The brisk run between the green markers is for men; women walk normally.",
         "ar": "الإسراع بين العلمين للرجال، والمرأة تمشي."
       },
+      "explanation": {
+        "so": "Dhaqsashadu waa sunno ragga; haweenku astur darteed caadi ayay u socdaan.",
+        "en": "Hastening is a sunnah for men; women walk normally for modesty.",
+        "ar": "السعي الشديد سنة للرجال، والمرأة تمشي سترًا لها."
+      },
       "evidenceIds": [],
+      "illustrationIds": [
+        "ill_green_markers"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -281,15 +479,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_few_hairs",
+      "category": "hair",
       "stepIds": [
         "umrah_hair"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "men",
       "mistake": {
         "so": "In timo yar oo dhinac ka mid ah la jaro iyadoo loo maleynayo in madhab kasta aqbalayo.",
         "en": "Cutting a few hairs from one side, assuming every school accepts it.",
@@ -300,12 +512,20 @@
         "en": "Scholars differ on the minimum; the safest is to shorten from the whole head or shave.",
         "ar": "اختلف العلماء في القدر المجزئ، والأحوط التقصير من جميع الرأس أو الحلق."
       },
+      "explanation": {
+        "so": "Khaladku waa in loo malaynayo in madhab kastaa aqbalo; Shaaficiyadu saddex timood way aqbalaan, kuwa kalena ma aqbalaan.",
+        "en": "The mistake is assuming every school accepts it; Shafi’is accept three hairs, the others do not.",
+        "ar": "الخطأ ظن أن كل المذاهب تجيزه، فالشافعية يجيزون ثلاث شعرات وغيرهم لا."
+      },
       "evidenceIds": [
         "q:48:27"
       ],
+      "illustrationIds": [
+        "ill_hair_men"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -313,15 +533,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
           }
         ]
       }
     },
     {
       "id": "mis_umrah_leave_before_hair",
+      "category": "hair",
       "stepIds": [
         "umrah_hair"
       ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
       "mistake": {
         "so": "In ixraamka laga baxo (dhar caadi ah la xirto, cadar la isku mariyo) ka hor timo-jarka.",
         "en": "Leaving ihram (normal clothes, perfume) before cutting the hair.",
@@ -332,10 +566,22 @@
         "en": "Shave or shorten first, then leave ihram. If it happened, ask a scholar.",
         "ar": "احلق أو قصّر أولًا ثم تحلّل، وإن وقع ذلك فاسأل أهل العلم."
       },
-      "evidenceIds": [],
+      "explanation": {
+        "so": "Xiirashada ama gaabintu waa cibaado; ka hor ixraamka lagama baxo.",
+        "en": "Shaving or shortening is a rite; ihram is not left before it.",
+        "ar": "الحلق أو التقصير نسك لا يُتحلل قبله."
+      },
+      "evidenceIds": [
+        "q:48:27",
+        "h:bukhari:1727"
+      ],
+      "illustrationIds": [
+        "ill_hair_men",
+        "ill_hair_women"
+      ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -343,9 +589,683 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added: evidence q:48:27, h:bukhari:1727 linked. Still draft; not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_miqat_pass_without_ihram",
+      "category": "miqat",
+      "stepIds": [
+        "umrah_miqat",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Miiqaatka oo ixraam la’aan la dhaafo, kadibna hoteelka Makka laga ixraamo.",
+        "en": "Passing the miqat without ihram and then entering ihram at a hotel in Makkah.",
+        "ar": "مجاوزة الميقات بلا إحرام ثم الإحرام من الفندق في مكة."
+      },
+      "correct": {
+        "so": "Miiqaatka ka ixraam; haddii aad dhaaftay, ku noqo oo halkaas ka ixraam, ama culimo waydii dam-ka.",
+        "en": "Enter ihram at the miqat; if you passed it, go back and enter ihram there, or ask a scholar about the dam.",
+        "ar": "أحرم من الميقات، فإن جاوزته فارجع إليه، أو اسأل عن الدم."
+      },
+      "explanation": {
+        "so": "Ka-ixraamidda miiqaatka waa waajib qofka Xajka ama Cumrada doonaya.",
+        "en": "Entering ihram at the miqat is obligatory for whoever intends Hajj or Umrah.",
+        "ar": "الإحرام من الميقات واجب على مريد النسك."
+      },
+      "evidenceIds": [
+        "h:bukhari:1526"
+      ],
+      "illustrationIds": [
+        "ill_miqat_map"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_ihram_men_head",
+      "category": "ihram",
+      "stepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "men",
+      "mistake": {
+        "so": "Ninka ixraamsan oo madaxa ku dabooshay koofiyad ama shukumaan, gaar ahaan hurdada.",
+        "en": "A man in ihram covering his head with a cap or towel, especially while sleeping.",
+        "ar": "تغطية الرجل المحرم رأسه بقلنسوة أو منشفة خاصة عند النوم."
+      },
+      "correct": {
+        "so": "Madaxa qaawan ka dhig; hoos ka hel dallad, teendho ama saqaf.",
+        "en": "Keep the head uncovered; take shade from an umbrella, tent or roof.",
+        "ar": "اكشف رأسك، واستظل بمظلة أو خيمة أو سقف."
+      },
+      "explanation": {
+        "so": "Madax-daboolka wax ku dhegaya waa mamnuuc ragga ixraamsan.",
+        "en": "Covering the head with anything in contact is prohibited for men in ihram.",
+        "ar": "تغطية الرأس بملاصق محظور على الرجل المحرم."
+      },
+      "evidenceIds": [
+        "h:bukhari:1265",
+        "h:bukhari:1838"
+      ],
+      "illustrationIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_talbiyah_once",
+      "category": "talbiyah",
+      "stepIds": [
+        "umrah_talbiyah"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Talbiyada hal mar miiqaatka la yiraahdo, kadibna gebi ahaanba laga tago.",
+        "en": "Saying the talbiyah once at the miqat and then leaving it entirely.",
+        "ar": "التلبية مرة عند الميقات ثم تركها بالكلية."
+      },
+      "correct": {
+        "so": "Si joogto ah u celi ilaa dawaafka (Cumro) ama tuurista Cuqba (Xaj).",
+        "en": "Repeat it often until the tawaf (Umrah) or the stoning of al-Aqabah (Hajj).",
+        "ar": "أكثر منها حتى الطواف في العمرة أو رمي جمرة العقبة في الحج."
+      },
+      "explanation": {
+        "so": "Badinta talbiyada waa sunno culimadu isku raaceen; xukunka ka tagiddeeda gebi ahaanba madhabyadu way ku kala duwan yihiin.",
+        "en": "Repeating the talbiyah often is an agreed sunnah; the ruling on leaving it entirely differs between the schools.",
+        "ar": "الإكثار من التلبية سنة متفق عليها، ويختلف حكم تركها بالكلية بين المذاهب."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:1814"
+      ],
+      "illustrationIds": [
+        "ill_talbiyah"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_talbiyah_women_loud",
+      "category": "talbiyah",
+      "stepIds": [
+        "umrah_talbiyah"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "women",
+      "mistake": {
+        "so": "Haweeney talbiyada cod dheer ku sheegta meel rag shisheeye joogaan.",
+        "en": "A woman saying the talbiyah loudly where unrelated men are present.",
+        "ar": "رفع المرأة صوتها بالتلبية بحضرة الرجال الأجانب."
+      },
+      "correct": {
+        "so": "Cod hoose oo iyada iyo kuwa u dhow maqlaan.",
+        "en": "A low voice heard by herself and those near her.",
+        "ar": "بصوت تُسمع به نفسها ومن قرب منها."
+      },
+      "explanation": {
+        "so": "At-Tirmidi wuxuu sheegay in culimadu isku raaceen in haweeneydu codka aanay kor u qaadin.",
+        "en": "Al-Tirmidhi reports scholarly agreement that a woman does not raise her voice.",
+        "ar": "نقل الترمذي إجماع العلماء على ألا ترفع المرأة صوتها."
+      },
+      "evidenceIds": [
+        "h:tirmidhi:927"
+      ],
+      "illustrationIds": [
+        "ill_talbiyah"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_tawaf_inside_hijr",
+      "category": "tawaf",
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Dawaafka oo la maro inta u dhexeysa Xijirka iyo Kacbada.",
+        "en": "Passing between the Hijr and the Kaaba during tawaf.",
+        "ar": "المرور بين الحِجر والكعبة في الطواف."
+      },
+      "correct": {
+        "so": "Xijirka dibeddiisa ka wareeg; wuxuu ka mid yahay Kacbada.",
+        "en": "Go round outside the Hijr; it is part of the House.",
+        "ar": "طُف من وراء الحِجر فإنه من البيت."
+      },
+      "explanation": {
+        "so": "Dawaafku waa Kacbada oo dhan, Xijirkuna qayb ka mid ah ayuu yahay.",
+        "en": "Tawaf is around the whole House, and the Hijr is part of it.",
+        "ar": "الطواف بالبيت كله والحِجر منه."
+      },
+      "evidenceIds": [
+        "q:22:29"
+      ],
+      "illustrationIds": [
+        "ill_cm_tawaf_route"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_tawaf_direction",
+      "category": "tawaf",
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Dawaaf Kacbadu midigta kaaga jirto (la socda saacadda).",
+        "en": "Tawaf with the Kaaba on the right (clockwise).",
+        "ar": "الطواف والكعبة عن اليمين."
+      },
+      "correct": {
+        "so": "Kacbada bidixda kaa ka dhig, lid saacadda.",
+        "en": "Keep the Kaaba on your left, counter-clockwise.",
+        "ar": "اجعل الكعبة عن يسارك عكس عقارب الساعة."
+      },
+      "explanation": {
+        "so": "Sidaasi waa sida Nabigu ﷺ u dawaafay.",
+        "en": "This is how the Prophet ﷺ performed tawaf.",
+        "ar": "هكذا طاف النبي ﷺ."
+      },
+      "evidenceIds": [
+        "h:muslim:1218"
+      ],
+      "illustrationIds": [
+        "ill_cm_tawaf_direction"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_arafah_mount",
+      "category": "arafah",
+      "stepIds": [
+        "tamattu_arafah",
+        "qiran_arafah",
+        "ifrad_arafah"
+      ],
+      "rites": [
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "In loo maleeyo in fuulitaanka Jabal ar-Raxma loo baahan yahay, iyo ciriiri halis ah oo halkaas lagu galo.",
+        "en": "Believing that climbing Jabal al-Rahmah is required, and crowding dangerously there.",
+        "ar": "اعتقاد وجوب صعود جبل الرحمة والتزاحم الخطير عليه."
+      },
+      "correct": {
+        "so": "Carafo oo dhan waa meel joogitaan; meel kasta oo xuduudda gudaheeda ah duco ku samee.",
+        "en": "All of Arafah is a place of standing; supplicate anywhere within its boundaries.",
+        "ar": "عرفة كلها موقف، فادعُ في أي مكان داخل حدودها."
+      },
+      "explanation": {
+        "so": "Nabigu ﷺ wuxuu caddeeyay in Carafo oo dhan tahay meel joogitaan.",
+        "en": "The Prophet ﷺ made clear that all of Arafah is a place of standing.",
+        "ar": "بيّن النبي ﷺ أن عرفة كلها موقف."
+      },
+      "evidenceIds": [
+        "h:muslim:1218"
+      ],
+      "illustrationIds": [
+        "ill_arafah"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_arafah_leave_early",
+      "category": "arafah",
+      "stepIds": [
+        "tamattu_arafah",
+        "qiran_arafah",
+        "ifrad_arafah"
+      ],
+      "rites": [
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Carafo oo laga baxo qorrax dhaca ka hor, cudurdaar la’aan.",
+        "en": "Leaving Arafah before sunset without excuse.",
+        "ar": "الدفع من عرفة قبل غروب الشمس بلا عذر."
+      },
+      "correct": {
+        "so": "Carafo jooga ilaa qorraxdu dhacdo, kadibna u dhaqaaq Muzdalifa.",
+        "en": "Stay at Arafah until sunset, then move to Muzdalifah.",
+        "ar": "ابقَ بعرفة حتى الغروب ثم ادفع إلى مزدلفة."
+      },
+      "explanation": {
+        "so": "Joogitaanka ilaa qorrax dhaca: inta badan waa waajib (dam), Shaaficiyadu sunno; Maalikiyadu qayb habeenka ah rukun.",
+        "en": "Staying until sunset: obligatory for most (a dam), a sunnah for Shafi’is; for Malikis part of the night is a pillar.",
+        "ar": "البقاء إلى الغروب واجب عند الأكثر وفيه دم، وسنة عند الشافعية، وجزء من الليل ركن عند المالكية."
+      },
+      "evidenceIds": [
+        "h:muslim:1218"
+      ],
+      "illustrationIds": [
+        "ill_arafah"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_muzdalifah_pray_on_way",
+      "category": "muzdalifah",
+      "stepIds": [
+        "tamattu_muzdalifah",
+        "qiran_muzdalifah",
+        "ifrad_muzdalifah"
+      ],
+      "rites": [
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Maqrib oo jidka lagu tukado waqtigiisii, halkii Muzdalifa lagu soo urursan lahaa.",
+        "en": "Praying Maghrib on the way at its usual time instead of combining at Muzdalifah.",
+        "ar": "صلاة المغرب في الطريق في وقتها بدل جمعها بمزدلفة."
+      },
+      "correct": {
+        "so": "Maqribka iyo Cishaha Muzdalifa ku soo urursada, haddii aan laga cabsan in waqtigu dhaafo.",
+        "en": "Combine Maghrib and Isha at Muzdalifah, unless you fear the time will run out.",
+        "ar": "اجمع المغرب والعشاء بمزدلفة ما لم تخشَ خروج الوقت."
+      },
+      "explanation": {
+        "so": "Nabigu ﷺ wuxuu yiri “Salaaddu horteeda ayay ku jirtaa”. Xanafiyadu urursiga waajib bay ka dhigaan, kuwa kalena sunno.",
+        "en": "The Prophet ﷺ said “the prayer is ahead of you”. Hanafis make combining obligatory, the others a sunnah.",
+        "ar": "قال النبي ﷺ «الصلاة أمامك»، والجمع واجب عند الحنفية وسنة عند غيرهم."
+      },
+      "evidenceIds": [
+        "h:bukhari:1669"
+      ],
+      "illustrationIds": [
+        "ill_muzdalifah"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_mina_skip_nights",
+      "category": "mina",
+      "stepIds": [
+        "tamattu_mina11",
+        "qiran_mina11",
+        "ifrad_mina11",
+        "tamattu_day12",
+        "qiran_day12",
+        "ifrad_day12"
+      ],
+      "rites": [
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Habeennada Tashriiqa oo Minaa dibaddeeda lagu seexdo cudurdaar la’aan.",
+        "en": "Spending the nights of Tashreeq outside Mina without excuse.",
+        "ar": "المبيت خارج منى ليالي التشريق بلا عذر."
+      },
+      "correct": {
+        "so": "Habeenka inta badan Minaa ku jooga; cudurdaarku fasax buu leeyahay.",
+        "en": "Spend most of the night in Mina; an excuse brings a concession.",
+        "ar": "بِت معظم الليل بمنى، ولأهل الأعذار رخصة."
+      },
+      "explanation": {
+        "so": "Fasaxa al-Cabbaas wuxuu muujinayaa in joogitaanku sharci yahay. Inta badan waa waajib, Xanafiyadu sunno.",
+        "en": "The permission given to al-Abbas shows the stay is legislated. Obligatory for most, a sunnah for Hanafis.",
+        "ar": "الترخيص للعباس يدل على مشروعية المبيت، وهو واجب عند الأكثر وسنة عند الحنفية."
+      },
+      "evidenceIds": [
+        "h:bukhari:1634"
+      ],
+      "illustrationIds": [
+        "ill_mina"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_jamarat_all_at_once",
+      "category": "jamarat",
+      "stepIds": [
+        "tamattu_aqabah",
+        "qiran_aqabah",
+        "ifrad_aqabah",
+        "tamattu_mina11",
+        "qiran_mina11",
+        "ifrad_mina11"
+      ],
+      "rites": [
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Toddobada quruurux oo mar keliya la wada tuuro.",
+        "en": "Throwing all seven pebbles at once.",
+        "ar": "رمي الحصيات السبع دفعة واحدة."
+      },
+      "correct": {
+        "so": "Toddoba tuur oo kala gooni ah, takbiir mid kasta.",
+        "en": "Seven separate throws, with takbir for each.",
+        "ar": "سبع رميات متفرقة يكبّر مع كل حصاة."
+      },
+      "explanation": {
+        "so": "Tuur kasta takbiir ayaa la raacinayay; mar keliya wuxuu u xisaabmaa hal tuur.",
+        "en": "Each throw was accompanied by takbir; all at once counts as one throw.",
+        "ar": "كان يكبّر مع كل حصاة، والرمي دفعة واحدة يُحسب رمية واحدة."
+      },
+      "evidenceIds": [
+        "h:muslim:1218",
+        "h:bukhari:1750"
+      ],
+      "illustrationIds": [
+        "ill_cm_jamarat"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_jamarat_large_stones",
+      "category": "jamarat",
+      "stepIds": [
+        "tamattu_aqabah",
+        "qiran_aqabah",
+        "ifrad_aqabah"
+      ],
+      "rites": [
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "Dhagxaan waaweyn, kabo ama alaab kale oo la tuuro, cadho iyo qaylo la socoto.",
+        "en": "Throwing large stones, shoes or other objects, with anger and shouting.",
+        "ar": "الرمي بالحجارة الكبيرة أو النعال مع الغضب والصياح."
+      },
+      "correct": {
+        "so": "Quruurux yaryar oo qiyaasta lawska ah, xasillooni iyo takbiir.",
+        "en": "Small pebbles about the size of a chickpea, calmly and with takbir.",
+        "ar": "حصى صغار بقدر الحمص بسكينة وتكبير."
+      },
+      "explanation": {
+        "so": "Nabigu ﷺ wuxuu ku tuuray quruurux yaryar.",
+        "en": "The Prophet ﷺ threw small pebbles.",
+        "ar": "رمى النبي ﷺ بحصى صغار."
+      },
+      "evidenceIds": [
+        "h:muslim:1218"
+      ],
+      "illustrationIds": [
+        "ill_pebbles"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_hair_women_shave",
+      "category": "hair",
+      "stepIds": [
+        "umrah_hair",
+        "tamattu_umrah_hair",
+        "tamattu_hair10",
+        "qiran_hair10",
+        "ifrad_hair10"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "women",
+      "mistake": {
+        "so": "Haweeney madaxa xiirata si ay ixraamka uga baxdo.",
+        "en": "A woman shaving her head to leave ihram.",
+        "ar": "حلق المرأة رأسها للتحلل."
+      },
+      "correct": {
+        "so": "Darafyada timaha ka gaabi qiyaas fartii fiinteeda.",
+        "en": "Shorten from the ends of the hair about a fingertip’s length.",
+        "ar": "تقصّر من أطراف شعرها قدر أنملة."
+      },
+      "explanation": {
+        "so": "Haweenka waxaa loo sharciyeeyay gaabin ee ma aha xiirasho.",
+        "en": "Shortening, not shaving, is what is legislated for women.",
+        "ar": "المشروع للمرأة التقصير لا الحلق."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:1985"
+      ],
+      "illustrationIds": [
+        "ill_cm_hair_women"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
           }
         ]
       }
     }
+  ],
+  "categories": [
+    "miqat",
+    "ihram",
+    "talbiyah",
+    "tawaf",
+    "sai",
+    "arafah",
+    "muzdalifah",
+    "mina",
+    "jamarat",
+    "hair"
   ]
 }
