@@ -1,0 +1,4518 @@
+{
+  "schema": 1,
+  "title": "Content approval register",
+  "note": "Records come from the content files (tool/release_gate.dart --write-register). Issues are written by the editor and closed only by a recorded reviewer decision. No approval, reviewer name or date in this file was invented; there are none yet.",
+  "generated": "2026-12-09",
+  "issues": [
+    {
+      "id": "RCI-001",
+      "severity": "CRITICAL",
+      "status": "open",
+      "category": "review",
+      "itemIds": [
+        "*"
+      ],
+      "summary": "No qualified reviewer is recorded (religious_sources.json lists 0 reviewers) and no item has any approval. All religious content is draft or pending_review. The production channel hides it all.",
+      "proposedCorrection": "Appoint the review board, record each reviewer in religious_sources.json, and review every record with the Scholar Review Package. Approvals must be entered by the reviewers, never by the editor or by Claude Code.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-002",
+      "severity": "HIGH",
+      "status": "open",
+      "category": "fiqh",
+      "itemIds": [
+        "rul_tamattu_ihram_umrah",
+        "rul_tamattu_umrah_tawaf",
+        "rul_tamattu_umrah_sai",
+        "rul_tamattu_umrah_hair",
+        "rul_tamattu_makkah_stay",
+        "rul_tamattu_ihram_hajj",
+        "rul_tamattu_mina8",
+        "rul_tamattu_arafah",
+        "rul_tamattu_muzdalifah",
+        "rul_tamattu_aqabah",
+        "rul_tamattu_hady",
+        "rul_tamattu_hair10",
+        "rul_tamattu_ifadah",
+        "rul_tamattu_sai_hajj",
+        "rul_tamattu_mina11",
+        "rul_tamattu_day12",
+        "rul_tamattu_day13",
+        "rul_tamattu_farewell",
+        "rul_qiran_ihram",
+        "rul_qiran_qudum",
+        "rul_qiran_sai_early",
+        "rul_qiran_remain_ihram",
+        "rul_qiran_mina8",
+        "rul_qiran_arafah",
+        "rul_qiran_muzdalifah",
+        "rul_qiran_aqabah",
+        "rul_qiran_hady",
+        "rul_qiran_hair10",
+        "rul_qiran_ifadah",
+        "rul_qiran_sai_late",
+        "rul_qiran_mina11",
+        "rul_qiran_day12",
+        "rul_qiran_day13",
+        "rul_qiran_farewell",
+        "rul_ifrad_ihram",
+        "rul_ifrad_qudum",
+        "rul_ifrad_sai_early",
+        "rul_ifrad_remain_ihram",
+        "rul_ifrad_mina8",
+        "rul_ifrad_arafah",
+        "rul_ifrad_muzdalifah",
+        "rul_ifrad_aqabah",
+        "rul_ifrad_sacrifice",
+        "rul_ifrad_hair10",
+        "rul_ifrad_ifadah",
+        "rul_ifrad_sai_late",
+        "rul_ifrad_mina11",
+        "rul_ifrad_day12",
+        "rul_ifrad_day13",
+        "rul_ifrad_farewell",
+        "rul_umrah_prep",
+        "rul_umrah_miqat",
+        "rul_umrah_ihram",
+        "rul_umrah_talbiyah",
+        "rul_umrah_arrival",
+        "rul_umrah_tawaf",
+        "rul_umrah_sai",
+        "rul_umrah_hair"
+      ],
+      "summary": "All 58 rulings (and the school positions inside the guidance files) were AI-drafted from general fiqh knowledge. The cited works (al-Sharh al-Kabir, al-Majmu', al-Mughni, Bada'i' al-Sana'i') have no volume or page. No position has been checked against its school's text.",
+      "proposedCorrection": "A qualified jurist of each school checks every position against the cited work, adds volume and page, corrects the category or note where needed, and records the decision. Until then the rulings stay draft.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-003",
+      "severity": "HIGH",
+      "status": "open",
+      "category": "hadith",
+      "itemIds": [
+        "h:muslim:1907",
+        "h:muslim:1181",
+        "h:muslim:1211",
+        "h:muslim:1184",
+        "h:muslim:1177",
+        "h:muslim:1218",
+        "h:muslim:1227",
+        "h:muslim:1290",
+        "h:muslim:1306",
+        "h:muslim:1301",
+        "h:muslim:1315",
+        "h:muslim:1328",
+        "h:muslim:1409"
+      ],
+      "summary": "The 13 Sahih Muslim records are reference-only. The imported hadith-api edition does not use Fuad Abd al-Baqi numbering, so the number, narrator and wording could not be confirmed by script.",
+      "proposedCorrection": "Check each number against a printed Abd al-Baqi edition (or a source that uses it), confirm the narrator and the point it supports, then import the Arabic by script from that source. Do not type it by hand.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-004",
+      "severity": "HIGH",
+      "status": "open",
+      "category": "hadith",
+      "itemIds": [
+        "h:abu_dawud:1833",
+        "h:tirmidhi:927"
+      ],
+      "summary": "Two narrations graded da'if by every grader in the dataset are cited as evidence: Abu Dawud 1833 (women lowering a cloth over the face) in women_face_gloves and proh_women_niqab_gloves; al-Tirmidhi 927 (stoning for children) in women_talbiyah, mis_talbiyah_women_loud and sc_stoning_proxy. For 927 the relevant part is al-Tirmidhi's report of scholarly agreement, not the weak chain. The grade is recorded, but the screens may read as if the weak narration is the basis of the ruling.",
+      "proposedCorrection": "Reviewer decides for each use: keep with the weakness stated beside it, replace with stronger evidence, or point to the scholarly agreement as the basis. No change applied by the editor.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-005",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "quran",
+      "itemIds": [
+        "q:3:97"
+      ],
+      "summary": "The home verse (Al Imran 3:97, part) comes from the owner's text (src_owner_home_verse) in simplified script, not Uthmani. Its letters match an excerpt of the Tanzil text, but its spelling and marks differ from every other Quran record.",
+      "proposedCorrection": "Reviewer checks it against a printed mushaf and decides whether to replace it with the Tanzil Uthmani excerpt (imported by script) so the app uses one script.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-006",
+      "severity": "LOW",
+      "status": "open",
+      "category": "quran",
+      "itemIds": [
+        "q:2:158",
+        "q:2:203"
+      ],
+      "summary": "These two excerpts leave out the leading rub' al-hizb mark (۞) that the Tanzil text carries. The verse wording is otherwise identical.",
+      "proposedCorrection": "Proposed: no change. The mark is a section sign, not part of the verse wording. Reviewer to confirm.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-007",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "translation",
+      "itemIds": [
+        "q:3:97",
+        "q:2:125",
+        "q:2:158",
+        "q:2:196",
+        "q:2:197",
+        "q:2:198",
+        "q:2:199",
+        "q:2:201",
+        "q:2:203",
+        "q:22:28",
+        "q:22:29",
+        "q:48:27",
+        "q:5:95",
+        "q:5:96",
+        "q:2:286",
+        "q:64:16",
+        "q:2:127",
+        "q:3:8",
+        "q:7:23",
+        "q:43:13",
+        "q:43:14",
+        "h:bukhari:1",
+        "h:muslim:1907",
+        "h:muslim:1181",
+        "h:bukhari:1562",
+        "h:muslim:1211",
+        "h:bukhari:1549",
+        "h:muslim:1184",
+        "h:bukhari:1542",
+        "h:muslim:1177",
+        "h:muslim:1218",
+        "h:bukhari:1691",
+        "h:muslim:1227",
+        "h:abu_dawud:1949",
+        "h:tirmidhi:889",
+        "h:abu_dawud:1950",
+        "h:muslim:1290",
+        "h:muslim:1306",
+        "h:bukhari:1727",
+        "h:muslim:1301",
+        "h:muslim:1315",
+        "h:bukhari:1751",
+        "h:bukhari:1755",
+        "h:muslim:1328",
+        "h:abu_dawud:1892",
+        "h:tirmidhi:3585",
+        "h:bukhari:1526",
+        "h:bukhari:1539",
+        "h:tirmidhi:830",
+        "h:abu_dawud:1814",
+        "h:abu_dawud:465",
+        "h:bukhari:1597",
+        "h:bukhari:1603",
+        "h:bukhari:1609",
+        "h:bukhari:1613",
+        "h:abu_dawud:1883",
+        "h:abu_dawud:1985",
+        "h:bukhari:1838",
+        "h:bukhari:1814",
+        "h:bukhari:1265",
+        "h:bukhari:1650",
+        "h:bukhari:1680",
+        "h:bukhari:1678",
+        "h:bukhari:1736",
+        "h:bukhari:1513",
+        "h:bukhari:1619",
+        "h:bukhari:5089",
+        "h:bukhari:1862",
+        "h:bukhari:1809",
+        "h:bukhari:1536",
+        "h:bukhari:1821",
+        "h:bukhari:401",
+        "h:bukhari:1669",
+        "h:bukhari:1634",
+        "h:bukhari:1750",
+        "h:abu_dawud:1743",
+        "h:abu_dawud:1744",
+        "h:abu_dawud:1833",
+        "h:tirmidhi:927",
+        "h:ibn_majah:2045",
+        "h:muslim:1409",
+        "h:abu_dawud:2599",
+        "h:abu_dawud:2600",
+        "h:abu_dawud:466",
+        "h:abu_dawud:1905",
+        "h:abu_dawud:1522",
+        "h:abu_dawud:5088",
+        "h:abu_dawud:5068",
+        "h:abu_dawud:5074",
+        "h:bukhari:1797",
+        "h:bukhari:6306",
+        "h:tirmidhi:3513"
+      ],
+      "summary": "No Quran (21) or hadith (71) record has a Somali or English translation (92 C04 warnings). Screens show the editor's short explanation instead, which is not a translation.",
+      "proposedCorrection": "Choose an approved Somali and English Quran translation and a hadith translation, import them by script with their licence and source, and give each language its own language review.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-008",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "hadith",
+      "itemIds": [
+        "h:abu_dawud:1949",
+        "h:abu_dawud:1950",
+        "h:abu_dawud:1892",
+        "h:tirmidhi:889"
+      ],
+      "summary": "Four reference-only narrations outside Bukhari and Muslim have no grade or grader (C09). The imported dataset does give grades: Abu Dawud 1949 Sahih (al-Albani, Muhyi al-Din Abd al-Hamid, al-Arna'ut; Zubair Ali Za'i: isnad sahih); 1950 Sahih (al-Albani; al-Arna'ut: hasan sahih); 1892 Hasan (al-Albani, Abd al-Hamid; Za'i: isnad hasan); al-Tirmidhi 889 Sahih (Shakir, al-Albani; Za'i: isnad sahih).",
+      "proposedCorrection": "Proposed: copy these grades by script from the dataset into grading/gradedBy with sourceId src_hadith_api, and import the Arabic text by script. Not applied: a hadith reviewer must confirm.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-009",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "hadith",
+      "itemIds": [
+        "h:tirmidhi:3585",
+        "h:abu_dawud:1883",
+        "h:abu_dawud:1744",
+        "h:tirmidhi:3513",
+        "h:tirmidhi:830"
+      ],
+      "summary": "Disputed gradings. The record grade follows the majority of graders, and the dissent (Zubair Ali Za'i: da'if, and others) is recorded in gradedBy. The audit confirmed each record's grades against the dataset. tirmidhi:3585 supports dua_arafah and tirmidhi:3513 supports dua_afw.",
+      "proposedCorrection": "Reviewer confirms the disputed grade is shown as disputed wherever the narration is used, and decides whether it is suitable as evidence.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-010",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "guidance",
+      "itemIds": [
+        "mis_umrah_women_run"
+      ],
+      "summary": "The common mistake 'women running between the green markers' has no evidence (C13).",
+      "proposedCorrection": "Reviewer supplies evidence or a cited scholarly statement (e.g. a report of scholarly agreement), imported by script; otherwise the item stays draft.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-011",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "guidance",
+      "itemIds": [
+        "sc_early_muzdalifah",
+        "sc_wheelchair",
+        "fid_hady"
+      ],
+      "summary": "These records do not tell the user to seek individual scholarly advice (askScholar false), although the answer depends on the school and the person's situation (who may leave Muzdalifah early and when; tawaf and sa'i in a wheelchair; who owes a hady and the fasting substitute).",
+      "proposedCorrection": "Proposed: set askScholar to true with a new review revision. Not applied; reviewer to decide.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-012",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "consistency",
+      "itemIds": [
+        "rul_tamattu_umrah_tawaf",
+        "rul_umrah_tawaf"
+      ],
+      "summary": "The Umrah tawaf ruling shows the Hanafi detail (four rounds the pillar, purity obligatory rather than a condition); the Tamattu' Umrah tawaf ruling presents one unanimous position without it. Both say rukn, so there is no contradiction, but the detail differs between screens.",
+      "proposedCorrection": "Proposed: give rul_tamattu_umrah_tawaf the same school positions as rul_umrah_tawaf after a jurist confirms them.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-013",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "illustration",
+      "itemIds": [
+        "ill_tawaf_top_view",
+        "ill_sai_passages",
+        "ill_jamarat_day10",
+        "ill_jamarat_tashreeq",
+        "ill_hajj_journey",
+        "ill_miqat_map",
+        "ill_umrah_preparation",
+        "ill_miqat_crossing",
+        "ill_ihram_men",
+        "ill_ihram_women",
+        "ill_talbiyah",
+        "ill_entering_masjid",
+        "ill_tawaf_start",
+        "ill_tawaf_direction",
+        "ill_black_stone_yemeni",
+        "ill_idtiba_ramal",
+        "ill_prayer_after_tawaf",
+        "ill_zamzam",
+        "ill_safa_marwah",
+        "ill_green_markers",
+        "ill_hair_men",
+        "ill_hair_women",
+        "ill_umrah_complete",
+        "ill_hajj_preparation",
+        "ill_ihram_tamattu",
+        "ill_ihram_qiran",
+        "ill_ihram_ifrad",
+        "ill_makkah_stay",
+        "ill_mina",
+        "ill_arafah",
+        "ill_muzdalifah",
+        "ill_pebbles",
+        "ill_hady",
+        "ill_farewell_tawaf",
+        "ill_cm_ihram_men",
+        "ill_cm_tawaf_direction",
+        "ill_cm_tawaf_route",
+        "ill_cm_tawaf_count",
+        "ill_cm_sai_count",
+        "ill_cm_jamarat",
+        "ill_cm_hair_women"
+      ],
+      "summary": "All 41 illustrations are original vectors drafted with AI help (createdBy editor:ai-draft), status draft, never reviewed. The audit checked that the tawaf drawings run counter-clockwise with the Kaaba on the left, and that the sa'i diagram numbers seven passages starting at Safa and ending at Marwah, as the text says. This is not expert verification.",
+      "proposedCorrection": "A reviewer checks each drawing (direction, route, the Hijr, the green markers, the Jamarat order, men's and women's clothing) and records the decision.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-014",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "audio",
+      "itemIds": [
+        "*"
+      ],
+      "summary": "There are 0 audio recordings. audio_manifest.json plans 26 (duas and adhkar). Every dua screen has no recitation.",
+      "proposedCorrection": "Record or license the recitations, have a qualified reciter check them, and add them with their own review. Until then the audio is documented as missing.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-015",
+      "severity": "LOW",
+      "status": "open",
+      "category": "evidence",
+      "itemIds": [
+        "tamattu_prep",
+        "qiran_prep",
+        "ifrad_prep"
+      ],
+      "summary": "The three Hajj preparation steps have no evidence. They contain practical advice (documents, health, learning the rites) rather than rulings.",
+      "proposedCorrection": "Reviewer confirms no religious claim in these steps needs evidence, or adds it.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    },
+    {
+      "id": "RCI-016",
+      "severity": "MEDIUM",
+      "status": "open",
+      "category": "translation",
+      "itemIds": [
+        "dua_talbiyah",
+        "dua_between_corners",
+        "dua_maqam",
+        "dua_safa",
+        "dua_arafah",
+        "dua_masjid_entry",
+        "dua_travel",
+        "dua_farewell_traveller",
+        "dua_ihram_condition",
+        "dua_masjid_exit",
+        "dua_masjid_protection",
+        "dua_safa_dhikr",
+        "dua_mashar",
+        "dua_tashreeq",
+        "dua_taqabbal",
+        "dua_la_tuakhidhna",
+        "dua_la_tuzigh",
+        "dua_zalamna",
+        "dua_dhikr_shukr",
+        "dua_afw",
+        "dua_return",
+        "adh_sayyid_istighfar",
+        "adh_bismillah",
+        "adh_morning",
+        "adh_evening",
+        "adh_afiyah"
+      ],
+      "summary": "The 52 Somali and English translations of the 21 duas and 5 adhkar are editor drafts (sourceId src_draft_translation), never language-reviewed. All 26 were read against the Arabic in Phase 17 and no meaning error was found, but a native Somali reviewer should check two points: dua_talbiyah renders labbayk as 'Waa ii jooga', which may not be idiomatic, and the Somali of adh_bismillah is hard to read.",
+      "proposedCorrection": "A Somali and an English language reviewer each check every translation against the Arabic and record a language approval. Rewording waits for that review.",
+      "applied": false,
+      "foundIn": "Phase 17 audit, 2026-12-09",
+      "decision": null
+    }
+  ],
+  "contentVersion": "0.2.0-dev",
+  "summary": {
+    "items": 498,
+    "byStatus": {
+      "draft": 477,
+      "pending_review": 21
+    },
+    "reviewersRecorded": 0
+  },
+  "records": [
+    {
+      "file": "adhkar.json",
+      "kind": "dua",
+      "id": "adh_afiyah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "dua",
+      "id": "adh_bismillah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "dua",
+      "id": "adh_evening",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "dua",
+      "id": "adh_morning",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "dua",
+      "id": "adh_sayyid_istighfar",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_afiyah/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_afiyah/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_bismillah/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_bismillah/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_evening/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_evening/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_morning/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_morning/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_sayyid_istighfar/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "adhkar.json",
+      "kind": "translation",
+      "id": "adh_sayyid_istighfar/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_arafah_leave_early",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_arafah_mount",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_hair_women_shave",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_ihram_men_head",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_jamarat_all_at_once",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_jamarat_large_stones",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_mina_skip_nights",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_miqat_pass_without_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_muzdalifah_pray_on_way",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_talbiyah_once",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_talbiyah_women_loud",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_tawaf_direction",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_tawaf_inside_hijr",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_clothes_only",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_crowd_stone",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_few_hairs",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_idtiba_always",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_leave_before_hair",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_plane_miqat",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_round_duas",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_sai_count",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_tawaf_count",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_women_clothing",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "common_mistakes.json",
+      "kind": "mistake",
+      "id": "mis_umrah_women_run",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_afw",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_arafah",
+      "status": "draft",
+      "revision": 3,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_between_corners",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_dhikr_shukr",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_farewell_traveller",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_ihram_condition",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_la_tuakhidhna",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_la_tuzigh",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_maqam",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_mashar",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_masjid_entry",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_masjid_exit",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_masjid_protection",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_return",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_safa",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_safa_dhikr",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_talbiyah",
+      "status": "draft",
+      "revision": 3,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_taqabbal",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_tashreeq",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_travel",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "dua",
+      "id": "dua_zalamna",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_afw/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_afw/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_arafah/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_arafah/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_between_corners/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_between_corners/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_dhikr_shukr/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_dhikr_shukr/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_farewell_traveller/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_farewell_traveller/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_ihram_condition/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_ihram_condition/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_la_tuakhidhna/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_la_tuakhidhna/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_la_tuzigh/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_la_tuzigh/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_maqam/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_maqam/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_mashar/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_mashar/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_masjid_entry/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_masjid_entry/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_masjid_exit/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_masjid_exit/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_masjid_protection/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_masjid_protection/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_return/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_return/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_safa/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_safa/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_safa_dhikr/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_safa_dhikr/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_talbiyah/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_talbiyah/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_taqabbal/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_taqabbal/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_tashreeq/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_tashreeq/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_travel/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_travel/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_zalamna/en",
+      "locale": "en",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "duas.json",
+      "kind": "translation",
+      "id": "dua_zalamna/so",
+      "locale": "so",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "fidya_rulings.json",
+      "kind": "guidance",
+      "id": "fid_dam",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "fidya_rulings.json",
+      "kind": "guidance",
+      "id": "fid_fidya",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "fidya_rulings.json",
+      "kind": "guidance",
+      "id": "fid_hady",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "fidya_rulings.json",
+      "kind": "guidance",
+      "id": "fid_hunting",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "fidya_rulings.json",
+      "kind": "guidance",
+      "id": "fid_intimacy",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1522",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1743",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1744",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1814",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1833",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1883",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1892",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1905",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1949",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1950",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:1985",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:2599",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:2600",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:465",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:466",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:5068",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:5074",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:abu_dawud:5088",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1265",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1513",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1526",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1536",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1539",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1542",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1549",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1562",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1597",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1603",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1609",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1613",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1619",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1634",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1650",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1669",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1678",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1680",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1691",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1727",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1736",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1750",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1751",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1755",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1797",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1809",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1814",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1821",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1838",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:1862",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:401",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:5089",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:bukhari:6306",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:ibn_majah:2045",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1177",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1181",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1184",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1211",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1218",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1227",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1290",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1301",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1306",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1315",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1328",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1409",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:muslim:1907",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:tirmidhi:3513",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:tirmidhi:3585",
+      "status": "draft",
+      "revision": 2,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:tirmidhi:830",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:tirmidhi:889",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "evidence",
+      "id": "h:tirmidhi:927",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1522/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1743/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1744/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1814/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1833/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1883/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1892/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1905/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1949/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1950/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:1985/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:2599/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:2600/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:465/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:466/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:5068/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:5074/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:abu_dawud:5088/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1265/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1513/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1526/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1536/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1539/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1542/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1549/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1562/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1597/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1603/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1609/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1613/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1619/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1634/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1650/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1669/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1678/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1680/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1691/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1727/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1736/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1750/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1751/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1755/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1797/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1809/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1814/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1821/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1838/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:1862/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:401/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:5089/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:bukhari:6306/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:ibn_majah:2045/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1177/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1181/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1184/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1211/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1218/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1227/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1290/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1301/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1306/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1315/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1328/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1409/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:muslim:1907/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:tirmidhi:3513/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:tirmidhi:3585/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:tirmidhi:830/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:tirmidhi:889/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hadith.json",
+      "kind": "explanation",
+      "id": "h:tirmidhi:927/explanation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "guide",
+      "id": "guide_hajj_ifrad",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_aqabah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_day12",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_day13",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_farewell",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_hair10",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_ifadah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_mina11",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_mina8",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_prep",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_qudum",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_remain_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_sacrifice",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_sai_early",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_ifrad.json",
+      "kind": "step",
+      "id": "ifrad_sai_late",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "guide",
+      "id": "guide_hajj_qiran",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_aqabah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_day12",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_day13",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_farewell",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_hady",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_hair10",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_ifadah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_mina11",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_mina8",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_prep",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_qudum",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_remain_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_sai_early",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_qiran.json",
+      "kind": "step",
+      "id": "qiran_sai_late",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "guide",
+      "id": "guide_hajj_tamattu",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_aqabah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_day12",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_day13",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_farewell",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_hady",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_hair10",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_ifadah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_ihram_hajj",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_ihram_umrah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_makkah_stay",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_mina11",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_mina8",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_prep",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_sai_hajj",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_umrah_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_umrah_sai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "hajj_tamattu.json",
+      "kind": "step",
+      "id": "tamattu_umrah_tawaf",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_hunting",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_intimacy",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_marriage",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_men_clothing",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_men_head",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_nails",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_perfume",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "ihram_prohibitions.json",
+      "kind": "guidance",
+      "id": "proh_women_niqab_gloves",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_black_stone_yemeni",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_cm_hair_women",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_cm_ihram_men",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_cm_jamarat",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_cm_sai_count",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_cm_tawaf_count",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_cm_tawaf_direction",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_cm_tawaf_route",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_entering_masjid",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_farewell_tawaf",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_green_markers",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_hady",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_hair_men",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_hair_women",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_hajj_journey",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_hajj_preparation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_idtiba_ramal",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_ihram_ifrad",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_ihram_men",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_ihram_qiran",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_ihram_tamattu",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_ihram_women",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_jamarat_day10",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_jamarat_tashreeq",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_makkah_stay",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_mina",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_miqat_crossing",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_miqat_map",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_pebbles",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_prayer_after_tawaf",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_safa_marwah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_sai_passages",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_talbiyah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_tawaf_direction",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_tawaf_start",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_tawaf_top_view",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_umrah_complete",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_umrah_preparation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_zamzam",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_clothing_footwear",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_entering_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_green_markers",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_head_covering",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_idtiba_ramal",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_ihram_clothing",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_mistakes",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_perfume",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_preparation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "men_guidance.json",
+      "kind": "guidance",
+      "id": "men_talbiyah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:22:28",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:22:29",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:125",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:127",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:158",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:196",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:197",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:198",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:199",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:201",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:203",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:2:286",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:3:8",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:3:97",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:43:13",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:43:14",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:48:27",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:5:95",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:5:96",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:64:16",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "quran.json",
+      "kind": "evidence",
+      "id": "q:7:23",
+      "status": "pending_review",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_abu_dawud",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_badai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_bukhari",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_draft_translation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_hadith_api",
+      "status": "draft",
+      "revision": 3,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_ibn_majah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_majmu",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_mughni",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_muslim",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_nasai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_owner_home_verse",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_quran",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_sharh_kabir",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_tanzil",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "religious_sources.json",
+      "kind": "source",
+      "id": "src_tirmidhi",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_aqabah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_day12",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_day13",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_farewell",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_hair10",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_ifadah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_mina11",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_mina8",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_qudum",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_remain_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_sacrifice",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_sai_early",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_ifrad_sai_late",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_aqabah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_day12",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_day13",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_farewell",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_hady",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_hair10",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_ifadah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_mina11",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_mina8",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_qudum",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_remain_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_sai_early",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_qiran_sai_late",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_aqabah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_day12",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_day13",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_farewell",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_hady",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_hair10",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_ifadah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_ihram_hajj",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_ihram_umrah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_makkah_stay",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_mina11",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_mina8",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_sai_hajj",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_umrah_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_umrah_sai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_tamattu_umrah_tawaf",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_arrival",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_miqat",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_prep",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_sai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_talbiyah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "rulings.json",
+      "kind": "ruling",
+      "id": "rul_umrah_tawaf",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_disability",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_doubt_sai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_doubt_tawaf",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_early_muzdalifah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_elderly",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_emergency",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_forgot_ritual",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_ihsar",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_illness",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_interrupted",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_menstruation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_miqat_without_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_missed_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_missed_ritual",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_postpartum",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_stoning_proxy",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "special_circumstances.json",
+      "kind": "guidance",
+      "id": "sc_wheelchair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "guide",
+      "id": "guide_umrah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_arrival",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_miqat",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_prep",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_sai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_talbiyah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "umrah.json",
+      "kind": "step",
+      "id": "umrah_tawaf",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_delayed_rituals",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_entering_ihram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_face_gloves",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_ihram_clothing",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_mahram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_menstruation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_mistakes",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_postpartum",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_purification",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_talbiyah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "women_guidance.json",
+      "kind": "guidance",
+      "id": "women_tawaf_sai",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    }
+  ]
+}

@@ -158,3 +158,62 @@ The validator now also checks guidance topics and mistakes:
 4. Confirm the per-school splits flagged in the three topic reports.
 5. Language review of the Somali and Arabic text.
 6. Approval follows decision D-06: two sharia reviewers per record and one language reviewer per translation. Only then does a record appear in production.
+
+---
+
+## Phase 17 audit (2026-12-09)
+
+> Still **nothing is verified or approved**. Phase 17 checked the rulings for internal consistency and for disputes shown as consensus. It did not check any position against its school's book; that is RCI-002 (HIGH).
+
+### P17.1 Rulings by school
+
+58 rulings, 7 categories (shart, rukn, wajib, sunnah, mubah, makruh, haram), 4 schools. Every ruling lists each school in exactly one position.
+
+| Rite step | Hanafi | Maliki | Shafi'i | Hanbali | Shown as |
+|---|---|---|---|---|---|
+| Ihram (all four guides) | shart | rukn | rukn | rukn | difference |
+| Talbiyah (Umrah) | shart (with the intention) | wajib | sunnah | sunnah | difference |
+| Miqat | wajib | wajib | wajib | wajib | agreement |
+| Tawaf of Umrah | rukn (four rounds; rest wajib) | rukn | rukn | rukn | agreement on category; Hanafi detail in `rul_umrah_tawaf` only (RCI-012) |
+| Sa'i | wajib | rukn | rukn | rukn | difference |
+| Hair (Umrah and 10th) | wajib | wajib | rukn | wajib | difference |
+| Tawaf of Arrival (Qiran, Ifrad) | sunnah | wajib | sunnah | sunnah | difference |
+| Going to Mina on the 8th | sunnah | sunnah | sunnah | sunnah | agreement |
+| Arafah | rukn | rukn | rukn | rukn | agreement (four separate notes) |
+| Muzdalifah | wajib (after dawn) | wajib (brief stop) | wajib (part of the second half of the night) | wajib (until after midnight) | same category, different content — shown per school |
+| Jamrat al-Aqabah | wajib | wajib | wajib | wajib | agreement |
+| Hady (Tamattu', Qiran) | wajib | wajib | wajib | wajib | agreement |
+| Sacrifice (Ifrad) | sunnah | sunnah | sunnah | sunnah | agreement |
+| Tawaf al-Ifadah | rukn | rukn | rukn | rukn | agreement |
+| Mina and stoning on the days of Tashreeq | wajib (nights sunnah) | wajib | wajib | wajib | Hanafi note on the nights |
+| Farewell tawaf | wajib | sunnah | wajib | wajib | difference |
+| Remaining in ihram (Qiran, Ifrad) | haram to leave it | haram | haram | haram | agreement |
+
+### P17.2 Checks done
+
+| Check | Result |
+|---|---|
+| Same step has the same categories in Tamattu', Qiran and Ifrad | Yes, for every shared step |
+| Notes differ only where the rite differs | Yes: the Hanafi note on two sa'is appears in Qiran only, which is correct for that school |
+| A disputed ruling presented as unanimous | None found by category. RCI-012: one ruling leaves out a Hanafi detail shown elsewhere |
+| Every ruling cites evidence | Yes (58/58) |
+| Every position cites its school's work | Yes, but no volume or page (RCI-002) |
+| Guidance positions | 44 of 54 guidance records carry per-school positions; the other 10 have no positions list (reviewer to confirm none is needed). Not checked against the books. |
+| Records that should send the user to a scholar | 3 proposed (RCI-011): `sc_early_muzdalifah`, `sc_wheelchair`, `fid_hady` |
+| Mistakes without evidence | 1: `mis_umrah_women_run` (RCI-010) |
+| A recognised opinion listed as a mistake | None found |
+
+### P17.3 The three Hajj types
+
+| | Tamattu' (19 steps) | Qiran (17) | Ifrad (17) |
+|---|---|---|---|
+| Ihram | Umrah first, then a new ihram for Hajj on the 8th | one ihram for Hajj and Umrah | Hajj only |
+| Before Arafah | Umrah tawaf, sa'i, hair, leave ihram, stay in Makkah | Tawaf of Arrival, optional early sa'i, stay in ihram | same as Qiran |
+| Animal | hady wajib | hady wajib | sacrifice sunnah |
+| Sa'i of Hajj | after Ifadah | early or after Ifadah (once) | early or after Ifadah (once) |
+
+Each guide has its own sequence; there are no duplicate step IDs (validator C02) and no step contradicts another. Guided Mode reads the same step lists without filtering, so it shows the same sequence.
+
+### P17.4 Reviewer actions
+
+RCI-002 (check every position against its book), RCI-010, RCI-011, RCI-012. See `docs/RELIGIOUS_ISSUES_REGISTER.md` and section 7 of `docs/SCHOLAR_REVIEW_PACKAGE.md`.
