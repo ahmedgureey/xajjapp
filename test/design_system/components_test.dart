@@ -94,7 +94,9 @@ void main() {
     handle.dispose();
   });
 
-  testWidgets('unapproved evidence shows the draft label', (tester) async {
+  testWidgets('unapproved evidence shows no draft label (hidden)', (
+    tester,
+  ) async {
     await _pump(
       tester,
       const EvidenceCard(
@@ -104,7 +106,8 @@ void main() {
         approved: false,
       ),
     );
-    expect(find.text('QABYO — LAMA HUBIN'), findsOneWidget);
+    // The draft label is hidden at the owner's request (after Phase 20).
+    expect(find.text('QABYO — LAMA HUBIN'), findsNothing);
   });
 
   testWidgets('approved evidence has no draft label', (tester) async {

@@ -145,7 +145,7 @@ void main() {
     testWidgets('categories show counts; tawaf lists its note', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.duas);
       expect(_screen('S15'), findsOneWidget);
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       expect(find.text('Safarka'), findsOneWidget);
       expect(find.text('2 duco'), findsWidgets);
       await _tap(tester, 'dua-category-tawaf');
@@ -161,7 +161,7 @@ void main() {
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.dua('dua_safa_dhikr'));
       expect(_screen('S17'), findsOneWidget);
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       expect(_key('dua-kind'), findsOneWidget);
       expect(_key('dua-general-note'), findsNothing); // ritual
       expect(_key('dua-arabic'), findsOneWidget);
@@ -355,7 +355,7 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(_key('pending-content'), findsOneWidget);
+      expect(_key('pending-content'), findsNothing);
       expect(_key('dua-arabic'), findsNothing);
     });
   });

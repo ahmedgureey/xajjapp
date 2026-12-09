@@ -31,8 +31,6 @@ class AudienceGuidanceScreen extends StatelessWidget {
       screenId: 'S23',
       title: l10n.guidanceMenWomen,
       children: [
-        InfoNote(text: l10n.guidanceIntro),
-        const SizedBox(height: AppSpacing.md),
         for (final (String id, IconData icon, String title, String route)
             in links) ...[
           AppListCard(
@@ -77,23 +75,18 @@ class GuidanceListScreen extends StatelessWidget {
           screenId: screenId,
           title: title,
           children: [
-            InfoNote(text: l10n.guidanceIntro),
-            const SizedBox(height: AppSpacing.md),
-            if (topics.isEmpty)
-              const PendingSection(key: ValueKey('guidance-pending'))
-            else
-              for (final GuidanceTopic t in topics) ...[
-                AppListCard(
-                  key: ValueKey('topic-${t.id}'),
-                  title: t.title.pick(locale) ?? t.id,
-                  description: t.summary.pick(locale),
-                  badge: content.needsLabel(t.review)
-                      ? const ReviewStatusLabel()
-                      : null,
-                  onTap: () => context.push(AppRoutes.topic(t.id)),
-                ),
-                const ListGap(),
-              ],
+            for (final GuidanceTopic t in topics) ...[
+              AppListCard(
+                key: ValueKey('topic-${t.id}'),
+                title: t.title.pick(locale) ?? t.id,
+                description: t.summary.pick(locale),
+                badge: content.needsLabel(t.review)
+                    ? const ReviewStatusLabel()
+                    : null,
+                onTap: () => context.push(AppRoutes.topic(t.id)),
+              ),
+              const ListGap(),
+            ],
           ],
         );
       },
@@ -140,11 +133,7 @@ class CommonMistakesScreen extends StatelessWidget {
           title: l10n.commonMistakes,
           children: [
             InfoNote(text: l10n.mistakesIntro),
-            if (groups.isEmpty) ...[
-              const SizedBox(height: AppSpacing.md),
-              const PendingSection(key: ValueKey('mistakes-pending')),
-            ] else
-              ...groups,
+            if (groups.isNotEmpty) ...groups,
           ],
         );
       },

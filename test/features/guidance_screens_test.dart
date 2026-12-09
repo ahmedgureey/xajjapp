@@ -219,11 +219,11 @@ void main() {
     tester,
   ) async {
     await _pumpProd(tester, AppRoutes.prohibitions);
-    expect(_key('guidance-pending'), findsOneWidget);
+    expect(_key('guidance-pending'), findsNothing);
     expect(_key('topic-proh_perfume'), findsNothing);
     await tester.pumpWidget(const SizedBox.shrink());
     await _pumpProd(tester, AppRoutes.mistakes);
-    expect(_key('mistakes-pending'), findsOneWidget);
+    expect(_key('mistakes-pending'), findsNothing);
     await tester.pumpWidget(const SizedBox.shrink());
     await _pumpProd(tester, AppRoutes.topic('men_perfume'));
     expect(_key('topic-unavailable'), findsOneWidget);

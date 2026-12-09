@@ -60,15 +60,11 @@ void main() {
     expect(sizes, hasLength(1), reason: '$sizes');
   });
 
-  testWidgets('home verse keeps its place across a rebuild (no flash)', (
-    tester,
-  ) async {
-    final services = await pumpApp(tester);
-    expect(find.byKey(const ValueKey('home-verse')), findsOneWidget);
-    // A settings change rebuilds the whole tree; the verse must stay.
-    await tester.runAsync(() => services.settings.setHighContrast(true));
-    await tester.pump();
-    expect(find.byKey(const ValueKey('home-verse')), findsOneWidget);
+  // The Home verse header was removed at the owner's request (after
+  // Phase 20).
+  testWidgets('Home has no verse header', (tester) async {
+    await pumpApp(tester);
+    expect(find.byKey(const ValueKey('home-verse')), findsNothing);
   });
 
   testWidgets('step warnings come right after the instructions', (

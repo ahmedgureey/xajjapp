@@ -32,7 +32,7 @@ class TopicDetailScreen extends StatelessWidget {
             screenId: 'S24b',
             title: context.l10n.screenTopic(topicId),
             children: [
-              PendingSection(
+              InfoNote(
                 key: const ValueKey('topic-unavailable'),
                 text: context.l10n.topicUnavailable,
               ),
@@ -204,18 +204,14 @@ class _TopicPage extends StatelessWidget {
             const ListGap(),
           ],
         ],
-        SectionHeader(title: l10n.evidenceTitle),
-        if (evidence.isEmpty)
-          PendingSection(
-            text: l10n.evidencePendingBody,
-            icon: AppIcons.evidence,
-          )
-        else
+        if (evidence.isNotEmpty) ...[
+          SectionHeader(title: l10n.evidenceTitle),
           EvidenceExpansion(
             key: const ValueKey('topic-evidence'),
             evidence: evidence,
             content: content,
           ),
+        ],
         if (steps.isNotEmpty) ...[
           SectionHeader(title: l10n.sectionRelatedSteps),
           for (final GuideStep s in steps) ...[

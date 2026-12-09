@@ -177,7 +177,10 @@ void main() {
       );
       expect(_screen('S04'), findsOneWidget);
       // Language and theme were restored before the first frame.
-      expect(find.text('دليل الحج والعمرة'), findsOneWidget);
+      expect(
+        Directionality.of(tester.element(_screen('S04'))),
+        TextDirection.rtl,
+      );
       expect(
         Theme.of(tester.element(_screen('S04'))).brightness,
         Brightness.dark,

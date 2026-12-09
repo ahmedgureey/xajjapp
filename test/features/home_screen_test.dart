@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
-import 'package:xajjapp/core/theme/design_tokens.dart';
 import 'package:xajjapp/shared/widgets/widgets.dart';
 
 import '../helpers/test_app.dart';
@@ -25,21 +24,14 @@ const Map<String, String> _entries = {
 };
 
 void main() {
-  testWidgets('header shows the verse from the content file, RTL', (
-    tester,
-  ) async {
+  // The verse header was removed at the owner's request (after Phase 20).
+  testWidgets('Home shows no verse header', (tester) async {
     await pumpApp(tester);
     final Map<String, Object?> data = (jsonDecode(
       File('assets/data/home_hero.json').readAsStringSync(),
     ) as Map).cast<String, Object?>();
-
-    final Finder verse = find.text(data['textAr']! as String);
-    expect(verse, findsOneWidget);
-    expect(find.text(data['referenceAr']! as String), findsOneWidget);
-    expect(directionOf(tester, verse), TextDirection.rtl);
-    final Text widget = tester.widget(verse);
-    expect(widget.style?.fontFamily, AppFonts.arabicText);
-    expect(widget.locale, const Locale('ar'));
+    expect(find.text(data['textAr']! as String), findsNothing);
+    expect(find.text(data['referenceAr']! as String), findsNothing);
   });
 
   testWidgets('every Home entry opens its screen and Back returns', (
@@ -66,7 +58,9 @@ void main() {
     expect(find.byKey(const ValueKey('home-continue')), findsNothing);
   });
 
-  testWidgets('Continue learning shows saved progress and opens the guide', (
+  // "Continue" and "Choose a mode" were removed from Home at the owner's
+  // request (after Phase 20); the two modes are in the quick-access grid.
+  testWidgets('saved progress shows no Continue section on Home', (
     tester,
   ) async {
     await pumpApp(
@@ -76,24 +70,8 @@ void main() {
             '{"v":1,"rituals":{"hajj_qiran":{"a":"done","b":"done"}}}',
       }),
     );
-    final Finder card = find.byKey(const ValueKey('home-continue'));
-    await tester.scrollUntilVisible(card, 200);
-    await Scrollable.ensureVisible(tester.element(card), alignment: 0.5);
-    await tester.pumpAndSettle();
-    expect(
-      find.descendant(of: card, matching: find.text('Xajka Qiraan')),
-      findsOneWidget,
-    );
-    expect(
-      find.descendant(
-        of: card,
-        matching: find.text('2 tallaabo ayaa la dhammeeyay'),
-      ),
-      findsOneWidget,
-    );
-    await tester.tap(card);
-    await tester.pumpAndSettle();
-    expect(find.byKey(const ValueKey('screen-S08')), findsOneWidget);
+    expect(find.byKey(const ValueKey('home-continue')), findsNothing);
+    expect(find.text('Xajka Qiraan'), findsNothing);
   });
 
   testWidgets('quick access grid uses 3 columns on a phone', (tester) async {
@@ -107,9 +85,9 @@ void main() {
     );
 
     double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
-    expect(y('home-tawaf'), y('home-duas'));
-    expect(y('home-sai'), y('home-duas'));
-    expect(y('home-checklist'), greaterThan(y('home-duas')));
+    expect(y('home-mode-guided'), y('home-mode-learning'));
+    expect(y('home-duas'), y('home-mode-learning'));
+    expect(y('home-tawaf'), greaterThan(y('home-duas')));
   });
 
   testWidgets('Home mirrors in Arabic and labels are translated', (
@@ -119,7 +97,6 @@ void main() {
     await services.settings.setLocale('ar');
     await tester.pumpAndSettle();
 
-    expect(find.text('دليل الحج والعمرة'), findsOneWidget);
     // Xaj card comes first, so in RTL it sits on the right.
     final double hajj = tester
         .getCenter(find.byKey(const ValueKey('home-hajj')))

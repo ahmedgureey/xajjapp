@@ -42,8 +42,6 @@ class HajjTypesScreen extends StatelessWidget {
           subtitle: l10n.hajjCompareHint,
           onTap: () => context.push(AppRoutes.hajjCompare),
         ),
-        SectionHeader(title: l10n.sectionOverview),
-        const PendingSection(),
         const GuideMoreLinks(ritual: 'hajj'),
       ],
     );

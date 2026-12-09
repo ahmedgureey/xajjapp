@@ -64,11 +64,6 @@ class DuaDetailScreen extends StatelessWidget {
           : l10n.screenDua(duaId),
       children: [
         const PendingNotice.content(),
-        SectionHeader(title: l10n.arabicTextLabel),
-        PendingSection(
-          key: const ValueKey('dua-arabic-pending'),
-          text: l10n.duaArabicPending,
-        ),
         SectionHeader(title: l10n.settingsAudio),
         InfoNote(
           key: const ValueKey('dua-audio-missing'),
@@ -180,42 +175,35 @@ class _DuaPage extends StatelessWidget {
             text: l10n.duaGeneralNote,
           ),
         ],
-        SectionHeader(title: l10n.arabicTextLabel),
-        if (dua.arabic != null)
+        if (dua.arabic != null) ...[
+          SectionHeader(title: l10n.arabicTextLabel),
           AppSurface(
             key: const ValueKey('dua-arabic'),
             padding: const EdgeInsets.all(AppSpacing.lg),
             child: DuaArabicText(dua: dua, record: record),
-          )
-        else
-          PendingSection(
-            key: const ValueKey('dua-arabic-pending'),
-            text: l10n.duaArabicPending,
           ),
+        ],
         // Arabic UI: the original wording is shown alone (decision D-14).
-        if (locale != 'ar') ...[
+        if (locale != 'ar' && tr != null) ...[
           SectionHeader(title: l10n.translationLabel),
-          if (tr == null)
-            PendingSection(text: l10n.translationPending)
-          else
-            AppSurface(
-              key: const ValueKey('dua-translation'),
-              padding: const EdgeInsets.all(AppSpacing.md),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(tr.text, style: t.bodyLarge),
-                  if (tr.isFallback) ...[
-                    const SizedBox(height: AppSpacing.xxs),
-                    Text(
-                      l10n.translationFallback,
-                      key: const ValueKey('dua-translation-fallback'),
-                      style: t.bodySmall!.copyWith(color: p.textSecondary),
-                    ),
-                  ],
+          AppSurface(
+            key: const ValueKey('dua-translation'),
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(tr.text, style: t.bodyLarge),
+                if (tr.isFallback) ...[
+                  const SizedBox(height: AppSpacing.xxs),
+                  Text(
+                    l10n.translationFallback,
+                    key: const ValueKey('dua-translation-fallback'),
+                    style: t.bodySmall!.copyWith(color: p.textSecondary),
+                  ),
                 ],
-              ),
+              ],
             ),
+          ),
         ],
         if (when != null) ...[
           SectionHeader(title: l10n.duaContextLabel),
@@ -225,15 +213,14 @@ class _DuaPage extends StatelessWidget {
             child: Text(when, style: t.bodyLarge),
           ),
         ],
-        SectionHeader(title: l10n.referenceLabel),
-        if (evidence.isEmpty)
-          PendingSection(text: l10n.referencePending, icon: AppIcons.evidence)
-        else
+        if (evidence.isNotEmpty) ...[
+          SectionHeader(title: l10n.referenceLabel),
           EvidenceExpansion(
             key: const ValueKey('dua-evidence'),
             evidence: evidence,
             content: content,
           ),
+        ],
         SectionHeader(title: l10n.settingsAudio),
         DuaAudioSection(
           dua: dua,

@@ -67,7 +67,7 @@ void main() {
     (tester) async {
       await _pumpProd(tester, AppRoutes.duaCategory('talbiyah'));
       expect(_key('screen-S16'), findsOneWidget);
-      expect(_key('pending-content'), findsOneWidget);
+      expect(_key('pending-content'), findsNothing);
       expect(_key('dua-sample-1'), findsNothing);
     },
   );
@@ -79,7 +79,7 @@ void main() {
       expect(_key('screen-S17'), findsOneWidget);
       expect(find.text('Tusaale duco 1'), findsNothing);
       expect(find.textContaining('general_sample_1'), findsNothing);
-      expect(_key('pending-content'), findsOneWidget);
+      expect(_key('pending-content'), findsNothing);
     },
   );
 }

@@ -7,9 +7,9 @@ import '../../core/content/content_types.dart';
 import '../../core/state/app_scope.dart';
 import '../../core/theme/design_tokens.dart';
 import '../../l10n/l10n.dart';
+import 'app_top_bar.dart';
 import 'arabic_text.dart';
 import 'bookmark_button.dart';
-import 'pending_notice.dart';
 import 'review_status_label.dart';
 
 /// One evidence record from the content repository: original Arabic,
@@ -293,19 +293,20 @@ class RulingPositionLine extends StatelessWidget {
 /// or `hajj`), loaded from the content repository. Shows the pending
 /// state while loading and when nothing may be shown yet.
 class EvidenceSection extends StatelessWidget {
-  const EvidenceSection({super.key, this.stepId, this.ritual})
+  const EvidenceSection({super.key, this.stepId, this.ritual, this.title})
     : assert((stepId == null) != (ritual == null));
 
   final String? stepId;
   final String? ritual;
 
+  /// Optional heading, shown only when there is evidence to show.
+  final String? title;
+
   @override
   Widget build(BuildContext context) {
-    final Widget pending = PendingSection(
-      key: const ValueKey('evidence-pending'),
-      text: context.l10n.evidencePendingBody,
-      icon: AppIcons.evidence,
-    );
+    // Nothing at all (no heading, no pending box) while there is no
+    // evidence to show.
+    const Widget pending = SizedBox.shrink();
     return FutureBuilder<ContentSnapshot>(
       future: AppScope.of(context).content.load(),
       initialData: AppScope.of(context).content.loaded,
@@ -322,6 +323,7 @@ class EvidenceSection extends StatelessWidget {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            if (title != null) SectionHeader(title: title!),
             for (int i = 0; i < items.length; i++) ...[
               if (i > 0) const SizedBox(height: AppSpacing.sm),
               EvidenceView(

@@ -15,16 +15,9 @@ class GuidePendingBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final AppLocalizations l10n = context.l10n;
-    return Column(
+    return const Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        const PendingNotice.content(),
-        SectionHeader(title: l10n.sectionOverview),
-        const PendingSection(),
-        SectionHeader(title: l10n.sectionSteps),
-        const PendingSection(),
-      ],
+      children: [PendingNotice.content()],
     );
   }
 }

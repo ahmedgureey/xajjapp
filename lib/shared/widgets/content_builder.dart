@@ -3,9 +3,6 @@ import 'package:flutter/material.dart';
 import '../../core/content/content_repository.dart';
 import '../../core/state/app_scope.dart';
 import '../../core/theme/design_tokens.dart';
-import '../../l10n/l10n.dart';
-import 'info_note.dart';
-import 'review_status_label.dart';
 import 'state_views.dart';
 
 /// Builds once the bundled religious content is loaded (offline, from the
@@ -52,14 +49,9 @@ class DraftContentNotice extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      key: const ValueKey('draft-content'),
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        const ReviewStatusLabel(),
-        const SizedBox(height: AppSpacing.xs),
-        InfoNote(text: context.l10n.draftContentNotice),
-      ],
-    );
+    // Hidden at the owner's request (after Phase 20). The widget is kept
+    // so it can be shown again; the publication policy still hides
+    // unapproved content in production builds.
+    return const SizedBox.shrink();
   }
 }

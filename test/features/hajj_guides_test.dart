@@ -40,7 +40,7 @@ void main() {
       testWidgets('$type lists its own sequence', (tester) async {
         await pumpApp(tester, initialLocation: AppRoutes.hajjType(type));
         expect(_screen('S08'), findsOneWidget);
-        expect(_key('draft-content'), findsOneWidget);
+        expect(_key('draft-content'), findsNothing);
         expect(_key('guide-intro'), findsOneWidget);
         await _reveal(tester, _key('step-$own'));
         expect(_key('step-$own'), findsOneWidget);
@@ -70,7 +70,7 @@ void main() {
       await pumpApp(tester, initialLocation: AppRoutes.step('tamattu_aqabah'));
       expect(_screen('S10'), findsOneWidget);
       expect(find.text('Tallaabada 11 ee 19'), findsOneWidget);
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       expect(_key('step-day-location'), findsOneWidget);
       for (final String k in [
         'step-actions',
@@ -91,9 +91,13 @@ void main() {
       tester,
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.step('ifrad_prep'));
-      for (final String k in ['step-ruling-pending', 'evidence-pending']) {
-        await _reveal(tester, _key(k));
-        expect(_key(k), findsOneWidget, reason: k);
+      // No ruling and no evidence: their headings and boxes are not shown.
+      for (final String k in [
+        'step-ruling',
+        'step-ruling-pending',
+        'evidence-pending',
+      ]) {
+        expect(_key(k), findsNothing, reason: k);
       }
     });
 
@@ -122,7 +126,7 @@ void main() {
       await _reveal(tester, _key('step-dua-dua_maqam'));
       await _tap(tester, 'step-dua-dua_maqam');
       expect(_screen('S17'), findsOneWidget);
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       expect(_key('dua-arabic'), findsOneWidget);
       // Phase 11: the evidence is behind an expandable header.
       await _tap(tester, 'dua-evidence');
@@ -223,7 +227,7 @@ void main() {
         ),
         findsOneWidget,
       );
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
     });
 
     testWidgets('choosing a type opens its guide', (tester) async {

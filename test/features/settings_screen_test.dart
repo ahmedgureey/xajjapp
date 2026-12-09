@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/constants/storage_keys.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
-import 'package:xajjapp/core/state/counter_controller.dart';
 import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/core/theme/app_colors.dart';
@@ -19,11 +18,6 @@ Finder _key(String k) => find.byKey(ValueKey(k));
 Finder _screen(String id) => find.byKey(ValueKey('screen-$id'));
 
 const String _arabicSample = 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
-const CounterRef _tawaf = CounterRef(
-  CounterType.tawaf,
-  ritual: 'umrah',
-  stepId: 'umrah_tawaf',
-);
 
 Future<void> _reveal(WidgetTester tester, Finder f) async {
   final Finder list = find.byType(Scrollable).first;
@@ -66,23 +60,6 @@ AppPalette _palette(WidgetTester tester) =>
 double _scale(WidgetTester tester) =>
     MediaQuery.of(tester.element(_screen('S28'))).textScaler.scale(100) / 100;
 
-/// Seeds data in every store a data action can clear.
-Future<AppServices> _seeded(WidgetTester tester) async {
-  final AppServices app = await pumpApp(
-    tester,
-    initialLocation: AppRoutes.settings,
-  );
-  await app.bookmarks.add('dua:dua_talbiyah');
-  await app.searchHistory.add('dawaaf');
-  await app.checklist.toggle('chk_passport');
-  await app.guide.start('umrah', 'umrah_ihram');
-  await app.guide.toggleStudied('umrah', 'umrah_tawaf');
-  await app.counters.increment(_tawaf);
-  await app.settings.setThemeMode(ThemeMode.dark);
-  await tester.pumpAndSettle();
-  return app;
-}
-
 void main() {
   group('settings screen', () {
     testWidgets('has every section with its controls', (tester) async {
@@ -102,6 +79,25 @@ void main() {
         'audio-volume',
         'counter-sound-setting',
         'counter-vibrate-setting',
+        'settings-about',
+        'settings-privacy',
+        'settings-licenses',
+      ]) {
+        await _reveal(tester, _key(k));
+        expect(_key(k), findsOneWidget, reason: k);
+      }
+      for (final String title in [
+        'Luqadda',
+        'Muuqaalka',
+        'Codka',
+        'Ku saabsan',
+      ]) {
+        final Finder h = find.widgetWithText(SectionHeader, title);
+        await _reveal(tester, h);
+        expect(h, findsOneWidget, reason: title);
+      }
+      // Removed at the owner's request (after Phase 20).
+      for (final String k in [
         'a11y-large-text',
         'a11y-high-contrast',
         'a11y-reduce-motion',
@@ -112,28 +108,21 @@ void main() {
         'data-learning',
         'data-ritual',
         'data-preferences',
-        'settings-about',
         'settings-sources',
         'settings-verification',
-        'settings-privacy',
         'settings-acknowledgments',
-        'settings-licenses',
       ]) {
-        await _reveal(tester, _key(k));
-        expect(_key(k), findsOneWidget, reason: k);
+        expect(_key(k), findsNothing, reason: k);
       }
-      for (final String title in [
-        'Luqadda',
-        'Muuqaalka',
-        'Codka',
-        'Gaarsiinta',
-        'Maaraynta xogta',
-        'Ku saabsan',
-      ]) {
-        final Finder h = find.widgetWithText(SectionHeader, title);
-        await _reveal(tester, h);
-        expect(h, findsOneWidget, reason: title);
+      for (final String title in ['Gaarsiinta', 'Maaraynta xogta']) {
+        expect(find.widgetWithText(SectionHeader, title), findsNothing);
       }
+      expect(
+        find.text(
+          'Cod marna si toos ah uma bilaabmo. Riix “Dhageyso” si aad u dhageysato.',
+        ),
+        findsNothing,
+      );
     });
 
     testWidgets('language switches at once, persists, keeps the guide', (
@@ -209,7 +198,7 @@ void main() {
       expect(_scale(tester), 2.0); // capped
     });
 
-    testWidgets('accessibility switches apply at once and persist', (
+    testWidgets('stored accessibility settings apply and persist', (
       tester,
     ) async {
       final InMemoryPreferencesStore store = InMemoryPreferencesStore();
@@ -221,19 +210,25 @@ void main() {
       await app.settings.setThemeMode(ThemeMode.light);
       await tester.pumpAndSettle();
 
-      await _tapSwitch(tester, 'a11y-large-text');
+      // The switches were removed from Settings (after Phase 20); a value
+      // that is already stored still applies.
+      await app.settings.setTextSize(TextSizeOption.large);
+      await tester.pumpAndSettle();
       expect(app.settings.textSize, TextSizeOption.large);
       expect(_scale(tester), closeTo(1.15, 1e-9));
 
-      await _tapSwitch(tester, 'a11y-high-contrast');
+      await app.settings.setHighContrast(true);
+      await tester.pumpAndSettle();
       expect(_palette(tester).textSecondary, AppColors.hcInk700);
 
-      await _tapSwitch(tester, 'a11y-reduce-motion');
+      await app.settings.setReduceMotion(true);
+      await tester.pumpAndSettle();
       final BuildContext c = tester.element(_screen('S28'));
       expect(MediaQuery.of(c).disableAnimations, isTrue);
       expect(Theme.of(c).pageTransitionsTheme, AppTheme.instantTransitions);
 
-      await _tapSwitch(tester, 'a11y-readable');
+      await app.settings.setReadable(true);
+      await tester.pumpAndSettle();
       final Map<String, Object?> json = _stored(store, StorageKeys.settings);
       expect(json['textSize'], 'large');
       expect(json['highContrast'], true);
@@ -262,13 +257,6 @@ void main() {
       expect(c.palette.textSecondary, AppColors.hcInk700);
       expect(MediaQuery.of(c).disableAnimations, isTrue);
       expect(Theme.of(c).pageTransitionsTheme, AppTheme.instantTransitions);
-      await _reveal(tester, _key('a11y-reduce-motion'));
-      expect(
-        find.text(
-          'Taleefankaagu wuxuu codsaday dhaqdhaqaaq yar, waana la raacayaa.',
-        ),
-        findsOneWidget,
-      );
       expect(app.settings.highContrast, isFalse); // the setting is untouched
     });
 
@@ -313,66 +301,12 @@ void main() {
     });
   });
 
-  group('data management', () {
-    testWidgets('asks first; cancel keeps the data', (tester) async {
-      final AppServices app = await _seeded(tester);
-      await _tap(tester, 'data-bookmarks');
-      expect(find.byType(AlertDialog), findsOneWidget);
-      expect(
-        find.text('Tan lagama noqon karo.', findRichText: true),
-        findsNothing,
-      );
-      expect(
-        find.textContaining('Nuxurka laftiisa lama taabanayo.'),
-        findsWidgets,
-      );
-      await tester.tap(find.text('Ka noqo'));
-      await tester.pumpAndSettle();
-      expect(app.bookmarks.items, hasLength(1));
-    });
-
-    testWidgets('each action clears only its own data', (tester) async {
-      final AppServices app = await _seeded(tester);
-      Future<void> run(String action, String confirm) async {
-        await _tap(tester, 'data-$action');
-        await tester.tap(
-          find.descendant(
-            of: find.byType(AlertDialog),
-            matching: find.text(confirm),
-          ),
-        );
-        await tester.pumpAndSettle();
-        expect(find.text('Waa la sameeyay.'), findsOneWidget);
-      }
-
-      await run('preferences', 'Soo celi');
-      expect(app.settings.themeMode, ThemeMode.system);
-      expect(app.settings.locale.languageCode, 'so');
-      expect(app.bookmarks.items, hasLength(1));
-      expect(app.searchHistory.recent, isNotEmpty);
-      expect(app.guide.sessions, isNotEmpty);
-      expect(app.counters.session(_tawaf).count, 1);
-
-      await run('search', 'Tirtir');
-      expect(app.searchHistory.recent, isEmpty);
-      expect(app.bookmarks.items, hasLength(1));
-
-      await run('bookmarks', 'Tirtir');
-      expect(app.bookmarks.items, isEmpty);
-      expect(app.guide.sessions, isNotEmpty);
-
-      await run('checklist', 'Tirtir');
-      expect(app.checklist.checked, isEmpty);
-
-      await run('learning', 'Tirtir');
-      expect(app.guide.lessons('umrah').studied, isEmpty);
-      expect(app.guide.sessions, isNotEmpty);
-      expect(app.counters.session(_tawaf).count, 1);
-
-      await run('ritual', 'Tirtir');
-      expect(app.guide.sessions, isEmpty);
-      expect(app.counters.session(_tawaf).count, 0);
-    });
+  // Data management was removed from Settings at the owner's request
+  // (after Phase 20).
+  testWidgets('settings has no data management section', (tester) async {
+    await pumpApp(tester, initialLocation: AppRoutes.settings);
+    expect(_key('data-search'), findsNothing);
+    expect(find.text('Tirtir taariikhda raadinta'), findsNothing);
   });
 
   group('about pages', () {

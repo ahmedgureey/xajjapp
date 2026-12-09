@@ -152,10 +152,8 @@ class GuideStepPage extends StatelessWidget {
             content: content,
             title: title,
           ),
-        SectionHeader(title: l10n.howToDoIt),
-        if (instructions.isEmpty && actions.isEmpty)
-          const PendingSection()
-        else ...[
+        if (instructions.isNotEmpty || actions.isNotEmpty) ...[
+          SectionHeader(title: l10n.howToDoIt),
           for (final String i in instructions)
             Padding(
               padding: const EdgeInsets.only(bottom: AppSpacing.xs),
@@ -198,31 +196,19 @@ class GuideStepPage extends StatelessWidget {
             content: content,
           ),
         ],
-        SectionHeader(title: l10n.sectionDuas),
-        if (duas.isEmpty)
-          PendingSection(
-            key: const ValueKey('step-duas-pending'),
-            text: l10n.duasPendingBody,
-            icon: AppIcons.duas,
-          )
-        else
-          for (final Dua d in duas) ...[
-            AppListCard(
-              key: ValueKey('step-dua-${d.id}'),
-              title: d.title.pick(locale) ?? d.id,
-              subtitle: l10n.duaKind(d.kind ?? ''),
-              leading: const SvgIconBadge('duas'),
-              onTap: () => context.push(AppRoutes.dua(d.id)),
-            ),
-            const ListGap(),
-          ],
-        SectionHeader(title: l10n.sectionClassification),
-        if (ruling == null)
-          PendingSection(
-            key: const ValueKey('step-ruling-pending'),
-            text: l10n.rulingPendingReview,
-          )
-        else
+        if (duas.isNotEmpty) SectionHeader(title: l10n.sectionDuas),
+        for (final Dua d in duas) ...[
+          AppListCard(
+            key: ValueKey('step-dua-${d.id}'),
+            title: d.title.pick(locale) ?? d.id,
+            subtitle: l10n.duaKind(d.kind ?? ''),
+            leading: const SvgIconBadge('duas'),
+            onTap: () => context.push(AppRoutes.dua(d.id)),
+          ),
+          const ListGap(),
+        ],
+        if (ruling != null) ...[
+          SectionHeader(title: l10n.sectionClassification),
           AppSurface(
             key: const ValueKey('step-ruling'),
             padding: const EdgeInsets.all(AppSpacing.md),
@@ -247,24 +233,21 @@ class GuideStepPage extends StatelessWidget {
               ],
             ),
           ),
-        SectionHeader(title: l10n.evidenceTitle),
-        EvidenceSection(stepId: step.id),
+        ],
+        EvidenceSection(stepId: step.id, title: l10n.evidenceTitle),
         if (orderNote != null) ...[
           SectionHeader(title: l10n.sectionOrderNote),
           InfoNote(key: const ValueKey('step-order-note'), text: orderNote),
         ],
-        SectionHeader(title: l10n.commonMistakes),
-        if (mistakes.isEmpty)
-          const PendingSection()
-        else
-          for (final Mistake m in mistakes) ...[
-            _MistakeCard(
-              key: ValueKey('step-mistake-${m.id}'),
-              mistake: m,
-              locale: locale,
-            ),
-            const ListGap(),
-          ],
+        if (mistakes.isNotEmpty) SectionHeader(title: l10n.commonMistakes),
+        for (final Mistake m in mistakes) ...[
+          _MistakeCard(
+            key: ValueKey('step-mistake-${m.id}'),
+            mistake: m,
+            locale: locale,
+          ),
+          const ListGap(),
+        ],
         const SizedBox(height: AppSpacing.lg),
         _LearningModeNote(ritual: ritual, stepId: step.id),
         Row(

@@ -239,9 +239,7 @@ void main() {
   });
 
   group('Home continue', () {
-    testWidgets('shows ritual, step and percent; one tap resumes', (
-      tester,
-    ) async {
+    testWidgets('active session: no Home card, session kept', (tester) async {
       final AppServices s = await pumpApp(
         tester,
         store: InMemoryPreferencesStore({
@@ -257,24 +255,10 @@ void main() {
         }),
         initialLocation: AppRoutes.home,
       );
-      await _reveal(tester, _key('home-continue-guide'));
-      final Finder card = _key('home-continue-guide');
-      expect(
-        find.descendant(of: card, matching: find.textContaining('25%')),
-        findsOneWidget,
-      );
-      expect(
-        find.descendant(
-          of: card,
-          matching: find.textContaining('Tallaabada hadda'),
-        ),
-        findsOneWidget,
-      );
-      await tester.tap(card);
-      await tester.pumpAndSettle();
-      expect(_screen('S13'), findsOneWidget);
+      // The Home "Continue" section was removed at the owner's request
+      // (after Phase 20); the saved state itself is kept.
+      expect(_key('home-continue-guide'), findsNothing);
       expect(s.guide.session!.stepId, 'umrah_sai');
-      expect(s.guide.session!.completed, {'umrah_prep', 'umrah_miqat'});
     });
 
     testWidgets('hidden when there is no active session', (tester) async {

@@ -393,7 +393,7 @@ void main() {
       expect(find.textContaining('Xajka Qiraan · '), findsOneWidget);
     });
 
-    testWidgets('Home shows an unfinished count', (tester) async {
+    testWidgets('Home shows no unfinished-count card', (tester) async {
       await _pump(
         tester,
         AppRoutes.home,
@@ -403,15 +403,9 @@ void main() {
           }),
         },
       );
-      await tester.scrollUntilVisible(_key('home-continue-counter'), 200);
-      await Scrollable.ensureVisible(
-        tester.element(_key('home-continue-counter')),
-        alignment: 0.5,
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(_key('home-continue-counter'));
-      await tester.pumpAndSettle();
-      expect(_value(tester), '4 / 7');
+      // The Home "Continue" section was removed at the owner's request
+      // (after Phase 20); the saved state itself is kept.
+      expect(_key('home-continue-counter'), findsNothing);
     });
   });
 

@@ -78,10 +78,7 @@ class StepDetailScreen extends StatelessWidget {
         ),
         const SizedBox(height: AppSpacing.md),
         const PendingNotice.content(),
-        SectionHeader(title: l10n.howToDoIt),
-        const PendingSection(),
-        SectionHeader(title: l10n.evidenceTitle),
-        EvidenceSection(stepId: stepId),
+        EvidenceSection(stepId: stepId, title: l10n.evidenceTitle),
         if (!known) ...[
           // Sample step (navigation test): links to the other content routes.
           const SizedBox(height: AppSpacing.md),

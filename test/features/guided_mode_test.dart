@@ -305,16 +305,16 @@ void main() {
     expect(find.text('Tallaabada 7 ee 17'), findsOneWidget);
   });
 
-  testWidgets('home shows the open guide and continues it', (tester) async {
+  testWidgets('home shows no open-guide card', (tester) async {
     await pumpApp(
       tester,
       store: InMemoryPreferencesStore({
         'guided.v1': _guide('umrah', 'umrah_sai'),
       }),
     );
-    await _tap(tester, 'home-continue-guide');
-    expect(_screen('S13'), findsOneWidget);
-    expect(find.text('Tallaabada 7 ee 8'), findsOneWidget);
+    // The Home "Continue" section was removed at the owner's request
+    // (after Phase 20); the saved state itself is kept.
+    expect(_key('home-continue-guide'), findsNothing);
   });
 
   testWidgets('reset needs confirmation', (tester) async {
@@ -458,9 +458,7 @@ void main() {
     expect(_key('guided-complete'), findsOneWidget);
   });
 
-  testWidgets('learning mode: free reading, no completion, continue card', (
-    tester,
-  ) async {
+  testWidgets('learning mode: free reading, no completion', (tester) async {
     final AppServices s = await pumpApp(
       tester,
       initialLocation: AppRoutes.step('umrah_sai'),
@@ -476,7 +474,7 @@ void main() {
     expect(_screen('S10'), findsOneWidget);
     GoRouter.of(tester.element(_screen('S10').last)).go(AppRoutes.home);
     await tester.pumpAndSettle();
-    await _reveal(tester, _key('home-continue-learning'));
+    expect(_key('home-continue-learning'), findsNothing);
     expect(_key('home-continue'), findsNothing);
   });
 

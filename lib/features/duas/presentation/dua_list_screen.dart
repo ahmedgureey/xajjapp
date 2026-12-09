@@ -51,9 +51,6 @@ class DuaListScreen extends StatelessWidget {
                 leading: const SvgIconBadge('duas'),
                 title: d.title.pick(locale) ?? d.id,
                 subtitle: l10n.duaKind(d.kind ?? ''),
-                description: content.needsLabel(d.review)
-                    ? l10n.draftNotReviewed
-                    : null,
                 // The audio mark appears only when a recording is bundled.
                 trailing: content.audioFor(d) == null
                     ? null

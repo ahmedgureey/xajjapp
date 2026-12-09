@@ -67,7 +67,7 @@ void main() {
     testWidgets('intro, sections and the eight steps in order', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.umrah);
       expect(_screen('S06'), findsOneWidget);
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       expect(_key('guide-intro'), findsOneWidget);
       for (final String section in ['prep', 'miqat', 'makkah']) {
         await _reveal(tester, _key('section-$section'));
@@ -101,7 +101,7 @@ void main() {
       tester,
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.step('umrah_tawaf'));
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       expect(_key('step-day-location'), findsOneWidget);
       // The illustration stays a placeholder until Phase 09.
       expect(find.byType(IllustrationContainer), findsOneWidget);
@@ -241,13 +241,13 @@ void main() {
     testWidgets('the overview lists step titles as pending', (tester) async {
       await _pumpProd(tester, AppRoutes.umrah);
       expect(_key('draft-content'), findsNothing);
-      expect(_key('pending-content'), findsOneWidget);
+      expect(_key('pending-content'), findsNothing);
       await _reveal(tester, _key('umrah-step-umrah_tawaf'));
     });
 
     testWidgets('a step shows the pending layout, no evidence', (tester) async {
       await _pumpProd(tester, AppRoutes.step('umrah_tawaf'));
-      expect(_key('pending-content'), findsOneWidget);
+      expect(_key('pending-content'), findsNothing);
       expect(_key('step-ruling'), findsNothing);
       expect(find.byType(ArabicText), findsNothing);
     });

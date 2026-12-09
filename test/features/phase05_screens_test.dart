@@ -47,7 +47,7 @@ void main() {
       tester,
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.umrah);
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       for (int i = 0; i < AppRoutes.umrahSteps.length; i++) {
         final Finder tile = _key('step-${AppRoutes.umrahSteps[i]}');
         await _reveal(tester, tile);
@@ -61,7 +61,7 @@ void main() {
 
       expect(_screen('S10'), findsOneWidget);
       expect(find.text('Tallaabada 6 ee 8'), findsOneWidget);
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
 
       await _tapKey(tester, 'step-next');
       expect(find.text('Tallaabada 7 ee 8'), findsOneWidget);
@@ -115,7 +115,7 @@ void main() {
         expect(_screen(screen), findsOneWidget, reason: link);
         // Phase 10 filled S23, S24 and S25 with draft guidance.
         if (screen == 'S11b') {
-          expect(_key('pending-content'), findsOneWidget, reason: link);
+          expect(_key('pending-content'), findsNothing, reason: link);
         }
         await _back(tester);
       }
@@ -129,7 +129,7 @@ void main() {
       await pumpApp(tester, initialLocation: AppRoutes.hajjType('tamattu'));
       expect(_screen('S08'), findsOneWidget);
       expect(find.text('التمتّع'), findsOneWidget); // overline
-      expect(_key('draft-content'), findsOneWidget);
+      expect(_key('draft-content'), findsNothing);
       expect(find.byType(StepTile), findsWidgets);
     });
   });
@@ -156,7 +156,7 @@ void main() {
       await pumpApp(tester, initialLocation: AppRoutes.dua('general_sample_1'));
       expect(_screen('S17'), findsOneWidget);
       expect(find.text('Tusaale duco 1'), findsOneWidget);
-      expect(_key('pending-content'), findsOneWidget);
+      expect(_key('pending-content'), findsNothing);
       expect(find.byType(ArabicText), findsNothing);
 
       // Nothing to save on a sample page (Phase 15).

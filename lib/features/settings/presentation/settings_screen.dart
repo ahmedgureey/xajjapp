@@ -43,10 +43,6 @@ class SettingsScreen extends StatelessWidget {
             _TextSizeChoices(settings: settings),
             SectionHeader(title: l10n.settingsAudio),
             _AudioSettings(settings: settings, counters: app.counters),
-            SectionHeader(title: l10n.settingsAccessibility),
-            _AccessibilitySettings(settings: settings),
-            SectionHeader(title: l10n.settingsData),
-            const _DataManagement(),
             SectionHeader(title: l10n.settingsAboutSection),
             const _AboutLinks(),
           ],
@@ -288,7 +284,6 @@ class _AudioSettings extends StatelessWidget {
               l10n.audioVolumeValue((v * 100).round()),
           onChanged: settings.setAudioVolume,
         ),
-        InfoNote(text: l10n.audioNeverAutoplay),
         const SizedBox(height: AppSpacing.xs),
         SettingsSwitch(
           key: const ValueKey('counter-sound-setting'),
@@ -311,136 +306,6 @@ class _AudioSettings extends StatelessWidget {
   }
 }
 
-class _AccessibilitySettings extends StatelessWidget {
-  const _AccessibilitySettings({required this.settings});
-
-  final SettingsController settings;
-
-  @override
-  Widget build(BuildContext context) {
-    final AppLocalizations l10n = context.l10n;
-    final bool systemMotion =
-        MediaQuery.of(context).disableAnimations && !settings.reduceMotion;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        SettingsSwitch(
-          key: const ValueKey('a11y-large-text'),
-          icon: AppIcons.textSize,
-          title: l10n.a11yLargeText,
-          subtitle: l10n.a11yLargeTextHint,
-          value: settings.textSize.index >= TextSizeOption.large.index,
-          onChanged: (on) => settings.setTextSize(
-            on ? TextSizeOption.large : TextSizeOption.normal,
-          ),
-        ),
-        SettingsSwitch(
-          key: const ValueKey('a11y-high-contrast'),
-          icon: AppIcons.contrast,
-          title: l10n.a11yHighContrast,
-          subtitle: l10n.a11yHighContrastHint,
-          value: settings.highContrast,
-          onChanged: settings.setHighContrast,
-        ),
-        SettingsSwitch(
-          key: const ValueKey('a11y-reduce-motion'),
-          icon: AppIcons.motion,
-          title: l10n.a11yReduceMotion,
-          subtitle: systemMotion
-              ? l10n.a11ySystemMotionOn
-              : l10n.a11yReduceMotionHint,
-          value: settings.reduceMotion,
-          onChanged: settings.setReduceMotion,
-        ),
-        SettingsSwitch(
-          key: const ValueKey('a11y-readable'),
-          icon: AppIcons.readable,
-          title: l10n.a11yReadable,
-          subtitle: l10n.a11yReadableHint,
-          value: settings.readable,
-          onChanged: settings.setReadable,
-        ),
-      ],
-    );
-  }
-}
-
-class _DataManagement extends StatelessWidget {
-  const _DataManagement();
-
-  static const Map<DataAction, IconData> _icons = {
-    DataAction.search: AppIcons.history,
-    DataAction.bookmarks: AppIcons.bookmark,
-    DataAction.checklist: AppIcons.checklist,
-    DataAction.learning: AppIcons.learn,
-    DataAction.ritual: AppIcons.guided,
-    DataAction.preferences: AppIcons.restore,
-  };
-
-  Future<void> _run(BuildContext context, DataAction action) async {
-    final AppLocalizations l10n = context.l10n;
-    final AppServices app = AppScope.of(context);
-    final String name = action.name;
-    final String body = action == DataAction.preferences
-        ? l10n.dataActionBody(name)
-        : '${l10n.dataActionBody(name)}\n\n${l10n.dataCannotUndo}';
-    final bool ok = await showAppConfirmDialog(
-      context,
-      title: l10n.dataAction(name),
-      message: body,
-      confirmLabel: l10n.dataConfirm(name),
-    );
-    if (!ok) return;
-    switch (action) {
-      case DataAction.search:
-        await app.searchHistory.clear();
-      case DataAction.bookmarks:
-        await app.bookmarks.clear();
-      case DataAction.checklist:
-        await app.checklist.reset();
-      case DataAction.learning:
-        await app.guide.resetAllLessons();
-      case DataAction.ritual:
-        await app.guide.resetAllSessions();
-        await app.counters.resetAll();
-      case DataAction.preferences:
-        await app.settings.restoreDefaults();
-        await app.counters.restoreFeedbackDefaults();
-    }
-    if (!context.mounted) return;
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(content: Text(l10n.dataDone)));
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final AppLocalizations l10n = context.l10n;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        InfoNote(text: l10n.dataContentKept),
-        const SizedBox(height: AppSpacing.sm),
-        for (final DataAction a in DataAction.values) ...[
-          AppListCard(
-            key: ValueKey('data-${a.name}'),
-            leading: Icon(_icons[a]),
-            title: l10n.dataAction(a.name),
-            description: l10n.dataActionBody(a.name),
-            showChevron: false,
-            trailing: Icon(
-              a == DataAction.preferences ? AppIcons.restore : AppIcons.delete,
-              color: context.palette.error,
-            ),
-            onTap: () => _run(context, a),
-          ),
-          const ListGap(),
-        ],
-      ],
-    );
-  }
-}
-
 class _AboutLinks extends StatelessWidget {
   const _AboutLinks();
 
@@ -455,28 +320,10 @@ class _AboutLinks extends StatelessWidget {
         () => context.push(AppRoutes.about),
       ),
       (
-        'settings-sources',
-        AppIcons.sources,
-        l10n.aboutSources,
-        () => context.push(AppRoutes.sources),
-      ),
-      (
-        'settings-verification',
-        AppIcons.verification,
-        l10n.aboutVerification,
-        () => context.push(AppRoutes.reviewers),
-      ),
-      (
         'settings-privacy',
         AppIcons.privacy,
         l10n.screenPrivacy,
         () => context.push(AppRoutes.privacy),
-      ),
-      (
-        'settings-acknowledgments',
-        AppIcons.illustration,
-        l10n.aboutAcknowledgments,
-        () => context.push(AppRoutes.licences),
       ),
       (
         'settings-licenses',
