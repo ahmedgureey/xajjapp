@@ -30,6 +30,8 @@ void main() {
     '/step/qiran_sai_early',
     '/step/ifrad_day13',
     '/step/qiran_farewell',
+    '/step/umrah_tawaf',
+    '/step/umrah_sai',
     '/dua/dua_between_corners',
     '/dua/dua_talbiyah',
     AppRoutes.duas,

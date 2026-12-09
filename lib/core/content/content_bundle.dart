@@ -23,6 +23,7 @@ abstract final class ContentFiles {
   static const String rulings = 'rulings.json';
   static const String mistakes = 'common_mistakes.json';
   static const String circumstances = 'special_circumstances.json';
+  static const String illustrations = 'illustrations.json';
 
   /// Not a content file; checked for consistency with `quran.json` (C12).
   static const String homeHero = 'home_hero.json';
@@ -56,6 +57,7 @@ abstract final class ContentFiles {
     rulings,
     mistakes,
     circumstances,
+    illustrations,
   ];
 
   static String path(String name) => '$dir/$name';
@@ -81,6 +83,7 @@ class ContentBundle {
     required this.rulings,
     required this.mistakes,
     required this.circumstances,
+    required this.illustrations,
     required this.homeHero,
     required this.parseIssues,
     required this.idOccurrences,
@@ -286,6 +289,21 @@ class ContentBundle {
       }
     }
 
+    // Educational illustrations (Phase 09)
+    final Map<String, Illustration> illustrations = {};
+    final Map<String, Object?>? il = root(ContentFiles.illustrations);
+    if (il != null) {
+      final JsonReader r = JsonReader(ContentFiles.illustrations, issues);
+      for (final Map<String, Object?> m in r.objects(
+        il['records'],
+        'records',
+      )) {
+        final Illustration x = Illustration.read(r, m);
+        illustrations[x.id] = x;
+        seen(x.id, r.file);
+      }
+    }
+
     final Object? hero = files[ContentFiles.homeHero];
     return ContentBundle._(
       contentVersions: versions,
@@ -300,6 +318,7 @@ class ContentBundle {
       rulings: rulings,
       mistakes: mistakes,
       circumstances: circumstances,
+      illustrations: illustrations,
       homeHero: hero is Map<String, Object?> ? hero : null,
       parseIssues: issues,
       idOccurrences: ids,
@@ -321,6 +340,7 @@ class ContentBundle {
   final Map<String, StepRuling> rulings;
   final Map<String, Mistake> mistakes;
   final Map<String, SpecialCircumstance> circumstances;
+  final Map<String, Illustration> illustrations;
   final Map<String, Object?>? homeHero;
 
   /// Structure problems found while reading.

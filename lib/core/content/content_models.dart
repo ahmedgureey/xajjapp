@@ -928,3 +928,158 @@ class SpecialCircumstance {
   final bool askScholar;
   final Review review;
 }
+
+// ------------------------------------------------------------- illustrations
+
+/// Category of an educational illustration (Phase 09); also its folder
+/// under `assets/images/`.
+abstract final class IllustrationCategory {
+  static const String hajj = 'hajj';
+  static const String umrah = 'umrah';
+  static const String diagram = 'diagram';
+  static const String commonMistake = 'common_mistake';
+  static const String men = 'men';
+  static const String women = 'women';
+
+  static const Map<String, String> folders = {
+    hajj: 'hajj',
+    umrah: 'umrah',
+    diagram: 'diagrams',
+    commonMistake: 'common_mistakes',
+    men: 'men',
+    women: 'women',
+  };
+}
+
+/// One legend row: a numbered marker in the drawing, or the correct /
+/// incorrect panel of a side-by-side comparison.
+class IllustrationLegend {
+  const IllustrationLegend({this.marker, this.kind, required this.text});
+
+  factory IllustrationLegend.read(
+    JsonReader r,
+    Map<String, Object?> m,
+    String id,
+  ) {
+    final String? kind = r.string(m, 'kind', id: id);
+    if (kind != null && kind != correct && kind != incorrect) {
+      r.problem(
+        'legend kind must be "$correct" or "$incorrect"',
+        id: id,
+        code: IssueCode.invalidValue,
+      );
+    }
+    return IllustrationLegend(
+      marker: r.string(m, 'marker', id: id),
+      kind: kind,
+      text: r.text(m, 'text', id: id),
+    );
+  }
+
+  static const String correct = 'correct';
+  static const String incorrect = 'incorrect';
+
+  final String? marker;
+  final String? kind;
+  final LocalizedText text;
+}
+
+/// Where an illustration came from and under which terms it is used.
+class IllustrationSource {
+  const IllustrationSource({
+    required this.kind,
+    required this.createdBy,
+    required this.license,
+    this.generator,
+    this.rightsHolder,
+  });
+
+  factory IllustrationSource.read(JsonReader r, Object? raw, String id) {
+    final Map<String, Object?> m =
+        r.map(raw, 'source', id: id) ?? const <String, Object?>{};
+    if (raw == null) r.problem('missing "source"', id: id);
+    return IllustrationSource(
+      kind: r.string(m, 'kind', id: id, required: true) ?? '?',
+      createdBy: r.string(m, 'createdBy', id: id, required: true) ?? '?',
+      license: r.string(m, 'license', id: id, required: true) ?? '?',
+      generator: r.string(m, 'generator', id: id),
+      rightsHolder: r.string(m, 'rightsHolder', id: id),
+    );
+  }
+
+  final String kind;
+  final String createdBy;
+  final String license;
+  final String? generator;
+  final String? rightsHolder;
+}
+
+/// An educational illustration (`illustrations.json`). [primaryFor] lists
+/// the steps that show it at the top; on its other [stepIds] it appears
+/// with the step's other illustrations.
+class Illustration {
+  const Illustration({
+    required this.id,
+    required this.category,
+    required this.title,
+    required this.asset,
+    required this.order,
+    required this.stepIds,
+    required this.primaryFor,
+    required this.description,
+    required this.legend,
+    required this.evidenceIds,
+    required this.mistakeIds,
+    required this.source,
+    required this.review,
+  });
+
+  factory Illustration.read(JsonReader r, Map<String, Object?> m) {
+    final String id = r.string(m, 'id', required: true) ?? '?';
+    return Illustration(
+      id: id,
+      category: r.string(m, 'category', id: id, required: true) ?? '?',
+      title: r.text(m, 'title', id: id),
+      asset: r.string(m, 'asset', id: id, required: true) ?? '',
+      order: r.integer(m, 'order', id: id) ?? 0,
+      stepIds: r.strings(m, 'stepIds', id: id),
+      primaryFor: r.strings(m, 'primaryFor', id: id),
+      description: r.text(m, 'description', id: id),
+      legend: [
+        for (final Map<String, Object?> l in r.objects(
+          m['legend'],
+          'legend',
+          id: id,
+        ))
+          IllustrationLegend.read(r, l, id),
+      ],
+      evidenceIds: r.strings(m, 'evidenceIds', id: id),
+      mistakeIds: r.strings(m, 'mistakeIds', id: id),
+      source: IllustrationSource.read(r, m['source'], id),
+      review: Review.read(r, m['review'], id),
+    );
+  }
+
+  final String id;
+  final String category;
+
+  /// Short caption, per language.
+  final LocalizedText title;
+
+  /// Bundled asset path, e.g. `assets/images/diagrams/tawaf_top_view.svg`.
+  final String asset;
+  final int order;
+  final List<String> stepIds;
+  final List<String> primaryFor;
+
+  /// Accessibility description (alt text), per language.
+  final LocalizedText description;
+  final List<IllustrationLegend> legend;
+  final List<String> evidenceIds;
+  final List<String> mistakeIds;
+  final IllustrationSource source;
+  final Review review;
+
+  /// A side-by-side correct / incorrect comparison.
+  bool get isComparison => legend.any((l) => l.kind != null);
+}

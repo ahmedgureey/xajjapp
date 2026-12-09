@@ -253,6 +253,9 @@ Map<String, Object?> fixtureFiles() {
     ContentFiles.circumstances: _envelope('special_circumstances', {
       'records': <Object?>[],
     }),
+    ContentFiles.illustrations: _envelope('illustrations', {
+      'records': <Object?>[],
+    }),
     ContentFiles.homeHero: {
       'schemaVersion': 1,
       'surah': 2,

@@ -1,0 +1,2928 @@
+{
+  "schemaVersion": 1,
+  "file": "illustrations",
+  "contentVersion": "0.2.0-dev",
+  "records": [
+    {
+      "id": "ill_tawaf_top_view",
+      "category": "diagram",
+      "title": {
+        "so": "Jaantuska dawaafka",
+        "en": "Tawaf diagram",
+        "ar": "مخطط الطواف"
+      },
+      "asset": "assets/images/diagrams/tawaf_top_view.svg",
+      "order": 1,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah",
+        "tamattu_farewell",
+        "qiran_farewell",
+        "ifrad_farewell"
+      ],
+      "primaryFor": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "description": {
+        "so": "Jaantus dawaafka oo xagga sare laga eegay: Kacbada, Dhagaxa Madow, Xijir Ismaaciil, Rukunka Yamaaniga iyo Maqaamka Ibraahim. Fallaadhuhu waxay muujinayaan dawaafka oo ka soo horjeeda saacadda, Kacbaduna bidixda ka xigto, ka baxsan Xijirka.",
+        "en": "Top view of tawaf: the Kaaba, the Black Stone, Hijr Ismail, the Yemeni Corner and Maqam Ibrahim. The arrows show tawaf counter-clockwise with the Kaaba on the left, outside the Hijr.",
+        "ar": "مخطط الطواف من أعلى: الكعبة والحجر الأسود وحِجر إسماعيل والركن اليماني ومقام إبراهيم. تُظهر الأسهم الطواف عكس عقارب الساعة والكعبة عن يسار الطائف ومن خارج الحِجر."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Dhagaxa Madow iyo xariiqda laga bilaabo laguna dhammeeyo",
+            "en": "Black Stone and the start and finish line",
+            "ar": "الحجر الأسود وخط البداية والنهاية"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Xijir Ismaaciil: dawaafku waa ka baxsan yahay",
+            "en": "Hijr Ismail: the tawaf goes outside it",
+            "ar": "حِجر إسماعيل: يكون الطواف من خارجه"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Rukunka Yamaaniga",
+            "en": "Yemeni Corner",
+            "ar": "الركن اليماني"
+          }
+        },
+        {
+          "marker": "4",
+          "text": {
+            "so": "Maqaamka Ibraahim",
+            "en": "Maqam Ibrahim",
+            "ar": "مقام إبراهيم"
+          }
+        },
+        {
+          "marker": "5",
+          "text": {
+            "so": "Toddoba wareeg oo dhammaystiran",
+            "en": "Seven complete rounds",
+            "ar": "سبعة أشواط كاملة"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:22:29"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_sai_passages",
+      "category": "diagram",
+      "title": {
+        "so": "Toddobada socod ee saciga",
+        "en": "The seven passages of sa'i",
+        "ar": "أشواط السعي السبعة"
+      },
+      "asset": "assets/images/diagrams/sai_passages.svg",
+      "order": 2,
+      "stepIds": [
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "qiran_sai_early",
+        "ifrad_sai_early",
+        "tamattu_sai_hajj",
+        "qiran_sai_late",
+        "ifrad_sai_late"
+      ],
+      "primaryFor": [
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "qiran_sai_early",
+        "ifrad_sai_early",
+        "tamattu_sai_hajj",
+        "qiran_sai_late",
+        "ifrad_sai_late"
+      ],
+      "description": {
+        "so": "Jaantus saciga: Safa ilaa Marwa waa socod 1, ka soo noqoshada Marwa ilaa Safa waa socod 2. Toddobada socod waxay ku dhammaanayaan Marwa. Xariiqda cagaaran waa inta u dhexeysa calaamadaha cagaaran.",
+        "en": "Sa'i diagram: Safa to Marwah is passage 1, Marwah back to Safa is passage 2. The seven passages end at Marwah. The green band is the section between the green markers.",
+        "ar": "مخطط السعي: من الصفا إلى المروة شوط واحد، والرجوع من المروة إلى الصفا شوط ثانٍ، وتنتهي الأشواط السبعة عند المروة. الشريط الأخضر هو ما بين العلمين الأخضرين."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Socodka 1: Safa → Marwa (bilow)",
+            "en": "Passage 1: Safa → Marwah (start)",
+            "ar": "الشوط 1: الصفا ← المروة (البداية)"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Socodka 2: Marwa → Safa",
+            "en": "Passage 2: Marwah → Safa",
+            "ar": "الشوط 2: المروة ← الصفا"
+          }
+        },
+        {
+          "marker": "7",
+          "text": {
+            "so": "Socodka 7: wuxuu ku dhammaanayaa Marwa",
+            "en": "Passage 7 ends at Marwah",
+            "ar": "الشوط 7 ينتهي عند المروة"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:158",
+        "h:muslim:1218"
+      ],
+      "mistakeIds": [
+        "mis_umrah_sai_count"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_jamarat_day10",
+      "category": "diagram",
+      "title": {
+        "so": "Tuurista 10ka",
+        "en": "Stoning on the 10th",
+        "ar": "رمي يوم العاشر"
+      },
+      "asset": "assets/images/diagrams/jamarat_day10.svg",
+      "order": 3,
+      "stepIds": [
+        "tamattu_aqabah",
+        "qiran_aqabah",
+        "ifrad_aqabah"
+      ],
+      "primaryFor": [
+        "tamattu_aqabah",
+        "qiran_aqabah",
+        "ifrad_aqabah"
+      ],
+      "description": {
+        "so": "Maalinta Nafaha (10ka): Jamaraadka Cuqba oo kaliya ayaa la tuuraa, toddoba quruurux.",
+        "en": "Day of Sacrifice (10th): only Jamrat al-Aqabah is stoned, with seven pebbles.",
+        "ar": "يوم النحر (العاشر): تُرمى جمرة العقبة وحدها بسبع حصيات."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Jamrada yar",
+            "en": "Small jamrah",
+            "ar": "الجمرة الصغرى"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Jamrada dhexe",
+            "en": "Middle jamrah",
+            "ar": "الجمرة الوسطى"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Jamrada Cuqba: 7 quruurux",
+            "en": "Jamrat al-Aqabah: 7 pebbles",
+            "ar": "جمرة العقبة: سبع حصيات"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:muslim:1218"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_jamarat_tashreeq",
+      "category": "diagram",
+      "title": {
+        "so": "Tuurista maalmaha Tashriiqa",
+        "en": "Stoning on the days of Tashreeq",
+        "ar": "رمي أيام التشريق"
+      },
+      "asset": "assets/images/diagrams/jamarat_tashreeq.svg",
+      "order": 4,
+      "stepIds": [
+        "tamattu_mina11",
+        "qiran_mina11",
+        "ifrad_mina11",
+        "tamattu_day12",
+        "qiran_day12",
+        "ifrad_day12",
+        "tamattu_day13",
+        "qiran_day13",
+        "ifrad_day13"
+      ],
+      "primaryFor": [
+        "tamattu_mina11",
+        "qiran_mina11",
+        "ifrad_mina11",
+        "tamattu_day12",
+        "qiran_day12",
+        "ifrad_day12",
+        "tamattu_day13",
+        "qiran_day13",
+        "ifrad_day13"
+      ],
+      "description": {
+        "so": "Maalmaha Tashriiqa: saddexda jamaraad ayaa la tuuraa sidan u kala horreeya: yar, dhexe, Cuqba; mid kasta toddoba quruurux.",
+        "en": "Days of Tashreeq: the three jamarat are stoned in this order: small, middle, Aqabah; seven pebbles each.",
+        "ar": "أيام التشريق: تُرمى الجمرات الثلاث بهذا الترتيب: الصغرى ثم الوسطى ثم العقبة، بسبع حصيات لكل جمرة."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Jamrada yar (marka hore)",
+            "en": "Small jamrah (first)",
+            "ar": "الجمرة الصغرى (أولًا)"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Jamrada dhexe",
+            "en": "Middle jamrah",
+            "ar": "الجمرة الوسطى"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Jamrada Cuqba (ugu dambeysa)",
+            "en": "Jamrat al-Aqabah (last)",
+            "ar": "جمرة العقبة (آخرًا)"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:203"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_hajj_journey",
+      "category": "diagram",
+      "title": {
+        "so": "Socodka Xajka",
+        "en": "The Hajj journey",
+        "ar": "مسار الحج"
+      },
+      "asset": "assets/images/diagrams/hajj_journey.svg",
+      "order": 5,
+      "stepIds": [
+        "tamattu_prep",
+        "qiran_prep",
+        "ifrad_prep",
+        "tamattu_arafah",
+        "qiran_arafah",
+        "ifrad_arafah"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Kala horreynta meelaha Xajka (jaantus, ma aha khariidad): Makka, Minaa, Carafo, Muzdalifa, dib ugu noqoshada Minaa, kadibna Makka.",
+        "en": "Order of places in Hajj (schematic, not a map): Makkah, Mina, Arafah, Muzdalifah, back to Mina, then Makkah.",
+        "ar": "ترتيب أماكن الحج (مخطط وليس خريطة): مكة، ثم منى، ثم عرفة، ثم مزدلفة، ثم العودة إلى منى، ثم مكة."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Makka",
+            "en": "Makkah",
+            "ar": "مكة"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Minaa",
+            "en": "Mina",
+            "ar": "منى"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Carafo",
+            "en": "Arafah",
+            "ar": "عرفة"
+          }
+        },
+        {
+          "marker": "4",
+          "text": {
+            "so": "Muzdalifa",
+            "en": "Muzdalifah",
+            "ar": "مزدلفة"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:198"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_miqat_map",
+      "category": "diagram",
+      "title": {
+        "so": "Shanta miiqaat",
+        "en": "The five miqats",
+        "ar": "المواقيت الخمسة"
+      },
+      "asset": "assets/images/diagrams/miqat_map.svg",
+      "order": 6,
+      "stepIds": [
+        "umrah_miqat",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Jihooyinka shanta miiqaat ee ku wareegsan Makka (jaantus, masaafada lama cabbirin).",
+        "en": "Directions of the five miqats around Makkah (schematic; distances not to scale).",
+        "ar": "اتجاهات المواقيت الخمسة حول مكة (مخطط، والمسافات ليست بمقياس)."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Dul-Xulayfa (Madiina)",
+            "en": "Dhul-Hulayfah (Madinah)",
+            "ar": "ذو الحليفة (المدينة)"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Al-Juxfa (Shaam, Masar, Maghrib)",
+            "en": "Al-Juhfah (Syria, Egypt, Maghreb)",
+            "ar": "الجحفة (الشام ومصر والمغرب)"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Dhaat Cirq (Ciraaq)",
+            "en": "Dhat Irq (Iraq)",
+            "ar": "ذات عرق (العراق)"
+          }
+        },
+        {
+          "marker": "4",
+          "text": {
+            "so": "Qarn al-Manaazil (Najd)",
+            "en": "Qarn al-Manazil (Najd)",
+            "ar": "قرن المنازل (نجد)"
+          }
+        },
+        {
+          "marker": "5",
+          "text": {
+            "so": "Yalamlam (Yaman)",
+            "en": "Yalamlam (Yemen)",
+            "ar": "يلملم (اليمن)"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1526"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_umrah_preparation",
+      "category": "umrah",
+      "title": {
+        "so": "Diyaargarowga Cumrada",
+        "en": "Preparing for Umrah",
+        "ar": "الاستعداد للعمرة"
+      },
+      "asset": "assets/images/umrah/preparation.svg",
+      "order": 7,
+      "stepIds": [
+        "umrah_prep"
+      ],
+      "primaryFor": [
+        "umrah_prep"
+      ],
+      "description": {
+        "so": "Diyaargarowga Cumrada: boorso safar, labada maro ee ixraamka (ragga), kabo cagta furan ka tagaya, iyo liis waxbarasho.",
+        "en": "Preparing for Umrah: travel bag, the two ihram cloths (men), sandals that leave the foot uncovered, and a learning checklist.",
+        "ar": "الاستعداد للعمرة: حقيبة السفر، وقطعتا الإحرام (للرجال)، ونعلان يكشفان القدم، وقائمة للتعلّم."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Boorsada safarka",
+            "en": "Travel bag",
+            "ar": "حقيبة السفر"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Izaarka iyo ridaa’a (ragga)",
+            "en": "Izar and rida (men)",
+            "ar": "الإزار والرداء (للرجال)"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Kabo",
+            "en": "Sandals",
+            "ar": "النعلان"
+          }
+        },
+        {
+          "marker": "4",
+          "text": {
+            "so": "Baro tallaabooyinka",
+            "en": "Learn the steps",
+            "ar": "تعلّم الخطوات"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:tirmidhi:830",
+        "h:bukhari:1539"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_miqat_crossing",
+      "category": "umrah",
+      "title": {
+        "so": "Gaaridda miiqaatka",
+        "en": "Reaching the miqat",
+        "ar": "بلوغ الميقات"
+      },
+      "asset": "assets/images/umrah/miqat_crossing.svg",
+      "order": 8,
+      "stepIds": [
+        "umrah_miqat",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram"
+      ],
+      "primaryFor": [
+        "umrah_miqat"
+      ],
+      "description": {
+        "so": "Diyaarad, baabuur ama markab: waa inaad ixraam ku jirtaa marka aad gaarto xariiqda miiqaatka.",
+        "en": "By air, road or sea: be in ihram when you reach the miqat line.",
+        "ar": "بالطائرة أو السيارة أو السفينة: كن محرمًا عند بلوغ خط الميقات."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Xariiqda miiqaatka (dahabi)",
+            "en": "The miqat line (gold)",
+            "ar": "خط الميقات (ذهبي)"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1526"
+      ],
+      "mistakeIds": [
+        "mis_umrah_plane_miqat"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_ihram_men",
+      "category": "men",
+      "title": {
+        "so": "Ixraamka ragga",
+        "en": "Ihram for men",
+        "ar": "إحرام الرجل"
+      },
+      "asset": "assets/images/men/ihram_men.svg",
+      "order": 9,
+      "stepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "primaryFor": [
+        "umrah_ihram"
+      ],
+      "description": {
+        "so": "Nin ixraam ku jira: izaar iyo ridaa’, madaxa oo furan, iyo kabo.",
+        "en": "A man in ihram: izar and rida, head uncovered, sandals.",
+        "ar": "رجل محرم: إزار ورداء، ورأس مكشوف، ونعلان."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Ridaa’: garbaha ayuu dabolaa",
+            "en": "Rida: covers the shoulders",
+            "ar": "الرداء: يغطي الكتفين"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Izaar",
+            "en": "Izar",
+            "ar": "الإزار"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Kabo",
+            "en": "Sandals",
+            "ar": "النعلان"
+          }
+        },
+        {
+          "marker": "4",
+          "text": {
+            "so": "Madax aan la dabolin",
+            "en": "Head uncovered",
+            "ar": "رأس مكشوف"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1542"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_ihram_women",
+      "category": "women",
+      "title": {
+        "so": "Ixraamka haweenka",
+        "en": "Ihram for women",
+        "ar": "إحرام المرأة"
+      },
+      "asset": "assets/images/women/ihram_women.svg",
+      "order": 10,
+      "stepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Haweeney ixraam ku jirta: dharkeeda caadiga ah ee asturan oo dabacsan iyo madax-xidhkeeda; wejiga iyo gacmaha way furan yihiin.",
+        "en": "A woman in ihram: her normal modest, loose clothing and head covering; face and hands uncovered.",
+        "ar": "امرأة محرمة: ثيابها المعتادة الساترة الواسعة وغطاء رأسها، مع كشف الوجه والكفين."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Madax-xidh",
+            "en": "Head covering",
+            "ar": "غطاء الرأس"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Dhar caadi ah oo asturan",
+            "en": "Normal modest clothing",
+            "ar": "ثياب معتادة ساترة"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Weji furan (niqaab la’aan)",
+            "en": "Face uncovered (no niqab)",
+            "ar": "وجه مكشوف (بلا نقاب)"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [
+        "mis_umrah_women_clothing"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_talbiyah",
+      "category": "umrah",
+      "title": {
+        "so": "Talbiyada",
+        "en": "Talbiyah",
+        "ar": "التلبية"
+      },
+      "asset": "assets/images/umrah/talbiyah.svg",
+      "order": 11,
+      "stepIds": [
+        "umrah_talbiyah"
+      ],
+      "primaryFor": [
+        "umrah_talbiyah"
+      ],
+      "description": {
+        "so": "Talbiyada: ragga codkooda ayay kor u qaadaan, haweenkuna si hoose ayay u yidhaahdaan.",
+        "en": "Talbiyah: men raise their voices; women say it quietly.",
+        "ar": "التلبية: يرفع الرجال أصواتهم، وتلبي المرأة بصوت منخفض."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Rag: cod dheer",
+            "en": "Men: aloud",
+            "ar": "الرجال: جهرًا"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Haween: cod hoose",
+            "en": "Women: quietly",
+            "ar": "النساء: سرًّا"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1549",
+        "h:abu_dawud:1814"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_entering_masjid",
+      "category": "umrah",
+      "title": {
+        "so": "Gelitaanka masjidka",
+        "en": "Entering the mosque",
+        "ar": "دخول المسجد"
+      },
+      "asset": "assets/images/umrah/entering_masjid.svg",
+      "order": 12,
+      "stepIds": [
+        "umrah_arrival",
+        "qiran_qudum",
+        "ifrad_qudum"
+      ],
+      "primaryFor": [
+        "umrah_arrival"
+      ],
+      "description": {
+        "so": "Gelitaanka Masjidka Xaramka adigoo lugta midig hormarinaya.",
+        "en": "Entering al-Masjid al-Haram with the right foot first.",
+        "ar": "دخول المسجد الحرام بتقديم الرجل اليمنى."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Lugta midig marka hore",
+            "en": "Right foot first",
+            "ar": "الرجل اليمنى أولًا"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:abu_dawud:465"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_tawaf_start",
+      "category": "umrah",
+      "title": {
+        "so": "Bilowga dawaafka",
+        "en": "Starting tawaf",
+        "ar": "بداية الطواف"
+      },
+      "asset": "assets/images/umrah/tawaf_start.svg",
+      "order": 13,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Bilowga dawaafka: xariiqda Dhagaxa Madow, Kacbaduna bidixda ha kaa xigto. Gacanta midig u taag dhagaxa, kadib u soco dhanka ka soo horjeeda saacadda.",
+        "en": "Start of tawaf: at the Black Stone line with the Kaaba on your left. Raise the right hand towards the stone, then move counter-clockwise.",
+        "ar": "بداية الطواف: عند خط الحجر الأسود والكعبة عن يسارك. ارفع يدك اليمنى نحو الحجر ثم سر عكس عقارب الساعة."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Dhagaxa Madow iyo xariiqda laga bilaabo laguna dhammeeyo",
+            "en": "Black Stone and the start and finish line",
+            "ar": "الحجر الأسود وخط البداية والنهاية"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Gacanta u taag dhagaxa",
+            "en": "Raise the hand towards the stone",
+            "ar": "الإشارة إلى الحجر باليد"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Jihada socodka",
+            "en": "Direction of walking",
+            "ar": "اتجاه المشي"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1597",
+        "h:bukhari:1613"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_tawaf_direction",
+      "category": "umrah",
+      "title": {
+        "so": "Jihada dawaafka",
+        "en": "Direction of tawaf",
+        "ar": "اتجاه الطواف"
+      },
+      "asset": "assets/images/umrah/tawaf_direction.svg",
+      "order": 14,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Jihada dawaafka oo xagga sare laga eegay: ka soo horjeedka saacadda, Kacbaduna bidixda ka xigto.",
+        "en": "Direction of tawaf seen from above: counter-clockwise, with the Kaaba on the left.",
+        "ar": "اتجاه الطواف من أعلى: عكس عقارب الساعة والكعبة عن اليسار."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Ka soo horjeedka saacadda",
+            "en": "Counter-clockwise",
+            "ar": "عكس عقارب الساعة"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:22:29"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_black_stone_yemeni",
+      "category": "umrah",
+      "title": {
+        "so": "Dhagaxa Madow iyo Rukunka Yamaaniga",
+        "en": "Black Stone and Yemeni Corner",
+        "ar": "الحجر الأسود والركن اليماني"
+      },
+      "asset": "assets/images/umrah/black_stone_yemeni_corner.svg",
+      "order": 15,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Dhagaxa Madow: taabo ama dhunko haddii ay fududahay, haddii kale u tilmaan. Rukunka Yamaaniga: taabo haddii ay fududahay.",
+        "en": "Black Stone: touch or kiss it if easy, otherwise point to it. Yemeni Corner: touch it if easy.",
+        "ar": "الحجر الأسود: استلمه أو قبّله إن تيسّر وإلا فأشر إليه. الركن اليماني: استلمه إن تيسّر."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Dhagaxa Madow: taabo, dhunko ama u tilmaan",
+            "en": "Black Stone: touch, kiss or point",
+            "ar": "الحجر الأسود: استلام أو تقبيل أو إشارة"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Rukunka Yamaaniga: taabo haddii ay fududahay",
+            "en": "Yemeni Corner: touch if easy",
+            "ar": "الركن اليماني: استلام إن تيسّر"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1597",
+        "h:bukhari:1609",
+        "h:bukhari:1613"
+      ],
+      "mistakeIds": [
+        "mis_umrah_crowd_stone"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_idtiba_ramal",
+      "category": "men",
+      "title": {
+        "so": "Idtibaac iyo ramal",
+        "en": "Idtiba' and ramal",
+        "ar": "الاضطباع والرمل"
+      },
+      "asset": "assets/images/men/idtiba_ramal.svg",
+      "order": 16,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Ragga oo kaliya: idtibaac (garabka midig oo furan) dawaafkan oo dhan, iyo ramal (socod degdeg ah) saddexda wareeg ee hore.",
+        "en": "Men only: idtiba' (right shoulder uncovered) during this tawaf, and ramal (brisk walking) in the first three rounds.",
+        "ar": "للرجال فقط: الاضطباع (كشف الكتف الأيمن) في هذا الطواف، والرَّمَل (الإسراع في المشي) في الأشواط الثلاثة الأولى."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Idtibaac: garabka midig oo furan",
+            "en": "Idtiba': right shoulder uncovered",
+            "ar": "الاضطباع: كشف الكتف الأيمن"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Ramal: saddexda wareeg ee hore (cagaar)",
+            "en": "Ramal: first three rounds (green)",
+            "ar": "الرَّمَل: الأشواط الثلاثة الأولى (أخضر)"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:abu_dawud:1883",
+        "h:bukhari:1603"
+      ],
+      "mistakeIds": [
+        "mis_umrah_idtiba_always"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_prayer_after_tawaf",
+      "category": "umrah",
+      "title": {
+        "so": "Salaadda dawaafka kadib",
+        "en": "Prayer after tawaf",
+        "ar": "الصلاة بعد الطواف"
+      },
+      "asset": "assets/images/umrah/prayer_after_tawaf.svg",
+      "order": 17,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Dawaafka kadib: laba rakcadood oo lagu tukado gadaasha Maqaamka Ibraahim haddii ay suurtagal tahay, adigoo Kacbada u jeeda.",
+        "en": "After tawaf: two rak'ahs behind Maqam Ibrahim if possible, facing the Kaaba.",
+        "ar": "بعد الطواف: ركعتان خلف مقام إبراهيم إن تيسّر، مستقبلًا الكعبة."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Maqaamka Ibraahim",
+            "en": "Maqam Ibrahim",
+            "ar": "مقام إبراهيم"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Tukadaha oo Maqaamka gadaashiisa jooga",
+            "en": "Worshipper behind the Maqam",
+            "ar": "المصلي خلف المقام"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:125"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_zamzam",
+      "category": "umrah",
+      "title": {
+        "so": "Cabidda Samsam",
+        "en": "Drinking Zamzam",
+        "ar": "شرب زمزم"
+      },
+      "asset": "assets/images/umrah/drinking_zamzam.svg",
+      "order": 18,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Cabidda biyaha Samsam dawaafka kadib.",
+        "en": "Drinking Zamzam water after tawaf.",
+        "ar": "شرب ماء زمزم بعد الطواف."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Biyaha Samsam",
+            "en": "Zamzam water",
+            "ar": "ماء زمزم"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Cab",
+            "en": "Drink",
+            "ar": "اشرب"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:muslim:1218"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_safa_marwah",
+      "category": "umrah",
+      "title": {
+        "so": "Safa iyo Marwa",
+        "en": "Safa and Marwah",
+        "ar": "الصفا والمروة"
+      },
+      "asset": "assets/images/umrah/safa_marwah.svg",
+      "order": 19,
+      "stepIds": [
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "qiran_sai_early",
+        "ifrad_sai_early",
+        "tamattu_sai_hajj",
+        "qiran_sai_late",
+        "ifrad_sai_late"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Safa iyo Marwa: Safa dusheeda Kacbada u jeeso, Alle xus oo baryo, kadib u soco Marwa.",
+        "en": "Safa and Marwah: on Safa face the Kaaba, remember Allah and supplicate, then walk to Marwah.",
+        "ar": "الصفا والمروة: على الصفا استقبل الكعبة واذكر الله وادعُ، ثم امشِ إلى المروة."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Safa",
+            "en": "Safa",
+            "ar": "الصفا"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Marwa",
+            "en": "Marwah",
+            "ar": "المروة"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "U jeedda Kacbada",
+            "en": "Face the Kaaba",
+            "ar": "استقبال الكعبة"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:158",
+        "h:muslim:1218"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_green_markers",
+      "category": "umrah",
+      "title": {
+        "so": "Calaamadaha cagaaran",
+        "en": "The green markers",
+        "ar": "العلمان الأخضران"
+      },
+      "asset": "assets/images/umrah/green_markers.svg",
+      "order": 20,
+      "stepIds": [
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "qiran_sai_early",
+        "ifrad_sai_early",
+        "tamattu_sai_hajj",
+        "qiran_sai_late",
+        "ifrad_sai_late"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Inta u dhexeysa calaamadaha cagaaran: ragga si degdeg ah ayay u socdaan, haweenkuna si caadi ah.",
+        "en": "Between the green markers: men walk briskly; women walk normally.",
+        "ar": "بين العلمين الأخضرين: يسرع الرجال في المشي، وتمشي المرأة مشيًا عاديًا."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Calaamadaha cagaaran",
+            "en": "Green markers",
+            "ar": "العلمان الأخضران"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Rag: socod degdeg ah",
+            "en": "Men: brisk walk",
+            "ar": "الرجال: إسراع"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Haween: socod caadi ah",
+            "en": "Women: normal walk",
+            "ar": "النساء: مشي عادي"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:muslim:1218"
+      ],
+      "mistakeIds": [
+        "mis_umrah_women_run"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_hair_men",
+      "category": "men",
+      "title": {
+        "so": "Timaha ragga",
+        "en": "Hair: men",
+        "ar": "شعر الرجل"
+      },
+      "asset": "assets/images/men/hair_men.svg",
+      "order": 21,
+      "stepIds": [
+        "umrah_hair",
+        "tamattu_umrah_hair",
+        "tamattu_hair10",
+        "qiran_hair10",
+        "ifrad_hair10"
+      ],
+      "primaryFor": [
+        "umrah_hair",
+        "tamattu_umrah_hair",
+        "tamattu_hair10",
+        "qiran_hair10",
+        "ifrad_hair10"
+      ],
+      "description": {
+        "so": "Ragga: madaxa xiir (waa ka fiican yahay) ama timaha madaxa oo dhan ka gaabi.",
+        "en": "Men: shave the head (better) or shorten the hair of the whole head.",
+        "ar": "الرجال: حلق الرأس (وهو أفضل) أو تقصير شعر الرأس كله."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Xiirid (ka fiican)",
+            "en": "Shaving (better)",
+            "ar": "الحلق (أفضل)"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Gaabin madaxa oo dhan",
+            "en": "Shortening the whole head",
+            "ar": "تقصير الرأس كله"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:48:27",
+        "h:bukhari:1727"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_hair_women",
+      "category": "women",
+      "title": {
+        "so": "Timaha haweenka",
+        "en": "Hair: women",
+        "ar": "شعر المرأة"
+      },
+      "asset": "assets/images/women/hair_women.svg",
+      "order": 22,
+      "stepIds": [
+        "umrah_hair",
+        "tamattu_umrah_hair",
+        "tamattu_hair10",
+        "qiran_hair10",
+        "ifrad_hair10"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Haweenka: timahooda waxay ka gooyaan qiyaas faraha caarad; ma xiiraan.",
+        "en": "Women: cut about a fingertip's length from their hair; they do not shave.",
+        "ar": "النساء: يقصّرن من شعرهن قدر أنملة، ولا يحلقن."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Qiyaas faraha caarad",
+            "en": "About a fingertip's length",
+            "ar": "قدر أنملة"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:abu_dawud:1985"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_umrah_complete",
+      "category": "umrah",
+      "title": {
+        "so": "Dhammaystirka Cumrada",
+        "en": "Umrah complete",
+        "ar": "تمام العمرة"
+      },
+      "asset": "assets/images/umrah/umrah_complete.svg",
+      "order": 23,
+      "stepIds": [
+        "umrah_hair"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Cumradu way dhammaatay marka timaha la gooyo.",
+        "en": "Umrah is complete once the hair is cut.",
+        "ar": "تتم العمرة بعد الحلق أو التقصير."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_hajj_preparation",
+      "category": "hajj",
+      "title": {
+        "so": "Diyaargarowga Xajka",
+        "en": "Preparing for Hajj",
+        "ar": "الاستعداد للحج"
+      },
+      "asset": "assets/images/hajj/preparation.svg",
+      "order": 24,
+      "stepIds": [
+        "tamattu_prep",
+        "qiran_prep",
+        "ifrad_prep"
+      ],
+      "primaryFor": [
+        "tamattu_prep",
+        "qiran_prep",
+        "ifrad_prep"
+      ],
+      "description": {
+        "so": "Diyaargarowga Xajka: boorsada safarka iyo lixda maalmood ee Xajka (8–13 Dul-Xijja); 9ka (Carafo) waa dahab.",
+        "en": "Preparing for Hajj: travel bag and the six days of Hajj (8th–13th Dhul-Hijjah); the 9th (Arafah) is gold.",
+        "ar": "الاستعداد للحج: حقيبة السفر وأيام الحج الستة (من الثامن إلى الثالث عشر من ذي الحجة)، ويوم عرفة (التاسع) بالذهبي."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Boorsada safarka",
+            "en": "Travel bag",
+            "ar": "حقيبة السفر"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Maalmaha Xajka; Carafo waa dahab",
+            "en": "Days of Hajj; Arafah in gold",
+            "ar": "أيام الحج، وعرفة بالذهبي"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_ihram_tamattu",
+      "category": "hajj",
+      "title": {
+        "so": "Ixraamka Tamattuca",
+        "en": "Ihram in Tamattu'",
+        "ar": "الإحرام في التمتع"
+      },
+      "asset": "assets/images/hajj/ihram_tamattu.svg",
+      "order": 25,
+      "stepIds": [
+        "tamattu_ihram_umrah",
+        "tamattu_ihram_hajj"
+      ],
+      "primaryFor": [
+        "tamattu_ihram_umrah",
+        "tamattu_ihram_hajj"
+      ],
+      "description": {
+        "so": "Tamattuc: ixraam Cumro, ka bixid ixraamka ilaa 8da, ixraam cusub oo Xaj; hadyi waa waajib.",
+        "en": "Tamattu': ihram for Umrah, out of ihram until the 8th, then a new ihram for Hajj; hady is required.",
+        "ar": "التمتع: إحرام بالعمرة، ثم التحلل إلى اليوم الثامن، ثم إحرام جديد بالحج، ويجب الهدي."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Ixraamka Cumrada",
+            "en": "Ihram for Umrah",
+            "ar": "الإحرام بالعمرة"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Ixraam la’aan ilaa 8da",
+            "en": "Out of ihram until the 8th",
+            "ar": "حلال إلى اليوم الثامن"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Ixraamka Xajka ilaa 10ka",
+            "en": "Ihram for Hajj until the 10th",
+            "ar": "الإحرام بالحج إلى العاشر"
+          }
+        },
+        {
+          "marker": "4",
+          "text": {
+            "so": "Hadyi",
+            "en": "Hady",
+            "ar": "الهدي"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:196"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_ihram_qiran",
+      "category": "hajj",
+      "title": {
+        "so": "Ixraamka Qiraanka",
+        "en": "Ihram in Qiran",
+        "ar": "الإحرام في القران"
+      },
+      "asset": "assets/images/hajj/ihram_qiran.svg",
+      "order": 26,
+      "stepIds": [
+        "qiran_ihram",
+        "qiran_remain_ihram"
+      ],
+      "primaryFor": [
+        "qiran_ihram",
+        "qiran_remain_ihram"
+      ],
+      "description": {
+        "so": "Qiraan: hal ixraam oo Cumro iyo Xaj isku jira ilaa 10ka; hadyi waa waajib.",
+        "en": "Qiran: one ihram for Umrah and Hajj together until the 10th; hady is required.",
+        "ar": "القِران: إحرام واحد بالعمرة والحج معًا إلى العاشر، ويجب الهدي."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Hal ixraam (Cumro iyo Xaj)",
+            "en": "One ihram (Umrah and Hajj)",
+            "ar": "إحرام واحد (عمرة وحج)"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Ilaa 10ka",
+            "en": "Until the 10th",
+            "ar": "إلى العاشر"
+          }
+        },
+        {
+          "marker": "4",
+          "text": {
+            "so": "Hadyi",
+            "en": "Hady",
+            "ar": "الهدي"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:196"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_ihram_ifrad",
+      "category": "hajj",
+      "title": {
+        "so": "Ixraamka Ifraadka",
+        "en": "Ihram in Ifrad",
+        "ar": "الإحرام في الإفراد"
+      },
+      "asset": "assets/images/hajj/ihram_ifrad.svg",
+      "order": 27,
+      "stepIds": [
+        "ifrad_ihram",
+        "ifrad_remain_ihram"
+      ],
+      "primaryFor": [
+        "ifrad_ihram",
+        "ifrad_remain_ihram"
+      ],
+      "description": {
+        "so": "Ifraad: hal ixraam oo Xaj oo kaliya ilaa 10ka; hadyi waajib ma aha.",
+        "en": "Ifrad: one ihram for Hajj only until the 10th; hady is not required.",
+        "ar": "الإفراد: إحرام واحد بالحج وحده إلى العاشر، ولا يجب الهدي."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Hal ixraam (Xaj oo kaliya)",
+            "en": "One ihram (Hajj only)",
+            "ar": "إحرام واحد (حج فقط)"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Ilaa 10ka",
+            "en": "Until the 10th",
+            "ar": "إلى العاشر"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_makkah_stay",
+      "category": "hajj",
+      "title": {
+        "so": "Joogitaanka Makka",
+        "en": "Staying in Makkah",
+        "ar": "الإقامة في مكة"
+      },
+      "asset": "assets/images/hajj/makkah_stay.svg",
+      "order": 28,
+      "stepIds": [
+        "tamattu_makkah_stay"
+      ],
+      "primaryFor": [
+        "tamattu_makkah_stay"
+      ],
+      "description": {
+        "so": "Tamattuc: Cumrada kadib waxaad Makka joogtaa adigoo dhar caadi ah xiran ilaa 8da.",
+        "en": "Tamattu': after Umrah you stay in Makkah in ordinary clothes until the 8th.",
+        "ar": "التمتع: بعد العمرة تقيم في مكة بلباسك المعتاد إلى اليوم الثامن."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Hoyga Makka",
+            "en": "Lodging in Makkah",
+            "ar": "السكن في مكة"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Dhar caadi ah",
+            "en": "Ordinary clothes",
+            "ar": "اللباس المعتاد"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_mina",
+      "category": "hajj",
+      "title": {
+        "so": "Minaa",
+        "en": "Mina",
+        "ar": "منى"
+      },
+      "asset": "assets/images/hajj/mina.svg",
+      "order": 29,
+      "stepIds": [
+        "tamattu_mina8",
+        "qiran_mina8",
+        "ifrad_mina8"
+      ],
+      "primaryFor": [
+        "tamattu_mina8",
+        "qiran_mina8",
+        "ifrad_mina8"
+      ],
+      "description": {
+        "so": "Minaa (8da): teendhooyinka; shanta salaadood laga bilaabo Duhur ilaa Subax.",
+        "en": "Mina (8th): the tents; the five prayers from Dhuhr to Fajr.",
+        "ar": "منى (الثامن): الخيام، والصلوات الخمس من الظهر إلى الفجر."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Shanta salaadood",
+            "en": "The five prayers",
+            "ar": "الصلوات الخمس"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_arafah",
+      "category": "hajj",
+      "title": {
+        "so": "Carafo",
+        "en": "Arafah",
+        "ar": "عرفة"
+      },
+      "asset": "assets/images/hajj/arafah.svg",
+      "order": 30,
+      "stepIds": [
+        "tamattu_arafah",
+        "qiran_arafah",
+        "ifrad_arafah"
+      ],
+      "primaryFor": [
+        "tamattu_arafah",
+        "qiran_arafah",
+        "ifrad_arafah"
+      ],
+      "description": {
+        "so": "Carafo (9ka): istaagga iyo ducada laga bilaabo duhurka kadib ilaa qorrax dhaca. Fuulidda Buurta Raxmada waajib ma aha.",
+        "en": "Arafah (9th): standing and supplicating from after midday until sunset. Climbing the Mount of Mercy is not required.",
+        "ar": "عرفة (التاسع): الوقوف والدعاء من بعد الزوال إلى غروب الشمس، ولا يلزم صعود جبل الرحمة."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Buurta Raxmada",
+            "en": "Mount of Mercy",
+            "ar": "جبل الرحمة"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Duhurka kadib",
+            "en": "After midday",
+            "ar": "بعد الزوال"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Qorrax dhac",
+            "en": "Sunset",
+            "ar": "غروب الشمس"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:198"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_muzdalifah",
+      "category": "hajj",
+      "title": {
+        "so": "Muzdalifa",
+        "en": "Muzdalifah",
+        "ar": "مزدلفة"
+      },
+      "asset": "assets/images/hajj/muzdalifah.svg",
+      "order": 31,
+      "stepIds": [
+        "tamattu_muzdalifah",
+        "qiran_muzdalifah",
+        "ifrad_muzdalifah"
+      ],
+      "primaryFor": [
+        "tamattu_muzdalifah",
+        "qiran_muzdalifah",
+        "ifrad_muzdalifah"
+      ],
+      "description": {
+        "so": "Muzdalifa (habeenka 10ka): Maqrib iyo Cishaa, nasasho, quruuruxda halkan waa laga soo qaadan karaa.",
+        "en": "Muzdalifah (night of the 10th): Maghrib and Isha, rest; pebbles may be picked up here.",
+        "ar": "مزدلفة (ليلة العاشر): المغرب والعشاء، والمبيت، ويجوز التقاط الحصى منها."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Maqrib iyo Cishaa",
+            "en": "Maghrib and Isha",
+            "ar": "المغرب والعشاء"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Nasasho",
+            "en": "Rest",
+            "ar": "المبيت"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Quruurux",
+            "en": "Pebbles",
+            "ar": "الحصى"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:198"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_pebbles",
+      "category": "hajj",
+      "title": {
+        "so": "Quruuruxda",
+        "en": "Pebbles",
+        "ar": "الحصى"
+      },
+      "asset": "assets/images/hajj/pebbles.svg",
+      "order": 32,
+      "stepIds": [
+        "tamattu_muzdalifah",
+        "qiran_muzdalifah",
+        "ifrad_muzdalifah",
+        "tamattu_aqabah",
+        "qiran_aqabah",
+        "ifrad_aqabah",
+        "tamattu_mina11",
+        "qiran_mina11",
+        "ifrad_mina11",
+        "tamattu_day12",
+        "qiran_day12",
+        "ifrad_day12",
+        "tamattu_day13",
+        "qiran_day13",
+        "ifrad_day13"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Quruuruxda: toddoba jamrad kasta mar kasta, yaryar sida xabbad digir ah, faraha la qabto.",
+        "en": "Pebbles: seven for each jamrah each time, small like a chickpea, held between the fingers.",
+        "ar": "الحصى: سبع لكل جمرة في كل مرة، صغيرة كحبة الحمّص، تُمسك بين الأصابع."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Toddoba quruurux",
+            "en": "Seven pebbles",
+            "ar": "سبع حصيات"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Cabbirka xabbad digir",
+            "en": "Chickpea size",
+            "ar": "بحجم حبة الحمّص"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_hady",
+      "category": "hajj",
+      "title": {
+        "so": "Hadyiga",
+        "en": "Hady",
+        "ar": "الهدي"
+      },
+      "asset": "assets/images/hajj/hady.svg",
+      "order": 33,
+      "stepIds": [
+        "tamattu_hady",
+        "qiran_hady",
+        "ifrad_sacrifice"
+      ],
+      "primaryFor": [
+        "tamattu_hady",
+        "qiran_hady",
+        "ifrad_sacrifice"
+      ],
+      "description": {
+        "so": "Hadyi: xoolo la gowraco Maalinta Nafaha ama maalmaha Tashriiqa.",
+        "en": "Hady: an animal slaughtered on the Day of Sacrifice or the days of Tashreeq.",
+        "ar": "الهدي: ذبيحة تُذبح يوم النحر أو أيام التشريق."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Xoolaha hadyiga",
+            "en": "The sacrificial animal",
+            "ar": "الذبيحة"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "10ka ilaa 13ka",
+            "en": "10th to 13th",
+            "ar": "من العاشر إلى الثالث عشر"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:196",
+        "q:22:28"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_farewell_tawaf",
+      "category": "hajj",
+      "title": {
+        "so": "Dawaafka macsalaamaynta",
+        "en": "Farewell tawaf",
+        "ar": "طواف الوداع"
+      },
+      "asset": "assets/images/hajj/farewell_tawaf.svg",
+      "order": 34,
+      "stepIds": [
+        "tamattu_farewell",
+        "qiran_farewell",
+        "ifrad_farewell"
+      ],
+      "primaryFor": [
+        "tamattu_farewell",
+        "qiran_farewell",
+        "ifrad_farewell"
+      ],
+      "description": {
+        "so": "Dawaafka Macsalaamaynta: waa shaqada ugu dambeysa ka hor intaadan Makka ka bixin.",
+        "en": "Farewell tawaf: the last act before leaving Makkah.",
+        "ar": "طواف الوداع: آخر ما يفعله الحاج قبل مغادرة مكة."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Ka bixidda Makka",
+            "en": "Leaving Makkah",
+            "ar": "مغادرة مكة"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_cm_ihram_men",
+      "category": "common_mistake",
+      "title": {
+        "so": "Dharka ixraamka ragga: sax iyo khalad",
+        "en": "Ihram clothing for men: correct and incorrect",
+        "ar": "لباس إحرام الرجل: صحيح وخطأ"
+      },
+      "asset": "assets/images/common_mistakes/ihram_men_clothing.svg",
+      "order": 35,
+      "stepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Ragga: labada maro ee ixraamka (sax) iyo dhar la tolay oo jirka qaabeeya (khalad).",
+        "en": "Men: the two ihram cloths (correct) and sewn, body-shaped clothes (incorrect).",
+        "ar": "الرجال: قطعتا الإحرام (صحيح)، والمخيط المفصَّل على البدن (خطأ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Izaar iyo ridaa’",
+            "en": "Izar and rida",
+            "ar": "إزار ورداء"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Shaati iyo surwaal la tolay",
+            "en": "Sewn shirt and trousers",
+            "ar": "قميص وسراويل مخيطة"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:bukhari:1542"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_cm_tawaf_direction",
+      "category": "common_mistake",
+      "title": {
+        "so": "Jihada dawaafka: sax iyo khalad",
+        "en": "Tawaf direction: correct and incorrect",
+        "ar": "اتجاه الطواف: صحيح وخطأ"
+      },
+      "asset": "assets/images/common_mistakes/tawaf_direction.svg",
+      "order": 36,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Dawaaf ka soo horjeeda saacadda oo Kacbadu bidix tahay (sax) iyo dawaaf la socda saacadda (khalad).",
+        "en": "Tawaf counter-clockwise with the Kaaba on the left (correct) and clockwise (incorrect).",
+        "ar": "الطواف عكس عقارب الساعة والكعبة عن اليسار (صحيح)، ومع عقارب الساعة (خطأ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Kacbada bidixda",
+            "en": "Kaaba on the left",
+            "ar": "الكعبة عن اليسار"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Kacbada midigta",
+            "en": "Kaaba on the right",
+            "ar": "الكعبة عن اليمين"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:22:29"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_cm_tawaf_route",
+      "category": "common_mistake",
+      "title": {
+        "so": "Xijirka: sax iyo khalad",
+        "en": "The Hijr: correct and incorrect",
+        "ar": "الحِجر: صحيح وخطأ"
+      },
+      "asset": "assets/images/common_mistakes/tawaf_route_hijr.svg",
+      "order": 37,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Ka wareegid Xijir Ismaaciil dibeddiisa (sax) iyo marid u dhexeysa Xijirka iyo Kacbada (khalad).",
+        "en": "Going round outside Hijr Ismail (correct) and passing between the Hijr and the Kaaba (incorrect).",
+        "ar": "الطواف من وراء حِجر إسماعيل (صحيح)، والمرور بين الحِجر والكعبة (خطأ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Xijirka dibeddiisa",
+            "en": "Outside the Hijr",
+            "ar": "من وراء الحِجر"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Gudaha Xijirka",
+            "en": "Inside the Hijr",
+            "ar": "من داخل الحِجر"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:22:29"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_cm_tawaf_count",
+      "category": "common_mistake",
+      "title": {
+        "so": "Tirinta dawaafka: sax iyo khalad",
+        "en": "Counting tawaf: correct and incorrect",
+        "ar": "عدّ الطواف: صحيح وخطأ"
+      },
+      "asset": "assets/images/common_mistakes/tawaf_count.svg",
+      "order": 38,
+      "stepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "qiran_qudum",
+        "ifrad_qudum",
+        "tamattu_ifadah",
+        "qiran_ifadah",
+        "ifrad_ifadah"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Wareeg kasta wuxuu ka bilaabmaa kuna dhammaadaa xariiqda Dhagaxa Madow (sax); meel kale ka bilaabid (khalad).",
+        "en": "Each round starts and ends at the Black Stone line (correct); starting elsewhere (incorrect).",
+        "ar": "يبدأ كل شوط وينتهي عند خط الحجر الأسود (صحيح)، والبدء من غيره (خطأ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Ka bilow Dhagaxa Madow",
+            "en": "Start at the Black Stone",
+            "ar": "البدء من الحجر الأسود"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Ka bilaabid meel kale",
+            "en": "Starting elsewhere",
+            "ar": "البدء من غيره"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [
+        "mis_umrah_tawaf_count"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_cm_sai_count",
+      "category": "common_mistake",
+      "title": {
+        "so": "Tirinta saciga: sax iyo khalad",
+        "en": "Counting sa'i: correct and incorrect",
+        "ar": "عدّ السعي: صحيح وخطأ"
+      },
+      "asset": "assets/images/common_mistakes/sai_count.svg",
+      "order": 39,
+      "stepIds": [
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "qiran_sai_early",
+        "ifrad_sai_early",
+        "tamattu_sai_hajj",
+        "qiran_sai_late",
+        "ifrad_sai_late"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Safa ilaa Marwa waa hal socod, ka soo noqoshaduna waa mid kale (sax); tegid iyo soo noqosho in hal la tiriyo (khalad).",
+        "en": "Safa to Marwah is one passage and the return is another (correct); counting the round trip as one (incorrect).",
+        "ar": "من الصفا إلى المروة شوط والرجوع شوط آخر (صحيح)، وعدّ الذهاب والإياب شوطًا واحدًا (خطأ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Hal jiho = hal socod",
+            "en": "One way = one passage",
+            "ar": "الاتجاه الواحد = شوط"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Tag iyo soo noqo = hal",
+            "en": "Round trip = one",
+            "ar": "ذهاب وإياب = شوط"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "q:2:158"
+      ],
+      "mistakeIds": [
+        "mis_umrah_sai_count"
+      ],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_cm_jamarat",
+      "category": "common_mistake",
+      "title": {
+        "so": "Tuurista: sax iyo khalad",
+        "en": "Stoning: correct and incorrect",
+        "ar": "الرمي: صحيح وخطأ"
+      },
+      "asset": "assets/images/common_mistakes/jamarat_throws.svg",
+      "order": 40,
+      "stepIds": [
+        "tamattu_aqabah",
+        "qiran_aqabah",
+        "ifrad_aqabah",
+        "tamattu_mina11",
+        "qiran_mina11",
+        "ifrad_mina11",
+        "tamattu_day12",
+        "qiran_day12",
+        "ifrad_day12",
+        "tamattu_day13",
+        "qiran_day13",
+        "ifrad_day13"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Toddoba tuur oo kala gooni ah (sax); toddobada mar wada tuurid, taas oo hal tuur lagu tiriyo (khalad).",
+        "en": "Seven separate throws (correct); throwing all seven at once, which counts as one throw (incorrect).",
+        "ar": "سبع رميات متفرقة (صحيح)، ورمي السبع دفعة واحدة وتُحسب رمية واحدة (خطأ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Toddoba tuur oo kala gooni ah",
+            "en": "Seven separate throws",
+            "ar": "سبع رميات متفرقة"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Mar keliya oo dhammaan",
+            "en": "All at once",
+            "ar": "دفعة واحدة"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_cm_hair_women",
+      "category": "common_mistake",
+      "title": {
+        "so": "Timaha haweenka: sax iyo khalad",
+        "en": "Hair for women: correct and incorrect",
+        "ar": "شعر المرأة: صحيح وخطأ"
+      },
+      "asset": "assets/images/common_mistakes/hair_women.svg",
+      "order": 41,
+      "stepIds": [
+        "umrah_hair",
+        "tamattu_umrah_hair",
+        "tamattu_hair10",
+        "qiran_hair10",
+        "ifrad_hair10"
+      ],
+      "primaryFor": [],
+      "description": {
+        "so": "Haweenku timaha way gaabiyaan (sax); haweenku madaxa ma xiiraan (khalad).",
+        "en": "Women shorten their hair (correct); women do not shave the head (incorrect).",
+        "ar": "تقصّر المرأة شعرها (صحيح)، ولا تحلق المرأة رأسها (خطأ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Gaabin",
+            "en": "Shorten",
+            "ar": "التقصير"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Xiirid",
+            "en": "Shaving",
+            "ar": "الحلق"
+          }
+        }
+      ],
+      "evidenceIds": [
+        "h:abu_dawud:1985"
+      ],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          }
+        ]
+      }
+    }
+  ]
+}

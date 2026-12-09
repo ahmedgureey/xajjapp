@@ -1023,5 +1023,25 @@
   "backToGuides": "Ku noqo hagayaasha",
   "@backToGuides": {
     "description": "Button back to the guides hub."
+  },
+  "illustrationEnlarge": "Taabo si aad u weynayso sawirka",
+  "@illustrationEnlarge": {
+    "description": "Accessibility hint on an illustration that opens full screen."
+  },
+  "illustrationCorrect": "Sax",
+  "@illustrationCorrect": {
+    "description": "Legend word for the correct panel of a comparison."
+  },
+  "illustrationIncorrect": "Khalad",
+  "@illustrationIncorrect": {
+    "description": "Legend word for the incorrect panel of a comparison."
+  },
+  "illustrationDraftNote": "Sawirkan waa qabyo; culimo iyo khubaro weli ma hubin.",
+  "@illustrationDraftNote": {
+    "description": "Note in the full-screen viewer while an illustration is not approved."
+  },
+  "sectionIllustrations": "Sawirro waxbarasho",
+  "@sectionIllustrations": {
+    "description": "Section header for a step's other illustrations."
   }
 }

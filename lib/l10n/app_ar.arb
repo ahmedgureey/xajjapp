@@ -191,5 +191,10 @@
   "umrahCompleteBody": "أتممت خطوات العمرة في هذا الدليل.",
   "umrahCompleteSteps": "الخطوات التي أتممتها",
   "umrahCompleteDoubt": "إن شككت في خطوة أو تركتها أو وقع منك خطأ فاسأل عالمًا مؤهلًا. وتجد هنا إرشادات الأخطاء والحالات الخاصة.",
-  "backToGuides": "العودة إلى الأدلة"
+  "backToGuides": "العودة إلى الأدلة",
+  "illustrationEnlarge": "اضغط لتكبير الرسم",
+  "illustrationCorrect": "صحيح",
+  "illustrationIncorrect": "خطأ",
+  "illustrationDraftNote": "هذا الرسم مسودة لم يراجعها العلماء والمختصون بعد.",
+  "sectionIllustrations": "رسوم تعليمية"
 }

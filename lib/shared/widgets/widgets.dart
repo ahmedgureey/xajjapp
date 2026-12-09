@@ -21,6 +21,7 @@ export 'evidence_view.dart';
 export 'feature_tile.dart';
 export 'filter_chips.dart';
 export 'illustration_container.dart';
+export 'illustration_view.dart';
 export 'info_note.dart';
 export 'instruction_card.dart';
 export 'kaaba_icon.dart';

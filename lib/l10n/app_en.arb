@@ -191,5 +191,10 @@
   "umrahCompleteBody": "You have gone through all the steps of Umrah in this guide.",
   "umrahCompleteSteps": "Steps you completed",
   "umrahCompleteDoubt": "If you are unsure about a step, missed one, or made a mistake, ask a qualified scholar. Guidance on mistakes and special circumstances is linked here.",
-  "backToGuides": "Back to guides"
+  "backToGuides": "Back to guides",
+  "illustrationEnlarge": "Tap to enlarge the illustration",
+  "illustrationCorrect": "Correct",
+  "illustrationIncorrect": "Incorrect",
+  "illustrationDraftNote": "This illustration is a draft; it has not yet been checked by scholars and experts.",
+  "sectionIllustrations": "Educational illustrations"
 }

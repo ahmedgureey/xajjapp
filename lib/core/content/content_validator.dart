@@ -92,6 +92,7 @@ class ContentValidator {
     _evidence();
     _translations();
     _rulings();
+    _illustrations();
     _reviewers();
     for (final ReviewedItem i in items) {
       _review(i);
@@ -537,6 +538,53 @@ class ContentValidator {
     }
   }
 
+  // ------------------------------------------------- C03, C04, C05 (art)
+
+  static final RegExp _imageFile = RegExp(r'\.(svg|webp|png)$');
+
+  /// Illustrations: a bundled asset in the folder of its category, known
+  /// steps, evidence and mistakes, and a description in every language.
+  void _illustrations() {
+    const String file = ContentFiles.illustrations;
+    final Map<String, GuideStep> steps = bundle.steps;
+    for (final Illustration i in bundle.illustrations.values) {
+      void bad(String message) =>
+          _add(IssueCode.invalidValue, file, i.id, message);
+      final String? folder = IllustrationCategory.folders[i.category];
+      if (folder == null) {
+        bad('unknown category "${i.category}"');
+      } else if (!i.asset.startsWith('assets/images/$folder/')) {
+        bad('asset must be under assets/images/$folder/');
+      }
+      if (!_imageFile.hasMatch(i.asset)) bad('asset must be svg, webp or png');
+      if (i.asset.contains('://')) bad('remote images are not allowed');
+      if (i.stepIds.isEmpty) bad('no stepIds');
+      for (final String s in i.stepIds) {
+        _ref(file, i.id, 'stepIds', s, steps.containsKey);
+      }
+      for (final String s in i.primaryFor) {
+        if (!i.stepIds.contains(s)) bad('primaryFor "$s" is not in stepIds');
+      }
+      for (final String e in i.evidenceIds) {
+        _ref(file, i.id, 'evidenceIds', e, bundle.evidence.containsKey);
+      }
+      for (final String m in i.mistakeIds) {
+        _ref(file, i.id, 'mistakeIds', m, bundle.mistakes.containsKey);
+      }
+      for (final String l in ContentLocales.all) {
+        if (!i.description.has(l)) {
+          _add(
+            IssueCode.missingTranslation,
+            file,
+            i.id,
+            'description has no "$l" text',
+            error: _strict(i.review),
+          );
+        }
+      }
+    }
+  }
+
   // --------------------------------------------------------------- C11
 
   void _reviewers() {
@@ -751,6 +799,9 @@ List<ReviewedItem> reviewedItems(ContentBundle b) {
   }
   for (final SpecialCircumstance c in b.circumstances.values) {
     add(ContentFiles.circumstances, c.id, 'circumstance', c.review);
+  }
+  for (final Illustration i in b.illustrations.values) {
+    add(ContentFiles.illustrations, i.id, 'illustration', i.review);
   }
   return out;
 }

@@ -47,26 +47,45 @@ class IllustrationContainer extends StatelessWidget {
                 border: Border.all(color: p.border),
                 borderRadius: AppRadius.lgAll,
               ),
-              child: AspectRatio(
-                aspectRatio: aspectRatio,
-                child: Stack(
-                  children: [
-                    Positioned.fill(
-                      child: Directionality(
-                        textDirection: TextDirection.ltr,
-                        child: ExcludeSemantics(
-                          child: child ?? _Placeholder(text: placeholderText),
-                        ),
-                      ),
-                    ),
-                    if (!approved)
-                      const PositionedDirectional(
-                        top: AppSpacing.xs,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  // Over a drawing the label sits above it, so it never
+                  // covers a marker (e.g. the tick of a comparison).
+                  if (!approved && child != null)
+                    const Padding(
+                      padding: EdgeInsetsDirectional.only(
                         start: AppSpacing.xs,
+                        top: AppSpacing.xs,
+                      ),
+                      child: Align(
+                        alignment: AlignmentDirectional.centerStart,
                         child: ReviewStatusLabel(),
                       ),
-                  ],
-                ),
+                    ),
+                  AspectRatio(
+                    aspectRatio: aspectRatio,
+                    child: Stack(
+                      children: [
+                        Positioned.fill(
+                          child: Directionality(
+                            textDirection: TextDirection.ltr,
+                            child: ExcludeSemantics(
+                              child:
+                                  child ?? _Placeholder(text: placeholderText),
+                            ),
+                          ),
+                        ),
+                        if (!approved && child == null)
+                          const PositionedDirectional(
+                            top: AppSpacing.xs,
+                            start: AppSpacing.xs,
+                            child: ReviewStatusLabel(),
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
               ),
             ),
           ),

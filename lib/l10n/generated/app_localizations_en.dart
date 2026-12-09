@@ -802,4 +802,20 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get backToGuides => 'Back to guides';
+
+  @override
+  String get illustrationEnlarge => 'Tap to enlarge the illustration';
+
+  @override
+  String get illustrationCorrect => 'Correct';
+
+  @override
+  String get illustrationIncorrect => 'Incorrect';
+
+  @override
+  String get illustrationDraftNote =>
+      'This illustration is a draft; it has not yet been checked by scholars and experts.';
+
+  @override
+  String get sectionIllustrations => 'Educational illustrations';
 }

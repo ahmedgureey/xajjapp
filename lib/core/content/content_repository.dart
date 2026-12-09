@@ -137,6 +137,21 @@ class ContentSnapshot {
     return s == null ? null : (ritual, s);
   }
 
+  /// Illustrations of a step that may be shown: the one marked primary for
+  /// the step first, then the others in file order.
+  List<Illustration> illustrationsForStep(String stepId) {
+    final List<Illustration> list = [
+      for (final Illustration i in bundle.illustrations.values)
+        if (i.stepIds.contains(stepId) && isVisible(i.id, i.review)) i,
+    ];
+    int rank(Illustration i) => i.primaryFor.contains(stepId) ? 0 : 1;
+    list.sort((a, b) {
+      final int r = rank(a).compareTo(rank(b));
+      return r != 0 ? r : a.order.compareTo(b.order);
+    });
+    return list;
+  }
+
   List<Mistake> mistakesForStep(String stepId) => [
     for (final Mistake m in bundle.mistakes.values)
       if (m.stepIds.contains(stepId) && isVisible(m.id, m.review)) m,

@@ -806,4 +806,20 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get backToGuides => 'Ku noqo hagayaasha';
+
+  @override
+  String get illustrationEnlarge => 'Taabo si aad u weynayso sawirka';
+
+  @override
+  String get illustrationCorrect => 'Sax';
+
+  @override
+  String get illustrationIncorrect => 'Khalad';
+
+  @override
+  String get illustrationDraftNote =>
+      'Sawirkan waa qabyo; culimo iyo khubaro weli ma hubin.';
+
+  @override
+  String get sectionIllustrations => 'Sawirro waxbarasho';
 }

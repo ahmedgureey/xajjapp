@@ -1251,6 +1251,36 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Ku noqo hagayaasha'**
   String get backToGuides;
+
+  /// Accessibility hint on an illustration that opens full screen.
+  ///
+  /// In so, this message translates to:
+  /// **'Taabo si aad u weynayso sawirka'**
+  String get illustrationEnlarge;
+
+  /// Legend word for the correct panel of a comparison.
+  ///
+  /// In so, this message translates to:
+  /// **'Sax'**
+  String get illustrationCorrect;
+
+  /// Legend word for the incorrect panel of a comparison.
+  ///
+  /// In so, this message translates to:
+  /// **'Khalad'**
+  String get illustrationIncorrect;
+
+  /// Note in the full-screen viewer while an illustration is not approved.
+  ///
+  /// In so, this message translates to:
+  /// **'Sawirkan waa qabyo; culimo iyo khubaro weli ma hubin.'**
+  String get illustrationDraftNote;
+
+  /// Section header for a step's other illustrations.
+  ///
+  /// In so, this message translates to:
+  /// **'Sawirro waxbarasho'**
+  String get sectionIllustrations;
 }
 
 class _AppLocalizationsDelegate

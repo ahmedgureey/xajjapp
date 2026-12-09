@@ -812,4 +812,20 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get backToGuides => 'العودة إلى الأدلة';
+
+  @override
+  String get illustrationEnlarge => 'اضغط لتكبير الرسم';
+
+  @override
+  String get illustrationCorrect => 'صحيح';
+
+  @override
+  String get illustrationIncorrect => 'خطأ';
+
+  @override
+  String get illustrationDraftNote =>
+      'هذا الرسم مسودة لم يراجعها العلماء والمختصون بعد.';
+
+  @override
+  String get sectionIllustrations => 'رسوم تعليمية';
 }

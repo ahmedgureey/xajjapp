@@ -65,6 +65,9 @@ class GuideStepPage extends StatelessWidget {
             'sai_counter' => (AppRoutes.saiCounter, l10n.screenSaiCounter),
             _ => null,
           };
+    final List<Illustration> illustrations = content.illustrationsForStep(
+      step.id,
+    );
     final List<Dua> duas = [
       for (final String id in step.duaIds) ?content.dua(id),
     ];
@@ -121,15 +124,23 @@ class GuideStepPage extends StatelessWidget {
         ],
         const SizedBox(height: AppSpacing.md),
         // Not mirrored in Arabic: ritual directions must stay as they are.
-        Directionality(
-          textDirection: TextDirection.ltr,
-          child: IllustrationContainer(
-            semanticLabel: l10n.illustrationPlaceholderLabel(title),
-            approved: false,
-            placeholderText: l10n.illustrationPending,
-            aspectRatio: 16 / 9,
+        if (illustrations.isEmpty)
+          Directionality(
+            textDirection: TextDirection.ltr,
+            child: IllustrationContainer(
+              key: const ValueKey('step-illustration-pending'),
+              semanticLabel: l10n.illustrationPlaceholderLabel(title),
+              approved: false,
+              placeholderText: l10n.illustrationPending,
+              aspectRatio: 16 / 9,
+            ),
+          )
+        else
+          IllustrationView(
+            illustration: illustrations.first,
+            content: content,
+            title: title,
           ),
-        ),
         SectionHeader(title: l10n.howToDoIt),
         if (instructions.isEmpty && actions.isEmpty)
           const PendingSection()
@@ -156,6 +167,13 @@ class GuideStepPage extends StatelessWidget {
               onTap: () => context.push(counter.$1),
             ),
           ],
+        ],
+        if (illustrations.length > 1) ...[
+          SectionHeader(title: l10n.sectionIllustrations),
+          IllustrationGrid(
+            illustrations: illustrations.skip(1).toList(),
+            content: content,
+          ),
         ],
         SectionHeader(title: l10n.sectionDuas),
         if (duas.isEmpty)
