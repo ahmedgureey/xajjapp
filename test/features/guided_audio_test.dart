@@ -10,6 +10,7 @@ import 'package:xajjapp/core/content/content_repository.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/state/bookmarks_controller.dart';
+import 'package:xajjapp/core/state/counter_controller.dart';
 import 'package:xajjapp/core/state/guide_session_controller.dart';
 import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
@@ -100,6 +101,7 @@ Future<(AppServices, FakeAudioEngine)> _pump(WidgetTester tester) async {
     bookmarks: BookmarksController(store)..load(),
     audio: AudioController(() => engine),
     guide: GuideSessionController(store)..load(),
+    counters: CounterController(store)..load(),
   );
   await preloadContent(tester, services);
   await tester.pumpWidget(

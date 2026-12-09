@@ -45,6 +45,12 @@ GoRouterRedirect _only(String param, List<String> allowed) =>
     (_, state) =>
         allowed.contains(state.pathParameters[param]) ? null : '/not-found';
 
+/// A known ritual from the `ritual` query parameter, else null.
+String? _ritualParam(GoRouterState s) {
+  final String? r = s.uri.queryParameters['ritual'];
+  return AppRoutes.guidedRituals.contains(r) ? r : null;
+}
+
 /// Builds the router. Create it once (not inside `build`).
 ///
 /// [includeDevRoutes] defaults to "not a release build", so the design
@@ -193,8 +199,25 @@ GoRouter createAppRouter({
         path: AppRoutes.tools,
         builder: (_, _) => const ToolsHubScreen(),
         routes: [
-          GoRoute(path: 'tawaf', builder: (_, _) => const TawafCounterScreen()),
-          GoRoute(path: 'sai', builder: (_, _) => const SaiCounterScreen()),
+          // Query: step=<stepId> | ritual=<ritual> | practice=1 | choose=1.
+          GoRoute(
+            path: 'tawaf',
+            builder: (_, s) => TawafCounterScreen(
+              stepId: s.uri.queryParameters['step'],
+              ritual: _ritualParam(s),
+              practice: s.uri.queryParameters['practice'] == '1',
+              choose: s.uri.queryParameters['choose'] == '1',
+            ),
+          ),
+          GoRoute(
+            path: 'sai',
+            builder: (_, s) => SaiCounterScreen(
+              stepId: s.uri.queryParameters['step'],
+              ritual: _ritualParam(s),
+              practice: s.uri.queryParameters['practice'] == '1',
+              choose: s.uri.queryParameters['choose'] == '1',
+            ),
+          ),
           GoRoute(
             path: 'checklist',
             builder: (_, _) => const ChecklistScreen(),

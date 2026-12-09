@@ -137,8 +137,8 @@ Full-screen routes
 | S16 | Dua list | `/duas/c/:category` | Dua cards with origin tag (ma'thur / general) and audio icon | DuaCard (compact) | FR-DUA-02/03 |
 | S17 | Dua detail | `/dua/:id` | Large Arabic, transliteration, translation, when, how many times, source, audio player, repeat | DuaCard, AudioPlayerBar | FR-DUA-02/04 |
 | S18 | Tools hub | `/tools` | Tawaf counter, Sa'i counter, Checklist, My progress, Emergency info | NavTile | — |
-| S19 | Tawaf counter | `/tools/tawaf` | Big round tap area, "Round 3 of 7", undo, reset, help (unsure of count), link to the dua between the corners | CounterDial | FR-CNT |
-| S20 | Sa'i counter | `/tools/sai` | As S19 plus the direction: "Lap 3: Safa → Marwa" with a schematic | CounterDial | FR-CNT-02 |
+| S19 | Tawaf counter | `/tools/tawaf?step=<id>` · `?practice=1` · `?ritual=<id>` · `?choose=1` | Tawaf/Sa'i tabs, session line with Change, ring "3 / 7", large +, −, Undo, Reset (confirmed), Black Stone start/end, ill_tawaf_top_view, unsure-of-count link, explicit "mark step" in a guide. No per-circuit dua. S19c chooses the step when none is known | CounterRing | FR-CNT |
+| S20 | Sa'i counter | `/tools/sai` (same query) | As S19 plus the direction: "Passage 3: Safa → Marwah", position, Safa–Marwah track (never mirrored), 7 passage chips, ill_sai_passages. S20c chooses the step | CounterRing, SaiTrack | FR-CNT-02 |
 | S21 | Travel checklist | `/tools/checklist` | Categories, big checkboxes, progress "18 / 42", add your own item | ChecklistTile | FR-PRG-03 |
 | S21b | Add/edit item | `/tools/checklist/edit/:id?` | Text field, category; delete | form | FR-PRG-04 |
 | S22 | My progress | `/tools/progress` | For each ritual: done / skipped / remaining, with checkmarks; reset | StepCard | FR-PRG-01 |

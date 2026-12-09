@@ -5,11 +5,13 @@ import '../../../core/content/content_models.dart';
 import '../../../core/content/content_repository.dart';
 import '../../../core/content/content_types.dart';
 import '../../../core/state/app_scope.dart';
+import '../../../core/state/counter_controller.dart';
 import '../../../core/state/guide_session_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../../counters/counter_steps.dart';
 
 /// S10 for a guide step (Umrah or one Hajj type), from the content files:
 /// title and position, day and place, illustration area, instructions,
@@ -56,17 +58,17 @@ class GuideStepPage extends StatelessWidget {
     ];
     final StepRuling? ruling = content.rulingForStep(step.id);
     final List<Mistake> mistakes = content.mistakesForStep(step.id);
-    // Umrah tawaf and sa'i link to their counters (tools tab).
-    final (String, String)? counter = ritual != 'umrah'
+    // Counted steps offer a practice counter: Learning Mode never
+    // touches a real counter session (Phase 13).
+    final CounterType? counterType = CounterSteps.typeOf(step);
+    final (String, String)? counter = counterType == null
         ? null
-        : switch (step.icon) {
-            'tawaf_counter' => (
-              AppRoutes.tawafCounter,
-              l10n.screenTawafCounter,
-            ),
-            'sai_counter' => (AppRoutes.saiCounter, l10n.screenSaiCounter),
-            _ => null,
-          };
+        : (
+            CounterSteps.routeFor(CounterRef.practice(counterType)),
+            counterType == CounterType.tawaf
+                ? l10n.screenTawafCounter
+                : l10n.screenSaiCounter,
+          );
     final List<Illustration> illustrations = content.illustrationsForStep(
       step.id,
     );
@@ -164,8 +166,14 @@ class GuideStepPage extends StatelessWidget {
             const SizedBox(height: AppSpacing.xs),
             AppListCard(
               key: const ValueKey('step-counter'),
-              leading: SvgIconBadge(step.icon!),
-              title: counter.$2,
+              leading: SvgIconBadge(
+                counterType == CounterType.tawaf
+                    ? 'tawaf_counter'
+                    : 'sai_counter',
+              ),
+              title: l10n.counterPracticeOpen,
+              subtitle: counter.$2,
+              description: l10n.counterPractice,
               onTap: () => context.push(counter.$1),
             ),
           ],

@@ -1148,4 +1148,172 @@ class AppLocalizationsEn extends AppLocalizations {
   String guidedTypeSummary(String summary, int count) {
     return '$summary · $count steps';
   }
+
+  @override
+  String get counterPractice => 'Practice — not saved';
+
+  @override
+  String get counterPracticeOpen => 'Practise with the counter';
+
+  @override
+  String get counterPracticeNote =>
+      'This is practice. The count is not saved and does not affect your real counts or your guide.';
+
+  @override
+  String get counterChange => 'Change';
+
+  @override
+  String get counterChooseTitle => 'Choose what to count';
+
+  @override
+  String get counterChooseIntro =>
+      'Each count belongs to its own step and never changes another.';
+
+  @override
+  String get counterChooseEmpty =>
+      'No steps with a counter are available in this version yet. You can use practice.';
+
+  @override
+  String get counterNotStarted => 'Not started';
+
+  @override
+  String get counterCompleteShort => 'Complete';
+
+  @override
+  String counterFraction(int count, int total) {
+    return '$count / $total';
+  }
+
+  @override
+  String counterStepLine(String ritual, String step) {
+    return '$ritual · $step';
+  }
+
+  @override
+  String counterResumeNote(int count, int total) {
+    return 'This count is unfinished ($count / $total). Continue from here, or start over.';
+  }
+
+  @override
+  String get counterResetTitle => 'Start the count again?';
+
+  @override
+  String counterResetBody(int count, int total) {
+    return 'The current count ($count / $total) will go back to 0.';
+  }
+
+  @override
+  String get counterUndo => 'Undo';
+
+  @override
+  String get counterTawafInstruction =>
+      'Tap + only after you finish a full circuit: from the Black Stone until you reach it again.';
+
+  @override
+  String get counterTawafStartEnd =>
+      'Each circuit starts and ends at the Black Stone.';
+
+  @override
+  String get counterTawafDirection =>
+      'The Kaaba stays on your left (anticlockwise).';
+
+  @override
+  String saiPlace(String place) {
+    String _temp0 = intl.Intl.selectLogic(place, {
+      'safa': 'Safa',
+      'marwah': 'Marwah',
+      'other': '-',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String counterSaiInstruction(String place) {
+    return 'Tap + when you reach $place.';
+  }
+
+  @override
+  String counterSaiPassage(int number, String from, String to) {
+    return 'Passage $number: $from → $to';
+  }
+
+  @override
+  String counterSaiAt(String place) {
+    return 'You are now at $place';
+  }
+
+  @override
+  String get counterSaiOneWay =>
+      'Each passage is one way: Safa → Marwah is one passage, Marwah → Safa is another.';
+
+  @override
+  String get counterSaiStart => 'Sa\'i starts at Safa.';
+
+  @override
+  String passagesLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count passages left',
+      one: '1 passage left',
+      zero: 'No passages left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get counterIncreaseSai => 'Add one passage';
+
+  @override
+  String get counterDecreaseSai => 'Remove one passage';
+
+  @override
+  String get counterTawafDone => 'All seven circuits are counted.';
+
+  @override
+  String get counterSaiDone =>
+      'All seven passages are counted. You finished at Marwah.';
+
+  @override
+  String get counterNoValidity =>
+      'The counter only helps you count. It does not confirm that the rite is valid or accepted.';
+
+  @override
+  String get counterIgnoredTap =>
+      'A quick second tap was ignored so nothing is counted twice.';
+
+  @override
+  String get counterUnsure => 'Unsure of the count?';
+
+  @override
+  String get counterBackToGuide => 'Back to the guide';
+
+  @override
+  String get counterStepMarked =>
+      'This step is marked as completed in your guide.';
+
+  @override
+  String get counterMarkHint =>
+      'Reaching 7 does not mark the step. You decide.';
+
+  @override
+  String get counterFeedback => 'Tap feedback';
+
+  @override
+  String get counterVibrate => 'Vibration';
+
+  @override
+  String get counterSound => 'Sound';
+
+  @override
+  String get counterSoundHint => 'Off by default.';
+
+  @override
+  String get counterOpen => 'Open the counter';
+
+  @override
+  String get screenSaiCounterShort => 'Sa\'i';
+
+  @override
+  String get screenTawafCounterShort => 'Tawaf';
 }

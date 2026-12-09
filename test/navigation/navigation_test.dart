@@ -108,8 +108,9 @@ void main() {
   testWidgets('counters open full screen', (tester) async {
     await pumpApp(tester, initialLocation: AppRoutes.tawafCounter);
 
-    expect(_screen('S19'), findsOneWidget);
-    expect(find.byKey(const ValueKey('pending-feature')), findsOneWidget);
+    // Nothing open yet: the counter first asks which step to count.
+    expect(_screen('S19c'), findsOneWidget);
+    expect(find.byKey(const ValueKey('pending-feature')), findsNothing);
     expect(find.byType(NavigationBar), findsNothing);
   });
 

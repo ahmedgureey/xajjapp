@@ -1163,4 +1163,171 @@ class AppLocalizationsAr extends AppLocalizations {
   String guidedTypeSummary(String summary, int count) {
     return '$summary · $count خطوة';
   }
+
+  @override
+  String get counterPractice => 'تدريب — لا يُحفظ';
+
+  @override
+  String get counterPracticeOpen => 'تدرّب على العدّاد';
+
+  @override
+  String get counterPracticeNote =>
+      'هذا تدريب. لا يُحفظ العدّ ولا يؤثر في عدّك الحقيقي أو دليلك.';
+
+  @override
+  String get counterChange => 'تغيير';
+
+  @override
+  String get counterChooseTitle => 'اختر ما تعدّه';
+
+  @override
+  String get counterChooseIntro => 'لكل عدّ خطوته الخاصة، ولا يغيّر عدًّا آخر.';
+
+  @override
+  String get counterChooseEmpty =>
+      'لا توجد بعدُ خطوات بعدّاد في هذا الإصدار. يمكنك استخدام التدريب.';
+
+  @override
+  String get counterNotStarted => 'لم يبدأ';
+
+  @override
+  String get counterCompleteShort => 'مكتمل';
+
+  @override
+  String counterFraction(int count, int total) {
+    return '$count / $total';
+  }
+
+  @override
+  String counterStepLine(String ritual, String step) {
+    return '$ritual · $step';
+  }
+
+  @override
+  String counterResumeNote(int count, int total) {
+    return 'هذا العدّ غير مكتمل ($count / $total). تابع من هنا أو ابدأ من جديد.';
+  }
+
+  @override
+  String get counterResetTitle => 'إعادة العدّ من البداية؟';
+
+  @override
+  String counterResetBody(int count, int total) {
+    return 'سيعود العدّ الحالي ($count / $total) إلى 0.';
+  }
+
+  @override
+  String get counterUndo => 'تراجع';
+
+  @override
+  String get counterTawafInstruction =>
+      'اضغط + فقط بعد إتمام شوط كامل: من الحجر الأسود حتى تصل إليه مرة أخرى.';
+
+  @override
+  String get counterTawafStartEnd => 'يبدأ كل شوط وينتهي عند الحجر الأسود.';
+
+  @override
+  String get counterTawafDirection =>
+      'تكون الكعبة عن يسارك (عكس اتجاه عقارب الساعة).';
+
+  @override
+  String saiPlace(String place) {
+    String _temp0 = intl.Intl.selectLogic(place, {
+      'safa': 'الصفا',
+      'marwah': 'المروة',
+      'other': '-',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String counterSaiInstruction(String place) {
+    return 'اضغط + عند وصولك إلى $place.';
+  }
+
+  @override
+  String counterSaiPassage(int number, String from, String to) {
+    return 'الشوط $number: من $from إلى $to';
+  }
+
+  @override
+  String counterSaiAt(String place) {
+    return 'أنت الآن عند $place';
+  }
+
+  @override
+  String get counterSaiOneWay =>
+      'كل شوط باتجاه واحد: من الصفا إلى المروة شوط، ومن المروة إلى الصفا شوط آخر.';
+
+  @override
+  String get counterSaiStart => 'يبدأ السعي من الصفا.';
+
+  @override
+  String passagesLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'بقي $count شوط',
+      many: 'بقي $count شوطًا',
+      few: 'بقيت $count أشواط',
+      two: 'بقي شوطان',
+      one: 'بقي شوط واحد',
+      zero: 'لم يبقَ شوط',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get counterIncreaseSai => 'أضف شوطًا';
+
+  @override
+  String get counterDecreaseSai => 'أنقص شوطًا';
+
+  @override
+  String get counterTawafDone => 'عُدّت الأشواط السبعة.';
+
+  @override
+  String get counterSaiDone => 'عُدّت الأشواط السبعة. انتهيت عند المروة.';
+
+  @override
+  String get counterNoValidity =>
+      'العدّاد يساعدك على العدّ فقط، ولا يؤكد صحة النسك أو قبوله.';
+
+  @override
+  String get counterIgnoredTap =>
+      'تم تجاهل ضغطة ثانية سريعة حتى لا يُعدّ شيء مرتين.';
+
+  @override
+  String get counterUnsure => 'هل أنت غير متأكد من العدد؟';
+
+  @override
+  String get counterBackToGuide => 'العودة إلى الدليل';
+
+  @override
+  String get counterStepMarked => 'هذه الخطوة محدّدة كمكتملة في دليلك.';
+
+  @override
+  String get counterMarkHint =>
+      'الوصول إلى 7 لا يحدّد الخطوة كمكتملة. القرار لك.';
+
+  @override
+  String get counterFeedback => 'تنبيه الضغط';
+
+  @override
+  String get counterVibrate => 'اهتزاز';
+
+  @override
+  String get counterSound => 'صوت';
+
+  @override
+  String get counterSoundHint => 'مغلق افتراضيًا.';
+
+  @override
+  String get counterOpen => 'افتح العدّاد';
+
+  @override
+  String get screenSaiCounterShort => 'السعي';
+
+  @override
+  String get screenTawafCounterShort => 'الطواف';
 }

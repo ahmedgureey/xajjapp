@@ -4,12 +4,14 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/data/asset_paths.dart';
 import '../../../core/state/app_scope.dart';
+import '../../../core/state/counter_controller.dart';
 import '../../../core/state/guide_session_controller.dart';
 import '../../../core/state/progress_summary.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../../counters/counter_steps.dart';
 
 /// S04 Home (Phase 05): verse header, big Xaj / Cumro cards, "Continue
 /// learning" (only when there is saved progress), the two modes and a
@@ -24,6 +26,7 @@ class HomeScreen extends StatelessWidget {
       AppScope.of(context).store,
     ).latest;
     final GuideSessionController guide = AppScope.of(context).guide;
+    final CounterController counters = AppScope.of(context).counters;
 
     final List<FeatureItem> quick = [
       FeatureItem(
@@ -111,9 +114,12 @@ class HomeScreen extends StatelessWidget {
                   ),
                 ),
                 ListenableBuilder(
-                  listenable: guide,
-                  builder: (context, _) =>
-                      _ContinueSection(guide: guide, latest: latest),
+                  listenable: Listenable.merge([guide, counters]),
+                  builder: (context, _) => _ContinueSection(
+                    guide: guide,
+                    counters: counters,
+                    latest: latest,
+                  ),
                 ),
                 SectionHeader(title: l10n.homeModesTitle),
                 AppListCard(
@@ -157,9 +163,14 @@ class HomeScreen extends StatelessWidget {
 /// (Learning Mode), or, without either, saved progress. The two modes stay
 /// apart: reading never counts as completing.
 class _ContinueSection extends StatelessWidget {
-  const _ContinueSection({required this.guide, required this.latest});
+  const _ContinueSection({
+    required this.guide,
+    required this.counters,
+    required this.latest,
+  });
 
   final GuideSessionController guide;
+  final CounterController counters;
   final MapEntry<String, int>? latest;
 
   @override
@@ -168,13 +179,31 @@ class _ContinueSection extends StatelessWidget {
     final GuideSession? s = guide.hasOpenGuide ? guide.session : null;
     final LearningPosition? l = guide.learning;
     final MapEntry<String, int>? progress = latest;
-    if (s == null && l == null && progress == null) {
+    final CounterSession? c = counters.unfinished.firstOrNull;
+    if (s == null && l == null && progress == null && c == null) {
       return const SizedBox.shrink();
     }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         SectionHeader(title: l10n.homeContinueTitle),
+        // An unfinished Tawaf or Sa'i count comes first: it is what a
+        // pilgrim may be in the middle of.
+        if (c != null) ...[
+          AppListCard(
+            key: const ValueKey('home-continue-counter'),
+            leading: SvgIconBadge(
+              c.ref.type == CounterType.tawaf ? 'tawaf_counter' : 'sai_counter',
+            ),
+            title: c.ref.type == CounterType.tawaf
+                ? l10n.screenTawafCounter
+                : l10n.screenSaiCounter,
+            subtitle: l10n.counterFraction(c.count, CounterController.total),
+            description: l10n.ritualName(c.ref.ritual!),
+            onTap: () => context.push(CounterSteps.routeFor(c.ref)),
+          ),
+          const ListGap(),
+        ],
         if (s != null) ...[
           AppListCard(
             key: const ValueKey('home-continue-guide'),

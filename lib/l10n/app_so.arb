@@ -1439,5 +1439,236 @@
         "type": "int"
       }
     }
+  },
+  "counterPractice": "Tababar — lama kaydiyo",
+  "@counterPractice": {
+    "description": "Phase 13 counters."
+  },
+  "counterPracticeOpen": "Ku tababar tiriyaha",
+  "@counterPracticeOpen": {
+    "description": "Phase 13 counters."
+  },
+  "counterPracticeNote": "Tani waa tababar. Tirintan lama kaydiyo, wax saameyn ahna kuma yeelato tirinta dhabta ah ama hagahaaga.",
+  "@counterPracticeNote": {
+    "description": "Phase 13 counters."
+  },
+  "counterChange": "Beddel",
+  "@counterChange": {
+    "description": "Phase 13 counters."
+  },
+  "counterChooseTitle": "Dooro waxa aad tirinayso",
+  "@counterChooseTitle": {
+    "description": "Phase 13 counters."
+  },
+  "counterChooseIntro": "Tirin kasta waxay ku xiran tahay tallaabadeeda. Mid kale ma beddesho.",
+  "@counterChooseIntro": {
+    "description": "Phase 13 counters."
+  },
+  "counterChooseEmpty": "Tallaabooyin tirin leh weli lagama heli karo noocan app-ka. Waxaad isticmaali kartaa tababarka.",
+  "@counterChooseEmpty": {
+    "description": "Phase 13 counters."
+  },
+  "counterNotStarted": "Lama bilaabin",
+  "@counterNotStarted": {
+    "description": "Phase 13 counters."
+  },
+  "counterCompleteShort": "Waa la dhammeeyay",
+  "@counterCompleteShort": {
+    "description": "Phase 13 counters."
+  },
+  "counterFraction": "{count} / {total}",
+  "@counterFraction": {
+    "description": "Counter value, always shown left to right.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "counterStepLine": "{ritual} · {step}",
+  "@counterStepLine": {
+    "description": "Ritual and step of a counter session.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      },
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "counterResumeNote": "Tirintan lama dhammeyn ({count} / {total}). Halkaas ka sii wad, ama dib u bilow.",
+  "@counterResumeNote": {
+    "description": "Unfinished session note.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "counterResetTitle": "Tirinta dib ma loo bilaabaa?",
+  "@counterResetTitle": {
+    "description": "Phase 13 counters."
+  },
+  "counterResetBody": "Tirinta hadda ({count} / {total}) waxay ku noqonaysaa 0.",
+  "@counterResetBody": {
+    "description": "Reset confirmation.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "counterUndo": "Dib u celi",
+  "@counterUndo": {
+    "description": "Phase 13 counters."
+  },
+  "counterTawafInstruction": "Riix «+» kaliya markaad dhammeyso wareeg buuxa: laga bilaabo Dhagaxa Madow ilaa aad mar kale gaarto.",
+  "@counterTawafInstruction": {
+    "description": "Phase 13 counters."
+  },
+  "counterTawafStartEnd": "Wareeg kasta wuxuu ka bilaabmaa kuna dhammaadaa Dhagaxa Madow.",
+  "@counterTawafStartEnd": {
+    "description": "Phase 13 counters."
+  },
+  "counterTawafDirection": "Kacbadu waxay kaa xigtaa dhinaca bidix (lid ku ah socodka saacadda).",
+  "@counterTawafDirection": {
+    "description": "Phase 13 counters."
+  },
+  "saiPlace": "{place, select, safa{Safa} marwah{Marwa} other{-}}",
+  "@saiPlace": {
+    "description": "Safa or Marwah.",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "counterSaiInstruction": "Riix «+» markaad gaarto {place}.",
+  "@counterSaiInstruction": {
+    "description": "Sa'i instruction.",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "counterSaiPassage": "Socodka {number}: {from} → {to}",
+  "@counterSaiPassage": {
+    "description": "One Sa'i passage.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "counterSaiAt": "Hadda waxaad joogtaa {place}",
+  "@counterSaiAt": {
+    "description": "Current Sa'i position.",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "counterSaiOneWay": "Socod kasta waa hal jiho: Safa → Marwa waa hal socod, Marwa → Safa waa socod kale.",
+  "@counterSaiOneWay": {
+    "description": "Phase 13 counters."
+  },
+  "counterSaiStart": "Saciga wuxuu ka bilaabmaa Safa.",
+  "@counterSaiStart": {
+    "description": "Phase 13 counters."
+  },
+  "passagesLeft": "{count, plural, =0{Socod kale ma harin} =1{Hal socod ayaa haray} other{{count} socod ayaa haray}}",
+  "@passagesLeft": {
+    "description": "Sa'i passages left.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "counterIncreaseSai": "Ku dar hal socod",
+  "@counterIncreaseSai": {
+    "description": "Phase 13 counters."
+  },
+  "counterDecreaseSai": "Ka jar hal socod",
+  "@counterDecreaseSai": {
+    "description": "Phase 13 counters."
+  },
+  "counterTawafDone": "Toddobada wareeg waa la tiriyay.",
+  "@counterTawafDone": {
+    "description": "Phase 13 counters."
+  },
+  "counterSaiDone": "Toddobada socod waa la tiriyay. Waxaad ku dhammaatay Marwa.",
+  "@counterSaiDone": {
+    "description": "Phase 13 counters."
+  },
+  "counterNoValidity": "Tiriyuhu wuxuu kaa caawiyaa tirinta oo keliya. Ma xaqiijiyo in cibaadadu sax tahay ama la aqbalay.",
+  "@counterNoValidity": {
+    "description": "Phase 13 counters."
+  },
+  "counterIgnoredTap": "Riixis labaad oo degdeg ah waa la iska dhaafay si aan laba jeer loo tirin.",
+  "@counterIgnoredTap": {
+    "description": "Phase 13 counters."
+  },
+  "counterUnsure": "Ma ka shakisan tahay tirada?",
+  "@counterUnsure": {
+    "description": "Phase 13 counters."
+  },
+  "counterBackToGuide": "Ku noqo hagaha",
+  "@counterBackToGuide": {
+    "description": "Phase 13 counters."
+  },
+  "counterStepMarked": "Tallaabadan waxaa lagu calaamadeeyay hagaha inay dhammaatay.",
+  "@counterStepMarked": {
+    "description": "Phase 13 counters."
+  },
+  "counterMarkHint": "Tirinta oo 7 gaartay tallaabada ma calaamadeyso. Adiga ayaa go'aansanaya.",
+  "@counterMarkHint": {
+    "description": "Phase 13 counters."
+  },
+  "counterFeedback": "Dareenka riixista",
+  "@counterFeedback": {
+    "description": "Phase 13 counters."
+  },
+  "counterVibrate": "Gariir",
+  "@counterVibrate": {
+    "description": "Phase 13 counters."
+  },
+  "counterSound": "Cod",
+  "@counterSound": {
+    "description": "Phase 13 counters."
+  },
+  "counterSoundHint": "Wuu damsan yahay marka hore.",
+  "@counterSoundHint": {
+    "description": "Phase 13 counters."
+  },
+  "counterOpen": "Fur tiriyaha",
+  "@counterOpen": {
+    "description": "Phase 13 counters."
+  },
+  "screenSaiCounterShort": "Saciga",
+  "@screenSaiCounterShort": {
+    "description": "Phase 13 counters."
+  },
+  "screenTawafCounterShort": "Dawaafka",
+  "@screenTawafCounterShort": {
+    "description": "Phase 13 counters."
   }
 }

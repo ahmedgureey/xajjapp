@@ -7,6 +7,7 @@ import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/state/bookmarks_controller.dart';
+import 'package:xajjapp/core/state/counter_controller.dart';
 import 'package:xajjapp/core/state/guide_session_controller.dart';
 import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
@@ -52,6 +53,7 @@ Future<void> _pumpProd(WidgetTester tester, String location) async {
     bookmarks: BookmarksController(store)..load(),
     audio: AudioController(FakeAudioEngine.new),
     guide: GuideSessionController(store)..load(),
+    counters: CounterController(store)..load(),
   );
   await preloadContent(tester, services);
   await tester.pumpWidget(
@@ -164,13 +166,16 @@ void main() {
       expect(_key('step-next'), findsNothing);
     });
 
-    testWidgets('only Umrah steps get the counter link', (tester) async {
+    testWidgets('Hajj counted steps get the practice counter too', (
+      tester,
+    ) async {
       await pumpApp(
         tester,
         initialLocation: AppRoutes.step('tamattu_umrah_tawaf'),
       );
-      await _reveal(tester, _key('step-actions'));
-      expect(_key('step-counter'), findsNothing);
+      await _tap(tester, 'step-counter');
+      expect(find.byKey(const ValueKey('screen-S19')), findsOneWidget);
+      expect(_key('counter-practice-note'), findsOneWidget);
     });
   });
 

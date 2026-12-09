@@ -1153,4 +1153,172 @@ class AppLocalizationsSo extends AppLocalizations {
   String guidedTypeSummary(String summary, int count) {
     return '$summary · $count tallaabo';
   }
+
+  @override
+  String get counterPractice => 'Tababar — lama kaydiyo';
+
+  @override
+  String get counterPracticeOpen => 'Ku tababar tiriyaha';
+
+  @override
+  String get counterPracticeNote =>
+      'Tani waa tababar. Tirintan lama kaydiyo, wax saameyn ahna kuma yeelato tirinta dhabta ah ama hagahaaga.';
+
+  @override
+  String get counterChange => 'Beddel';
+
+  @override
+  String get counterChooseTitle => 'Dooro waxa aad tirinayso';
+
+  @override
+  String get counterChooseIntro =>
+      'Tirin kasta waxay ku xiran tahay tallaabadeeda. Mid kale ma beddesho.';
+
+  @override
+  String get counterChooseEmpty =>
+      'Tallaabooyin tirin leh weli lagama heli karo noocan app-ka. Waxaad isticmaali kartaa tababarka.';
+
+  @override
+  String get counterNotStarted => 'Lama bilaabin';
+
+  @override
+  String get counterCompleteShort => 'Waa la dhammeeyay';
+
+  @override
+  String counterFraction(int count, int total) {
+    return '$count / $total';
+  }
+
+  @override
+  String counterStepLine(String ritual, String step) {
+    return '$ritual · $step';
+  }
+
+  @override
+  String counterResumeNote(int count, int total) {
+    return 'Tirintan lama dhammeyn ($count / $total). Halkaas ka sii wad, ama dib u bilow.';
+  }
+
+  @override
+  String get counterResetTitle => 'Tirinta dib ma loo bilaabaa?';
+
+  @override
+  String counterResetBody(int count, int total) {
+    return 'Tirinta hadda ($count / $total) waxay ku noqonaysaa 0.';
+  }
+
+  @override
+  String get counterUndo => 'Dib u celi';
+
+  @override
+  String get counterTawafInstruction =>
+      'Riix «+» kaliya markaad dhammeyso wareeg buuxa: laga bilaabo Dhagaxa Madow ilaa aad mar kale gaarto.';
+
+  @override
+  String get counterTawafStartEnd =>
+      'Wareeg kasta wuxuu ka bilaabmaa kuna dhammaadaa Dhagaxa Madow.';
+
+  @override
+  String get counterTawafDirection =>
+      'Kacbadu waxay kaa xigtaa dhinaca bidix (lid ku ah socodka saacadda).';
+
+  @override
+  String saiPlace(String place) {
+    String _temp0 = intl.Intl.selectLogic(place, {
+      'safa': 'Safa',
+      'marwah': 'Marwa',
+      'other': '-',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String counterSaiInstruction(String place) {
+    return 'Riix «+» markaad gaarto $place.';
+  }
+
+  @override
+  String counterSaiPassage(int number, String from, String to) {
+    return 'Socodka $number: $from → $to';
+  }
+
+  @override
+  String counterSaiAt(String place) {
+    return 'Hadda waxaad joogtaa $place';
+  }
+
+  @override
+  String get counterSaiOneWay =>
+      'Socod kasta waa hal jiho: Safa → Marwa waa hal socod, Marwa → Safa waa socod kale.';
+
+  @override
+  String get counterSaiStart => 'Saciga wuxuu ka bilaabmaa Safa.';
+
+  @override
+  String passagesLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count socod ayaa haray',
+      one: 'Hal socod ayaa haray',
+      zero: 'Socod kale ma harin',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get counterIncreaseSai => 'Ku dar hal socod';
+
+  @override
+  String get counterDecreaseSai => 'Ka jar hal socod';
+
+  @override
+  String get counterTawafDone => 'Toddobada wareeg waa la tiriyay.';
+
+  @override
+  String get counterSaiDone =>
+      'Toddobada socod waa la tiriyay. Waxaad ku dhammaatay Marwa.';
+
+  @override
+  String get counterNoValidity =>
+      'Tiriyuhu wuxuu kaa caawiyaa tirinta oo keliya. Ma xaqiijiyo in cibaadadu sax tahay ama la aqbalay.';
+
+  @override
+  String get counterIgnoredTap =>
+      'Riixis labaad oo degdeg ah waa la iska dhaafay si aan laba jeer loo tirin.';
+
+  @override
+  String get counterUnsure => 'Ma ka shakisan tahay tirada?';
+
+  @override
+  String get counterBackToGuide => 'Ku noqo hagaha';
+
+  @override
+  String get counterStepMarked =>
+      'Tallaabadan waxaa lagu calaamadeeyay hagaha inay dhammaatay.';
+
+  @override
+  String get counterMarkHint =>
+      'Tirinta oo 7 gaartay tallaabada ma calaamadeyso. Adiga ayaa go\'aansanaya.';
+
+  @override
+  String get counterFeedback => 'Dareenka riixista';
+
+  @override
+  String get counterVibrate => 'Gariir';
+
+  @override
+  String get counterSound => 'Cod';
+
+  @override
+  String get counterSoundHint => 'Wuu damsan yahay marka hore.';
+
+  @override
+  String get counterOpen => 'Fur tiriyaha';
+
+  @override
+  String get screenSaiCounterShort => 'Saciga';
+
+  @override
+  String get screenTawafCounterShort => 'Dawaafka';
 }

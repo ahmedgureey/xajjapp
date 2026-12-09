@@ -1749,6 +1749,258 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'{summary} · {count} tallaabo'**
   String guidedTypeSummary(String summary, int count);
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tababar — lama kaydiyo'**
+  String get counterPractice;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku tababar tiriyaha'**
+  String get counterPracticeOpen;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tani waa tababar. Tirintan lama kaydiyo, wax saameyn ahna kuma yeelato tirinta dhabta ah ama hagahaaga.'**
+  String get counterPracticeNote;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Beddel'**
+  String get counterChange;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Dooro waxa aad tirinayso'**
+  String get counterChooseTitle;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirin kasta waxay ku xiran tahay tallaabadeeda. Mid kale ma beddesho.'**
+  String get counterChooseIntro;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyin tirin leh weli lagama heli karo noocan app-ka. Waxaad isticmaali kartaa tababarka.'**
+  String get counterChooseEmpty;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Lama bilaabin'**
+  String get counterNotStarted;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la dhammeeyay'**
+  String get counterCompleteShort;
+
+  /// Counter value, always shown left to right.
+  ///
+  /// In so, this message translates to:
+  /// **'{count} / {total}'**
+  String counterFraction(int count, int total);
+
+  /// Ritual and step of a counter session.
+  ///
+  /// In so, this message translates to:
+  /// **'{ritual} · {step}'**
+  String counterStepLine(String ritual, String step);
+
+  /// Unfinished session note.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirintan lama dhammeyn ({count} / {total}). Halkaas ka sii wad, ama dib u bilow.'**
+  String counterResumeNote(int count, int total);
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirinta dib ma loo bilaabaa?'**
+  String get counterResetTitle;
+
+  /// Reset confirmation.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirinta hadda ({count} / {total}) waxay ku noqonaysaa 0.'**
+  String counterResetBody(int count, int total);
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u celi'**
+  String get counterUndo;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Riix «+» kaliya markaad dhammeyso wareeg buuxa: laga bilaabo Dhagaxa Madow ilaa aad mar kale gaarto.'**
+  String get counterTawafInstruction;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Wareeg kasta wuxuu ka bilaabmaa kuna dhammaadaa Dhagaxa Madow.'**
+  String get counterTawafStartEnd;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Kacbadu waxay kaa xigtaa dhinaca bidix (lid ku ah socodka saacadda).'**
+  String get counterTawafDirection;
+
+  /// Safa or Marwah.
+  ///
+  /// In so, this message translates to:
+  /// **'{place, select, safa{Safa} marwah{Marwa} other{-}}'**
+  String saiPlace(String place);
+
+  /// Sa'i instruction.
+  ///
+  /// In so, this message translates to:
+  /// **'Riix «+» markaad gaarto {place}.'**
+  String counterSaiInstruction(String place);
+
+  /// One Sa'i passage.
+  ///
+  /// In so, this message translates to:
+  /// **'Socodka {number}: {from} → {to}'**
+  String counterSaiPassage(int number, String from, String to);
+
+  /// Current Sa'i position.
+  ///
+  /// In so, this message translates to:
+  /// **'Hadda waxaad joogtaa {place}'**
+  String counterSaiAt(String place);
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Socod kasta waa hal jiho: Safa → Marwa waa hal socod, Marwa → Safa waa socod kale.'**
+  String get counterSaiOneWay;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Saciga wuxuu ka bilaabmaa Safa.'**
+  String get counterSaiStart;
+
+  /// Sa'i passages left.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =0{Socod kale ma harin} =1{Hal socod ayaa haray} other{{count} socod ayaa haray}}'**
+  String passagesLeft(int count);
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku dar hal socod'**
+  String get counterIncreaseSai;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Ka jar hal socod'**
+  String get counterDecreaseSai;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Toddobada wareeg waa la tiriyay.'**
+  String get counterTawafDone;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Toddobada socod waa la tiriyay. Waxaad ku dhammaatay Marwa.'**
+  String get counterSaiDone;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tiriyuhu wuxuu kaa caawiyaa tirinta oo keliya. Ma xaqiijiyo in cibaadadu sax tahay ama la aqbalay.'**
+  String get counterNoValidity;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Riixis labaad oo degdeg ah waa la iska dhaafay si aan laba jeer loo tirin.'**
+  String get counterIgnoredTap;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Ma ka shakisan tahay tirada?'**
+  String get counterUnsure;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku noqo hagaha'**
+  String get counterBackToGuide;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabadan waxaa lagu calaamadeeyay hagaha inay dhammaatay.'**
+  String get counterStepMarked;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirinta oo 7 gaartay tallaabada ma calaamadeyso. Adiga ayaa go\'aansanaya.'**
+  String get counterMarkHint;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Dareenka riixista'**
+  String get counterFeedback;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Gariir'**
+  String get counterVibrate;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Cod'**
+  String get counterSound;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Wuu damsan yahay marka hore.'**
+  String get counterSoundHint;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Fur tiriyaha'**
+  String get counterOpen;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Saciga'**
+  String get screenSaiCounterShort;
+
+  /// Phase 13 counters.
+  ///
+  /// In so, this message translates to:
+  /// **'Dawaafka'**
+  String get screenTawafCounterShort;
 }
 
 class _AppLocalizationsDelegate

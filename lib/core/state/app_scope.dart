@@ -5,6 +5,7 @@ import '../content/content_repository.dart';
 import '../data/asset_json_loader.dart';
 import '../storage/preferences_store.dart';
 import 'bookmarks_controller.dart';
+import 'counter_controller.dart';
 import 'guide_session_controller.dart';
 import 'settings_controller.dart';
 
@@ -19,6 +20,7 @@ class AppServices {
     required this.bookmarks,
     required this.audio,
     required this.guide,
+    required this.counters,
   });
 
   final SettingsController settings;
@@ -38,6 +40,9 @@ class AppServices {
 
   /// Learning / Guided Mode session (Phase 12).
   final GuideSessionController guide;
+
+  /// Tawaf and Sa'i counter sessions (Phase 13).
+  final CounterController counters;
 }
 
 /// Exposes [AppServices] to the widget tree without a third-party package

@@ -700,10 +700,14 @@ Stored with `shared_preferences`, one JSON string per key. Each value has a `v` 
              "startedAt": "2027-05-01T05:12:00Z", "updatedAt": "…" },
   "learning": { "ritual": "umrah", "stepId": "umrah_sai" } }   // last step read; never "done"
 
-// counters.v1
+// counters.v1 (Phase 13): one session per counted guide step, never one
+// global counter. Practice (Learning Mode) sessions are never stored.
 { "v": 1,
-  "tawaf": { "count": 3, "updatedAt": "…", "history": ["…", "…", "…"] },
-  "sai":   { "count": 0, "updatedAt": null, "history": [] } }
+  "feedback": { "vibrate": true, "sound": false },
+  "sessions": {
+    "tawaf:umrah_tawaf": { "id": "tawaf:umrah_tawaf", "type": "tawaf",
+      "ritual": "umrah", "stepId": "umrah_tawaf", "count": 3,
+      "status": "inProgress", "updatedAt": "…", "undo": [0, 1, 2] } } }
 
 // bookmarks.v1
 { "v": 1, "items": [ { "type": "step", "id": "step_tawaf_umrah", "addedAt": "…" } ] }
