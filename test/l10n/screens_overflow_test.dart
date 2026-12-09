@@ -46,6 +46,8 @@ void main() {
     '/topic/sample_topic',
     AppRoutes.guidedMode,
     '/guided/umrah',
+    '/guided/hajj_tamattu/review',
+    '/guided/hajj_ifrad/complete',
     AppRoutes.audience,
     AppRoutes.special,
     AppRoutes.mistakes,

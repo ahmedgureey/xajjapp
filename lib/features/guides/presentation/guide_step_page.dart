@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 import '../../../core/content/content_models.dart';
 import '../../../core/content/content_repository.dart';
 import '../../../core/content/content_types.dart';
+import '../../../core/state/app_scope.dart';
+import '../../../core/state/guide_session_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
@@ -239,6 +241,7 @@ class GuideStepPage extends StatelessWidget {
           for (final String w in warnings) _Warning(text: w),
         ],
         const SizedBox(height: AppSpacing.lg),
+        _LearningModeNote(ritual: ritual),
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -271,6 +274,43 @@ class GuideStepPage extends StatelessWidget {
             ),
           ],
         ),
+      ],
+    );
+  }
+}
+
+/// Learning Mode: reading is not completing. When a guide of this ritual
+/// is open, a button returns to it at the step it was on (the guide's
+/// position is not moved by reading).
+class _LearningModeNote extends StatelessWidget {
+  const _LearningModeNote({required this.ritual});
+
+  final String ritual;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = context.l10n;
+    final GuideSessionController guide = AppScope.of(context).guide;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        InfoNote(
+          key: const ValueKey('learning-no-completion'),
+          text: l10n.learningNoCompletion,
+        ),
+        const SizedBox(height: AppSpacing.sm),
+        if (guide.isOpenGuideFor(ritual)) ...[
+          AppButton.secondary(
+            key: const ValueKey('step-to-guided'),
+            label: l10n.guidedInGuide,
+            icon: AppIcons.guided,
+            onPressed: () async {
+              await guide.resume();
+              if (context.mounted) context.go(AppRoutes.guided(ritual));
+            },
+          ),
+          const SizedBox(height: AppSpacing.sm),
+        ],
       ],
     );
   }

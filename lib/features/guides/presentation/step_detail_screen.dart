@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/content/content_models.dart';
+import '../../../core/state/app_scope.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
@@ -28,10 +29,14 @@ class StepDetailScreen extends StatelessWidget {
       builder: (context, content) {
         final (String, GuideStep)? found = content.step(stepId);
         if (found != null) {
-          return GuideStepPage(
+          return _LearningRecorder(
             ritual: found.$1,
-            step: found.$2,
-            content: content,
+            stepId: found.$2.id,
+            child: GuideStepPage(
+              ritual: found.$1,
+              step: found.$2,
+              content: content,
+            ),
           );
         }
         return _fallback(context);
@@ -115,4 +120,47 @@ class StepDetailScreen extends StatelessWidget {
       ],
     );
   }
+}
+
+/// Remembers the step being read (Learning Mode, "Continue reading").
+/// It never marks anything as completed.
+class _LearningRecorder extends StatefulWidget {
+  const _LearningRecorder({
+    required this.ritual,
+    required this.stepId,
+    required this.child,
+  });
+
+  final String ritual;
+  final String stepId;
+  final Widget child;
+
+  @override
+  State<_LearningRecorder> createState() => _LearningRecorderState();
+}
+
+class _LearningRecorderState extends State<_LearningRecorder> {
+  @override
+  void initState() {
+    super.initState();
+    _record();
+  }
+
+  @override
+  void didUpdateWidget(_LearningRecorder old) {
+    super.didUpdateWidget(old);
+    // Previous / next replace the route but may keep this State.
+    if (old.stepId != widget.stepId || old.ritual != widget.ritual) _record();
+  }
+
+  /// After the frame: saving notifies listeners, which must not happen
+  /// during a build.
+  void _record() => WidgetsBinding.instance.addPostFrameCallback((_) {
+    if (mounted) {
+      AppScope.of(context).guide.recordLearning(widget.ritual, widget.stepId);
+    }
+  });
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }

@@ -12,7 +12,9 @@ import '../features/dev/presentation/design_system_screen.dart';
 import '../features/duas/presentation/dua_categories_screen.dart';
 import '../features/duas/presentation/dua_detail_screen.dart';
 import '../features/duas/presentation/dua_list_screen.dart';
+import '../features/guided_mode/presentation/guided_complete_screen.dart';
 import '../features/guided_mode/presentation/guided_mode_screen.dart';
+import '../features/guided_mode/presentation/guided_review_screen.dart';
 import '../features/guided_mode/presentation/guided_session_screen.dart';
 import '../features/guides/presentation/guidance_screens.dart';
 import '../features/guides/presentation/guides_hub_screen.dart';
@@ -222,10 +224,22 @@ GoRouter createAppRouter({
         builder: (_, _) => const GuidedModeScreen(),
         routes: [
           GoRoute(
-            path: ':sessionId',
-            redirect: _only('sessionId', AppRoutes.guidedSessions),
+            path: ':ritual',
+            redirect: _only('ritual', AppRoutes.guidedRituals),
             builder: (_, s) =>
-                GuidedSessionScreen(sessionId: s.pathParameters['sessionId']!),
+                GuidedSessionScreen(ritual: s.pathParameters['ritual']!),
+            routes: [
+              GoRoute(
+                path: 'review',
+                builder: (_, s) =>
+                    GuidedReviewScreen(ritual: s.pathParameters['ritual']!),
+              ),
+              GoRoute(
+                path: 'complete',
+                builder: (_, s) =>
+                    GuidedCompleteScreen(ritual: s.pathParameters['ritual']!),
+              ),
+            ],
           ),
         ],
       ),

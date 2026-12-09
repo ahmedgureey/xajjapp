@@ -691,9 +691,14 @@ Stored with `shared_preferences`, one JSON string per key. Each value has a `v` 
     "umrah": { "step_ihram": "done", "step_tawaf_umrah": "done", "step_sai": "skipped" }
 } }
 
-// guided.v1 — the one active session
-{ "v": 1, "sessionId": "g_2027_umrah_1", "ritual": "umrah", "day": null,
-  "stepIndex": 4, "startedAt": "2027-05-01T05:12:00Z", "updatedAt": "…" }
+// guided.v1 — Learning / Guided Mode session (Phase 12, GuideSessionController)
+{ "v": 1, "mode": "guided",                       // "learning" | "guided"
+  "guide": { "ritual": "umrah",                   // umrah | hajj_tamattu | hajj_qiran | hajj_ifrad
+             "status": "active",                  // active | paused | completed
+             "stepId": "umrah_tawaf",             // stable step ID, not an index
+             "completed": ["umrah_prep", "umrah_miqat"],   // marked by the pilgrim only
+             "startedAt": "2027-05-01T05:12:00Z", "updatedAt": "…" },
+  "learning": { "ritual": "umrah", "stepId": "umrah_sai" } }   // last step read; never "done"
 
 // counters.v1
 { "v": 1,

@@ -129,8 +129,10 @@ Full-screen routes
 | S10 | Step detail | `/step/:id` | The core content screen (see §4) | RulingBadge, IllustrationView, AudienceSection, DuaCard, EvidencePanel, ScholarlyDifferenceNote | FR-HAJ-04 |
 | S11 | Reference detail | `/ref/:id` | Quran verse block or hadith with grading and source; "Used in" (back-links) | QuranVerseBlock, ArabicText | FR-REF |
 | S12 | Illustration viewer | `/illustration/:id` | Full screen, pinch-zoom, caption, alt text | InteractiveViewer | FR-ILL-04 |
-| S13 | Guided session | `/guided/:sessionId` | One step per screen: title, 3–5 short lines, illustration, dua with audio, embedded counter if needed, "Done → Next", "Skip", step N of M | BigActionButton, CounterDial, AudioPlayerBar | FR-MOD-02/03 |
-| S14 | Guided completion | `/guided/:sessionId/done` | "Your Umrah steps are complete" (or the day's steps); a summary of skipped steps; a reminder to ask a scholar if anything was missed | — | FR-MOD-05 |
+| S13a | Guided mode hub | `/guided` | Open guide (continue / resume / reset) and the four rituals: Tamattu', Qiraan, Ifraad, Umrah (Phase 12) | GuideSessionCard | FR-MOD-02 |
+| S13b | Review before starting | `/guided/:ritual/review` | The chosen ritual's own steps in order; "Start guide"; confirmation before replacing another open guide | — | FR-MOD-02 |
+| S13 | Guided step | `/guided/:ritual` | One step: ritual, step N of M, progress, day and place, illustration, short actions, condition, warnings, order note, supplications; detail and evidence collapsed; fixed bar with "Mark as completed", previous, next / finish; step list; menu: learning mode, pause, exit, reset. Counter slot only on Tawaf / Sa'i steps, empty until Phase 13 | GuidedCounterSlot | FR-MOD-02/03 |
+| S13c | End of the guide | `/guided/:ritual/complete` | Steps not marked (each opens in the guide); plain statement that the app cannot judge validity or acceptance; mistakes and special circumstances; Home | — | FR-MOD-05 |
 | S15 | Dua categories | `/duas` | Situations (ihram, Tawaf, Safa–Marwa, Arafah, …) | NavTile | FR-DUA-01 |
 | S16 | Dua list | `/duas/c/:category` | Dua cards with origin tag (ma'thur / general) and audio icon | DuaCard (compact) | FR-DUA-02/03 |
 | S17 | Dua detail | `/dua/:id` | Large Arabic, transliteration, translation, when, how many times, source, audio player, repeat | DuaCard, AudioPlayerBar | FR-DUA-02/04 |
@@ -202,26 +204,25 @@ In RTL (Arabic) the whole layout mirrors **except** the illustration, which keep
 ## 5. Guided session state machine (S13)
 
 ```
-            start(ritual, [day])
+        S13b review ─ "Start guide" ─▶ start(ritual)
                    │
                    ▼
-   ┌────────── IN_STEP(i) ◀──────────────┐
-   │   │  done            │ skip          │ back
-   │   ▼                  ▼               │
-   │  mark done(i)    mark skipped(i)     │
-   │   └──────┬───────────┘               │
-   │          ▼                           │
-   │   i == last ? ──no──▶ IN_STEP(i+1) ──┘
-   │          │yes
-   │          ▼
-   │      COMPLETED ─▶ S14
+   ┌──────────── ACTIVE, at step i ◀─────────────────────────┐
+   │   previous / next / step list ─▶ step j (any order)     │
+   │   "Mark as completed" ─▶ toggle step i (pilgrim only)   │
+   │   last step: "Finish guide" ─▶ COMPLETED ─▶ S13c ──────┘ (open a step: ACTIVE again)
    │
-   └─ pause/exit ─▶ PAUSED (position saved) ─▶ resume from Home "Continue"
+   ├─ menu: Pause ─▶ PAUSED (position kept) ─▶ S13a / Home "Continue" ─▶ ACTIVE
+   ├─ menu: Exit  ─▶ Home (guide kept as it is)
+   └─ Reset (confirmation) ─▶ no guide
 ```
 
-- A step with a counter (Tawaf, Sa'i) shows the counter inside the step. "Done" becomes available when the count reaches 7; "Done anyway" asks for confirmation.
-- The position is saved after every transition (`guided.v1`).
-- Only one active session at a time. Starting a new one asks: "Replace your current session?"
+Phase 12 rules:
+- Moving between steps never marks a step. Only the "Mark as completed" tap does; it is undone by tapping again. Nothing is marked from screen visits, audio, time or location.
+- The position is saved after every change (`guided.v1`, docs/CONTENT_MODEL.md §10); completed steps are mirrored into `progress.v1`.
+- One guide at a time. Starting another ritual asks for confirmation and removes the old guide's marks.
+- Finishing records only that the guide was closed. S13c says the app cannot judge whether a Hajj or Umrah is valid or accepted.
+- Counter steps (Tawaf, Sa'i) have an integration slot (`GuidedCounterSlot`) that shows nothing until Phase 13.
 
 ---
 
@@ -344,7 +345,8 @@ Updated in Phase 03 for the 4-tab navigation (S27 More hub removed) and in Phase
 /settings/reviewers         S31
 /dev/design-system          —          (debug/profile builds only)  ✓
 /illustration/:id           S12        (full screen)
-/guided                     S13a       ✓ Guided mode: pick Umrah or Hajj
-/guided/:sessionId          S13        (full screen)  ✓
-/guided/:sessionId/done     S14        (full screen)
+/guided                     S13a       ✓ Guided mode: open guide + four rituals
+/guided/:ritual             S13        (full screen)  ✓ ritual = hajj_tamattu | hajj_qiran | hajj_ifrad | umrah
+/guided/:ritual/review      S13b       (full screen)  ✓
+/guided/:ritual/complete    S13c       (full screen)  ✓
 ```

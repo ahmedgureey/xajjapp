@@ -78,6 +78,8 @@ void main() {
     );
     final Finder card = find.byKey(const ValueKey('home-continue'));
     await tester.scrollUntilVisible(card, 200);
+    await Scrollable.ensureVisible(tester.element(card), alignment: 0.5);
+    await tester.pumpAndSettle();
     expect(
       find.descendant(of: card, matching: find.text('Xajka Qiraan')),
       findsOneWidget,

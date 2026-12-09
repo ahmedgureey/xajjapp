@@ -279,11 +279,12 @@ void main() {
     });
   });
 
-  testWidgets('Guided mode offers Umrah and Hajj sessions', (tester) async {
+  testWidgets('Guided mode offers the three Hajj types and Umrah', (
+    tester,
+  ) async {
     await pumpApp(tester, initialLocation: AppRoutes.guidedMode);
     await _tapKey(tester, 'guided-umrah');
-    expect(_screen('S13'), findsOneWidget);
-    expect(_key('pending-feature'), findsOneWidget);
+    expect(_screen('S13b'), findsOneWidget);
   });
 
   testWidgets('grid labels shrink instead of breaking a long word', (

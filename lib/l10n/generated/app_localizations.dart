@@ -673,7 +673,7 @@ abstract class AppLocalizations {
   /// Guided mode name.
   ///
   /// In so, this message translates to:
-  /// **'Habka hagidda'**
+  /// **'Habka gudashada'**
   String get modeGuided;
 
   /// Guided mode description.
@@ -805,7 +805,7 @@ abstract class AppLocalizations {
   /// Intro on the Guided mode screen (describes the app feature).
   ///
   /// In so, this message translates to:
-  /// **'Habkan wuxuu kuu muujin doonaa hal tallaabo markiiba inta aad gudanayso, isagoo aan internet u baahnayn.'**
+  /// **'Raac Xajkaaga ama Cumradaada tallaabo tallaabo, internet la’aan. Adiga ayaa calaamadeeya tallaabo kasta markaad dhammeyso.'**
   String get guidedModeIntro;
 
   /// Guided mode: pick what to perform.
@@ -967,7 +967,7 @@ abstract class AppLocalizations {
   /// Guided mode screen title.
   ///
   /// In so, this message translates to:
-  /// **'Habka hagidda'**
+  /// **'Habka gudashada'**
   String get screenGuidedMode;
 
   /// Privacy: offline.
@@ -1509,6 +1509,240 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Weli wax lagu kaydiyay qaybtan ma jiraan.'**
   String get bookmarksFilterEmpty;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagahaaga'**
+  String get guidedActiveTitle;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Sii wad hagaha'**
+  String get guidedContinue;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u bilow hagaha'**
+  String get guidedResume;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la hakiyay'**
+  String get guidedPausedNote;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la dhammeeyay'**
+  String get guidedFinishedNote;
+
+  /// Guide progress.
+  ///
+  /// In so, this message translates to:
+  /// **'{done} ka mid ah {total} tallaabo ayaa la calaamadeeyay'**
+  String guidedProgress(int done, int total);
+
+  /// Number of steps in a guide.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =1{1 tallaabo} other{{count} tallaabo}}'**
+  String guidedStepCount(int count);
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u deji hagaha'**
+  String get guidedReset;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagahan dib ma loo dejiyaa?'**
+  String get guidedResetTitle;
+
+  /// Reset confirmation.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyinka aad u calaamadeysay {ritual} waa la tirtiri doonaa. Dib looma soo celin karo.'**
+  String guidedResetBody(String ritual);
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u deji'**
+  String get guidedResetConfirm;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Cibaadada ma la beddelaa?'**
+  String get guidedChangeTitle;
+
+  /// Change ritual confirmation.
+  ///
+  /// In so, this message translates to:
+  /// **'Waxaad leedahay hage furan oo {current} ah. Haddaad bilowdo {next}, tallaabooyinkii aad halkaas ku calaamadeysay waa la tirtiri doonaa.'**
+  String guidedChangeBody(String current, String next);
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Bilow hage cusub'**
+  String get guidedChangeConfirm;
+
+  /// Review screen intro.
+  ///
+  /// In so, this message translates to:
+  /// **'Kuwani waa tallaabooyinka {ritual}, sida ay isu xigaan. Waad furi kartaa tallaabo kasta, dib baad u noqon kartaa, adigaana calaamadeeya tallaabooyinka. Tallaabooyinka qaar waxaa la samayn karaa tartiib ama waqti kale; tallaabadu way sheegaysaa.'**
+  String guidedReviewIntro(String ritual);
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Bilow hagaha'**
+  String get guidedStart;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Calaamadee inay dhammaatay'**
+  String get guidedMarkComplete;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la dhammeeyay'**
+  String get guidedCompleted;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Mar kale riix si aad uga noqoto'**
+  String get guidedUndoHint;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Dhammaan tallaabooyinka'**
+  String get guidedSteps;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Doorashooyinka hagaha'**
+  String get guidedMenu;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Haki hagaha'**
+  String get guidedPause;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Ka bax hagaha'**
+  String get guidedExit;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Sharaxaad buuxda'**
+  String get guidedDetails;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Caddeynta iyo xukunka'**
+  String get guidedEvidence;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku akhri habka barashada'**
+  String get guidedOpenLearning;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Dhammee hagaha'**
+  String get guidedFinish;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Dhammaadka hagaha'**
+  String get guidedCompleteTitle;
+
+  /// Completion screen text.
+  ///
+  /// In so, this message translates to:
+  /// **'Waxaad gaartay dhammaadka hagaha {ritual}. App-ku wuxuu kaliya kaydiyaa tallaabooyinka aad calaamadeysay. Ma sheegi karo in Xajkaaga ama Cumradaadu sax yahay ama la aqbalay. Haddaad shaki ka qabto tallaabo, weydii caalim aqoon leh.'**
+  String guidedCompleteBody(String ritual);
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyin aan la calaamadeyn'**
+  String get guidedNotMarked;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Dhammaan tallaabooyinka waa la calaamadeeyay.'**
+  String get guidedAllMarked;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku noqo Hoyga'**
+  String get guidedBackHome;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Calaamadeynta tallaabooyinka waxay kaa caawisaa inaad la socoto. Ma xaqiijiso in cibaadadaadu sax tahay.'**
+  String get guidedMarkingNote;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku sii wad habka gudashada'**
+  String get guidedInGuide;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagahan weli lagama heli karo noocan app-ka.'**
+  String get guidedNoContent;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Sii wad akhriska'**
+  String get learningContinue;
+
+  /// Phase 12 learning / guided mode.
+  ///
+  /// In so, this message translates to:
+  /// **'Akhrinta tallaabo ma calaamadeyso inay dhammaatay. Isticmaal habka gudashada marka aad gudanayso cibaadada.'**
+  String get learningNoCompletion;
+
+  /// Short guided-mode bottom bar label.
+  ///
+  /// In so, this message translates to:
+  /// **'Hore'**
+  String get guidedPrevShort;
+
+  /// Short guided-mode bottom bar label.
+  ///
+  /// In so, this message translates to:
+  /// **'Xiga'**
+  String get guidedNextShort;
 }
 
 class _AppLocalizationsDelegate

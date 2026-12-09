@@ -505,7 +505,7 @@
   "@modeLearningHint": {
     "description": "Learning mode description."
   },
-  "modeGuided": "Habka hagidda",
+  "modeGuided": "Habka gudashada",
   "@modeGuided": {
     "description": "Guided mode name."
   },
@@ -621,7 +621,7 @@
   "@evidencePendingBody": {
     "description": "Shown where evidence will appear."
   },
-  "guidedModeIntro": "Habkan wuxuu kuu muujin doonaa hal tallaabo markiiba inta aad gudanayso, isagoo aan internet u baahnayn.",
+  "guidedModeIntro": "Raac Xajkaaga ama Cumradaada tallaabo tallaabo, internet la’aan. Adiga ayaa calaamadeeya tallaabo kasta markaad dhammeyso.",
   "@guidedModeIntro": {
     "description": "Intro on the Guided mode screen (describes the app feature)."
   },
@@ -759,7 +759,7 @@
   "@screenPrivacy": {
     "description": "Privacy screen title."
   },
-  "screenGuidedMode": "Habka hagidda",
+  "screenGuidedMode": "Habka gudashada",
   "@screenGuidedMode": {
     "description": "Guided mode screen title."
   },
@@ -1235,5 +1235,197 @@
   },
   "@bookmarksFilterEmpty": {
     "description": "Phase 11 dua library / audio player."
+  },
+  "guidedActiveTitle": "Hagahaaga",
+  "@guidedActiveTitle": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedContinue": "Sii wad hagaha",
+  "@guidedContinue": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedResume": "Dib u bilow hagaha",
+  "@guidedResume": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedPausedNote": "Waa la hakiyay",
+  "@guidedPausedNote": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedFinishedNote": "Waa la dhammeeyay",
+  "@guidedFinishedNote": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedProgress": "{done} ka mid ah {total} tallaabo ayaa la calaamadeeyay",
+  "@guidedProgress": {
+    "description": "Guide progress.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "guidedStepCount": "{count, plural, =1{1 tallaabo} other{{count} tallaabo}}",
+  "@guidedStepCount": {
+    "description": "Number of steps in a guide.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "guidedReset": "Dib u deji hagaha",
+  "@guidedReset": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedResetTitle": "Hagahan dib ma loo dejiyaa?",
+  "@guidedResetTitle": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedResetBody": "Tallaabooyinka aad u calaamadeysay {ritual} waa la tirtiri doonaa. Dib looma soo celin karo.",
+  "@guidedResetBody": {
+    "description": "Reset confirmation.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      }
+    }
+  },
+  "guidedResetConfirm": "Dib u deji",
+  "@guidedResetConfirm": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedChangeTitle": "Cibaadada ma la beddelaa?",
+  "@guidedChangeTitle": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedChangeBody": "Waxaad leedahay hage furan oo {current} ah. Haddaad bilowdo {next}, tallaabooyinkii aad halkaas ku calaamadeysay waa la tirtiri doonaa.",
+  "@guidedChangeBody": {
+    "description": "Change ritual confirmation.",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "next": {
+        "type": "String"
+      }
+    }
+  },
+  "guidedChangeConfirm": "Bilow hage cusub",
+  "@guidedChangeConfirm": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedReviewIntro": "Kuwani waa tallaabooyinka {ritual}, sida ay isu xigaan. Waad furi kartaa tallaabo kasta, dib baad u noqon kartaa, adigaana calaamadeeya tallaabooyinka. Tallaabooyinka qaar waxaa la samayn karaa tartiib ama waqti kale; tallaabadu way sheegaysaa.",
+  "@guidedReviewIntro": {
+    "description": "Review screen intro.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      }
+    }
+  },
+  "guidedStart": "Bilow hagaha",
+  "@guidedStart": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedMarkComplete": "Calaamadee inay dhammaatay",
+  "@guidedMarkComplete": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedCompleted": "Waa la dhammeeyay",
+  "@guidedCompleted": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedUndoHint": "Mar kale riix si aad uga noqoto",
+  "@guidedUndoHint": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedSteps": "Dhammaan tallaabooyinka",
+  "@guidedSteps": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedMenu": "Doorashooyinka hagaha",
+  "@guidedMenu": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedPause": "Haki hagaha",
+  "@guidedPause": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedExit": "Ka bax hagaha",
+  "@guidedExit": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedDetails": "Sharaxaad buuxda",
+  "@guidedDetails": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedEvidence": "Caddeynta iyo xukunka",
+  "@guidedEvidence": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedOpenLearning": "Ku akhri habka barashada",
+  "@guidedOpenLearning": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedFinish": "Dhammee hagaha",
+  "@guidedFinish": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedCompleteTitle": "Dhammaadka hagaha",
+  "@guidedCompleteTitle": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedCompleteBody": "Waxaad gaartay dhammaadka hagaha {ritual}. App-ku wuxuu kaliya kaydiyaa tallaabooyinka aad calaamadeysay. Ma sheegi karo in Xajkaaga ama Cumradaadu sax yahay ama la aqbalay. Haddaad shaki ka qabto tallaabo, weydii caalim aqoon leh.",
+  "@guidedCompleteBody": {
+    "description": "Completion screen text.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      }
+    }
+  },
+  "guidedNotMarked": "Tallaabooyin aan la calaamadeyn",
+  "@guidedNotMarked": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedAllMarked": "Dhammaan tallaabooyinka waa la calaamadeeyay.",
+  "@guidedAllMarked": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedBackHome": "Ku noqo Hoyga",
+  "@guidedBackHome": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedMarkingNote": "Calaamadeynta tallaabooyinka waxay kaa caawisaa inaad la socoto. Ma xaqiijiso in cibaadadaadu sax tahay.",
+  "@guidedMarkingNote": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedInGuide": "Ku sii wad habka gudashada",
+  "@guidedInGuide": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedNoContent": "Hagahan weli lagama heli karo noocan app-ka.",
+  "@guidedNoContent": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "learningContinue": "Sii wad akhriska",
+  "@learningContinue": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "learningNoCompletion": "Akhrinta tallaabo ma calaamadeyso inay dhammaatay. Isticmaal habka gudashada marka aad gudanayso cibaadada.",
+  "@learningNoCompletion": {
+    "description": "Phase 12 learning / guided mode."
+  },
+  "guidedPrevShort": "Hore",
+  "@guidedPrevShort": {
+    "description": "Short guided-mode bottom bar label."
+  },
+  "guidedNextShort": "Xiga",
+  "@guidedNextShort": {
+    "description": "Short guided-mode bottom bar label."
   }
 }

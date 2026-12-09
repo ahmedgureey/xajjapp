@@ -7,6 +7,7 @@ import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/state/bookmarks_controller.dart';
+import 'package:xajjapp/core/state/guide_session_controller.dart';
 import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
@@ -31,6 +32,11 @@ Future<void> _reveal(WidgetTester tester, Finder f) async {
     await tester.drag(find.byType(Scrollable).first, const Offset(0, -300));
     await tester.pumpAndSettle();
   }
+  // Not below: look above (the list may already be scrolled past it).
+  for (int i = 0; i < 100 && f.evaluate().isEmpty; i++) {
+    await tester.drag(find.byType(Scrollable).first, const Offset(0, 300));
+    await tester.pumpAndSettle();
+  }
   await tester.ensureVisible(f);
   await tester.pumpAndSettle();
 }
@@ -51,6 +57,7 @@ Future<void> _pumpProd(WidgetTester tester, String location) async {
     content: ContentRepository(loader, channel: PublicationChannel.prod),
     bookmarks: BookmarksController(store)..load(),
     audio: AudioController(FakeAudioEngine.new),
+    guide: GuideSessionController(store)..load(),
   );
   await preloadContent(tester, services);
   await tester.pumpWidget(

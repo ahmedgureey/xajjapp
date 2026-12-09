@@ -379,7 +379,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get modeLearningHint => 'اقرأ الخطوات وأدلتها لتتعلّم';
 
   @override
-  String get modeGuided => 'الوضع الموجَّه';
+  String get modeGuided => 'وضع الأداء';
 
   @override
   String get modeGuidedHint => 'إرشاد خطوة بخطوة أثناء أداء المناسك';
@@ -479,10 +479,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get guidedModeIntro =>
-      'سيعرض لك هذا الوضع خطوة واحدة في كل مرة أثناء أداء المناسك، دون الحاجة إلى الإنترنت.';
+      'اتبع حجك أو عمرتك خطوة بخطوة دون إنترنت، وأنت من يحدد كل خطوة عند إتمامها.';
 
   @override
-  String get guidedChooseRitual => 'ماذا ستؤدي؟';
+  String get guidedChooseRitual => 'ماذا تؤدي؟';
 
   @override
   String get duaCategoriesSection => 'الأقسام';
@@ -616,7 +616,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get screenPrivacy => 'الخصوصية';
 
   @override
-  String get screenGuidedMode => 'الوضع الموجَّه';
+  String get screenGuidedMode => 'وضع الأداء';
 
   @override
   String get privacyOfflineTitle => 'يعمل دون إنترنت بالكامل';
@@ -1018,4 +1018,144 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get bookmarksFilterEmpty => 'لا محفوظات في هذا التصنيف بعد.';
+
+  @override
+  String get guidedActiveTitle => 'دليلك';
+
+  @override
+  String get guidedContinue => 'متابعة الدليل';
+
+  @override
+  String get guidedResume => 'استئناف الدليل';
+
+  @override
+  String get guidedPausedNote => 'متوقف مؤقتًا';
+
+  @override
+  String get guidedFinishedNote => 'منتهٍ';
+
+  @override
+  String guidedProgress(int done, int total) {
+    return 'حُدِّدت $done من $total خطوات كمكتملة';
+  }
+
+  @override
+  String guidedStepCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count خطوة',
+      many: '$count خطوة',
+      few: '$count خطوات',
+      two: 'خطوتان',
+      one: 'خطوة واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get guidedReset => 'إعادة ضبط الدليل';
+
+  @override
+  String get guidedResetTitle => 'إعادة ضبط هذا الدليل؟';
+
+  @override
+  String guidedResetBody(String ritual) {
+    return 'ستُحذف الخطوات التي حدّدتها في $ritual، ولا يمكن التراجع عن ذلك.';
+  }
+
+  @override
+  String get guidedResetConfirm => 'إعادة الضبط';
+
+  @override
+  String get guidedChangeTitle => 'تغيير النسك؟';
+
+  @override
+  String guidedChangeBody(String current, String next) {
+    return 'لديك دليل مفتوح لـ$current. بدء $next سيحذف الخطوات التي حدّدتها هناك.';
+  }
+
+  @override
+  String get guidedChangeConfirm => 'بدء دليل جديد';
+
+  @override
+  String guidedReviewIntro(String ritual) {
+    return 'هذه خطوات $ritual بالترتيب. يمكنك فتح أي خطوة والرجوع، وأنت من يحدد الخطوات. بعض الخطوات يجوز أداؤها بترتيب أو وقت آخر، وتبيّن الخطوة ذلك.';
+  }
+
+  @override
+  String get guidedStart => 'ابدأ الدليل';
+
+  @override
+  String get guidedMarkComplete => 'تحديد كمكتملة';
+
+  @override
+  String get guidedCompleted => 'مكتملة';
+
+  @override
+  String get guidedUndoHint => 'اضغط مرة أخرى للتراجع';
+
+  @override
+  String get guidedSteps => 'كل الخطوات';
+
+  @override
+  String get guidedMenu => 'خيارات الدليل';
+
+  @override
+  String get guidedPause => 'إيقاف الدليل مؤقتًا';
+
+  @override
+  String get guidedExit => 'الخروج من الدليل';
+
+  @override
+  String get guidedDetails => 'الشرح الكامل';
+
+  @override
+  String get guidedEvidence => 'الدليل والحكم';
+
+  @override
+  String get guidedOpenLearning => 'اقرأ في وضع التعلّم';
+
+  @override
+  String get guidedFinish => 'إنهاء الدليل';
+
+  @override
+  String get guidedCompleteTitle => 'نهاية الدليل';
+
+  @override
+  String guidedCompleteBody(String ritual) {
+    return 'وصلت إلى نهاية دليل $ritual. التطبيق يسجّل فقط الخطوات التي حدّدتها، ولا يمكنه الحكم بصحة حجك أو عمرتك أو قبولهما. إن شككت في خطوة فاسأل عالمًا مؤهلًا.';
+  }
+
+  @override
+  String get guidedNotMarked => 'خطوات لم تُحدَّد كمكتملة';
+
+  @override
+  String get guidedAllMarked => 'حُدِّدت جميع الخطوات كمكتملة.';
+
+  @override
+  String get guidedBackHome => 'العودة إلى الرئيسية';
+
+  @override
+  String get guidedMarkingNote =>
+      'تحديد الخطوات يساعدك على المتابعة، ولا يؤكد صحة مناسكك.';
+
+  @override
+  String get guidedInGuide => 'المتابعة في وضع الأداء';
+
+  @override
+  String get guidedNoContent => 'هذا الدليل غير متاح في هذا الإصدار بعد.';
+
+  @override
+  String get learningContinue => 'متابعة القراءة';
+
+  @override
+  String get learningNoCompletion =>
+      'قراءة الخطوة لا تجعلها مكتملة. استخدم وضع الأداء أثناء أداء المناسك.';
+
+  @override
+  String get guidedPrevShort => 'السابق';
+
+  @override
+  String get guidedNextShort => 'التالي';
 }

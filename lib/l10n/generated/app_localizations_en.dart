@@ -472,7 +472,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get guidedModeIntro =>
-      'This mode will show you one step at a time while you perform the rites, without needing the internet.';
+      'Follow your Hajj or Umrah one step at a time, without the internet. You mark each step yourself when you have done it.';
 
   @override
   String get guidedChooseRitual => 'What are you performing?';
@@ -1005,4 +1005,142 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bookmarksFilterEmpty => 'Nothing saved in this filter yet.';
+
+  @override
+  String get guidedActiveTitle => 'Your guide';
+
+  @override
+  String get guidedContinue => 'Continue guide';
+
+  @override
+  String get guidedResume => 'Resume guide';
+
+  @override
+  String get guidedPausedNote => 'Paused';
+
+  @override
+  String get guidedFinishedNote => 'Finished';
+
+  @override
+  String guidedProgress(int done, int total) {
+    return '$done of $total steps marked as completed';
+  }
+
+  @override
+  String guidedStepCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count steps',
+      one: '1 step',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get guidedReset => 'Reset guide';
+
+  @override
+  String get guidedResetTitle => 'Reset this guide?';
+
+  @override
+  String guidedResetBody(String ritual) {
+    return 'The steps you marked for $ritual will be removed. This cannot be undone.';
+  }
+
+  @override
+  String get guidedResetConfirm => 'Reset';
+
+  @override
+  String get guidedChangeTitle => 'Change the ritual?';
+
+  @override
+  String guidedChangeBody(String current, String next) {
+    return 'You have an open guide for $current. Starting $next will remove the steps you marked there.';
+  }
+
+  @override
+  String get guidedChangeConfirm => 'Start new guide';
+
+  @override
+  String guidedReviewIntro(String ritual) {
+    return 'These are the steps of $ritual, in order. You can open any step, go back, and mark steps yourself. Some steps may be done in another order or at another time; the step says when.';
+  }
+
+  @override
+  String get guidedStart => 'Start guide';
+
+  @override
+  String get guidedMarkComplete => 'Mark as completed';
+
+  @override
+  String get guidedCompleted => 'Completed';
+
+  @override
+  String get guidedUndoHint => 'Tap again to undo';
+
+  @override
+  String get guidedSteps => 'All steps';
+
+  @override
+  String get guidedMenu => 'Guide options';
+
+  @override
+  String get guidedPause => 'Pause guide';
+
+  @override
+  String get guidedExit => 'Exit guide';
+
+  @override
+  String get guidedDetails => 'Full explanation';
+
+  @override
+  String get guidedEvidence => 'Evidence and ruling';
+
+  @override
+  String get guidedOpenLearning => 'Read in learning mode';
+
+  @override
+  String get guidedFinish => 'Finish guide';
+
+  @override
+  String get guidedCompleteTitle => 'End of the guide';
+
+  @override
+  String guidedCompleteBody(String ritual) {
+    return 'You have reached the end of the $ritual guide. The app only records the steps you marked. It cannot tell whether your Hajj or Umrah is valid or accepted. If you are unsure about any step, ask a qualified scholar.';
+  }
+
+  @override
+  String get guidedNotMarked => 'Steps not marked as completed';
+
+  @override
+  String get guidedAllMarked => 'All steps are marked as completed.';
+
+  @override
+  String get guidedBackHome => 'Back to Home';
+
+  @override
+  String get guidedMarkingNote =>
+      'Marking steps helps you keep track. It does not confirm that your rites are valid.';
+
+  @override
+  String get guidedInGuide => 'Continue in guided mode';
+
+  @override
+  String get guidedNoContent =>
+      'This guide is not available in this version yet.';
+
+  @override
+  String get learningContinue => 'Continue reading';
+
+  @override
+  String get learningNoCompletion =>
+      'Reading a step does not mark it as completed. Use guided mode while performing the rites.';
+
+  @override
+  String get guidedPrevShort => 'Back';
+
+  @override
+  String get guidedNextShort => 'Next';
 }

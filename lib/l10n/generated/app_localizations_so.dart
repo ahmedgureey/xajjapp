@@ -372,7 +372,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'Akhri tallaabooyinka iyo daliilada si aad u barato';
 
   @override
-  String get modeGuided => 'Habka hagidda';
+  String get modeGuided => 'Habka gudashada';
 
   @override
   String get modeGuidedHint =>
@@ -473,7 +473,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get guidedModeIntro =>
-      'Habkan wuxuu kuu muujin doonaa hal tallaabo markiiba inta aad gudanayso, isagoo aan internet u baahnayn.';
+      'Raac Xajkaaga ama Cumradaada tallaabo tallaabo, internet la’aan. Adiga ayaa calaamadeeya tallaabo kasta markaad dhammeyso.';
 
   @override
   String get guidedChooseRitual => 'Maxaad gudanaysaa?';
@@ -609,7 +609,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get screenPrivacy => 'Asturnaanta';
 
   @override
-  String get screenGuidedMode => 'Habka hagidda';
+  String get screenGuidedMode => 'Habka gudashada';
 
   @override
   String get privacyOfflineTitle => 'Internet la’aan ayuu ku shaqeeyaa';
@@ -1011,4 +1011,141 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get bookmarksFilterEmpty =>
       'Weli wax lagu kaydiyay qaybtan ma jiraan.';
+
+  @override
+  String get guidedActiveTitle => 'Hagahaaga';
+
+  @override
+  String get guidedContinue => 'Sii wad hagaha';
+
+  @override
+  String get guidedResume => 'Dib u bilow hagaha';
+
+  @override
+  String get guidedPausedNote => 'Waa la hakiyay';
+
+  @override
+  String get guidedFinishedNote => 'Waa la dhammeeyay';
+
+  @override
+  String guidedProgress(int done, int total) {
+    return '$done ka mid ah $total tallaabo ayaa la calaamadeeyay';
+  }
+
+  @override
+  String guidedStepCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tallaabo',
+      one: '1 tallaabo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get guidedReset => 'Dib u deji hagaha';
+
+  @override
+  String get guidedResetTitle => 'Hagahan dib ma loo dejiyaa?';
+
+  @override
+  String guidedResetBody(String ritual) {
+    return 'Tallaabooyinka aad u calaamadeysay $ritual waa la tirtiri doonaa. Dib looma soo celin karo.';
+  }
+
+  @override
+  String get guidedResetConfirm => 'Dib u deji';
+
+  @override
+  String get guidedChangeTitle => 'Cibaadada ma la beddelaa?';
+
+  @override
+  String guidedChangeBody(String current, String next) {
+    return 'Waxaad leedahay hage furan oo $current ah. Haddaad bilowdo $next, tallaabooyinkii aad halkaas ku calaamadeysay waa la tirtiri doonaa.';
+  }
+
+  @override
+  String get guidedChangeConfirm => 'Bilow hage cusub';
+
+  @override
+  String guidedReviewIntro(String ritual) {
+    return 'Kuwani waa tallaabooyinka $ritual, sida ay isu xigaan. Waad furi kartaa tallaabo kasta, dib baad u noqon kartaa, adigaana calaamadeeya tallaabooyinka. Tallaabooyinka qaar waxaa la samayn karaa tartiib ama waqti kale; tallaabadu way sheegaysaa.';
+  }
+
+  @override
+  String get guidedStart => 'Bilow hagaha';
+
+  @override
+  String get guidedMarkComplete => 'Calaamadee inay dhammaatay';
+
+  @override
+  String get guidedCompleted => 'Waa la dhammeeyay';
+
+  @override
+  String get guidedUndoHint => 'Mar kale riix si aad uga noqoto';
+
+  @override
+  String get guidedSteps => 'Dhammaan tallaabooyinka';
+
+  @override
+  String get guidedMenu => 'Doorashooyinka hagaha';
+
+  @override
+  String get guidedPause => 'Haki hagaha';
+
+  @override
+  String get guidedExit => 'Ka bax hagaha';
+
+  @override
+  String get guidedDetails => 'Sharaxaad buuxda';
+
+  @override
+  String get guidedEvidence => 'Caddeynta iyo xukunka';
+
+  @override
+  String get guidedOpenLearning => 'Ku akhri habka barashada';
+
+  @override
+  String get guidedFinish => 'Dhammee hagaha';
+
+  @override
+  String get guidedCompleteTitle => 'Dhammaadka hagaha';
+
+  @override
+  String guidedCompleteBody(String ritual) {
+    return 'Waxaad gaartay dhammaadka hagaha $ritual. App-ku wuxuu kaliya kaydiyaa tallaabooyinka aad calaamadeysay. Ma sheegi karo in Xajkaaga ama Cumradaadu sax yahay ama la aqbalay. Haddaad shaki ka qabto tallaabo, weydii caalim aqoon leh.';
+  }
+
+  @override
+  String get guidedNotMarked => 'Tallaabooyin aan la calaamadeyn';
+
+  @override
+  String get guidedAllMarked => 'Dhammaan tallaabooyinka waa la calaamadeeyay.';
+
+  @override
+  String get guidedBackHome => 'Ku noqo Hoyga';
+
+  @override
+  String get guidedMarkingNote =>
+      'Calaamadeynta tallaabooyinka waxay kaa caawisaa inaad la socoto. Ma xaqiijiso in cibaadadaadu sax tahay.';
+
+  @override
+  String get guidedInGuide => 'Ku sii wad habka gudashada';
+
+  @override
+  String get guidedNoContent => 'Hagahan weli lagama heli karo noocan app-ka.';
+
+  @override
+  String get learningContinue => 'Sii wad akhriska';
+
+  @override
+  String get learningNoCompletion =>
+      'Akhrinta tallaabo ma calaamadeyso inay dhammaatay. Isticmaal habka gudashada marka aad gudanayso cibaadada.';
+
+  @override
+  String get guidedPrevShort => 'Hore';
+
+  @override
+  String get guidedNextShort => 'Xiga';
 }

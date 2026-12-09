@@ -7,6 +7,7 @@ import 'core/content/content_repository.dart';
 import 'core/data/asset_json_loader.dart';
 import 'core/state/app_scope.dart';
 import 'core/state/bookmarks_controller.dart';
+import 'core/state/guide_session_controller.dart';
 import 'core/state/settings_controller.dart';
 import 'core/storage/preferences_store.dart';
 
@@ -28,6 +29,7 @@ Future<AppServices> bootstrap({
     content: ContentRepository(loader),
     bookmarks: BookmarksController(prefs)..load(),
     audio: AudioController(audioEngine ?? JustAudioEngine.new),
+    guide: GuideSessionController(prefs)..load(),
   );
 }
 

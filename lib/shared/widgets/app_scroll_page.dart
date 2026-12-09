@@ -16,6 +16,7 @@ class AppScrollPage extends StatelessWidget {
     required this.children,
     this.overline,
     this.actions,
+    this.bottomBar,
   });
 
   final String screenId;
@@ -24,11 +25,15 @@ class AppScrollPage extends StatelessWidget {
   final List<Widget>? actions;
   final List<Widget> children;
 
+  /// Fixed bar under the content (Guided Mode's step buttons).
+  final Widget? bottomBar;
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       key: ValueKey('screen-$screenId'),
       appBar: AppTopBar(title: title, overline: overline, actions: actions),
+      bottomNavigationBar: bottomBar,
       body: SafeArea(
         top: false,
         child: Center(

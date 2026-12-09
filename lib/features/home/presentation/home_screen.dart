@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/data/asset_paths.dart';
 import '../../../core/state/app_scope.dart';
+import '../../../core/state/guide_session_controller.dart';
 import '../../../core/state/progress_summary.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
@@ -22,6 +23,7 @@ class HomeScreen extends StatelessWidget {
     final MapEntry<String, int>? latest = ProgressSummary.read(
       AppScope.of(context).store,
     ).latest;
+    final GuideSessionController guide = AppScope.of(context).guide;
 
     final List<FeatureItem> quick = [
       FeatureItem(
@@ -108,16 +110,11 @@ class HomeScreen extends StatelessWidget {
                     ],
                   ),
                 ),
-                if (latest != null) ...[
-                  SectionHeader(title: l10n.homeContinueTitle),
-                  AppListCard(
-                    key: const ValueKey('home-continue'),
-                    leading: const SvgIconBadge('guide'),
-                    title: l10n.ritualName(latest.key),
-                    subtitle: l10n.stepsDone(latest.value),
-                    onTap: () => context.push(_continueRoute(latest.key)),
-                  ),
-                ],
+                ListenableBuilder(
+                  listenable: guide,
+                  builder: (context, _) =>
+                      _ContinueSection(guide: guide, latest: latest),
+                ),
                 SectionHeader(title: l10n.homeModesTitle),
                 AppListCard(
                   key: const ValueKey('home-mode-learning'),
@@ -153,6 +150,68 @@ class HomeScreen extends StatelessWidget {
       return AppRoutes.hajj;
     }
     return AppRoutes.umrah;
+  }
+}
+
+/// "Continue": the open guide (Guided Mode), the last step read
+/// (Learning Mode), or, without either, saved progress. The two modes stay
+/// apart: reading never counts as completing.
+class _ContinueSection extends StatelessWidget {
+  const _ContinueSection({required this.guide, required this.latest});
+
+  final GuideSessionController guide;
+  final MapEntry<String, int>? latest;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = context.l10n;
+    final GuideSession? s = guide.hasOpenGuide ? guide.session : null;
+    final LearningPosition? l = guide.learning;
+    final MapEntry<String, int>? progress = latest;
+    if (s == null && l == null && progress == null) {
+      return const SizedBox.shrink();
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SectionHeader(title: l10n.homeContinueTitle),
+        if (s != null) ...[
+          AppListCard(
+            key: const ValueKey('home-continue-guide'),
+            leading: const SvgIconBadge('miqat'),
+            title: l10n.ritualName(s.ritual),
+            subtitle: s.status == GuideStatus.paused
+                ? l10n.guidedPausedNote
+                : l10n.modeGuided,
+            description: l10n.stepsDone(s.completed.length),
+            onTap: () async {
+              await guide.resume();
+              if (context.mounted) {
+                await context.push(AppRoutes.guided(s.ritual));
+              }
+            },
+          ),
+          const ListGap(),
+        ],
+        if (l != null)
+          AppListCard(
+            key: const ValueKey('home-continue-learning'),
+            leading: const SvgIconBadge('guide'),
+            title: l10n.learningContinue,
+            subtitle: l10n.ritualName(l.ritual),
+            description: l10n.modeLearning,
+            onTap: () => context.push(AppRoutes.step(l.stepId)),
+          )
+        else if (s == null && progress != null)
+          AppListCard(
+            key: const ValueKey('home-continue'),
+            leading: const SvgIconBadge('guide'),
+            title: l10n.ritualName(progress.key),
+            subtitle: l10n.stepsDone(progress.value),
+            onTap: () => context.push(HomeScreen._continueRoute(progress.key)),
+          ),
+      ],
+    );
   }
 }
 

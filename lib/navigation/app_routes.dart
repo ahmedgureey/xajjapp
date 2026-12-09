@@ -31,9 +31,13 @@ abstract final class AppRoutes {
   static const String fidya = '/guides/fidya'; // S24f
   static String evidence(String ritual) => '/guides/evidence/$ritual'; // S11b
 
-  // Guided mode (full screen)
+  // Guided mode (full screen, Phase 12). [ritual] is one of
+  // [guidedRituals]: umrah, hajj_tamattu, hajj_qiran, hajj_ifrad.
   static const String guidedMode = '/guided'; // S13a
-  static String guided(String sessionId) => '/guided/$sessionId'; // S13
+  static String guided(String ritual) => '/guided/$ritual'; // S13
+  static String guidedReview(String ritual) => '/guided/$ritual/review'; // S13b
+  static String guidedComplete(String ritual) =>
+      '/guided/$ritual/complete'; // S13c
 
   // Duas and tools (full screen)
   static const String duas = '/duas'; // S15
@@ -60,7 +64,12 @@ abstract final class AppRoutes {
   // Valid values of path parameters. Anything else goes to /not-found.
   static const List<String> hajjTypes = ['tamattu', 'qiran', 'ifrad'];
   static const List<String> evidenceRituals = ['umrah', 'hajj'];
-  static const List<String> guidedSessions = ['umrah', 'hajj'];
+  static const List<String> guidedRituals = [
+    'hajj_tamattu',
+    'hajj_qiran',
+    'hajj_ifrad',
+    'umrah',
+  ];
 
   /// Step IDs of the Umrah guide, in order (stable: used by search,
   /// progress, bookmarks and Guided Mode). The content lives in

@@ -5,6 +5,7 @@ import '../content/content_repository.dart';
 import '../data/asset_json_loader.dart';
 import '../storage/preferences_store.dart';
 import 'bookmarks_controller.dart';
+import 'guide_session_controller.dart';
 import 'settings_controller.dart';
 
 /// App-wide services created once in `bootstrap()`.
@@ -17,6 +18,7 @@ class AppServices {
     required this.content,
     required this.bookmarks,
     required this.audio,
+    required this.guide,
   });
 
   final SettingsController settings;
@@ -33,6 +35,9 @@ class AppServices {
 
   /// The single player for bundled recordings (Phase 11).
   final AudioController audio;
+
+  /// Learning / Guided Mode session (Phase 12).
+  final GuideSessionController guide;
 }
 
 /// Exposes [AppServices] to the widget tree without a third-party package

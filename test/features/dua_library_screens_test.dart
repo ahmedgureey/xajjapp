@@ -12,6 +12,7 @@ import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/state/bookmarks_controller.dart';
+import 'package:xajjapp/core/state/guide_session_controller.dart';
 import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
@@ -127,6 +128,7 @@ Future<(AppServices, FakeAudioEngine)> _pumpWithAudio(
     content: ContentRepository(loader),
     bookmarks: BookmarksController(store)..load(),
     audio: AudioController(() => engine),
+    guide: GuideSessionController(store)..load(),
   );
   await preloadContent(tester, services);
   await tester.pumpWidget(
@@ -338,6 +340,7 @@ void main() {
         content: ContentRepository(loader, channel: PublicationChannel.prod),
         bookmarks: BookmarksController(store)..load(),
         audio: AudioController(FakeAudioEngine.new),
+        guide: GuideSessionController(store)..load(),
       );
       await preloadContent(tester, services);
       await tester.pumpWidget(
@@ -433,6 +436,7 @@ void main() {
         content: ContentRepository(loader),
         bookmarks: BookmarksController(store)..load(),
         audio: AudioController(() => engine),
+        guide: GuideSessionController(store)..load(),
       );
       await preloadContent(tester, services);
       await tester.pumpWidget(
