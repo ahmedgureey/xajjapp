@@ -1728,4 +1728,288 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get rulingBookmarkRemove => 'إزالة هذا الحكم من المحفوظات';
+
+  @override
+  String get settingsAppearance => 'المظهر';
+
+  @override
+  String get settingsThemeTitle => 'السمة';
+
+  @override
+  String textSizeOption(String size) {
+    String _temp0 = intl.Intl.selectLogic(size, {
+      'small': 'صغير',
+      'normal': 'افتراضي',
+      'large': 'كبير',
+      'extraLarge': 'كبير جدًا',
+      'other': 'افتراضي',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get textSizeHint =>
+      'يُحافظ على حجم خط الهاتف ويُضاف إليه هذا الاختيار.';
+
+  @override
+  String get textSizePreviewTitle => 'معاينة';
+
+  @override
+  String get textSizePreviewBody => 'يعرض هذا النص الحجم الذي اخترته.';
+
+  @override
+  String get textSizePreviewArabic => 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
+
+  @override
+  String get audioDefaultSpeed => 'سرعة التشغيل';
+
+  @override
+  String audioSpeedValue(String speed) {
+    return '$speed×';
+  }
+
+  @override
+  String get audioRepeatSetting => 'تكرار التشغيل';
+
+  @override
+  String get audioRepeatHint => 'يتكرر الدعاء حتى توقفه.';
+
+  @override
+  String get audioVolumeSetting => 'مستوى الصوت';
+
+  @override
+  String get audioVolumeHint => 'نسبةً إلى مستوى صوت الهاتف.';
+
+  @override
+  String audioVolumeValue(int percent) {
+    return '$percent٪';
+  }
+
+  @override
+  String get audioNeverAutoplay =>
+      'لا يبدأ الصوت تلقائيًا أبدًا. اضغط تشغيل للاستماع.';
+
+  @override
+  String get counterSoundSetting => 'صوت العدّاد';
+
+  @override
+  String get counterSoundSettingHint =>
+      'نقرة قصيرة عند كل عدّ. مُطفأ افتراضيًا.';
+
+  @override
+  String get counterVibrateSetting => 'اهتزاز العدّاد';
+
+  @override
+  String get counterVibrateSettingHint => 'اهتزاز قصير عند كل عدّ.';
+
+  @override
+  String get settingsAccessibility => 'إمكانية الوصول';
+
+  @override
+  String get a11yLargeText => 'نص أكبر';
+
+  @override
+  String get a11yLargeTextHint => 'يكبّر كل النصوص في التطبيق.';
+
+  @override
+  String get a11yHighContrast => 'تباين عالٍ';
+
+  @override
+  String get a11yHighContrastHint => 'نصوص وحدود وأزرار أوضح.';
+
+  @override
+  String get a11yReduceMotion => 'تقليل الحركة';
+
+  @override
+  String get a11yReduceMotionHint =>
+      'يوقف انتقالات الصفحات والحركة غير الضرورية.';
+
+  @override
+  String get a11ySystemMotionOn =>
+      'هاتفك يطلب تقليل الحركة، والتطبيق يلتزم بذلك.';
+
+  @override
+  String get a11yReadable => 'قراءة أسهل';
+
+  @override
+  String get a11yReadableHint => 'مسافة أكبر بين الأسطر ونص أغمق.';
+
+  @override
+  String get settingsData => 'إدارة البيانات';
+
+  @override
+  String get dataContentKept =>
+      'تحذف هذه الإجراءات بياناتك فقط. لا يُحذف المحتوى الديني في التطبيق أبدًا.';
+
+  @override
+  String dataAction(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'search': 'مسح سجل البحث',
+      'bookmarks': 'مسح المحفوظات',
+      'checklist': 'إعادة تعيين قائمة السفر',
+      'learning': 'إعادة تعيين تقدم التعلم',
+      'ritual': 'إعادة تعيين تقدم المناسك',
+      'preferences': 'استعادة الإعدادات الافتراضية',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String dataActionBody(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'search': 'ستُحذف عمليات البحث الأخيرة من هذا الجهاز.',
+      'bookmarks':
+          'ستُزال كل العناصر المحفوظة من القائمة. لا يتأثر المحتوى نفسه.',
+      'checklist':
+          'ستُزال كل العلامات من قائمة السفر. تبقى العناصر التي أضفتها.',
+      'learning': 'ستُحذف الخطوات التي قرأتها أو درستها في وضع التعلم.',
+      'ritual': 'ستُحذف جلسات الدليل خطوة بخطوة (الجارية والمكتملة) وعدّادات الطواف والسعي.',
+      'preferences': 'يعود المظهر وحجم النص وإمكانية الوصول والصوت وتنبيهات العدّاد إلى الإعدادات الافتراضية. تبقى لغتك ومحفوظاتك وتقدمك.',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get dataCannotUndo => 'لا يمكن التراجع عن هذا.';
+
+  @override
+  String dataConfirm(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'preferences': 'استعادة',
+      'other': 'حذف',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get dataDone => 'تم.';
+
+  @override
+  String get settingsAboutSection => 'حول التطبيق';
+
+  @override
+  String aboutAppVersion(String version) {
+    return 'إصدار التطبيق: $version';
+  }
+
+  @override
+  String get aboutAppBody =>
+      'دليل يعمل دون إنترنت يشرح الحج والعمرة خطوة بخطوة مع الأدعية والأدلة والأحكام، بالصومالية والإنجليزية والعربية.';
+
+  @override
+  String get aboutSources => 'المصادر الشرعية';
+
+  @override
+  String get aboutVerification => 'التحقق من المحتوى';
+
+  @override
+  String get aboutAcknowledgments => 'الصوتيات والرسوم والخطوط';
+
+  @override
+  String get aboutLicenses => 'تراخيص البرمجيات المفتوحة';
+
+  @override
+  String get sourcesIntro =>
+      'هذه هي المصادر التي يرجع إليها محتوى التطبيق كما هي مسجلة في بياناته، مع حالة مراجعة كل مصدر.';
+
+  @override
+  String get sourcesEmpty =>
+      'لا توجد مصادر للعرض. لم تُعتمد المصادر بعد وهي مخفية في هذا الإصدار.';
+
+  @override
+  String get verifyStatusTitle => 'الحالة الحالية';
+
+  @override
+  String get verifyStatusBody =>
+      'المحتوى الديني في هذا التطبيق ما زال مسودة، ولم تراجعه أو تعتمده لجنة علمية مؤهلة. كل نص غير معتمد يُوسم بـ«مسودة — لم يُتحقق منها» ولا يظهر في الإصدار العام حتى يُعتمد.';
+
+  @override
+  String verifyApprovedCount(int approved, int total) {
+    return 'المعتمد: $approved من $total';
+  }
+
+  @override
+  String verifyReviewerCount(int count) {
+    return 'المراجعون المسجلون: $count';
+  }
+
+  @override
+  String get verifyProcessTitle => 'كيف يُعتمد المحتوى';
+
+  @override
+  String get verifyProcessBody =>
+      'يحتاج كل نص إلى مراجعة واعتماد من مراجعين مؤهلين يُسجَّلون في بيانات التطبيق. لا يعتمد التطبيق المحتوى بنفسه ولا يدّعي اعتمادًا لم يحدث.';
+
+  @override
+  String get ackIllustrationsTitle => 'الرسوم التعليمية';
+
+  @override
+  String ackIllustrationsCount(int count) {
+    return '$count رسمًا';
+  }
+
+  @override
+  String get ackAudioTitle => 'تسجيلات الأدعية';
+
+  @override
+  String get ackAudioNone =>
+      'لا توجد تسجيلات أدعية بعد. عند إضافتها سيُذكر القارئ والترخيص هنا.';
+
+  @override
+  String ackAudioCount(int count) {
+    return '$count تسجيلًا';
+  }
+
+  @override
+  String get ackFontsTitle => 'الخطوط';
+
+  @override
+  String get ackFontsBody =>
+      'IBM Plex Sans Arabic وAmiri، بترخيص SIL Open Font License 1.1.';
+
+  @override
+  String get privacyIntro =>
+      'تشرح هذه السياسة كيف يتعامل التطبيق مع البيانات، كما هو مبني فعلًا.';
+
+  @override
+  String get privacyNoAdsTitle => 'لا إعلانات';
+
+  @override
+  String get privacyNoAdsBody =>
+      'لا يعرض التطبيق إعلانات ولا يشارك بيانات مع المعلنين.';
+
+  @override
+  String get privacyNoLocationTitle => 'لا تتبّع للموقع';
+
+  @override
+  String get privacyNoLocationBody => 'لا يستخدم التطبيق GPS ولا يطلب موقعك.';
+
+  @override
+  String get privacyStoredTitle => 'ما يُحفظ على هذا الجهاز';
+
+  @override
+  String get privacyStoredBody =>
+      'لغتك وإعداداتك، والعناصر المحفوظة، وعمليات البحث الأخيرة، وقائمة السفر، وتقدم التعلم والدليل، وعدّادات الطواف والسعي. لا يغادر شيء هذا الجهاز.';
+
+  @override
+  String get privacyDeleteTitle => 'كيف تحذف بياناتك';
+
+  @override
+  String get privacyDeleteBody =>
+      'الإعدادات ← إدارة البيانات، أو احذف التطبيق.';
+
+  @override
+  String get privacyChangesTitle => 'التغييرات';
+
+  @override
+  String get privacyChangesBody =>
+      'إذا بدأ التطبيق باستخدام الإنترنت أو بيانات جديدة، فستُحدّث هذه السياسة أولًا.';
+
+  @override
+  String get settingsOn => 'مفعّل';
+
+  @override
+  String get settingsOff => 'غير مفعّل';
 }

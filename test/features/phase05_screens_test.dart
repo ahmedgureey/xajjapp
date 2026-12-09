@@ -270,17 +270,15 @@ void main() {
       }
     });
 
-    testWidgets('text size and audio are marked coming soon', (tester) async {
+    testWidgets('text size and audio are no longer coming soon', (
+      tester,
+    ) async {
       await pumpApp(tester, initialLocation: AppRoutes.settings);
-      for (final String k in ['settings-text-size', 'settings-audio']) {
+      for (final String k in ['text-size-large', 'audio-speed']) {
         await _reveal(tester, _key(k));
-        final AppListCard card = tester.widget(_key(k));
-        expect(card.onTap, isNull, reason: k);
-        expect(
-          find.descendant(of: _key(k), matching: find.byType(ComingSoonBadge)),
-          findsOneWidget,
-        );
+        expect(_key(k), findsOneWidget, reason: k);
       }
+      expect(find.byType(ComingSoonBadge), findsNothing);
     });
 
     testWidgets('privacy screen opens', (tester) async {

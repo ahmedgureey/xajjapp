@@ -531,6 +531,25 @@ class GuideSessionController extends ChangeNotifier {
     await _save();
   }
 
+  /// Settings → Data: deletes every guide session, open or finished, and
+  /// the record of finished rites. Learning progress is kept.
+  Future<void> resetAllSessions() async {
+    if (_sessions.isEmpty && _currentId == null) return;
+    _sessions.clear();
+    _currentId = null;
+    if (_mode == AppMode.guided) _mode = AppMode.learning;
+    await _save();
+  }
+
+  /// Settings → Data: clears what was viewed and studied in Learning
+  /// Mode for every rite, and the remembered reading position.
+  Future<void> resetAllLessons() async {
+    if (_lessons.isEmpty && _learning == null) return;
+    _lessons.clear();
+    _learning = null;
+    await _save();
+  }
+
   void _trimHistory() {
     for (final GuideSession old in history.skip(historyLimit)) {
       _sessions.removeWhere((s) => s.id == old.id);

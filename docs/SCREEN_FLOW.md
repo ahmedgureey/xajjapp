@@ -152,14 +152,14 @@ Full-screen routes
 | S26 | Search | `/search` (tab 2) | Debounced field with clear, filters (Dhammaan, Xaj, Cumro, Ducooyin, Daliillo, Axkaam, Xaaladaha gaarka ah), recent searches (remove, clear with confirm), suggested terms, result count, ranked results: icon, highlighted title, type · category, preview, bookmark; no-results state (Phase 15) | SearchResultCard | FR-SRC |
 | ~~S27~~ | ~~More hub~~ (removed in Phase 03) | — | Bookmarks, Settings, About, Sources, Reviewers, Licences | NavTile | — |
 | S27b | Bookmarks | `/bookmarks` (tab 3) | Count, clear all (confirm), unavailable-items notice with remove, search within, category filters, sort recent / title, cards with remove; empty state (Phase 15) | SearchResultCard | FR-SRC-05 |
-| S28 | Settings | `/settings` (tab 4) | Language, theme, text size, profile, transliteration, Arabic text, reduce motion, reset all | settings rows | FR-SET |
+| S28 | Settings | `/settings` (tab 4) | Phase 16: Language; Appearance (Light / Dark / System, text size with Somali + Arabic preview); Audio (speed, repeat, volume, counter sound and vibration); Accessibility (larger text, high contrast, reduce motion, enhanced readability); Data management (six separate confirmed actions); About links | AppListCard, SettingsSwitch | FR-SET |
 | S28b | Language | `/settings/language` | Same as S02 | — | FR-SET-01 |
 | S28c | Profile | `/settings/profile` | Same as S03 | — | FR-SET-04 |
-| S29 | Text size & accessibility | `/settings/text` | Slider with 4–5 steps and live preview (Somali + Arabic sample), reduce motion, high contrast (S) | — | FR-SET-03 |
-| S30 | About | `/settings/about` | App purpose, version, content version, how to report an error | — | FR-SET-08 |
-| S30b | Sources & methodology | `/settings/sources` | Baseline methodology statement, Quran text source, translations, hadith editions, grading sources | — | FR-REF-06 |
-| S30c | Licences | `/settings/licences` | Fonts, packages, audio, texts | `LicensePage` | — |
-| S31 | Reviewers & approval | `/settings/reviewers` | Board members (if they agree to be named), the approval process, content version and date | — | RC-01 |
+| S29 | Text size & accessibility | (inside S28 since Phase 16) | Four sizes with live preview (Somali + Arabic sample), reduce motion, high contrast, readability | — | FR-SET-03 |
+| S30 | About | `/settings/about` | Name, purpose, app version, content version, verification state, links to sources, privacy, credits (no contact details: none were provided) | — | FR-SET-08 |
+| S30b | Sources & methodology | `/settings/sources` | Sources from religious_sources.json with review label (visibility rules apply) | — | FR-REF-06 |
+| S30c | Licences | `/settings/licences` | Illustration, audio and font credits read from the data; open-source licences via `LicensePage` from S28 | `LicensePage` | — |
+| S31 | Reviewers & approval | `/settings/reviewers` | Real counts from the data (approved of total, reviewers recorded), draft statement, approval process; no names unless recorded | — | RC-01 |
 | S32 | Glossary | `/guides/glossary` | A–Z of terms in 3 languages with short definitions | — | FR-SRC-03 |
 | S33 | Emergency info | `/tools/emergency` | Emergency numbers (to be checked), group leader name and phone (entered by the user, stored locally) | — | FR-SPC-04 |
 
@@ -339,12 +339,12 @@ Updated in Phase 03 for the 4-tab navigation (S27 More hub removed) and in Phase
 /tools/emergency            S33
 /settings/language          S28b
 /settings/profile           S28c
-/settings/text              S29
+/settings/text              S29        (merged into S28, Phase 16)
 /settings/privacy           S30d       ✓
 /settings/about             S30  ✓
-/settings/sources           S30b
-/settings/licences          S30c
-/settings/reviewers         S31
+/settings/sources           S30b ✓
+/settings/licences          S30c ✓
+/settings/reviewers         S31  ✓
 /dev/design-system          —          (debug/profile builds only)  ✓
 /illustration/:id           S12        (full screen)
 /guided                     S13a       ✓ Guided mode: open guide + four rituals

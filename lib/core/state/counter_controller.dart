@@ -247,6 +247,22 @@ class CounterController extends ChangeNotifier {
     await _store1(CounterSession(ref: ref, count: 0, updatedAt: _clock()));
   }
 
+  /// Settings → Data: deletes every saved Tawaf and Sa'i count.
+  /// Feedback preferences are kept.
+  Future<void> resetAll() async {
+    _sessions.clear();
+    _practice.clear();
+    _lastCounted.clear();
+    await _save();
+  }
+
+  /// Settings → restore defaults: vibration on, sound off.
+  Future<void> restoreFeedbackDefaults() async {
+    _vibrate = true;
+    _sound = false;
+    await _save();
+  }
+
   Future<void> setVibrate(bool on) async {
     _vibrate = on;
     await _save();

@@ -31,6 +31,7 @@ import '../features/progress/presentation/progress_steps_screen.dart';
 import '../features/references/presentation/reference_detail_screen.dart';
 import '../features/search/presentation/search_screen.dart';
 import '../features/settings/presentation/about_screen.dart';
+import '../features/settings/presentation/info_screens.dart';
 import '../features/settings/presentation/privacy_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
 import '../features/splash/presentation/splash_screen.dart';
@@ -111,6 +112,21 @@ GoRouter createAppRouter({
                     path: 'privacy',
                     parentNavigatorKey: rootKey,
                     builder: (_, _) => const PrivacyScreen(),
+                  ),
+                  GoRoute(
+                    path: 'sources',
+                    parentNavigatorKey: rootKey,
+                    builder: (_, _) => const SourcesScreen(),
+                  ),
+                  GoRoute(
+                    path: 'reviewers',
+                    parentNavigatorKey: rootKey,
+                    builder: (_, _) => const VerificationScreen(),
+                  ),
+                  GoRoute(
+                    path: 'licences',
+                    parentNavigatorKey: rootKey,
+                    builder: (_, _) => const AcknowledgmentsScreen(),
                   ),
                 ],
               ),

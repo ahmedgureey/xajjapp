@@ -29,6 +29,7 @@ class AudioController extends ChangeNotifier {
   Duration _duration = Duration.zero;
   double _speed = 1.0;
   bool _repeat = false;
+  double _volume = 1.0;
 
   /// The dua whose recording is loaded.
   String? get duaId => _duaId;
@@ -37,6 +38,7 @@ class AudioController extends ChangeNotifier {
   Duration get duration => _duration;
   double get speed => _speed;
   bool get repeat => _repeat;
+  double get volume => _volume;
   bool get isPlaying => _status == AudioStatus.playing;
 
   bool isFor(String duaId) => _duaId == duaId;
@@ -95,6 +97,7 @@ class AudioController extends ChangeNotifier {
       if (d != null) _duration = d;
       await _e.setSpeed(_speed);
       await _e.setLooping(_repeat);
+      if (_volume != 1.0) await _e.setVolume(_volume);
       _status = AudioStatus.paused;
     } catch (_) {
       if (_duaId != duaId) return;
@@ -166,6 +169,28 @@ class AudioController extends ChangeNotifier {
     _repeat = !_repeat;
     notifyListeners();
     await _guard((e) => e.setLooping(_repeat));
+  }
+
+  /// Applies the defaults chosen in Settings (speed, repeat, volume) to
+  /// the loaded recording and the next ones. It never starts playback.
+  Future<void> applyPreferences({
+    required double speed,
+    required bool repeat,
+    required double volume,
+  }) async {
+    final bool changed =
+        speed != _speed || repeat != _repeat || volume != _volume;
+    if (!changed) return;
+    final bool v = volume != _volume;
+    _speed = speed;
+    _repeat = repeat;
+    _volume = volume;
+    notifyListeners();
+    await _guard((e) async {
+      await e.setSpeed(_speed);
+      await e.setLooping(_repeat);
+      if (v) await e.setVolume(_volume);
+    });
   }
 
   /// Pauses (for example when the app is interrupted by the screen).

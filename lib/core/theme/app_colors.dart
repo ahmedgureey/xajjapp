@@ -77,6 +77,16 @@ abstract final class AppColors {
   static const Color badgeDark = Color(0xFF2C3A33);
   static const Color onBadgeDark = Color(0xFFE6D5A8);
 
+  // High contrast (Phase 16): same hues, stronger values.
+  static const Color hcInk700 = Color(0xFF2B3430); // secondary text (light)
+  static const Color hcBorderLight = Color(0xFF8A7F69);
+  static const Color hcBorderStrongLight = Color(0xFF4E4738);
+  static const Color hcGoldTextLight = Color(0xFF6A4B12);
+  static const Color hcNight1000 = Color(0xFF060C09); // background (dark)
+  static const Color hcBorderDark = Color(0xFF6E8579);
+  static const Color hcBorderStrongDark = Color(0xFFC9D2CC);
+  static const Color hcWhite = Color(0xFFFFFFFF);
+
   static const Color shadowLight = Color(0x141E2A23);
   static const Color transparent = Color(0x00000000);
 }

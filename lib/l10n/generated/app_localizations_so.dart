@@ -1711,4 +1711,290 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get rulingBookmarkRemove => 'Ka saar xukunkan kaydka';
+
+  @override
+  String get settingsAppearance => 'Muuqaalka';
+
+  @override
+  String get settingsThemeTitle => 'Midabka';
+
+  @override
+  String textSizeOption(String size) {
+    String _temp0 = intl.Intl.selectLogic(size, {
+      'small': 'Yar',
+      'normal': 'Caadi',
+      'large': 'Weyn',
+      'extraLarge': 'Aad u weyn',
+      'other': 'Caadi',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get textSizeHint =>
+      'Cabbirka taleefanka waa la ilaaliyaa; kan waa lagu darayaa.';
+
+  @override
+  String get textSizePreviewTitle => 'Tusaale';
+
+  @override
+  String get textSizePreviewBody =>
+      'Qoraalkan wuxuu muujinayaa cabbirka aad dooratay.';
+
+  @override
+  String get textSizePreviewArabic => 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
+
+  @override
+  String get audioDefaultSpeed => 'Xawaaraha codka';
+
+  @override
+  String audioSpeedValue(String speed) {
+    return '$speed×';
+  }
+
+  @override
+  String get audioRepeatSetting => 'Ku celi codka';
+
+  @override
+  String get audioRepeatHint => 'Ducadu way is-celinaysaa ilaa aad joojiso.';
+
+  @override
+  String get audioVolumeSetting => 'Heerka codka';
+
+  @override
+  String get audioVolumeHint => 'Waxay la socotaa heerka codka taleefanka.';
+
+  @override
+  String audioVolumeValue(int percent) {
+    return '$percent%';
+  }
+
+  @override
+  String get audioNeverAutoplay =>
+      'Cod marna si toos ah uma bilaabmo. Riix “Dhageyso” si aad u dhageysato.';
+
+  @override
+  String get counterSoundSetting => 'Codka tiriyaha';
+
+  @override
+  String get counterSoundSettingHint =>
+      'Cod gaaban marka la tiriyo. Wuu damsan yahay marka hore.';
+
+  @override
+  String get counterVibrateSetting => 'Gariirka tiriyaha';
+
+  @override
+  String get counterVibrateSettingHint => 'Gariir yar marka la tiriyo.';
+
+  @override
+  String get settingsAccessibility => 'Gaarsiinta';
+
+  @override
+  String get a11yLargeText => 'Qoraal weyn';
+
+  @override
+  String get a11yLargeTextHint => 'Qoraalka app-ka oo dhan ayaa la weyneeyaa.';
+
+  @override
+  String get a11yHighContrast => 'Isbarbardhig sare';
+
+  @override
+  String get a11yHighContrastHint =>
+      'Qoraalka, xuduudaha iyo badhamada ayaa la xoojiyaa.';
+
+  @override
+  String get a11yReduceMotion => 'Dhaqdhaqaaq yar';
+
+  @override
+  String get a11yReduceMotionHint =>
+      'Bog-u-gudubka iyo dhaqdhaqaaqa aan loo baahnayn waa la joojiyaa.';
+
+  @override
+  String get a11ySystemMotionOn =>
+      'Taleefankaagu wuxuu codsaday dhaqdhaqaaq yar, waana la raacayaa.';
+
+  @override
+  String get a11yReadable => 'Akhris fudud';
+
+  @override
+  String get a11yReadableHint =>
+      'Meel bannaan oo badan oo u dhexeysa sadarrada iyo qoraal madow.';
+
+  @override
+  String get settingsData => 'Maaraynta xogta';
+
+  @override
+  String get dataContentKept =>
+      'Ficillada halkan waxay tirtiraan xogtaada oo keliya. Nuxurka diinta ee app-ka ku jira weligiis lama tirtiro.';
+
+  @override
+  String dataAction(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'search': 'Tirtir taariikhda raadinta',
+      'bookmarks': 'Tirtir waxa la kaydiyay',
+      'checklist': 'Dib u deji liiska safarka',
+      'learning': 'Dib u deji horumarka barashada',
+      'ritual': 'Dib u deji horumarka cibaadada',
+      'preferences': 'Soo celi dejinta caadiga ah',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String dataActionBody(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'search': 'Raadintii u dambeysay ayaa laga tirtirayaa qalabkan.',
+      'bookmarks': 'Dhammaan waxa aad kaydisay ayaa laga saarayaa liiska. Nuxurka laftiisa lama taabanayo.',
+      'checklist': 'Calaamadaha liiska safarka ayaa laga qaadayaa. Shayada aad ku dartay way sii jiraan.',
+      'learning': 'Tallaabooyinka aad akhriday ama baratay ee Habka Barashada ayaa la tirtirayaa.',
+      'ritual': 'Hagayaasha tallaabo-tallaabada ah (kuwa socda iyo kuwa dhammaaday) iyo tiriyeyaasha Dawaafka iyo Saciga ayaa la tirtirayaa.',
+      'preferences': 'Muuqaalka, cabbirka qoraalka, gaarsiinta, codka iyo jawaab-celinta tiriyaha ayaa dib loogu celinayaa sidii hore. Luqadda, waxa la kaydiyay iyo horumarkaagu way sii jiraan.',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get dataCannotUndo => 'Tan lagama noqon karo.';
+
+  @override
+  String dataConfirm(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'preferences': 'Soo celi',
+      'other': 'Tirtir',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get dataDone => 'Waa la sameeyay.';
+
+  @override
+  String get settingsAboutSection => 'Ku saabsan';
+
+  @override
+  String aboutAppVersion(String version) {
+    return 'Nooca app-ka: $version';
+  }
+
+  @override
+  String get aboutAppBody =>
+      'Hage offline ah oo tallaabo-tallaabo u sharaxa Xajka iyo Cumrada, ducooyinka, daliilada iyo axkaamta, Af-Soomaali, Ingiriisi iyo Carabi.';
+
+  @override
+  String get aboutSources => 'Ilaha diinta';
+
+  @override
+  String get aboutVerification => 'Xaqiijinta nuxurka';
+
+  @override
+  String get aboutAcknowledgments => 'Codadka, sawirrada iyo farta';
+
+  @override
+  String get aboutLicenses => 'Shatiyada software-ka furan';
+
+  @override
+  String get sourcesIntro =>
+      'Kuwani waa ilaha uu nuxurka app-ku tixraacayo, sida ay ugu qoran yihiin xogta app-ka. Il kasta xaaladdeeda dib-u-eegista ayaa la tusayaa.';
+
+  @override
+  String get sourcesEmpty =>
+      'Il la tusi karo ma jirto. Ilaha weli lama ansixin, mana muuqdaan noocan.';
+
+  @override
+  String get verifyStatusTitle => 'Xaaladda hadda';
+
+  @override
+  String get verifyStatusBody =>
+      'Nuxurka diinta ee app-kan weli waa qabyo. Ma uusan hubin, mana ansixin guddi culimo ah oo u qalma. Qoraal kasta oo aan la ansixin waxaa lagu calaamadeeyaa “Qabyo — lama hubin”, nooca dadweynaha loo daabacayana lama tusayo ilaa la ansixiyo.';
+
+  @override
+  String verifyApprovedCount(int approved, int total) {
+    return 'La ansixiyay: $approved ka mid ah $total';
+  }
+
+  @override
+  String verifyReviewerCount(int count) {
+    return 'Dib-u-eegayaasha la diiwaangeliyay: $count';
+  }
+
+  @override
+  String get verifyProcessTitle => 'Sida loo ansixiyo';
+
+  @override
+  String get verifyProcessBody =>
+      'Qoraal kasta wuxuu u baahan yahay dib-u-eegis iyo ansixin ka timaadda dib-u-eegayaal u qalma, kuwaas oo lagu diiwaangeliyo xogta app-ka. App-ku isma ansixiyo, mana sheegto ansixin aan dhicin.';
+
+  @override
+  String get ackIllustrationsTitle => 'Sawirrada waxbarashada';
+
+  @override
+  String ackIllustrationsCount(int count) {
+    return '$count sawir';
+  }
+
+  @override
+  String get ackAudioTitle => 'Codadka ducooyinka';
+
+  @override
+  String get ackAudioNone =>
+      'Weli cod duco ah kuma jiro app-ka. Marka cod lagu daro, akhriyaha iyo shatigiisa halkan ayaa lagu qori doonaa.';
+
+  @override
+  String ackAudioCount(int count) {
+    return '$count cod';
+  }
+
+  @override
+  String get ackFontsTitle => 'Farta';
+
+  @override
+  String get ackFontsBody =>
+      'IBM Plex Sans Arabic iyo Amiri, shatiga SIL Open Font License 1.1.';
+
+  @override
+  String get privacyIntro =>
+      'Siyaasaddan waxay sharraxaysaa sida app-ku u maareeyo xogta. Waxay ku saleysan tahay sida app-ka loo dhisay.';
+
+  @override
+  String get privacyNoAdsTitle => 'Xayeysiis ma jiro';
+
+  @override
+  String get privacyNoAdsBody =>
+      'App-ku ma muujiyo xayeysiis, mana la wadaago xog shirkado xayeysiis.';
+
+  @override
+  String get privacyNoLocationTitle => 'Goobta lama raadraaco';
+
+  @override
+  String get privacyNoLocationBody =>
+      'App-ku ma isticmaalo GPS, mana weydiisto goobtaada.';
+
+  @override
+  String get privacyStoredTitle => 'Waxa qalabkan lagu kaydiyo';
+
+  @override
+  String get privacyStoredBody =>
+      'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. Waxba lagama diro qalabkan.';
+
+  @override
+  String get privacyDeleteTitle => 'Sida xogta loo tirtiro';
+
+  @override
+  String get privacyDeleteBody =>
+      'Dejinta → Maaraynta xogta, ama ka saar app-ka taleefanka.';
+
+  @override
+  String get privacyChangesTitle => 'Isbeddellada';
+
+  @override
+  String get privacyChangesBody =>
+      'Haddii app-ku bilaabo isticmaal internet ama xog cusub, siyaasaddan waa la cusboonaysiin doonaa kahor.';
+
+  @override
+  String get settingsOn => 'Shidan';
+
+  @override
+  String get settingsOff => 'Dansan';
 }

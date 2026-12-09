@@ -176,6 +176,74 @@ class AppPalette extends ThemeExtension<AppPalette> {
     shadow: AppColors.transparent,
   );
 
+  /// The high-contrast variant: stronger secondary text, borders,
+  /// unselected navigation and accent text. Brand hues are unchanged.
+  AppPalette highContrast() => isDark
+      ? _with(
+          background: AppColors.hcNight1000,
+          textPrimary: AppColors.hcWhite,
+          textSecondary: AppColors.mist50,
+          border: AppColors.hcBorderDark,
+          borderStrong: AppColors.hcBorderStrongDark,
+          goldText: AppColors.gold200,
+          primaryText: AppColors.green300,
+          navUnselected: AppColors.mist50,
+        )
+      : _with(
+          textSecondary: AppColors.hcInk700,
+          border: AppColors.hcBorderLight,
+          borderStrong: AppColors.hcBorderStrongLight,
+          goldText: AppColors.hcGoldTextLight,
+          primaryText: AppColors.green700,
+          navUnselected: AppColors.hcInk700,
+        );
+
+  AppPalette _with({
+    Color? background,
+    Color? textPrimary,
+    Color? textSecondary,
+    Color? border,
+    Color? borderStrong,
+    Color? goldText,
+    Color? primaryText,
+    Color? navUnselected,
+  }) => AppPalette(
+    brightness: brightness,
+    background: background ?? this.background,
+    surface: surface,
+    surfaceMuted: surfaceMuted,
+    border: border ?? this.border,
+    borderStrong: borderStrong ?? this.borderStrong,
+    textPrimary: textPrimary ?? this.textPrimary,
+    textSecondary: textSecondary ?? this.textSecondary,
+    primary: primary,
+    primaryPressed: primaryPressed,
+    onPrimary: onPrimary,
+    primaryContainer: primaryContainer,
+    onPrimaryContainer: onPrimaryContainer,
+    primaryText: primaryText ?? this.primaryText,
+    gold: gold,
+    onGold: onGold,
+    goldContainer: goldContainer,
+    onGoldContainer: onGoldContainer,
+    goldText: goldText ?? this.goldText,
+    success: success,
+    successContainer: successContainer,
+    error: error,
+    errorContainer: errorContainer,
+    neutralButton: neutralButton,
+    onNeutralButton: onNeutralButton,
+    evidenceBackground: evidenceBackground,
+    evidenceBorder: evidenceBorder,
+    badgeBackground: badgeBackground,
+    onBadge: onBadge,
+    navSelected: navSelected,
+    navUnselected: navUnselected ?? this.navUnselected,
+    scrim: scrim,
+    featureIcon: featureIcon,
+    shadow: shadow,
+  );
+
   @override
   AppPalette copyWith() => this;
 

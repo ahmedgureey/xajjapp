@@ -2163,5 +2163,347 @@
   "rulingBookmarkRemove": "Ka saar xukunkan kaydka",
   "@rulingBookmarkRemove": {
     "description": "rulingBookmarkRemove"
+  },
+  "settingsAppearance": "Muuqaalka",
+  "@settingsAppearance": {
+    "description": "settingsAppearance"
+  },
+  "settingsThemeTitle": "Midabka",
+  "@settingsThemeTitle": {
+    "description": "settingsThemeTitle"
+  },
+  "textSizeOption": "{size, select, small{Yar} normal{Caadi} large{Weyn} extraLarge{Aad u weyn} other{Caadi}}",
+  "@textSizeOption": {
+    "description": "Text size choice.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "textSizeHint": "Cabbirka taleefanka waa la ilaaliyaa; kan waa lagu darayaa.",
+  "@textSizeHint": {
+    "description": "textSizeHint"
+  },
+  "textSizePreviewTitle": "Tusaale",
+  "@textSizePreviewTitle": {
+    "description": "textSizePreviewTitle"
+  },
+  "textSizePreviewBody": "Qoraalkan wuxuu muujinayaa cabbirka aad dooratay.",
+  "@textSizePreviewBody": {
+    "description": "textSizePreviewBody"
+  },
+  "textSizePreviewArabic": "هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ",
+  "@textSizePreviewArabic": {
+    "description": "Arabic sample with diacritics for the text size preview. Not religious text."
+  },
+  "audioDefaultSpeed": "Xawaaraha codka",
+  "@audioDefaultSpeed": {
+    "description": "audioDefaultSpeed"
+  },
+  "audioSpeedValue": "{speed}×",
+  "@audioSpeedValue": {
+    "description": "A playback speed such as 1.25×.",
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "audioRepeatSetting": "Ku celi codka",
+  "@audioRepeatSetting": {
+    "description": "audioRepeatSetting"
+  },
+  "audioRepeatHint": "Ducadu way is-celinaysaa ilaa aad joojiso.",
+  "@audioRepeatHint": {
+    "description": "audioRepeatHint"
+  },
+  "audioVolumeSetting": "Heerka codka",
+  "@audioVolumeSetting": {
+    "description": "audioVolumeSetting"
+  },
+  "audioVolumeHint": "Waxay la socotaa heerka codka taleefanka.",
+  "@audioVolumeHint": {
+    "description": "audioVolumeHint"
+  },
+  "audioVolumeValue": "{percent}%",
+  "@audioVolumeValue": {
+    "description": "audioVolumeValue",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "audioNeverAutoplay": "Cod marna si toos ah uma bilaabmo. Riix “Dhageyso” si aad u dhageysato.",
+  "@audioNeverAutoplay": {
+    "description": "audioNeverAutoplay"
+  },
+  "counterSoundSetting": "Codka tiriyaha",
+  "@counterSoundSetting": {
+    "description": "counterSoundSetting"
+  },
+  "counterSoundSettingHint": "Cod gaaban marka la tiriyo. Wuu damsan yahay marka hore.",
+  "@counterSoundSettingHint": {
+    "description": "counterSoundSettingHint"
+  },
+  "counterVibrateSetting": "Gariirka tiriyaha",
+  "@counterVibrateSetting": {
+    "description": "counterVibrateSetting"
+  },
+  "counterVibrateSettingHint": "Gariir yar marka la tiriyo.",
+  "@counterVibrateSettingHint": {
+    "description": "counterVibrateSettingHint"
+  },
+  "settingsAccessibility": "Gaarsiinta",
+  "@settingsAccessibility": {
+    "description": "settingsAccessibility"
+  },
+  "a11yLargeText": "Qoraal weyn",
+  "@a11yLargeText": {
+    "description": "a11yLargeText"
+  },
+  "a11yLargeTextHint": "Qoraalka app-ka oo dhan ayaa la weyneeyaa.",
+  "@a11yLargeTextHint": {
+    "description": "a11yLargeTextHint"
+  },
+  "a11yHighContrast": "Isbarbardhig sare",
+  "@a11yHighContrast": {
+    "description": "a11yHighContrast"
+  },
+  "a11yHighContrastHint": "Qoraalka, xuduudaha iyo badhamada ayaa la xoojiyaa.",
+  "@a11yHighContrastHint": {
+    "description": "a11yHighContrastHint"
+  },
+  "a11yReduceMotion": "Dhaqdhaqaaq yar",
+  "@a11yReduceMotion": {
+    "description": "a11yReduceMotion"
+  },
+  "a11yReduceMotionHint": "Bog-u-gudubka iyo dhaqdhaqaaqa aan loo baahnayn waa la joojiyaa.",
+  "@a11yReduceMotionHint": {
+    "description": "a11yReduceMotionHint"
+  },
+  "a11ySystemMotionOn": "Taleefankaagu wuxuu codsaday dhaqdhaqaaq yar, waana la raacayaa.",
+  "@a11ySystemMotionOn": {
+    "description": "a11ySystemMotionOn"
+  },
+  "a11yReadable": "Akhris fudud",
+  "@a11yReadable": {
+    "description": "a11yReadable"
+  },
+  "a11yReadableHint": "Meel bannaan oo badan oo u dhexeysa sadarrada iyo qoraal madow.",
+  "@a11yReadableHint": {
+    "description": "a11yReadableHint"
+  },
+  "settingsData": "Maaraynta xogta",
+  "@settingsData": {
+    "description": "settingsData"
+  },
+  "dataContentKept": "Ficillada halkan waxay tirtiraan xogtaada oo keliya. Nuxurka diinta ee app-ka ku jira weligiis lama tirtiro.",
+  "@dataContentKept": {
+    "description": "dataContentKept"
+  },
+  "dataAction": "{action, select, search{Tirtir taariikhda raadinta} bookmarks{Tirtir waxa la kaydiyay} checklist{Dib u deji liiska safarka} learning{Dib u deji horumarka barashada} ritual{Dib u deji horumarka cibaadada} preferences{Soo celi dejinta caadiga ah} other{}}",
+  "@dataAction": {
+    "description": "Data management action titles.",
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  "dataActionBody": "{action, select, search{Raadintii u dambeysay ayaa laga tirtirayaa qalabkan.} bookmarks{Dhammaan waxa aad kaydisay ayaa laga saarayaa liiska. Nuxurka laftiisa lama taabanayo.} checklist{Calaamadaha liiska safarka ayaa laga qaadayaa. Shayada aad ku dartay way sii jiraan.} learning{Tallaabooyinka aad akhriday ama baratay ee Habka Barashada ayaa la tirtirayaa.} ritual{Hagayaasha tallaabo-tallaabada ah (kuwa socda iyo kuwa dhammaaday) iyo tiriyeyaasha Dawaafka iyo Saciga ayaa la tirtirayaa.} preferences{Muuqaalka, cabbirka qoraalka, gaarsiinta, codka iyo jawaab-celinta tiriyaha ayaa dib loogu celinayaa sidii hore. Luqadda, waxa la kaydiyay iyo horumarkaagu way sii jiraan.} other{}}",
+  "@dataActionBody": {
+    "description": "What each data action removes.",
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  "dataCannotUndo": "Tan lagama noqon karo.",
+  "@dataCannotUndo": {
+    "description": "dataCannotUndo"
+  },
+  "dataConfirm": "{action, select, preferences{Soo celi} other{Tirtir}}",
+  "@dataConfirm": {
+    "description": "dataConfirm",
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  "dataDone": "Waa la sameeyay.",
+  "@dataDone": {
+    "description": "dataDone"
+  },
+  "settingsAboutSection": "Ku saabsan",
+  "@settingsAboutSection": {
+    "description": "settingsAboutSection"
+  },
+  "aboutAppVersion": "Nooca app-ka: {version}",
+  "@aboutAppVersion": {
+    "description": "aboutAppVersion",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutAppBody": "Hage offline ah oo tallaabo-tallaabo u sharaxa Xajka iyo Cumrada, ducooyinka, daliilada iyo axkaamta, Af-Soomaali, Ingiriisi iyo Carabi.",
+  "@aboutAppBody": {
+    "description": "aboutAppBody"
+  },
+  "aboutSources": "Ilaha diinta",
+  "@aboutSources": {
+    "description": "aboutSources"
+  },
+  "aboutVerification": "Xaqiijinta nuxurka",
+  "@aboutVerification": {
+    "description": "aboutVerification"
+  },
+  "aboutAcknowledgments": "Codadka, sawirrada iyo farta",
+  "@aboutAcknowledgments": {
+    "description": "aboutAcknowledgments"
+  },
+  "aboutLicenses": "Shatiyada software-ka furan",
+  "@aboutLicenses": {
+    "description": "aboutLicenses"
+  },
+  "sourcesIntro": "Kuwani waa ilaha uu nuxurka app-ku tixraacayo, sida ay ugu qoran yihiin xogta app-ka. Il kasta xaaladdeeda dib-u-eegista ayaa la tusayaa.",
+  "@sourcesIntro": {
+    "description": "sourcesIntro"
+  },
+  "sourcesEmpty": "Il la tusi karo ma jirto. Ilaha weli lama ansixin, mana muuqdaan noocan.",
+  "@sourcesEmpty": {
+    "description": "sourcesEmpty"
+  },
+  "verifyStatusTitle": "Xaaladda hadda",
+  "@verifyStatusTitle": {
+    "description": "verifyStatusTitle"
+  },
+  "verifyStatusBody": "Nuxurka diinta ee app-kan weli waa qabyo. Ma uusan hubin, mana ansixin guddi culimo ah oo u qalma. Qoraal kasta oo aan la ansixin waxaa lagu calaamadeeyaa “Qabyo — lama hubin”, nooca dadweynaha loo daabacayana lama tusayo ilaa la ansixiyo.",
+  "@verifyStatusBody": {
+    "description": "verifyStatusBody"
+  },
+  "verifyApprovedCount": "La ansixiyay: {approved} ka mid ah {total}",
+  "@verifyApprovedCount": {
+    "description": "verifyApprovedCount",
+    "placeholders": {
+      "approved": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyReviewerCount": "Dib-u-eegayaasha la diiwaangeliyay: {count}",
+  "@verifyReviewerCount": {
+    "description": "verifyReviewerCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyProcessTitle": "Sida loo ansixiyo",
+  "@verifyProcessTitle": {
+    "description": "verifyProcessTitle"
+  },
+  "verifyProcessBody": "Qoraal kasta wuxuu u baahan yahay dib-u-eegis iyo ansixin ka timaadda dib-u-eegayaal u qalma, kuwaas oo lagu diiwaangeliyo xogta app-ka. App-ku isma ansixiyo, mana sheegto ansixin aan dhicin.",
+  "@verifyProcessBody": {
+    "description": "verifyProcessBody"
+  },
+  "ackIllustrationsTitle": "Sawirrada waxbarashada",
+  "@ackIllustrationsTitle": {
+    "description": "ackIllustrationsTitle"
+  },
+  "ackIllustrationsCount": "{count} sawir",
+  "@ackIllustrationsCount": {
+    "description": "ackIllustrationsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ackAudioTitle": "Codadka ducooyinka",
+  "@ackAudioTitle": {
+    "description": "ackAudioTitle"
+  },
+  "ackAudioNone": "Weli cod duco ah kuma jiro app-ka. Marka cod lagu daro, akhriyaha iyo shatigiisa halkan ayaa lagu qori doonaa.",
+  "@ackAudioNone": {
+    "description": "ackAudioNone"
+  },
+  "ackAudioCount": "{count} cod",
+  "@ackAudioCount": {
+    "description": "ackAudioCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ackFontsTitle": "Farta",
+  "@ackFontsTitle": {
+    "description": "ackFontsTitle"
+  },
+  "ackFontsBody": "IBM Plex Sans Arabic iyo Amiri, shatiga SIL Open Font License 1.1.",
+  "@ackFontsBody": {
+    "description": "ackFontsBody"
+  },
+  "privacyIntro": "Siyaasaddan waxay sharraxaysaa sida app-ku u maareeyo xogta. Waxay ku saleysan tahay sida app-ka loo dhisay.",
+  "@privacyIntro": {
+    "description": "privacyIntro"
+  },
+  "privacyNoAdsTitle": "Xayeysiis ma jiro",
+  "@privacyNoAdsTitle": {
+    "description": "privacyNoAdsTitle"
+  },
+  "privacyNoAdsBody": "App-ku ma muujiyo xayeysiis, mana la wadaago xog shirkado xayeysiis.",
+  "@privacyNoAdsBody": {
+    "description": "privacyNoAdsBody"
+  },
+  "privacyNoLocationTitle": "Goobta lama raadraaco",
+  "@privacyNoLocationTitle": {
+    "description": "privacyNoLocationTitle"
+  },
+  "privacyNoLocationBody": "App-ku ma isticmaalo GPS, mana weydiisto goobtaada.",
+  "@privacyNoLocationBody": {
+    "description": "privacyNoLocationBody"
+  },
+  "privacyStoredTitle": "Waxa qalabkan lagu kaydiyo",
+  "@privacyStoredTitle": {
+    "description": "privacyStoredTitle"
+  },
+  "privacyStoredBody": "Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. Waxba lagama diro qalabkan.",
+  "@privacyStoredBody": {
+    "description": "privacyStoredBody"
+  },
+  "privacyDeleteTitle": "Sida xogta loo tirtiro",
+  "@privacyDeleteTitle": {
+    "description": "privacyDeleteTitle"
+  },
+  "privacyDeleteBody": "Dejinta → Maaraynta xogta, ama ka saar app-ka taleefanka.",
+  "@privacyDeleteBody": {
+    "description": "privacyDeleteBody"
+  },
+  "privacyChangesTitle": "Isbeddellada",
+  "@privacyChangesTitle": {
+    "description": "privacyChangesTitle"
+  },
+  "privacyChangesBody": "Haddii app-ku bilaabo isticmaal internet ama xog cusub, siyaasaddan waa la cusboonaysiin doonaa kahor.",
+  "@privacyChangesBody": {
+    "description": "privacyChangesBody"
+  },
+  "settingsOn": "Shidan",
+  "@settingsOn": {
+    "description": "settingsOn"
+  },
+  "settingsOff": "Dansan",
+  "@settingsOff": {
+    "description": "settingsOff"
   }
 }

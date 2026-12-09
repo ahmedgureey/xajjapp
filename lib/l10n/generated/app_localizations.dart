@@ -2583,6 +2583,432 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Ka saar xukunkan kaydka'**
   String get rulingBookmarkRemove;
+
+  /// settingsAppearance
+  ///
+  /// In so, this message translates to:
+  /// **'Muuqaalka'**
+  String get settingsAppearance;
+
+  /// settingsThemeTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Midabka'**
+  String get settingsThemeTitle;
+
+  /// Text size choice.
+  ///
+  /// In so, this message translates to:
+  /// **'{size, select, small{Yar} normal{Caadi} large{Weyn} extraLarge{Aad u weyn} other{Caadi}}'**
+  String textSizeOption(String size);
+
+  /// textSizeHint
+  ///
+  /// In so, this message translates to:
+  /// **'Cabbirka taleefanka waa la ilaaliyaa; kan waa lagu darayaa.'**
+  String get textSizeHint;
+
+  /// textSizePreviewTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Tusaale'**
+  String get textSizePreviewTitle;
+
+  /// textSizePreviewBody
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraalkan wuxuu muujinayaa cabbirka aad dooratay.'**
+  String get textSizePreviewBody;
+
+  /// Arabic sample with diacritics for the text size preview. Not religious text.
+  ///
+  /// In so, this message translates to:
+  /// **'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ'**
+  String get textSizePreviewArabic;
+
+  /// audioDefaultSpeed
+  ///
+  /// In so, this message translates to:
+  /// **'Xawaaraha codka'**
+  String get audioDefaultSpeed;
+
+  /// A playback speed such as 1.25×.
+  ///
+  /// In so, this message translates to:
+  /// **'{speed}×'**
+  String audioSpeedValue(String speed);
+
+  /// audioRepeatSetting
+  ///
+  /// In so, this message translates to:
+  /// **'Ku celi codka'**
+  String get audioRepeatSetting;
+
+  /// audioRepeatHint
+  ///
+  /// In so, this message translates to:
+  /// **'Ducadu way is-celinaysaa ilaa aad joojiso.'**
+  String get audioRepeatHint;
+
+  /// audioVolumeSetting
+  ///
+  /// In so, this message translates to:
+  /// **'Heerka codka'**
+  String get audioVolumeSetting;
+
+  /// audioVolumeHint
+  ///
+  /// In so, this message translates to:
+  /// **'Waxay la socotaa heerka codka taleefanka.'**
+  String get audioVolumeHint;
+
+  /// audioVolumeValue
+  ///
+  /// In so, this message translates to:
+  /// **'{percent}%'**
+  String audioVolumeValue(int percent);
+
+  /// audioNeverAutoplay
+  ///
+  /// In so, this message translates to:
+  /// **'Cod marna si toos ah uma bilaabmo. Riix “Dhageyso” si aad u dhageysato.'**
+  String get audioNeverAutoplay;
+
+  /// counterSoundSetting
+  ///
+  /// In so, this message translates to:
+  /// **'Codka tiriyaha'**
+  String get counterSoundSetting;
+
+  /// counterSoundSettingHint
+  ///
+  /// In so, this message translates to:
+  /// **'Cod gaaban marka la tiriyo. Wuu damsan yahay marka hore.'**
+  String get counterSoundSettingHint;
+
+  /// counterVibrateSetting
+  ///
+  /// In so, this message translates to:
+  /// **'Gariirka tiriyaha'**
+  String get counterVibrateSetting;
+
+  /// counterVibrateSettingHint
+  ///
+  /// In so, this message translates to:
+  /// **'Gariir yar marka la tiriyo.'**
+  String get counterVibrateSettingHint;
+
+  /// settingsAccessibility
+  ///
+  /// In so, this message translates to:
+  /// **'Gaarsiinta'**
+  String get settingsAccessibility;
+
+  /// a11yLargeText
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraal weyn'**
+  String get a11yLargeText;
+
+  /// a11yLargeTextHint
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraalka app-ka oo dhan ayaa la weyneeyaa.'**
+  String get a11yLargeTextHint;
+
+  /// a11yHighContrast
+  ///
+  /// In so, this message translates to:
+  /// **'Isbarbardhig sare'**
+  String get a11yHighContrast;
+
+  /// a11yHighContrastHint
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraalka, xuduudaha iyo badhamada ayaa la xoojiyaa.'**
+  String get a11yHighContrastHint;
+
+  /// a11yReduceMotion
+  ///
+  /// In so, this message translates to:
+  /// **'Dhaqdhaqaaq yar'**
+  String get a11yReduceMotion;
+
+  /// a11yReduceMotionHint
+  ///
+  /// In so, this message translates to:
+  /// **'Bog-u-gudubka iyo dhaqdhaqaaqa aan loo baahnayn waa la joojiyaa.'**
+  String get a11yReduceMotionHint;
+
+  /// a11ySystemMotionOn
+  ///
+  /// In so, this message translates to:
+  /// **'Taleefankaagu wuxuu codsaday dhaqdhaqaaq yar, waana la raacayaa.'**
+  String get a11ySystemMotionOn;
+
+  /// a11yReadable
+  ///
+  /// In so, this message translates to:
+  /// **'Akhris fudud'**
+  String get a11yReadable;
+
+  /// a11yReadableHint
+  ///
+  /// In so, this message translates to:
+  /// **'Meel bannaan oo badan oo u dhexeysa sadarrada iyo qoraal madow.'**
+  String get a11yReadableHint;
+
+  /// settingsData
+  ///
+  /// In so, this message translates to:
+  /// **'Maaraynta xogta'**
+  String get settingsData;
+
+  /// dataContentKept
+  ///
+  /// In so, this message translates to:
+  /// **'Ficillada halkan waxay tirtiraan xogtaada oo keliya. Nuxurka diinta ee app-ka ku jira weligiis lama tirtiro.'**
+  String get dataContentKept;
+
+  /// Data management action titles.
+  ///
+  /// In so, this message translates to:
+  /// **'{action, select, search{Tirtir taariikhda raadinta} bookmarks{Tirtir waxa la kaydiyay} checklist{Dib u deji liiska safarka} learning{Dib u deji horumarka barashada} ritual{Dib u deji horumarka cibaadada} preferences{Soo celi dejinta caadiga ah} other{}}'**
+  String dataAction(String action);
+
+  /// What each data action removes.
+  ///
+  /// In so, this message translates to:
+  /// **'{action, select, search{Raadintii u dambeysay ayaa laga tirtirayaa qalabkan.} bookmarks{Dhammaan waxa aad kaydisay ayaa laga saarayaa liiska. Nuxurka laftiisa lama taabanayo.} checklist{Calaamadaha liiska safarka ayaa laga qaadayaa. Shayada aad ku dartay way sii jiraan.} learning{Tallaabooyinka aad akhriday ama baratay ee Habka Barashada ayaa la tirtirayaa.} ritual{Hagayaasha tallaabo-tallaabada ah (kuwa socda iyo kuwa dhammaaday) iyo tiriyeyaasha Dawaafka iyo Saciga ayaa la tirtirayaa.} preferences{Muuqaalka, cabbirka qoraalka, gaarsiinta, codka iyo jawaab-celinta tiriyaha ayaa dib loogu celinayaa sidii hore. Luqadda, waxa la kaydiyay iyo horumarkaagu way sii jiraan.} other{}}'**
+  String dataActionBody(String action);
+
+  /// dataCannotUndo
+  ///
+  /// In so, this message translates to:
+  /// **'Tan lagama noqon karo.'**
+  String get dataCannotUndo;
+
+  /// dataConfirm
+  ///
+  /// In so, this message translates to:
+  /// **'{action, select, preferences{Soo celi} other{Tirtir}}'**
+  String dataConfirm(String action);
+
+  /// dataDone
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la sameeyay.'**
+  String get dataDone;
+
+  /// settingsAboutSection
+  ///
+  /// In so, this message translates to:
+  /// **'Ku saabsan'**
+  String get settingsAboutSection;
+
+  /// aboutAppVersion
+  ///
+  /// In so, this message translates to:
+  /// **'Nooca app-ka: {version}'**
+  String aboutAppVersion(String version);
+
+  /// aboutAppBody
+  ///
+  /// In so, this message translates to:
+  /// **'Hage offline ah oo tallaabo-tallaabo u sharaxa Xajka iyo Cumrada, ducooyinka, daliilada iyo axkaamta, Af-Soomaali, Ingiriisi iyo Carabi.'**
+  String get aboutAppBody;
+
+  /// aboutSources
+  ///
+  /// In so, this message translates to:
+  /// **'Ilaha diinta'**
+  String get aboutSources;
+
+  /// aboutVerification
+  ///
+  /// In so, this message translates to:
+  /// **'Xaqiijinta nuxurka'**
+  String get aboutVerification;
+
+  /// aboutAcknowledgments
+  ///
+  /// In so, this message translates to:
+  /// **'Codadka, sawirrada iyo farta'**
+  String get aboutAcknowledgments;
+
+  /// aboutLicenses
+  ///
+  /// In so, this message translates to:
+  /// **'Shatiyada software-ka furan'**
+  String get aboutLicenses;
+
+  /// sourcesIntro
+  ///
+  /// In so, this message translates to:
+  /// **'Kuwani waa ilaha uu nuxurka app-ku tixraacayo, sida ay ugu qoran yihiin xogta app-ka. Il kasta xaaladdeeda dib-u-eegista ayaa la tusayaa.'**
+  String get sourcesIntro;
+
+  /// sourcesEmpty
+  ///
+  /// In so, this message translates to:
+  /// **'Il la tusi karo ma jirto. Ilaha weli lama ansixin, mana muuqdaan noocan.'**
+  String get sourcesEmpty;
+
+  /// verifyStatusTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Xaaladda hadda'**
+  String get verifyStatusTitle;
+
+  /// verifyStatusBody
+  ///
+  /// In so, this message translates to:
+  /// **'Nuxurka diinta ee app-kan weli waa qabyo. Ma uusan hubin, mana ansixin guddi culimo ah oo u qalma. Qoraal kasta oo aan la ansixin waxaa lagu calaamadeeyaa “Qabyo — lama hubin”, nooca dadweynaha loo daabacayana lama tusayo ilaa la ansixiyo.'**
+  String get verifyStatusBody;
+
+  /// verifyApprovedCount
+  ///
+  /// In so, this message translates to:
+  /// **'La ansixiyay: {approved} ka mid ah {total}'**
+  String verifyApprovedCount(int approved, int total);
+
+  /// verifyReviewerCount
+  ///
+  /// In so, this message translates to:
+  /// **'Dib-u-eegayaasha la diiwaangeliyay: {count}'**
+  String verifyReviewerCount(int count);
+
+  /// verifyProcessTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Sida loo ansixiyo'**
+  String get verifyProcessTitle;
+
+  /// verifyProcessBody
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraal kasta wuxuu u baahan yahay dib-u-eegis iyo ansixin ka timaadda dib-u-eegayaal u qalma, kuwaas oo lagu diiwaangeliyo xogta app-ka. App-ku isma ansixiyo, mana sheegto ansixin aan dhicin.'**
+  String get verifyProcessBody;
+
+  /// ackIllustrationsTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Sawirrada waxbarashada'**
+  String get ackIllustrationsTitle;
+
+  /// ackIllustrationsCount
+  ///
+  /// In so, this message translates to:
+  /// **'{count} sawir'**
+  String ackIllustrationsCount(int count);
+
+  /// ackAudioTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Codadka ducooyinka'**
+  String get ackAudioTitle;
+
+  /// ackAudioNone
+  ///
+  /// In so, this message translates to:
+  /// **'Weli cod duco ah kuma jiro app-ka. Marka cod lagu daro, akhriyaha iyo shatigiisa halkan ayaa lagu qori doonaa.'**
+  String get ackAudioNone;
+
+  /// ackAudioCount
+  ///
+  /// In so, this message translates to:
+  /// **'{count} cod'**
+  String ackAudioCount(int count);
+
+  /// ackFontsTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Farta'**
+  String get ackFontsTitle;
+
+  /// ackFontsBody
+  ///
+  /// In so, this message translates to:
+  /// **'IBM Plex Sans Arabic iyo Amiri, shatiga SIL Open Font License 1.1.'**
+  String get ackFontsBody;
+
+  /// privacyIntro
+  ///
+  /// In so, this message translates to:
+  /// **'Siyaasaddan waxay sharraxaysaa sida app-ku u maareeyo xogta. Waxay ku saleysan tahay sida app-ka loo dhisay.'**
+  String get privacyIntro;
+
+  /// privacyNoAdsTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Xayeysiis ma jiro'**
+  String get privacyNoAdsTitle;
+
+  /// privacyNoAdsBody
+  ///
+  /// In so, this message translates to:
+  /// **'App-ku ma muujiyo xayeysiis, mana la wadaago xog shirkado xayeysiis.'**
+  String get privacyNoAdsBody;
+
+  /// privacyNoLocationTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Goobta lama raadraaco'**
+  String get privacyNoLocationTitle;
+
+  /// privacyNoLocationBody
+  ///
+  /// In so, this message translates to:
+  /// **'App-ku ma isticmaalo GPS, mana weydiisto goobtaada.'**
+  String get privacyNoLocationBody;
+
+  /// privacyStoredTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Waxa qalabkan lagu kaydiyo'**
+  String get privacyStoredTitle;
+
+  /// privacyStoredBody
+  ///
+  /// In so, this message translates to:
+  /// **'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. Waxba lagama diro qalabkan.'**
+  String get privacyStoredBody;
+
+  /// privacyDeleteTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Sida xogta loo tirtiro'**
+  String get privacyDeleteTitle;
+
+  /// privacyDeleteBody
+  ///
+  /// In so, this message translates to:
+  /// **'Dejinta → Maaraynta xogta, ama ka saar app-ka taleefanka.'**
+  String get privacyDeleteBody;
+
+  /// privacyChangesTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Isbeddellada'**
+  String get privacyChangesTitle;
+
+  /// privacyChangesBody
+  ///
+  /// In so, this message translates to:
+  /// **'Haddii app-ku bilaabo isticmaal internet ama xog cusub, siyaasaddan waa la cusboonaysiin doonaa kahor.'**
+  String get privacyChangesBody;
+
+  /// settingsOn
+  ///
+  /// In so, this message translates to:
+  /// **'Shidan'**
+  String get settingsOn;
+
+  /// settingsOff
+  ///
+  /// In so, this message translates to:
+  /// **'Dansan'**
+  String get settingsOff;
 }
 
 class _AppLocalizationsDelegate

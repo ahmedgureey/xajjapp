@@ -60,4 +60,20 @@ abstract final class AppIcons {
   static const IconData plus = Icons.add_rounded;
   static const IconData minus = Icons.remove_rounded;
   static const IconData reset = Icons.refresh_rounded;
+
+  // Settings (Phase 16)
+  static const IconData speed = Icons.speed_rounded;
+  static const IconData repeat = Icons.repeat_rounded;
+  static const IconData vibration = Icons.vibration_rounded;
+  static const IconData sound = Icons.music_note_outlined;
+  static const IconData contrast = Icons.contrast_rounded;
+  static const IconData motion = Icons.motion_photos_off_outlined;
+  static const IconData readable = Icons.chrome_reader_mode_outlined;
+  static const IconData history = Icons.history_rounded;
+  static const IconData delete = Icons.delete_outline_rounded;
+  static const IconData restore = Icons.settings_backup_restore_rounded;
+  static const IconData sources = Icons.library_books_outlined;
+  static const IconData verification = Icons.fact_check_outlined;
+  static const IconData licenses = Icons.description_outlined;
+  static const IconData font = Icons.font_download_outlined;
 }

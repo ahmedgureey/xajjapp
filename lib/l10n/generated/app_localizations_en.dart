@@ -1706,4 +1706,288 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rulingBookmarkRemove => 'Remove this ruling from Saved';
+
+  @override
+  String get settingsAppearance => 'Appearance';
+
+  @override
+  String get settingsThemeTitle => 'Theme';
+
+  @override
+  String textSizeOption(String size) {
+    String _temp0 = intl.Intl.selectLogic(size, {
+      'small': 'Small',
+      'normal': 'Default',
+      'large': 'Large',
+      'extraLarge': 'Extra large',
+      'other': 'Default',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get textSizeHint =>
+      'Your phone\'s text size is kept; this is added to it.';
+
+  @override
+  String get textSizePreviewTitle => 'Preview';
+
+  @override
+  String get textSizePreviewBody => 'This text shows the size you chose.';
+
+  @override
+  String get textSizePreviewArabic => 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
+
+  @override
+  String get audioDefaultSpeed => 'Playback speed';
+
+  @override
+  String audioSpeedValue(String speed) {
+    return '$speed×';
+  }
+
+  @override
+  String get audioRepeatSetting => 'Repeat playback';
+
+  @override
+  String get audioRepeatHint => 'A dua repeats until you stop it.';
+
+  @override
+  String get audioVolumeSetting => 'Volume';
+
+  @override
+  String get audioVolumeHint => 'Relative to your phone\'s volume.';
+
+  @override
+  String audioVolumeValue(int percent) {
+    return '$percent%';
+  }
+
+  @override
+  String get audioNeverAutoplay =>
+      'Audio never starts by itself. Tap Play to listen.';
+
+  @override
+  String get counterSoundSetting => 'Counter sound';
+
+  @override
+  String get counterSoundSettingHint =>
+      'A short click on each count. Off by default.';
+
+  @override
+  String get counterVibrateSetting => 'Counter vibration';
+
+  @override
+  String get counterVibrateSettingHint => 'A short vibration on each count.';
+
+  @override
+  String get settingsAccessibility => 'Accessibility';
+
+  @override
+  String get a11yLargeText => 'Larger text';
+
+  @override
+  String get a11yLargeTextHint => 'Makes all text in the app larger.';
+
+  @override
+  String get a11yHighContrast => 'High contrast';
+
+  @override
+  String get a11yHighContrastHint => 'Stronger text, borders and buttons.';
+
+  @override
+  String get a11yReduceMotion => 'Reduce motion';
+
+  @override
+  String get a11yReduceMotionHint =>
+      'Turns off page transitions and other non-essential motion.';
+
+  @override
+  String get a11ySystemMotionOn =>
+      'Your phone asks for reduced motion, and the app follows it.';
+
+  @override
+  String get a11yReadable => 'Enhanced readability';
+
+  @override
+  String get a11yReadableHint => 'More space between lines and darker text.';
+
+  @override
+  String get settingsData => 'Data management';
+
+  @override
+  String get dataContentKept =>
+      'These actions remove only your own data. The religious content in the app is never removed.';
+
+  @override
+  String dataAction(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'search': 'Clear search history',
+      'bookmarks': 'Clear bookmarks',
+      'checklist': 'Reset travel checklist',
+      'learning': 'Reset learning progress',
+      'ritual': 'Reset ritual progress',
+      'preferences': 'Restore default settings',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String dataActionBody(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'search': 'Your recent searches will be removed from this device.',
+      'bookmarks': 'Everything you saved will be removed from the list. The content itself is not affected.',
+      'checklist': 'All ticks on the travel checklist will be cleared. Items you added stay.',
+      'learning':
+          'The steps you read or studied in Learning Mode will be cleared.',
+      'ritual': 'Step-by-step guide sessions (open and finished) and the Tawaf and Sa\'i counters will be deleted.',
+      'preferences': 'Appearance, text size, accessibility, audio and counter feedback go back to their defaults. Your language, saved items and progress stay.',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get dataCannotUndo => 'This cannot be undone.';
+
+  @override
+  String dataConfirm(String action) {
+    String _temp0 = intl.Intl.selectLogic(action, {
+      'preferences': 'Restore',
+      'other': 'Clear',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get dataDone => 'Done.';
+
+  @override
+  String get settingsAboutSection => 'About';
+
+  @override
+  String aboutAppVersion(String version) {
+    return 'App version: $version';
+  }
+
+  @override
+  String get aboutAppBody =>
+      'An offline, step-by-step guide to Hajj and Umrah, with duas, evidence and rulings, in Somali, English and Arabic.';
+
+  @override
+  String get aboutSources => 'Religious sources';
+
+  @override
+  String get aboutVerification => 'Content verification';
+
+  @override
+  String get aboutAcknowledgments => 'Audio, illustrations and fonts';
+
+  @override
+  String get aboutLicenses => 'Open-source licences';
+
+  @override
+  String get sourcesIntro =>
+      'These are the sources the app\'s content refers to, as recorded in the app\'s data. Each shows its review status.';
+
+  @override
+  String get sourcesEmpty =>
+      'No sources can be shown. Sources are not yet approved and are hidden in this build.';
+
+  @override
+  String get verifyStatusTitle => 'Current status';
+
+  @override
+  String get verifyStatusBody =>
+      'The religious content in this app is still a draft. It has not been checked or approved by a qualified scholarly board. Every record that is not approved is marked “Draft — not verified” and is not shown in the public release until it is approved.';
+
+  @override
+  String verifyApprovedCount(int approved, int total) {
+    return 'Approved: $approved of $total';
+  }
+
+  @override
+  String verifyReviewerCount(int count) {
+    return 'Reviewers recorded: $count';
+  }
+
+  @override
+  String get verifyProcessTitle => 'How content is approved';
+
+  @override
+  String get verifyProcessBody =>
+      'Each record needs review and approval by qualified reviewers, recorded in the app\'s data. The app never approves content itself and never claims an approval that has not happened.';
+
+  @override
+  String get ackIllustrationsTitle => 'Educational illustrations';
+
+  @override
+  String ackIllustrationsCount(int count) {
+    return '$count illustrations';
+  }
+
+  @override
+  String get ackAudioTitle => 'Dua recordings';
+
+  @override
+  String get ackAudioNone =>
+      'No dua recordings are included yet. When recordings are added, the reciter and licence will be listed here.';
+
+  @override
+  String ackAudioCount(int count) {
+    return '$count recordings';
+  }
+
+  @override
+  String get ackFontsTitle => 'Fonts';
+
+  @override
+  String get ackFontsBody =>
+      'IBM Plex Sans Arabic and Amiri, under the SIL Open Font License 1.1.';
+
+  @override
+  String get privacyIntro =>
+      'This policy explains how the app handles data. It describes how the app is actually built.';
+
+  @override
+  String get privacyNoAdsTitle => 'No advertising';
+
+  @override
+  String get privacyNoAdsBody =>
+      'The app shows no ads and shares no data with advertisers.';
+
+  @override
+  String get privacyNoLocationTitle => 'No location tracking';
+
+  @override
+  String get privacyNoLocationBody =>
+      'The app does not use GPS or ask for your location.';
+
+  @override
+  String get privacyStoredTitle => 'What is stored on this device';
+
+  @override
+  String get privacyStoredBody =>
+      'Your language and settings, saved items, recent searches, travel checklist, learning and guide progress, and Tawaf and Sa\'i counters. Nothing leaves this device.';
+
+  @override
+  String get privacyDeleteTitle => 'How to delete your data';
+
+  @override
+  String get privacyDeleteBody =>
+      'Settings → Data management, or uninstall the app.';
+
+  @override
+  String get privacyChangesTitle => 'Changes';
+
+  @override
+  String get privacyChangesBody =>
+      'If the app ever starts using the internet or new data, this policy will be updated first.';
+
+  @override
+  String get settingsOn => 'On';
+
+  @override
+  String get settingsOff => 'Off';
 }

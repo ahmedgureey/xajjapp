@@ -24,13 +24,28 @@ Future<AppServices> bootstrap({
   final PreferencesStore prefs = store ?? await SharedPreferencesStore.create();
   final SettingsController settings = SettingsController(prefs)..load();
   final AssetJsonLoader loader = AssetJsonLoader();
+  final AudioController audio = AudioController(
+    audioEngine ?? JustAudioEngine.new,
+  );
+  // Settings hold the default speed, repeat and volume (Phase 16).
+  void applyAudio() {
+    final AppSettings s = settings.settings;
+    audio.applyPreferences(
+      speed: s.audioSpeed,
+      repeat: s.audioRepeat,
+      volume: s.audioVolume,
+    );
+  }
+
+  applyAudio();
+  settings.addListener(applyAudio);
   return AppServices(
     settings: settings,
     jsonLoader: loader,
     store: prefs,
     content: ContentRepository(loader),
     bookmarks: BookmarksController(prefs)..load(),
-    audio: AudioController(audioEngine ?? JustAudioEngine.new),
+    audio: audio,
     guide: GuideSessionController(prefs)..load(),
     counters: CounterController(prefs)..load(),
     checklist: ChecklistController(prefs)..load(),

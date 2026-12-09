@@ -53,6 +53,9 @@ abstract final class AppSizes {
 
   /// System text scaling is respected up to this factor (NFR-A11Y-06).
   static const double maxTextScale = 2.0;
+
+  /// Line height multiplier for "enhanced readability".
+  static const double readableLineHeight = 1.15;
 }
 
 /// Shadows are subtle and only used in light mode; dark mode relies on borders.

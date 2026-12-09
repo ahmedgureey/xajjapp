@@ -19,14 +19,15 @@ abstract final class AppTypography {
   static TextTheme textTheme({
     required Color primary,
     required Color secondary,
+    double lineHeight = 1.0,
   }) {
-    TextStyle s(double size, FontWeight weight, double height, Color color) =>
+    TextStyle s(double size, FontWeight weight, double h, Color color) =>
         TextStyle(
           fontFamily: AppFonts.ui,
           fontFamilyFallback: AppFonts.fallback,
           fontSize: size,
           fontWeight: weight,
-          height: height,
+          height: h * lineHeight,
           color: color,
           letterSpacing: 0,
         );

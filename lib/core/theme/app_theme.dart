@@ -11,10 +11,43 @@ abstract final class AppTheme {
   static ThemeData light() => build(AppPalette.light);
   static ThemeData dark() => build(AppPalette.dark);
 
-  static ThemeData build(AppPalette p) {
+  /// The theme for the user's accessibility choices (Phase 16):
+  /// [highContrast] uses the stronger palette, [readable] adds line
+  /// spacing and shows secondary text in the primary text colour,
+  /// [reduceMotion] replaces page transitions with an instant switch.
+  static ThemeData of(
+    Brightness brightness, {
+    bool highContrast = false,
+    bool readable = false,
+    bool reduceMotion = false,
+  }) {
+    final AppPalette base = brightness == Brightness.dark
+        ? AppPalette.dark
+        : AppPalette.light;
+    return build(
+      highContrast ? base.highContrast() : base,
+      readable: readable,
+      reduceMotion: reduceMotion,
+    );
+  }
+
+  /// Page transitions for reduced motion: the new page appears at once.
+  static final PageTransitionsTheme instantTransitions = PageTransitionsTheme(
+    builders: {
+      for (final TargetPlatform t in TargetPlatform.values)
+        t: const _NoTransitionsBuilder(),
+    },
+  );
+
+  static ThemeData build(
+    AppPalette p, {
+    bool readable = false,
+    bool reduceMotion = false,
+  }) {
     final TextTheme text = AppTypography.textTheme(
       primary: p.textPrimary,
-      secondary: p.textSecondary,
+      secondary: readable ? p.textPrimary : p.textSecondary,
+      lineHeight: readable ? AppSizes.readableLineHeight : 1.0,
     );
     final ColorScheme scheme = ColorScheme(
       brightness: p.brightness,
@@ -66,6 +99,7 @@ abstract final class AppTheme {
       textTheme: text,
       extensions: [p],
       materialTapTargetSize: MaterialTapTargetSize.padded,
+      pageTransitionsTheme: reduceMotion ? instantTransitions : null,
       visualDensity: VisualDensity.standard,
       dividerTheme: DividerThemeData(color: p.border, thickness: 1, space: 1),
       iconTheme: IconThemeData(color: p.textPrimary, size: AppSizes.iconMd),
@@ -240,4 +274,18 @@ abstract final class AppTheme {
       ),
     );
   }
+}
+
+/// Pages appear at once (reduced motion).
+class _NoTransitionsBuilder extends PageTransitionsBuilder {
+  const _NoTransitionsBuilder();
+
+  @override
+  Widget buildTransitions<T>(
+    PageRoute<T> route,
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+    Widget child,
+  ) => child;
 }

@@ -67,6 +67,14 @@ class FakeAudioEngine implements AudioEngine {
     looping = loop;
   }
 
+  double volume = 1;
+
+  @override
+  Future<void> setVolume(double v) async {
+    calls.add('volume $v');
+    volume = v;
+  }
+
   @override
   Future<void> stop() async {
     calls.add('stop');

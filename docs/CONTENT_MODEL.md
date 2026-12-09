@@ -680,11 +680,22 @@ Git keeps the history: every approval is a commit by the editor that mentions th
 Stored with `shared_preferences`, one JSON string per key. Each value has a `v` (version) field. Unknown or damaged values are replaced by defaults (REQUIREMENTS NFR-DATA-01).
 
 ```jsonc
-// settings.v1
-{ "v": 1, "locale": "so", "theme": "system", "textScale": 1.25,
-  "audience": "both", "hajjType": "tamattu",
-  "showTransliteration": true, "showArabic": true, "reduceMotion": false,
-  "onboardingDone": true }
+// settings.v1 — schema 2 (Phase 16). Schema 1 ({v, locale, theme,
+// onboarded}) reads without loss; missing or invalid fields fall back to
+// the defaults one by one. A value with v > 2 is used but not overwritten.
+// Counter sound/vibration stay in counters.v1 "feedback" (Phase 13).
+{ "v": 2,
+  "locale": "so",            // so | en | ar (default so)
+  "theme": "system",         // light | dark | system
+  "onboarded": true,
+  "textSize": "normal",      // small 0.9 | normal 1.0 | large 1.15 | extraLarge 1.3
+                             // (× the phone's text scale, capped at 2.0)
+  "highContrast": false,
+  "reduceMotion": false,     // the phone's "remove animations" also applies
+  "readable": false,         // enhanced readability (line spacing ×1.15)
+  "audioSpeed": 1.0,         // 0.75 | 1.0 | 1.25 | 1.5
+  "audioRepeat": false,
+  "audioVolume": 1.0 }       // 0.0 – 1.0, relative to the phone volume
 
 // progress.v1 — mirror of each ritual's OPEN guide session (written by
 // GuideSessionController; kept for older readers). guided.v1 is the source.

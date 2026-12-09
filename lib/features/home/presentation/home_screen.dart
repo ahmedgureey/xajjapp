@@ -286,6 +286,9 @@ class _RitualCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
     final TextTheme t = Theme.of(context).textTheme;
+    final bool strongScrim =
+        MediaQuery.highContrastOf(context) ||
+        (AppScope.maybeOf(context)?.settings.highContrast ?? false);
     return Semantics(
       button: true,
       label: label,
@@ -312,9 +315,12 @@ class _RitualCard extends StatelessWidget {
                     gradient: LinearGradient(
                       begin: Alignment.topCenter,
                       end: Alignment.bottomCenter,
-                      stops: const [0.25, 0.85],
+                      // A light veil over the whole picture keeps the
+                      // white title readable (WCAG 3:1 for large text);
+                      // stronger in high contrast (Phase 16 audit).
+                      stops: const [0.0, 0.85],
                       colors: [
-                        p.scrim.withValues(alpha: 0),
+                        p.scrim.withValues(alpha: strongScrim ? 0.5 : 0.3),
                         p.scrim.withValues(alpha: 0.92),
                       ],
                     ),

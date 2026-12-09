@@ -19,6 +19,9 @@ abstract class AudioEngine {
   Future<void> seek(Duration position);
   Future<void> setSpeed(double speed);
   Future<void> setLooping(bool loop);
+
+  /// 0.0 – 1.0, relative to the phone's own volume.
+  Future<void> setVolume(double volume);
   Future<void> stop();
   Future<void> dispose();
 }
@@ -67,6 +70,9 @@ class JustAudioEngine implements AudioEngine {
   @override
   Future<void> setLooping(bool loop) =>
       _player.setLoopMode(loop ? LoopMode.one : LoopMode.off);
+
+  @override
+  Future<void> setVolume(double volume) => _player.setVolume(volume);
 
   @override
   Future<void> stop() => _player.stop();

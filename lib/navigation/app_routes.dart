@@ -52,6 +52,9 @@ abstract final class AppRoutes {
   // Settings children (full screen)
   static const String about = '/settings/about'; // S30
   static const String privacy = '/settings/privacy'; // S30d
+  static const String sources = '/settings/sources'; // S30b
+  static const String licences = '/settings/licences'; // S30c
+  static const String reviewers = '/settings/reviewers'; // S31
 
   // Shared content routes (full screen)
   static String step(String id) => '/step/$id'; // S10

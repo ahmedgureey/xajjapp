@@ -23,7 +23,7 @@ void main() {
     final SettingsController second = SettingsController(store)..load();
     expect(second.locale, const Locale('ar'));
     expect(second.themeMode, ThemeMode.dark);
-    expect(store.rawValue(StorageKeys.settings), contains('"v":1'));
+    expect(store.rawValue(StorageKeys.settings), contains('"v":2'));
   });
 
   test('damaged stored data falls back to defaults', () {
