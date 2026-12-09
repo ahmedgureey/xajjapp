@@ -1062,11 +1062,11 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String guidedChangeBody(String current, String next) {
-    return 'Waxaad leedahay hage furan oo $current ah. Haddaad bilowdo $next, tallaabooyinkii aad halkaas ku calaamadeysay waa la tirtiri doonaa.';
+    return 'Hagaha $current waa la hakinayaa oo waa la kaydinayaa. Waxaad ku soo noqon kartaa mar kasta. Ma bilaabaysaa $next?';
   }
 
   @override
-  String get guidedChangeConfirm => 'Bilow hage cusub';
+  String get guidedChangeConfirm => 'Beddel';
 
   @override
   String guidedReviewIntro(String ritual) {
@@ -1321,4 +1321,263 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get screenTawafCounterShort => 'Dawaafka';
+
+  @override
+  String get progressEmpty =>
+      'Weli ma jiro hage aad gudanayso. Ka bilow Habka Gudashada, horumarkaaguna halkan ayuu ka muuqan doonaa.';
+
+  @override
+  String get progressStartGuide => 'Fur Habka Gudashada';
+
+  @override
+  String get progressCurrentTitle => 'Hagaha hadda';
+
+  @override
+  String get progressStatusActive => 'Socda';
+
+  @override
+  String get progressStatusPaused => 'La hakiyay';
+
+  @override
+  String get progressStatusFinished => 'La xiray';
+
+  @override
+  String progressStepsLine(int done, int total) {
+    return '$done ka mid ah $total tallaabo ayaa la calaamadeeyay';
+  }
+
+  @override
+  String get progressCompletedLabel => 'La calaamadeeyay';
+
+  @override
+  String get progressRemainingLabel => 'Haray';
+
+  @override
+  String progressCurrentStep(String step) {
+    return 'Tallaabada hadda: $step';
+  }
+
+  @override
+  String get progressManageSteps => 'Calaamadee tallaabooyinka';
+
+  @override
+  String get progressReset => 'Dib u deji horumarka';
+
+  @override
+  String get progressResetTitle => 'Horumarka ma la tirtiraa?';
+
+  @override
+  String progressResetBody(String ritual) {
+    return 'Fadhigan $ritual iyo tallaabooyinkii aad calaamadeysay waa la tirtiri doonaa. Tirinta Dawaafka iyo Saciga iyo taariikhda kale waa la hayaa. Dib looma soo celin karo.';
+  }
+
+  @override
+  String get progressResetConfirm => 'Tirtir';
+
+  @override
+  String get progressNoValidity =>
+      'Horumarku wuxuu muujiyaa oo keliya waxa aad app-kan ku calaamadeysay. Xataa 100% ma caddeynayo in Xajkaaga ama Cumradaadu sax yihiin ama la aqbalay.';
+
+  @override
+  String get progressOtherOpen => 'Hagayaal kale oo furan';
+
+  @override
+  String get progressCountersTitle => 'Tirinta Dawaafka iyo Saciga';
+
+  @override
+  String get progressCountersNote =>
+      'Tirin kasta waa gooni. 7/7 tallaabada ma calaamadeyso.';
+
+  @override
+  String get progressLearningTitle => 'Barashada';
+
+  @override
+  String get progressLearningNote =>
+      'Barashadu waa akhris iyo daraasad oo keliya. Kuma xisaabsana gudashada cibaadada.';
+
+  @override
+  String get progressLearningEmpty => 'Weli wax casharro ah ma aadan furin.';
+
+  @override
+  String progressLearningCounts(int studied, int total, int viewed) {
+    return '$studied / $total la bartay · $viewed la eegay';
+  }
+
+  @override
+  String progressLastStudied(String step) {
+    return 'Ugu dambeysay: $step';
+  }
+
+  @override
+  String get progressHistoryTitle => 'Taariikhda cibaadooyinka la xiray';
+
+  @override
+  String get progressHistoryEmpty => 'Weli ma jiro hage aad xirtay.';
+
+  @override
+  String progressFinishedOn(String date) {
+    return 'La xiray $date';
+  }
+
+  @override
+  String progressCountersKept(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tirin waa la kaydiyay',
+      one: '1 tirin waa la kaydiyay',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get progressDelete => 'Tirtir';
+
+  @override
+  String get progressDeleteTitle => 'Taariikhdan ma la tirtiraa?';
+
+  @override
+  String progressDeleteBody(String ritual) {
+    return 'Fadhiga $ritual ee la xiray iyo waxa lagu calaamadeeyay waa la tirtiri doonaa. Dib looma soo celin karo.';
+  }
+
+  @override
+  String get progressReadOnly =>
+      'Xogtan waxaa qoray nooc ka cusub oo app-ka ah. Waa la muujinayaa laakiin isbeddelada lama kaydinayo si aan xogtaas loo lumin.';
+
+  @override
+  String get progressStepsTitle => 'Calaamadee tallaabooyinka';
+
+  @override
+  String get progressStepsIntro =>
+      'Calaamadee tallaabo markaad dhammeyso, ama ka saar calaamadda. Tallaabooyinka sunnada ah ama shardiga ah waad ka reebi kartaa haddii aadan sameynayn.';
+
+  @override
+  String get progressNeedOptional => 'Sunno ama bannaan (qabyo) · lama khasbo';
+
+  @override
+  String get progressNeedConditional =>
+      'Shardi · waxaa la xisaabiyaa kaliya haddii ay ku khusayso';
+
+  @override
+  String get progressExcluded => 'Ma sameynayo';
+
+  @override
+  String get progressExclude => 'Ma sameynayo';
+
+  @override
+  String get progressInclude => 'Dib ugu dar';
+
+  @override
+  String get progressCurrentMarker => 'Halkan ayaad joogtaa';
+
+  @override
+  String get learningMarkStudied => 'Calaamadee inaan bartay';
+
+  @override
+  String get learningStudied => 'Waan bartay · ka saar';
+
+  @override
+  String get checklistLoadError =>
+      'Liiska lama furi karo. Fadlan dib u fur app-ka.';
+
+  @override
+  String checklistDoneLine(int done, int total) {
+    return '$done ka mid ah $total ayaa diyaar ah';
+  }
+
+  @override
+  String checklistRemaining(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count shay ayaa haray',
+      one: 'Hal shay ayaa haray',
+      zero: 'Wax ma harin',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get checklistOfficialNote =>
+      'Shuruudaha safarka, fiisaha iyo tallaalka way isbeddelaan. Ka hubi meelaha rasmiga ah ee hadda ka hor safarka. Liiskani ma aha shuruudo joogto ah.';
+
+  @override
+  String get checklistPracticalNote =>
+      'Liiskan waa talooyin wax ku ool ah, maaha waajibaad diimeed. Xukunnada Ixraamka iyo cibaadada waxaad ka eegtaa hagaha.';
+
+  @override
+  String get checklistIhramLink => 'Waxyaabaha Ixraamka laga reebay';
+
+  @override
+  String get checklistFilterAll => 'Dhammaan';
+
+  @override
+  String get checklistHideDone => 'Qari kuwa diyaarka ah';
+
+  @override
+  String get checklistCategoryDone => 'Qaybtan wax la muujiyo ma leh.';
+
+  @override
+  String get checklistItemDone => 'Diyaar';
+
+  @override
+  String get checklistKindOfficial => 'Hubi shuruudaha rasmiga ah';
+
+  @override
+  String get checklistKindIhram => 'La xiriira Ixraamka · eeg hagaha';
+
+  @override
+  String get checklistKindCustom => 'Adiga ayaa ku daray';
+
+  @override
+  String get checklistItemActions => 'Wax ka beddel ama tirtir';
+
+  @override
+  String get checklistAdd => 'Ku dar shay';
+
+  @override
+  String get checklistEdit => 'Wax ka beddel';
+
+  @override
+  String get checklistEditTitle => 'Wax ka beddel shayga';
+
+  @override
+  String get checklistDelete => 'Tirtir';
+
+  @override
+  String get checklistDeleteTitle => 'Shaygan ma la tirtiraa?';
+
+  @override
+  String checklistDeleteBody(String item) {
+    return '«$item» waa laga saarayaa liiska.';
+  }
+
+  @override
+  String get checklistItemLabel => 'Shayga';
+
+  @override
+  String get checklistCategoryLabel => 'Qaybta';
+
+  @override
+  String get checklistSave => 'Kaydi';
+
+  @override
+  String get checklistReset => 'Dib u bilow liiska';
+
+  @override
+  String get checklistResetTitle => 'Liiska dib ma loo bilaabaa?';
+
+  @override
+  String get checklistResetBody =>
+      'Calaamad kasta waa laga saarayaa. Waxyaabaha aad ku dartay way sii jirayaan.';
+
+  @override
+  String get checklistResetConfirm => 'Dib u bilow';
+
+  @override
+  String get progressRingLabel => 'Horumar';
+
+  @override
+  String get checklistRingLabel => 'Diyaar';
 }

@@ -5,6 +5,7 @@ import '../content/content_repository.dart';
 import '../data/asset_json_loader.dart';
 import '../storage/preferences_store.dart';
 import 'bookmarks_controller.dart';
+import 'checklist_controller.dart';
 import 'counter_controller.dart';
 import 'guide_session_controller.dart';
 import 'settings_controller.dart';
@@ -12,7 +13,7 @@ import 'settings_controller.dart';
 /// App-wide services created once in `bootstrap()`.
 /// More controllers (progress, bookmarks, counters …) join in Phase 07.
 class AppServices {
-  const AppServices({
+  AppServices({
     required this.settings,
     required this.jsonLoader,
     required this.store,
@@ -21,7 +22,8 @@ class AppServices {
     required this.audio,
     required this.guide,
     required this.counters,
-  });
+    ChecklistController? checklist,
+  }) : checklist = checklist ?? (ChecklistController(store)..load());
 
   final SettingsController settings;
   final AssetJsonLoader jsonLoader;
@@ -43,6 +45,9 @@ class AppServices {
 
   /// Tawaf and Sa'i counter sessions (Phase 13).
   final CounterController counters;
+
+  /// Travel checklist (Phase 14).
+  final ChecklistController checklist;
 }
 
 /// Exposes [AppServices] to the widget tree without a third-party package

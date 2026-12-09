@@ -1056,11 +1056,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String guidedChangeBody(String current, String next) {
-    return 'You have an open guide for $current. Starting $next will remove the steps you marked there.';
+    return 'Your $current guide will be paused and kept. You can return to it at any time. Start $next?';
   }
 
   @override
-  String get guidedChangeConfirm => 'Start new guide';
+  String get guidedChangeConfirm => 'Switch';
 
   @override
   String guidedReviewIntro(String ritual) {
@@ -1316,4 +1316,264 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get screenTawafCounterShort => 'Tawaf';
+
+  @override
+  String get progressEmpty =>
+      'You are not following a guide yet. Start one in Guided Mode and your progress will appear here.';
+
+  @override
+  String get progressStartGuide => 'Open Guided Mode';
+
+  @override
+  String get progressCurrentTitle => 'Current guide';
+
+  @override
+  String get progressStatusActive => 'In progress';
+
+  @override
+  String get progressStatusPaused => 'Paused';
+
+  @override
+  String get progressStatusFinished => 'Finished';
+
+  @override
+  String progressStepsLine(int done, int total) {
+    return '$done of $total steps marked';
+  }
+
+  @override
+  String get progressCompletedLabel => 'Marked';
+
+  @override
+  String get progressRemainingLabel => 'Remaining';
+
+  @override
+  String progressCurrentStep(String step) {
+    return 'Current step: $step';
+  }
+
+  @override
+  String get progressManageSteps => 'Mark steps';
+
+  @override
+  String get progressReset => 'Reset progress';
+
+  @override
+  String get progressResetTitle => 'Delete this progress?';
+
+  @override
+  String progressResetBody(String ritual) {
+    return 'This $ritual session and the steps you marked will be deleted. Tawaf and Sa\'i counts and other history are kept. This cannot be undone.';
+  }
+
+  @override
+  String get progressResetConfirm => 'Delete';
+
+  @override
+  String get progressNoValidity =>
+      'Progress only shows what you marked in this app. Even 100% does not prove that your Hajj or Umrah is valid or accepted.';
+
+  @override
+  String get progressOtherOpen => 'Other open guides';
+
+  @override
+  String get progressCountersTitle => 'Tawaf and Sa\'i counts';
+
+  @override
+  String get progressCountersNote =>
+      'Each count is separate. 7/7 does not mark the step.';
+
+  @override
+  String get progressLearningTitle => 'Learning';
+
+  @override
+  String get progressLearningNote =>
+      'Learning is reading and study only. It never counts as performing the rites.';
+
+  @override
+  String get progressLearningEmpty => 'You have not opened any lessons yet.';
+
+  @override
+  String progressLearningCounts(int studied, int total, int viewed) {
+    return '$studied / $total studied · $viewed viewed';
+  }
+
+  @override
+  String progressLastStudied(String step) {
+    return 'Last: $step';
+  }
+
+  @override
+  String get progressHistoryTitle => 'Finished rituals';
+
+  @override
+  String get progressHistoryEmpty => 'No finished guides yet.';
+
+  @override
+  String progressFinishedOn(String date) {
+    return 'Finished $date';
+  }
+
+  @override
+  String progressCountersKept(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count counts kept',
+      one: '1 count kept',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get progressDelete => 'Delete';
+
+  @override
+  String get progressDeleteTitle => 'Delete this history entry?';
+
+  @override
+  String progressDeleteBody(String ritual) {
+    return 'The finished $ritual session and what was marked in it will be deleted. This cannot be undone.';
+  }
+
+  @override
+  String get progressReadOnly =>
+      'This data was saved by a newer version of the app. It is shown, but changes are not saved so it is not lost.';
+
+  @override
+  String get progressStepsTitle => 'Mark steps';
+
+  @override
+  String get progressStepsIntro =>
+      'Mark a step when you finish it, or unmark it. Sunnah or conditional steps can be left out if you are not doing them.';
+
+  @override
+  String get progressNeedOptional =>
+      'Sunnah or permissible (draft) · not required';
+
+  @override
+  String get progressNeedConditional =>
+      'Conditional · counted only if it applies to you';
+
+  @override
+  String get progressExcluded => 'Not doing';
+
+  @override
+  String get progressExclude => 'Not doing this';
+
+  @override
+  String get progressInclude => 'Include again';
+
+  @override
+  String get progressCurrentMarker => 'You are here';
+
+  @override
+  String get learningMarkStudied => 'Mark as studied';
+
+  @override
+  String get learningStudied => 'Studied · undo';
+
+  @override
+  String get checklistLoadError =>
+      'The checklist could not be opened. Please restart the app.';
+
+  @override
+  String checklistDoneLine(int done, int total) {
+    return '$done of $total ready';
+  }
+
+  @override
+  String checklistRemaining(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items left',
+      one: '1 item left',
+      zero: 'Nothing left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get checklistOfficialNote =>
+      'Travel, visa and vaccination requirements change. Verify the current official requirements before you travel. This list is not a set of permanent rules.';
+
+  @override
+  String get checklistPracticalNote =>
+      'This list is practical advice, not religious obligations. For the rules of Ihram and the rites, see the guide.';
+
+  @override
+  String get checklistIhramLink => 'What is not allowed in Ihram';
+
+  @override
+  String get checklistFilterAll => 'All';
+
+  @override
+  String get checklistHideDone => 'Hide completed items';
+
+  @override
+  String get checklistCategoryDone => 'Nothing to show in this category.';
+
+  @override
+  String get checklistItemDone => 'Done';
+
+  @override
+  String get checklistKindOfficial => 'Check official requirements';
+
+  @override
+  String get checklistKindIhram => 'Related to Ihram · see the guide';
+
+  @override
+  String get checklistKindCustom => 'Added by you';
+
+  @override
+  String get checklistItemActions => 'Edit or delete';
+
+  @override
+  String get checklistAdd => 'Add an item';
+
+  @override
+  String get checklistEdit => 'Edit';
+
+  @override
+  String get checklistEditTitle => 'Edit item';
+
+  @override
+  String get checklistDelete => 'Delete';
+
+  @override
+  String get checklistDeleteTitle => 'Delete this item?';
+
+  @override
+  String checklistDeleteBody(String item) {
+    return '“$item” will be removed from the list.';
+  }
+
+  @override
+  String get checklistItemLabel => 'Item';
+
+  @override
+  String get checklistCategoryLabel => 'Category';
+
+  @override
+  String get checklistSave => 'Save';
+
+  @override
+  String get checklistReset => 'Reset the checklist';
+
+  @override
+  String get checklistResetTitle => 'Reset the checklist?';
+
+  @override
+  String get checklistResetBody =>
+      'Every tick will be cleared. Items you added stay.';
+
+  @override
+  String get checklistResetConfirm => 'Reset';
+
+  @override
+  String get progressRingLabel => 'Progress';
+
+  @override
+  String get checklistRingLabel => 'Ready';
 }

@@ -341,7 +341,7 @@ void main() {
     );
   });
 
-  testWidgets('changing the ritual of an open guide needs confirmation', (
+  testWidgets('changing the ritual asks first and keeps the other guide', (
     tester,
   ) async {
     final AppServices s = await pumpApp(
@@ -358,11 +358,14 @@ void main() {
     expect(s.guide.session!.ritual, 'umrah');
     expect(s.guide.session!.completed, {'umrah_prep'});
     await _bar(tester, 'guided-start');
-    await tester.tap(find.text('Bilow hage cusub'));
+    await tester.tap(find.text('Beddel'));
     await tester.pumpAndSettle();
     expect(s.guide.session!.ritual, 'hajj_tamattu');
     expect(s.guide.session!.completed, isEmpty);
     expect(_screen('S13'), findsOneWidget);
+    // Phase 14: the Umrah guide is paused and kept, not deleted.
+    expect(s.guide.openFor('umrah')!.completed, {'umrah_prep'});
+    expect(s.guide.openFor('umrah')!.status, GuideStatus.paused);
   });
 
   testWidgets('pause returns to the hub; resume continues', (tester) async {

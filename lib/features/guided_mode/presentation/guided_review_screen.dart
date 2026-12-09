@@ -9,6 +9,7 @@ import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../../progress/guide_actions.dart';
 
 /// S13b Review before starting (Phase 12): the chosen ritual's own step
 /// sequence, read from its guide file and grouped by its sections (days),
@@ -52,6 +53,7 @@ class GuidedReviewScreen extends StatelessWidget {
     final int done = steps.where((s) => marked.contains(s.id)).length;
 
     Future<void> start() async {
+      final AppServices services = AppScope.of(context);
       final GuideSession? open = guide.session;
       if (sameOpen) {
         await guide.resume();
@@ -68,7 +70,7 @@ class GuidedReviewScreen extends StatelessWidget {
           );
           if (!ok) return;
         }
-        await guide.start(ritual, steps.first.id);
+        await GuideActions.start(services, ritual, steps.first.id);
       }
       if (context.mounted) {
         context.pushReplacement(AppRoutes.guided(ritual));

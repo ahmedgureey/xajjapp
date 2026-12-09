@@ -45,6 +45,7 @@ void main() {
     '/tools/sai?step=qiran_sai_late',
     AppRoutes.checklist,
     AppRoutes.progress,
+    AppRoutes.progressSteps,
     '/step/sample_step',
     '/ref/sample_ref',
     '/topic/sample_topic',

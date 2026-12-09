@@ -686,19 +686,31 @@ Stored with `shared_preferences`, one JSON string per key. Each value has a `v` 
   "showTransliteration": true, "showArabic": true, "reduceMotion": false,
   "onboardingDone": true }
 
-// progress.v1 — keyed by ritual; values per step id
+// progress.v1 — mirror of each ritual's OPEN guide session (written by
+// GuideSessionController; kept for older readers). guided.v1 is the source.
 { "v": 1, "rituals": {
-    "umrah": { "step_ihram": "done", "step_tawaf_umrah": "done", "step_sai": "skipped" }
+    "umrah": { "umrah_prep": "done", "umrah_tawaf": "done" }
 } }
 
-// guided.v1 — Learning / Guided Mode session (Phase 12, GuideSessionController)
-{ "v": 1, "mode": "guided",                       // "learning" | "guided"
-  "guide": { "ritual": "umrah",                   // umrah | hajj_tamattu | hajj_qiran | hajj_ifrad
-             "status": "active",                  // active | paused | completed
-             "stepId": "umrah_tawaf",             // stable step ID, not an index
-             "completed": ["umrah_prep", "umrah_miqat"],   // marked by the pilgrim only
-             "startedAt": "2027-05-01T05:12:00Z", "updatedAt": "…" },
-  "learning": { "ritual": "umrah", "stepId": "umrah_sai" } }   // last step read; never "done"
+// guided.v1 — schema 2 (Phase 14). Guide sessions, study progress.
+// Schema 1 (Phase 12: one "guide" object) is migrated on load; a copy of
+// the old value is kept once under "guided.v1.backup". A value with
+// v > 2 (newer app) is read but never overwritten.
+{ "v": 2, "mode": "guided",                       // "learning" | "guided"
+  "currentId": "umrah-lq8x3k0",                   // the session on screen
+  "sessions": [                                   // one OPEN session per ritual; finished = history (max 50)
+    { "id": "umrah-lq8x3k0",                      // unique, never reused
+      "ritual": "umrah",                          // umrah | hajj_tamattu | hajj_qiran | hajj_ifrad
+      "status": "active",                         // active | paused | completed
+      "stepId": "umrah_tawaf",                    // last visited step (stable ID)
+      "completed": ["umrah_prep", "umrah_miqat"], // marked by the pilgrim only
+      "excluded": ["umrah_arrival"],              // optional/conditional steps "not doing"
+      "startedAt": "…", "updatedAt": "…",
+      "finishedAt": null,                         // set by "Finish guide"
+      "counters": {} }                            // counter id -> count, copied at finish
+  ],
+  "learning": { "ritual": "umrah", "stepId": "umrah_sai" },   // last step read
+  "lessons": { "umrah": { "viewed": ["umrah_sai"], "studied": ["umrah_tawaf"] } } }
 
 // counters.v1 (Phase 13): one session per counted guide step, never one
 // global counter. Practice (Learning Mode) sessions are never stored.
@@ -712,9 +724,10 @@ Stored with `shared_preferences`, one JSON string per key. Each value has a `v` 
 // bookmarks.v1
 { "v": 1, "items": [ { "type": "step", "id": "step_tawaf_umrah", "addedAt": "…" } ] }
 
-// checklist.v1
+// checklist.v1 (Phase 14). Item ids come from assets/data/checklist.json.
 { "v": 1, "checked": ["chk_passport"],
-  "custom": [ { "id": "c_1", "category": "health", "text": "Daawada sonkorowga", "checked": false } ] }
+  "custom": [ { "id": "custom_lq8x3k0_0", "category": "health", "text": "Daawada sonkorowga", "checked": false } ],
+  "hideCompleted": false }
 
 // emergency.v1 (S33, user-entered only)
 { "v": 1, "groupLeaderName": "", "groupLeaderPhone": "" }

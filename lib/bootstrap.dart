@@ -7,6 +7,7 @@ import 'core/content/content_repository.dart';
 import 'core/data/asset_json_loader.dart';
 import 'core/state/app_scope.dart';
 import 'core/state/bookmarks_controller.dart';
+import 'core/state/checklist_controller.dart';
 import 'core/state/counter_controller.dart';
 import 'core/state/guide_session_controller.dart';
 import 'core/state/settings_controller.dart';
@@ -32,6 +33,7 @@ Future<AppServices> bootstrap({
     audio: AudioController(audioEngine ?? JustAudioEngine.new),
     guide: GuideSessionController(prefs)..load(),
     counters: CounterController(prefs)..load(),
+    checklist: ChecklistController(prefs)..load(),
   );
 }
 

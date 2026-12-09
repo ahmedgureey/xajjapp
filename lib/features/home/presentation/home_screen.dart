@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/content/content_models.dart';
 import '../../../core/data/asset_paths.dart';
 import '../../../core/state/app_scope.dart';
 import '../../../core/state/counter_controller.dart';
@@ -12,6 +13,7 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../../counters/counter_steps.dart';
+import '../../progress/ritual_progress.dart';
 
 /// S04 Home (Phase 05): verse header, big Xaj / Cumro cards, "Continue
 /// learning" (only when there is saved progress), the two modes and a
@@ -205,19 +207,34 @@ class _ContinueSection extends StatelessWidget {
           const ListGap(),
         ],
         if (s != null) ...[
-          AppListCard(
-            key: const ValueKey('home-continue-guide'),
-            leading: const SvgIconBadge('miqat'),
-            title: l10n.ritualName(s.ritual),
-            subtitle: s.status == GuideStatus.paused
-                ? l10n.guidedPausedNote
-                : l10n.modeGuided,
-            description: l10n.stepsDone(s.completed.length),
-            onTap: () async {
-              await guide.resume();
-              if (context.mounted) {
-                await context.push(AppRoutes.guided(s.ritual));
-              }
+          // Current ritual, step and progress (Phase 14), one tap to resume.
+          ContentBuilder(
+            loading: const SizedBox(height: 88),
+            builder: (context, content) {
+              final RitualProgress rp = RitualProgress.of(content, s);
+              final String locale = Localizations.localeOf(context)
+                  .languageCode;
+              final GuideStep? cur = rp.current;
+              return AppListCard(
+                key: const ValueKey('home-continue-guide'),
+                leading: const SvgIconBadge('miqat'),
+                title: l10n.ritualName(s.ritual),
+                subtitle: [
+                  if (s.status == GuideStatus.paused) l10n.guidedPausedNote,
+                  l10n.percentValue(rp.percent),
+                ].join(' · '),
+                description: cur == null
+                    ? l10n.progressStepsLine(rp.completed, rp.total)
+                    : l10n.progressCurrentStep(
+                        cur.title.pick(locale) ?? cur.id,
+                      ),
+                onTap: () async {
+                  await guide.resume();
+                  if (context.mounted) {
+                    await context.push(AppRoutes.guided(s.ritual));
+                  }
+                },
+              );
             },
           ),
           const ListGap(),

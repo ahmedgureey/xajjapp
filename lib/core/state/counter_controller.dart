@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 
 import '../constants/storage_keys.dart';
 import '../storage/preferences_store.dart';
+import 'safe_storage.dart';
 
 /// The two counters (Phase 13).
 enum CounterType { tawaf, sai }
@@ -280,9 +281,37 @@ class CounterController extends ChangeNotifier {
     await _save();
   }
 
+  /// Counter id → count of every saved session of [ritual] (Phase 14:
+  /// kept in a finished guide session's history).
+  Map<String, int> countsFor(String ritual) => {
+    for (final CounterSession s in _sessions.values)
+      if (s.ref.ritual == ritual) s.ref.id: s.count,
+  };
+
+  /// Removes the saved counts of [ritual] last changed at or before
+  /// [before]: they belong to a guide that was already finished, so a new
+  /// Hajj or Umrah starts its counters at 0. Counts changed later are
+  /// kept. Returns how many were removed.
+  Future<int> clearFinished(String ritual, DateTime before) async {
+    final List<String> stale = [
+      for (final CounterSession s in _sessions.values)
+        if (s.ref.ritual == ritual &&
+            s.updatedAt != null &&
+            !s.updatedAt!.isAfter(before))
+          s.ref.id,
+    ];
+    if (stale.isEmpty) return 0;
+    for (final String id in stale) {
+      _sessions.remove(id);
+      _lastCounted.remove(id);
+    }
+    await _save();
+    return stale.length;
+  }
+
   Future<void> _save() async {
     notifyListeners();
-    await _store.writeJson(StorageKeys.counters, {
+    await safeWrite(_store, StorageKeys.counters, {
       'v': version,
       'feedback': {'vibrate': _vibrate, 'sound': _sound},
       'sessions': {

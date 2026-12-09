@@ -1302,7 +1302,7 @@
   "@guidedChangeTitle": {
     "description": "Phase 12 learning / guided mode."
   },
-  "guidedChangeBody": "Waxaad leedahay hage furan oo {current} ah. Haddaad bilowdo {next}, tallaabooyinkii aad halkaas ku calaamadeysay waa la tirtiri doonaa.",
+  "guidedChangeBody": "Hagaha {current} waa la hakinayaa oo waa la kaydinayaa. Waxaad ku soo noqon kartaa mar kasta. Ma bilaabaysaa {next}?",
   "@guidedChangeBody": {
     "description": "Change ritual confirmation.",
     "placeholders": {
@@ -1314,7 +1314,7 @@
       }
     }
   },
-  "guidedChangeConfirm": "Bilow hage cusub",
+  "guidedChangeConfirm": "Beddel",
   "@guidedChangeConfirm": {
     "description": "Phase 12 learning / guided mode."
   },
@@ -1670,5 +1670,356 @@
   "screenTawafCounterShort": "Dawaafka",
   "@screenTawafCounterShort": {
     "description": "Phase 13 counters."
+  },
+  "progressEmpty": "Weli ma jiro hage aad gudanayso. Ka bilow Habka Gudashada, horumarkaaguna halkan ayuu ka muuqan doonaa.",
+  "@progressEmpty": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressStartGuide": "Fur Habka Gudashada",
+  "@progressStartGuide": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressCurrentTitle": "Hagaha hadda",
+  "@progressCurrentTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressStatusActive": "Socda",
+  "@progressStatusActive": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressStatusPaused": "La hakiyay",
+  "@progressStatusPaused": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressStatusFinished": "La xiray",
+  "@progressStatusFinished": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressStepsLine": "{done} ka mid ah {total} tallaabo ayaa la calaamadeeyay",
+  "@progressStepsLine": {
+    "description": "Marked of applicable steps.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "progressCompletedLabel": "La calaamadeeyay",
+  "@progressCompletedLabel": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressRemainingLabel": "Haray",
+  "@progressRemainingLabel": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressCurrentStep": "Tallaabada hadda: {step}",
+  "@progressCurrentStep": {
+    "description": "Current step line.",
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "progressManageSteps": "Calaamadee tallaabooyinka",
+  "@progressManageSteps": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressReset": "Dib u deji horumarka",
+  "@progressReset": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressResetTitle": "Horumarka ma la tirtiraa?",
+  "@progressResetTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressResetBody": "Fadhigan {ritual} iyo tallaabooyinkii aad calaamadeysay waa la tirtiri doonaa. Tirinta Dawaafka iyo Saciga iyo taariikhda kale waa la hayaa. Dib looma soo celin karo.",
+  "@progressResetBody": {
+    "description": "Reset progress confirmation.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      }
+    }
+  },
+  "progressResetConfirm": "Tirtir",
+  "@progressResetConfirm": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressNoValidity": "Horumarku wuxuu muujiyaa oo keliya waxa aad app-kan ku calaamadeysay. Xataa 100% ma caddeynayo in Xajkaaga ama Cumradaadu sax yihiin ama la aqbalay.",
+  "@progressNoValidity": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressOtherOpen": "Hagayaal kale oo furan",
+  "@progressOtherOpen": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressCountersTitle": "Tirinta Dawaafka iyo Saciga",
+  "@progressCountersTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressCountersNote": "Tirin kasta waa gooni. 7/7 tallaabada ma calaamadeyso.",
+  "@progressCountersNote": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressLearningTitle": "Barashada",
+  "@progressLearningTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressLearningNote": "Barashadu waa akhris iyo daraasad oo keliya. Kuma xisaabsana gudashada cibaadada.",
+  "@progressLearningNote": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressLearningEmpty": "Weli wax casharro ah ma aadan furin.",
+  "@progressLearningEmpty": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressLearningCounts": "{studied} / {total} la bartay · {viewed} la eegay",
+  "@progressLearningCounts": {
+    "description": "Learning counts.",
+    "placeholders": {
+      "studied": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "viewed": {
+        "type": "int"
+      }
+    }
+  },
+  "progressLastStudied": "Ugu dambeysay: {step}",
+  "@progressLastStudied": {
+    "description": "Last studied step.",
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "progressHistoryTitle": "Taariikhda cibaadooyinka la xiray",
+  "@progressHistoryTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressHistoryEmpty": "Weli ma jiro hage aad xirtay.",
+  "@progressHistoryEmpty": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressFinishedOn": "La xiray {date}",
+  "@progressFinishedOn": {
+    "description": "Finish date.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "progressCountersKept": "{count, plural, =1{1 tirin waa la kaydiyay} other{{count} tirin waa la kaydiyay}}",
+  "@progressCountersKept": {
+    "description": "Counts kept in history.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progressDelete": "Tirtir",
+  "@progressDelete": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressDeleteTitle": "Taariikhdan ma la tirtiraa?",
+  "@progressDeleteTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressDeleteBody": "Fadhiga {ritual} ee la xiray iyo waxa lagu calaamadeeyay waa la tirtiri doonaa. Dib looma soo celin karo.",
+  "@progressDeleteBody": {
+    "description": "Delete history confirmation.",
+    "placeholders": {
+      "ritual": {
+        "type": "String"
+      }
+    }
+  },
+  "progressReadOnly": "Xogtan waxaa qoray nooc ka cusub oo app-ka ah. Waa la muujinayaa laakiin isbeddelada lama kaydinayo si aan xogtaas loo lumin.",
+  "@progressReadOnly": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressStepsTitle": "Calaamadee tallaabooyinka",
+  "@progressStepsTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressStepsIntro": "Calaamadee tallaabo markaad dhammeyso, ama ka saar calaamadda. Tallaabooyinka sunnada ah ama shardiga ah waad ka reebi kartaa haddii aadan sameynayn.",
+  "@progressStepsIntro": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressNeedOptional": "Sunno ama bannaan (qabyo) · lama khasbo",
+  "@progressNeedOptional": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressNeedConditional": "Shardi · waxaa la xisaabiyaa kaliya haddii ay ku khusayso",
+  "@progressNeedConditional": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressExcluded": "Ma sameynayo",
+  "@progressExcluded": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressExclude": "Ma sameynayo",
+  "@progressExclude": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressInclude": "Dib ugu dar",
+  "@progressInclude": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressCurrentMarker": "Halkan ayaad joogtaa",
+  "@progressCurrentMarker": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "learningMarkStudied": "Calaamadee inaan bartay",
+  "@learningMarkStudied": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "learningStudied": "Waan bartay · ka saar",
+  "@learningStudied": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistLoadError": "Liiska lama furi karo. Fadlan dib u fur app-ka.",
+  "@checklistLoadError": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistDoneLine": "{done} ka mid ah {total} ayaa diyaar ah",
+  "@checklistDoneLine": {
+    "description": "Checklist done line.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "checklistRemaining": "{count, plural, =0{Wax ma harin} =1{Hal shay ayaa haray} other{{count} shay ayaa haray}}",
+  "@checklistRemaining": {
+    "description": "Checklist items left.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checklistOfficialNote": "Shuruudaha safarka, fiisaha iyo tallaalka way isbeddelaan. Ka hubi meelaha rasmiga ah ee hadda ka hor safarka. Liiskani ma aha shuruudo joogto ah.",
+  "@checklistOfficialNote": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistPracticalNote": "Liiskan waa talooyin wax ku ool ah, maaha waajibaad diimeed. Xukunnada Ixraamka iyo cibaadada waxaad ka eegtaa hagaha.",
+  "@checklistPracticalNote": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistIhramLink": "Waxyaabaha Ixraamka laga reebay",
+  "@checklistIhramLink": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistFilterAll": "Dhammaan",
+  "@checklistFilterAll": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistHideDone": "Qari kuwa diyaarka ah",
+  "@checklistHideDone": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistCategoryDone": "Qaybtan wax la muujiyo ma leh.",
+  "@checklistCategoryDone": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistItemDone": "Diyaar",
+  "@checklistItemDone": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistKindOfficial": "Hubi shuruudaha rasmiga ah",
+  "@checklistKindOfficial": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistKindIhram": "La xiriira Ixraamka · eeg hagaha",
+  "@checklistKindIhram": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistKindCustom": "Adiga ayaa ku daray",
+  "@checklistKindCustom": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistItemActions": "Wax ka beddel ama tirtir",
+  "@checklistItemActions": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistAdd": "Ku dar shay",
+  "@checklistAdd": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistEdit": "Wax ka beddel",
+  "@checklistEdit": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistEditTitle": "Wax ka beddel shayga",
+  "@checklistEditTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistDelete": "Tirtir",
+  "@checklistDelete": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistDeleteTitle": "Shaygan ma la tirtiraa?",
+  "@checklistDeleteTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistDeleteBody": "«{item}» waa laga saarayaa liiska.",
+  "@checklistDeleteBody": {
+    "description": "Delete custom item confirmation.",
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "checklistItemLabel": "Shayga",
+  "@checklistItemLabel": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistCategoryLabel": "Qaybta",
+  "@checklistCategoryLabel": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistSave": "Kaydi",
+  "@checklistSave": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistReset": "Dib u bilow liiska",
+  "@checklistReset": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistResetTitle": "Liiska dib ma loo bilaabaa?",
+  "@checklistResetTitle": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistResetBody": "Calaamad kasta waa laga saarayaa. Waxyaabaha aad ku dartay way sii jirayaan.",
+  "@checklistResetBody": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "checklistResetConfirm": "Dib u bilow",
+  "@checklistResetConfirm": {
+    "description": "Phase 14 progress and checklist."
+  },
+  "progressRingLabel": "Horumar",
+  "checklistRingLabel": "Diyaar",
+  "@progressRingLabel": {
+    "description": "Label inside the progress ring."
+  },
+  "@checklistRingLabel": {
+    "description": "Label inside the checklist ring."
   }
 }

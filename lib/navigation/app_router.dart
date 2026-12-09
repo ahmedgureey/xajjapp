@@ -27,6 +27,7 @@ import '../features/guides/presentation/umrah_overview_screen.dart';
 import '../features/home/presentation/home_screen.dart';
 import '../features/onboarding/presentation/language_screen.dart';
 import '../features/progress/presentation/progress_screen.dart';
+import '../features/progress/presentation/progress_steps_screen.dart';
 import '../features/references/presentation/reference_detail_screen.dart';
 import '../features/search/presentation/search_screen.dart';
 import '../features/settings/presentation/about_screen.dart';
@@ -222,7 +223,16 @@ GoRouter createAppRouter({
             path: 'checklist',
             builder: (_, _) => const ChecklistScreen(),
           ),
-          GoRoute(path: 'progress', builder: (_, _) => const ProgressScreen()),
+          GoRoute(
+            path: 'progress',
+            builder: (_, _) => const ProgressScreen(),
+            routes: [
+              GoRoute(
+                path: 'steps',
+                builder: (_, _) => const ProgressStepsScreen(),
+              ),
+            ],
+          ),
         ],
       ),
       GoRoute(

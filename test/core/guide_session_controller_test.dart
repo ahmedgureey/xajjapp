@@ -97,15 +97,17 @@ void main() {
     expect(reload().session, isNull);
   });
 
-  test('starting another ritual replaces the guide and its progress', () async {
+  test('starting another ritual pauses and keeps the first one', () async {
     await c.start('umrah', 'umrah_prep');
     await c.toggleCompleted('umrah_prep');
     await c.start('hajj_tamattu', 'tamattu_prep');
     expect(c.session!.ritual, 'hajj_tamattu');
     expect(c.session!.completed, isEmpty);
+    expect(c.openFor('umrah')!.status, GuideStatus.paused);
+    expect(c.openFor('umrah')!.completed, {'umrah_prep'});
     final Map<String, Object?> rituals =
         store.readJson('progress.v1')!['rituals'] as Map<String, Object?>;
-    expect(rituals.containsKey('umrah'), isFalse);
+    expect(rituals['umrah'], {'umrah_prep': 'done'});
   });
 
   test('learning position is kept apart from the guide', () async {
@@ -133,19 +135,28 @@ void main() {
     }
   });
 
-  test('stored JSON shape', () async {
+  test('stored JSON shape (schema 2)', () async {
     await c.start('umrah', 'umrah_prep');
     final Map<String, Object?> json = store.readJson('guided.v1')!;
-    expect(json['v'], 1);
+    expect(json['v'], 2);
     expect(json['mode'], 'guided');
-    expect(json['guide'], {
-      'ritual': 'umrah',
-      'status': 'active',
-      'stepId': 'umrah_prep',
-      'completed': <String>[],
-      'startedAt': '2027-05-01T00:00:00.000Z',
-      'updatedAt': '2027-05-01T00:00:00.000Z',
-    });
+    final String id = c.session!.id;
+    expect(json['currentId'], id);
+    expect(json['sessions'], [
+      {
+        'id': id,
+        'ritual': 'umrah',
+        'status': 'active',
+        'stepId': 'umrah_prep',
+        'completed': <String>[],
+        'excluded': <String>[],
+        'startedAt': '2027-05-01T00:00:00.000Z',
+        'updatedAt': '2027-05-01T00:00:00.000Z',
+        'finishedAt': null,
+        'counters': <String, int>{},
+      },
+    ]);
+    expect(id, startsWith('umrah-'));
     expect(jsonEncode(json), isNot(contains('location')));
   });
 }

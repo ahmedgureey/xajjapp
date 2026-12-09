@@ -47,6 +47,7 @@ abstract final class AppRoutes {
   static const String saiCounter = '/tools/sai'; // S20
   static const String checklist = '/tools/checklist'; // S21
   static const String progress = '/tools/progress'; // S22
+  static const String progressSteps = '/tools/progress/steps'; // S22b
 
   // Settings children (full screen)
   static const String about = '/settings/about'; // S30

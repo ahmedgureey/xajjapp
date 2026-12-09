@@ -1072,11 +1072,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String guidedChangeBody(String current, String next) {
-    return 'لديك دليل مفتوح لـ$current. بدء $next سيحذف الخطوات التي حدّدتها هناك.';
+    return 'سيُوقف دليل $current مؤقتًا ويُحفظ، ويمكنك العودة إليه في أي وقت. هل تبدأ $next؟';
   }
 
   @override
-  String get guidedChangeConfirm => 'بدء دليل جديد';
+  String get guidedChangeConfirm => 'تبديل';
 
   @override
   String guidedReviewIntro(String ritual) {
@@ -1330,4 +1330,268 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get screenTawafCounterShort => 'الطواف';
+
+  @override
+  String get progressEmpty =>
+      'لا تتبع دليلًا بعد. ابدأ دليلًا في وضع الأداء وسيظهر تقدّمك هنا.';
+
+  @override
+  String get progressStartGuide => 'افتح وضع الأداء';
+
+  @override
+  String get progressCurrentTitle => 'الدليل الحالي';
+
+  @override
+  String get progressStatusActive => 'قيد التقدّم';
+
+  @override
+  String get progressStatusPaused => 'متوقّف مؤقتًا';
+
+  @override
+  String get progressStatusFinished => 'منتهٍ';
+
+  @override
+  String progressStepsLine(int done, int total) {
+    return 'حُدِّدت $done من $total خطوة';
+  }
+
+  @override
+  String get progressCompletedLabel => 'محدّدة';
+
+  @override
+  String get progressRemainingLabel => 'متبقية';
+
+  @override
+  String progressCurrentStep(String step) {
+    return 'الخطوة الحالية: $step';
+  }
+
+  @override
+  String get progressManageSteps => 'تحديد الخطوات';
+
+  @override
+  String get progressReset => 'إعادة ضبط التقدّم';
+
+  @override
+  String get progressResetTitle => 'حذف هذا التقدّم؟';
+
+  @override
+  String progressResetBody(String ritual) {
+    return 'ستُحذف جلسة $ritual هذه والخطوات التي حدّدتها. يُحتفظ بعدّ الطواف والسعي وبقية السجل. لا يمكن التراجع عن ذلك.';
+  }
+
+  @override
+  String get progressResetConfirm => 'حذف';
+
+  @override
+  String get progressNoValidity =>
+      'يعرض التقدّم ما حدّدته في هذا التطبيق فقط. حتى 100٪ لا تُثبت صحة حجّك أو عمرتك أو قبولهما.';
+
+  @override
+  String get progressOtherOpen => 'أدلة مفتوحة أخرى';
+
+  @override
+  String get progressCountersTitle => 'عدّ الطواف والسعي';
+
+  @override
+  String get progressCountersNote =>
+      'كل عدّ مستقل. 7/7 لا تحدّد الخطوة كمكتملة.';
+
+  @override
+  String get progressLearningTitle => 'التعلّم';
+
+  @override
+  String get progressLearningNote =>
+      'التعلّم قراءة ودراسة فقط، ولا يُحسب أداءً للمناسك.';
+
+  @override
+  String get progressLearningEmpty => 'لم تفتح أي درس بعد.';
+
+  @override
+  String progressLearningCounts(int studied, int total, int viewed) {
+    return '$studied / $total مدروسة · $viewed مُطّلع عليها';
+  }
+
+  @override
+  String progressLastStudied(String step) {
+    return 'الأخيرة: $step';
+  }
+
+  @override
+  String get progressHistoryTitle => 'المناسك المنتهية';
+
+  @override
+  String get progressHistoryEmpty => 'لا توجد أدلة منتهية بعد.';
+
+  @override
+  String progressFinishedOn(String date) {
+    return 'انتهى في $date';
+  }
+
+  @override
+  String progressCountersKept(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count عدّ محفوظ',
+      many: '$count عدًّا محفوظًا',
+      few: '$count عدّات محفوظة',
+      two: 'عدّان محفوظان',
+      one: 'عدّ واحد محفوظ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get progressDelete => 'حذف';
+
+  @override
+  String get progressDeleteTitle => 'حذف هذا السجل؟';
+
+  @override
+  String progressDeleteBody(String ritual) {
+    return 'ستُحذف جلسة $ritual المنتهية وما حُدِّد فيها. لا يمكن التراجع عن ذلك.';
+  }
+
+  @override
+  String get progressReadOnly =>
+      'حُفظت هذه البيانات بإصدار أحدث من التطبيق. تُعرض، لكن لا تُحفظ التغييرات حتى لا تضيع.';
+
+  @override
+  String get progressStepsTitle => 'تحديد الخطوات';
+
+  @override
+  String get progressStepsIntro =>
+      'حدّد الخطوة عند إتمامها أو ألغِ تحديدها. يمكن ترك الخطوات المسنونة أو المشروطة إن لم تؤدّها.';
+
+  @override
+  String get progressNeedOptional => 'سنّة أو مباح (مسودّة) · غير لازمة';
+
+  @override
+  String get progressNeedConditional => 'مشروطة · تُحسب فقط إن انطبقت عليك';
+
+  @override
+  String get progressExcluded => 'لن أؤدّيها';
+
+  @override
+  String get progressExclude => 'لن أؤدّيها';
+
+  @override
+  String get progressInclude => 'إعادة الإدراج';
+
+  @override
+  String get progressCurrentMarker => 'أنت هنا';
+
+  @override
+  String get learningMarkStudied => 'حدّد كمدروسة';
+
+  @override
+  String get learningStudied => 'مدروسة · تراجع';
+
+  @override
+  String get checklistLoadError =>
+      'تعذّر فتح القائمة. يُرجى إعادة تشغيل التطبيق.';
+
+  @override
+  String checklistDoneLine(int done, int total) {
+    return '$done من $total جاهزة';
+  }
+
+  @override
+  String checklistRemaining(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'بقي $count عنصر',
+      many: 'بقي $count عنصرًا',
+      few: 'بقيت $count عناصر',
+      two: 'بقي عنصران',
+      one: 'بقي عنصر واحد',
+      zero: 'لم يبقَ شيء',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get checklistOfficialNote =>
+      'تتغيّر متطلبات السفر والتأشيرة والتطعيم. تحقّق من المتطلبات الرسمية الحالية قبل السفر. هذه القائمة ليست قواعد دائمة.';
+
+  @override
+  String get checklistPracticalNote =>
+      'هذه القائمة نصائح عملية وليست واجبات شرعية. لأحكام الإحرام والمناسك راجع الدليل.';
+
+  @override
+  String get checklistIhramLink => 'محظورات الإحرام';
+
+  @override
+  String get checklistFilterAll => 'الكل';
+
+  @override
+  String get checklistHideDone => 'إخفاء المكتمل';
+
+  @override
+  String get checklistCategoryDone => 'لا شيء لعرضه في هذه الفئة.';
+
+  @override
+  String get checklistItemDone => 'جاهز';
+
+  @override
+  String get checklistKindOfficial => 'تحقّق من المتطلبات الرسمية';
+
+  @override
+  String get checklistKindIhram => 'متعلّق بالإحرام · راجع الدليل';
+
+  @override
+  String get checklistKindCustom => 'أضفتَه أنت';
+
+  @override
+  String get checklistItemActions => 'تعديل أو حذف';
+
+  @override
+  String get checklistAdd => 'إضافة عنصر';
+
+  @override
+  String get checklistEdit => 'تعديل';
+
+  @override
+  String get checklistEditTitle => 'تعديل العنصر';
+
+  @override
+  String get checklistDelete => 'حذف';
+
+  @override
+  String get checklistDeleteTitle => 'حذف هذا العنصر؟';
+
+  @override
+  String checklistDeleteBody(String item) {
+    return 'سيُزال «$item» من القائمة.';
+  }
+
+  @override
+  String get checklistItemLabel => 'العنصر';
+
+  @override
+  String get checklistCategoryLabel => 'الفئة';
+
+  @override
+  String get checklistSave => 'حفظ';
+
+  @override
+  String get checklistReset => 'إعادة ضبط القائمة';
+
+  @override
+  String get checklistResetTitle => 'إعادة ضبط القائمة؟';
+
+  @override
+  String get checklistResetBody =>
+      'ستُزال كل العلامات. تبقى العناصر التي أضفتها.';
+
+  @override
+  String get checklistResetConfirm => 'إعادة الضبط';
+
+  @override
+  String get progressRingLabel => 'التقدّم';
+
+  @override
+  String get checklistRingLabel => 'جاهز';
 }

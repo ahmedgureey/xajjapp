@@ -249,7 +249,7 @@ class GuideStepPage extends StatelessWidget {
           for (final String w in warnings) _Warning(text: w),
         ],
         const SizedBox(height: AppSpacing.lg),
-        _LearningModeNote(ritual: ritual),
+        _LearningModeNote(ritual: ritual, stepId: step.id),
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -291,9 +291,10 @@ class GuideStepPage extends StatelessWidget {
 /// is open, a button returns to it at the step it was on (the guide's
 /// position is not moved by reading).
 class _LearningModeNote extends StatelessWidget {
-  const _LearningModeNote({required this.ritual});
+  const _LearningModeNote({required this.ritual, required this.stepId});
 
   final String ritual;
+  final String stepId;
 
   @override
   Widget build(BuildContext context) {
@@ -305,6 +306,21 @@ class _LearningModeNote extends StatelessWidget {
         InfoNote(
           key: const ValueKey('learning-no-completion'),
           text: l10n.learningNoCompletion,
+        ),
+        const SizedBox(height: AppSpacing.sm),
+        // Study progress (Phase 14): "I have studied this" is never a
+        // record of performing the rite.
+        ListenableBuilder(
+          listenable: guide,
+          builder: (context, _) {
+            final bool studied = guide.lessons(ritual).studied.contains(stepId);
+            return AppButton.secondary(
+              key: const ValueKey('learning-studied'),
+              label: studied ? l10n.learningStudied : l10n.learningMarkStudied,
+              icon: studied ? AppIcons.checkCircle : AppIcons.check,
+              onPressed: () => guide.toggleStudied(ritual, stepId),
+            );
+          },
         ),
         const SizedBox(height: AppSpacing.sm),
         if (guide.isOpenGuideFor(ritual)) ...[

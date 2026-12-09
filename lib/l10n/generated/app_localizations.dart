@@ -1585,13 +1585,13 @@ abstract class AppLocalizations {
   /// Change ritual confirmation.
   ///
   /// In so, this message translates to:
-  /// **'Waxaad leedahay hage furan oo {current} ah. Haddaad bilowdo {next}, tallaabooyinkii aad halkaas ku calaamadeysay waa la tirtiri doonaa.'**
+  /// **'Hagaha {current} waa la hakinayaa oo waa la kaydinayaa. Waxaad ku soo noqon kartaa mar kasta. Ma bilaabaysaa {next}?'**
   String guidedChangeBody(String current, String next);
 
   /// Phase 12 learning / guided mode.
   ///
   /// In so, this message translates to:
-  /// **'Bilow hage cusub'**
+  /// **'Beddel'**
   String get guidedChangeConfirm;
 
   /// Review screen intro.
@@ -2001,6 +2001,432 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Dawaafka'**
   String get screenTawafCounterShort;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Weli ma jiro hage aad gudanayso. Ka bilow Habka Gudashada, horumarkaaguna halkan ayuu ka muuqan doonaa.'**
+  String get progressEmpty;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Fur Habka Gudashada'**
+  String get progressStartGuide;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagaha hadda'**
+  String get progressCurrentTitle;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Socda'**
+  String get progressStatusActive;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'La hakiyay'**
+  String get progressStatusPaused;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'La xiray'**
+  String get progressStatusFinished;
+
+  /// Marked of applicable steps.
+  ///
+  /// In so, this message translates to:
+  /// **'{done} ka mid ah {total} tallaabo ayaa la calaamadeeyay'**
+  String progressStepsLine(int done, int total);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'La calaamadeeyay'**
+  String get progressCompletedLabel;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Haray'**
+  String get progressRemainingLabel;
+
+  /// Current step line.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabada hadda: {step}'**
+  String progressCurrentStep(String step);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Calaamadee tallaabooyinka'**
+  String get progressManageSteps;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u deji horumarka'**
+  String get progressReset;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Horumarka ma la tirtiraa?'**
+  String get progressResetTitle;
+
+  /// Reset progress confirmation.
+  ///
+  /// In so, this message translates to:
+  /// **'Fadhigan {ritual} iyo tallaabooyinkii aad calaamadeysay waa la tirtiri doonaa. Tirinta Dawaafka iyo Saciga iyo taariikhda kale waa la hayaa. Dib looma soo celin karo.'**
+  String progressResetBody(String ritual);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirtir'**
+  String get progressResetConfirm;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Horumarku wuxuu muujiyaa oo keliya waxa aad app-kan ku calaamadeysay. Xataa 100% ma caddeynayo in Xajkaaga ama Cumradaadu sax yihiin ama la aqbalay.'**
+  String get progressNoValidity;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagayaal kale oo furan'**
+  String get progressOtherOpen;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirinta Dawaafka iyo Saciga'**
+  String get progressCountersTitle;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirin kasta waa gooni. 7/7 tallaabada ma calaamadeyso.'**
+  String get progressCountersNote;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Barashada'**
+  String get progressLearningTitle;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Barashadu waa akhris iyo daraasad oo keliya. Kuma xisaabsana gudashada cibaadada.'**
+  String get progressLearningNote;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Weli wax casharro ah ma aadan furin.'**
+  String get progressLearningEmpty;
+
+  /// Learning counts.
+  ///
+  /// In so, this message translates to:
+  /// **'{studied} / {total} la bartay · {viewed} la eegay'**
+  String progressLearningCounts(int studied, int total, int viewed);
+
+  /// Last studied step.
+  ///
+  /// In so, this message translates to:
+  /// **'Ugu dambeysay: {step}'**
+  String progressLastStudied(String step);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Taariikhda cibaadooyinka la xiray'**
+  String get progressHistoryTitle;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Weli ma jiro hage aad xirtay.'**
+  String get progressHistoryEmpty;
+
+  /// Finish date.
+  ///
+  /// In so, this message translates to:
+  /// **'La xiray {date}'**
+  String progressFinishedOn(String date);
+
+  /// Counts kept in history.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =1{1 tirin waa la kaydiyay} other{{count} tirin waa la kaydiyay}}'**
+  String progressCountersKept(int count);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirtir'**
+  String get progressDelete;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Taariikhdan ma la tirtiraa?'**
+  String get progressDeleteTitle;
+
+  /// Delete history confirmation.
+  ///
+  /// In so, this message translates to:
+  /// **'Fadhiga {ritual} ee la xiray iyo waxa lagu calaamadeeyay waa la tirtiri doonaa. Dib looma soo celin karo.'**
+  String progressDeleteBody(String ritual);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Xogtan waxaa qoray nooc ka cusub oo app-ka ah. Waa la muujinayaa laakiin isbeddelada lama kaydinayo si aan xogtaas loo lumin.'**
+  String get progressReadOnly;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Calaamadee tallaabooyinka'**
+  String get progressStepsTitle;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Calaamadee tallaabo markaad dhammeyso, ama ka saar calaamadda. Tallaabooyinka sunnada ah ama shardiga ah waad ka reebi kartaa haddii aadan sameynayn.'**
+  String get progressStepsIntro;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Sunno ama bannaan (qabyo) · lama khasbo'**
+  String get progressNeedOptional;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Shardi · waxaa la xisaabiyaa kaliya haddii ay ku khusayso'**
+  String get progressNeedConditional;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Ma sameynayo'**
+  String get progressExcluded;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Ma sameynayo'**
+  String get progressExclude;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib ugu dar'**
+  String get progressInclude;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Halkan ayaad joogtaa'**
+  String get progressCurrentMarker;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Calaamadee inaan bartay'**
+  String get learningMarkStudied;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Waan bartay · ka saar'**
+  String get learningStudied;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Liiska lama furi karo. Fadlan dib u fur app-ka.'**
+  String get checklistLoadError;
+
+  /// Checklist done line.
+  ///
+  /// In so, this message translates to:
+  /// **'{done} ka mid ah {total} ayaa diyaar ah'**
+  String checklistDoneLine(int done, int total);
+
+  /// Checklist items left.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =0{Wax ma harin} =1{Hal shay ayaa haray} other{{count} shay ayaa haray}}'**
+  String checklistRemaining(int count);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Shuruudaha safarka, fiisaha iyo tallaalka way isbeddelaan. Ka hubi meelaha rasmiga ah ee hadda ka hor safarka. Liiskani ma aha shuruudo joogto ah.'**
+  String get checklistOfficialNote;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Liiskan waa talooyin wax ku ool ah, maaha waajibaad diimeed. Xukunnada Ixraamka iyo cibaadada waxaad ka eegtaa hagaha.'**
+  String get checklistPracticalNote;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Waxyaabaha Ixraamka laga reebay'**
+  String get checklistIhramLink;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Dhammaan'**
+  String get checklistFilterAll;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Qari kuwa diyaarka ah'**
+  String get checklistHideDone;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Qaybtan wax la muujiyo ma leh.'**
+  String get checklistCategoryDone;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Diyaar'**
+  String get checklistItemDone;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Hubi shuruudaha rasmiga ah'**
+  String get checklistKindOfficial;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'La xiriira Ixraamka · eeg hagaha'**
+  String get checklistKindIhram;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Adiga ayaa ku daray'**
+  String get checklistKindCustom;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Wax ka beddel ama tirtir'**
+  String get checklistItemActions;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku dar shay'**
+  String get checklistAdd;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Wax ka beddel'**
+  String get checklistEdit;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Wax ka beddel shayga'**
+  String get checklistEditTitle;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Tirtir'**
+  String get checklistDelete;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Shaygan ma la tirtiraa?'**
+  String get checklistDeleteTitle;
+
+  /// Delete custom item confirmation.
+  ///
+  /// In so, this message translates to:
+  /// **'«{item}» waa laga saarayaa liiska.'**
+  String checklistDeleteBody(String item);
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Shayga'**
+  String get checklistItemLabel;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Qaybta'**
+  String get checklistCategoryLabel;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Kaydi'**
+  String get checklistSave;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u bilow liiska'**
+  String get checklistReset;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Liiska dib ma loo bilaabaa?'**
+  String get checklistResetTitle;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Calaamad kasta waa laga saarayaa. Waxyaabaha aad ku dartay way sii jirayaan.'**
+  String get checklistResetBody;
+
+  /// Phase 14 progress and checklist.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u bilow'**
+  String get checklistResetConfirm;
+
+  /// Label inside the progress ring.
+  ///
+  /// In so, this message translates to:
+  /// **'Horumar'**
+  String get progressRingLabel;
+
+  /// Label inside the checklist ring.
+  ///
+  /// In so, this message translates to:
+  /// **'Diyaar'**
+  String get checklistRingLabel;
 }
 
 class _AppLocalizationsDelegate

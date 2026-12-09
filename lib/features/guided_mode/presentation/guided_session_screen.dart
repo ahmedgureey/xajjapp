@@ -10,6 +10,7 @@ import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../../progress/guide_actions.dart';
 import 'guided_counter_slot.dart';
 import 'guided_dua_audio.dart';
 import 'guided_mode_screen.dart' show confirmGuideReset;
@@ -133,7 +134,7 @@ class _GuidedStepPage extends StatelessWidget {
     }
 
     Future<void> finish() async {
-      await guide.finish();
+      await GuideActions.finish(AppScope.of(context));
       if (context.mounted) await context.push(AppRoutes.guidedComplete(ritual));
     }
 
