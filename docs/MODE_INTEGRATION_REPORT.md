@@ -64,11 +64,11 @@ Home's "Continue" section shows:
 
 | Check | Result |
 |---|---|
-| `dart format .` | 151 files, 0 changed |
+| `dart format .` | 153 files, 0 changed |
 | `flutter analyze` | No issues |
-| `flutter test` | 396 passed, 0 failed (37 new: 11 controller, 26 guided and learning widget tests) |
+| `flutter test` | 402 passed, 0 failed (43 new: 11 controller, 28 guided and learning widget tests, 4 guided audio tests) |
 | `dart run tool/validate_content.dart` | 0 errors, 125 warnings (unchanged from Phase 11) |
-| Web preview (built-in browser, 375×812) | Hub, review, start, next, mark Tawaf step (green, 1 of 8), restore after reload, Arabic RTL + dark: checked by hand |
+| Web preview (built-in browser, 375×812) | Hub, review, start, next, mark Tawaf step (green, 1 of 8), restore after reload, Arabic RTL + dark, new hub cards and review progress header: checked by hand. The dua play button could not be seen there because no recordings are bundled; it is covered by guided_audio_test. |
 
 ## 7. Languages and directions
 

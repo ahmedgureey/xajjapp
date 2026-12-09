@@ -13,6 +13,7 @@ import 'package:xajjapp/core/state/bookmarks_controller.dart';
 import 'package:xajjapp/core/state/guide_session_controller.dart';
 import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
+import 'package:xajjapp/core/theme/design_tokens.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
 import '../helpers/fake_audio_engine.dart';
@@ -79,7 +80,7 @@ void main() {
       expect(
         find.descendant(
           of: _key('guided-${r.key}'),
-          matching: find.text('${r.value.$1} tallaabo'),
+          matching: find.textContaining('${r.value.$1} tallaabo'),
         ),
         findsOneWidget,
       );
@@ -116,6 +117,56 @@ void main() {
       );
     });
   }
+
+  testWidgets('review of an open guide shows progress and marked steps', (
+    tester,
+  ) async {
+    final AppServices s = await pumpApp(
+      tester,
+      store: InMemoryPreferencesStore({
+        'guided.v1': _guide(
+          'umrah',
+          'umrah_ihram',
+          done: ['umrah_prep', 'umrah_miqat'],
+        ),
+      }),
+      initialLocation: AppRoutes.guidedReview('umrah'),
+    );
+    expect(find.text('Horumarka: 2 / 8 (25%)'), findsOneWidget);
+    expect(find.text('Sii wad hagaha'), findsOneWidget);
+    await _reveal(tester, _key('guided-review-umrah_prep'));
+    expect(
+      find.descendant(
+        of: _key('guided-review-umrah_prep'),
+        matching: find.byIcon(AppIcons.checkCircle),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: _key('guided-review-umrah_ihram'),
+        matching: find.byIcon(AppIcons.checkCircle),
+      ),
+      findsNothing,
+    );
+    // A row opens that step in the guide.
+    await _tap(tester, 'guided-review-umrah_tawaf');
+    expect(_screen('S13'), findsOneWidget);
+    expect(_stored(s), 'umrah_tawaf');
+  });
+
+  testWidgets('review without a guide: a row only opens the step to read', (
+    tester,
+  ) async {
+    final AppServices s = await pumpApp(
+      tester,
+      initialLocation: AppRoutes.guidedReview('hajj_qiran'),
+    );
+    expect(_key('guided-review-progress'), findsNothing);
+    await _tap(tester, 'guided-review-qiran_arafah');
+    expect(_screen('S10'), findsOneWidget);
+    expect(s.guide.session, isNull);
+  });
 
   testWidgets('next and previous move through steps without marking them', (
     tester,

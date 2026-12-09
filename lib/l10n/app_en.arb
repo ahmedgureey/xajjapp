@@ -273,5 +273,6 @@
   "learningContinue": "Continue reading",
   "learningNoCompletion": "Reading a step does not mark it as completed. Use guided mode while performing the rites.",
   "guidedPrevShort": "Back",
-  "guidedNextShort": "Next"
+  "guidedNextShort": "Next",
+  "guidedTypeSummary": "{summary} · {count} steps"
 }

@@ -1743,6 +1743,12 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Xiga'**
   String get guidedNextShort;
+
+  /// Hajj type line on the guided hub.
+  ///
+  /// In so, this message translates to:
+  /// **'{summary} · {count} tallaabo'**
+  String guidedTypeSummary(String summary, int count);
 }
 
 class _AppLocalizationsDelegate

@@ -1427,5 +1427,17 @@
   "guidedNextShort": "Xiga",
   "@guidedNextShort": {
     "description": "Short guided-mode bottom bar label."
+  },
+  "guidedTypeSummary": "{summary} · {count} tallaabo",
+  "@guidedTypeSummary": {
+    "description": "Hajj type line on the guided hub.",
+    "placeholders": {
+      "summary": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

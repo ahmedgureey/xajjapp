@@ -7,7 +7,7 @@ Guided Mode (Habka Gudashada) is for use while performing the rites: one step at
 | ID | Route | Content |
 |---|---|---|
 | S13a | `/guided` | Intro and the note "marking steps does not confirm that your rites are valid" (`guided-marking-note`). Then the open guide card (`guided-active`), the four rituals with their step counts, and a link to Learning Mode. |
-| S13b | `/guided/:ritual/review` | The chosen ritual's own step list, read from its guide file, with the section and day of each step. Fixed "Start guide" button. Draft label when the guide is draft. |
+| S13b | `/guided/:ritual/review` | The chosen ritual's own step list, read from its guide file and grouped by section (day), as numbered `StepTile` rows. When this ritual's guide is open: a progress header ("Horumarka: X / N (P%)") and a check on marked steps, and a row opens that step in the guide. Otherwise a row opens the step in Learning Mode to read. Fixed "Start guide" button. Draft label when the guide is draft. |
 | S13 | `/guided/:ritual` | The guided step (see §2). With no open guide for this ritual, the route shows S13b instead. |
 | S13c | `/guided/:ritual/complete` | End of the guide (see §5). |
 
@@ -27,7 +27,7 @@ From top to bottom:
 8. Counter slot (§6).
 9. Important warnings. Always shown, never collapsed.
 10. Order and timing note. This is where legitimate variations are stated.
-11. Supplications: ritual ones first, then general ones. Arabic text is shown and tapping opens S17 with offline audio.
+11. Supplications: ritual ones first, then general ones. Arabic text is shown, and tapping the card opens S17. When a dua has a bundled recording in the audio manifest, a 56 dp play / pause button (`guided-dua-audio-<id>`) plays it right on the step. Without a recording no button is shown, so nothing looks playable. The recording stops when the step changes or the screen closes (`GuidedStepAudioScope`). Playing marks nothing.
 12. Collapsed sections: "Full explanation" (all instructions) and "Evidence and ruling" (ruling positions and evidence).
 13. "Read in learning mode": opens S10 for this step and comes back.
 
@@ -88,10 +88,11 @@ There are no animations, timers or pop-ups. The only dialogs are the confirmatio
 
 ## 9. Tests
 
-`test/features/guided_mode_test.dart` (26 tests):
+`test/features/guided_mode_test.dart` (28 tests) and `test/features/guided_audio_test.dart` (4 tests: no button without a recording, play and pause, stop on step change, error state):
 
 - hub;
 - review and start for each of the four rituals;
+- review progress, marked-step checks, and row taps with and without an open guide;
 - next and previous without marking;
 - mark toggle;
 - step list;
@@ -111,7 +112,22 @@ There are no animations, timers or pop-ups. The only dialogs are the confirmatio
 - three locale and theme combinations on a small phone;
 - tap targets and labels.
 
-## 10. Limits
+## 10. Design check against the reference
+
+The screens were compared with `docs/design/reference_ui_showcase.png` (the "Hajj and Umrah App UI Showcase"):
+
+| Reference screen | Phase 12 screen | Result |
+|---|---|---|
+| Dooro Habka | Home modes, S05 and S13a links | Same two-card pattern (already from Phase 05). |
+| Noocyada Xajka | S13a ritual cards | Changed to match: Arabic name as subtitle, short meaning, then step count. |
+| Tallaabooyinka Xajka (Tamattu') | S13b review, step list sheet | Changed to match: "Horumarka: X / N (P%)" header with bar, numbered "01" rows (`StepTile`), green check on marked steps. |
+| Tusaale Tallaabo (Xaj) | S13 guided step | Matches: illustration, "what to do" check list (`InstructionCard`), evidence. The evidence is collapsed so the step stays short. |
+| Audio Player | S13 dua play button, S17 full player | The guided step has a compact button; the full player stays on S17. |
+| Progress Tracking "Sii wad" | Home continue card | Continue card resumes the guide. |
+
+No colours, fonts or components were added; only existing design-system widgets were used.
+
+## 11. Limits
 
 - No airplane-mode test on a device. The app makes no network calls: all content is bundled, and there are no HTTP clients.
 - Not tried on a physical phone outdoors. Readability in sunlight is unverified.

@@ -1148,4 +1148,9 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get guidedNextShort => 'Xiga';
+
+  @override
+  String guidedTypeSummary(String summary, int count) {
+    return '$summary · $count tallaabo';
+  }
 }

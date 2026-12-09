@@ -48,8 +48,18 @@ class GuidedModeScreen extends StatelessWidget {
                   key: ValueKey('guided-$r'),
                   leading: SvgIconBadge(r == 'umrah' ? 'umrah' : 'hajj'),
                   title: l10n.ritualName(r),
-                  subtitle: content.stepsOf(r).isEmpty
+                  // As in the reference "Noocyada Xajka": Arabic name and
+                  // what the type means, then the number of steps.
+                  subtitle: r.startsWith('hajj_')
+                      ? l10n.hajjTypeArabic(r.substring(5))
+                      : null,
+                  description: content.stepsOf(r).isEmpty
                       ? l10n.guidedNoContent
+                      : r.startsWith('hajj_')
+                      ? l10n.guidedTypeSummary(
+                          l10n.hajjTypeShort(r.substring(5)),
+                          content.stepsOf(r).length,
+                        )
                       : l10n.guidedStepCount(content.stepsOf(r).length),
                   onTap: () => context.push(AppRoutes.guidedReview(r)),
                 ),

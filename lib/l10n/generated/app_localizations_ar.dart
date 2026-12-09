@@ -1158,4 +1158,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get guidedNextShort => 'التالي';
+
+  @override
+  String guidedTypeSummary(String summary, int count) {
+    return '$summary · $count خطوة';
+  }
 }

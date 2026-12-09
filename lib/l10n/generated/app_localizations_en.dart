@@ -1143,4 +1143,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get guidedNextShort => 'Next';
+
+  @override
+  String guidedTypeSummary(String summary, int count) {
+    return '$summary · $count steps';
+  }
 }

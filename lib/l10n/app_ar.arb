@@ -273,5 +273,6 @@
   "learningContinue": "متابعة القراءة",
   "learningNoCompletion": "قراءة الخطوة لا تجعلها مكتملة. استخدم وضع الأداء أثناء أداء المناسك.",
   "guidedPrevShort": "السابق",
-  "guidedNextShort": "التالي"
+  "guidedNextShort": "التالي",
+  "guidedTypeSummary": "{summary} · {count} خطوة"
 }
