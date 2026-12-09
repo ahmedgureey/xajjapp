@@ -24,6 +24,9 @@ dependencies:
   just_audio: ^0.10.6
   # Bundled SVG illustrations and icons.
   flutter_svg: ^2.5.1
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  geolocator: ^14.2.0
 
 dev_dependencies:
   flutter_test:
@@ -56,6 +59,8 @@ flutter:
     - assets/icons/
     - assets/icons/home/
     - assets/licenses/
+    - assets/images/places/
+    - assets/maps/
 
   # Bundled fonts (SIL OFL 1.1). No runtime font downloads.
   fonts:

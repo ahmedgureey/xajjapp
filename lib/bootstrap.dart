@@ -12,13 +12,16 @@ import 'core/state/counter_controller.dart';
 import 'core/state/guide_session_controller.dart';
 import 'core/state/settings_controller.dart';
 import 'core/storage/preferences_store.dart';
+import 'features/places/location_service.dart';
 
 /// Creates app services before the first frame, so the stored language
 /// and theme are applied immediately (no flash of the wrong locale).
-/// [audioEngine] replaces the `just_audio` backend (tests).
+/// [audioEngine] replaces the `just_audio` backend (tests); [location]
+/// replaces the device GPS (tests).
 Future<AppServices> bootstrap({
   PreferencesStore? store,
   AudioEngine Function()? audioEngine,
+  LocationService? location,
 }) async {
   _registerFontLicenses();
   final PreferencesStore prefs = store ?? await SharedPreferencesStore.create();
@@ -59,6 +62,7 @@ Future<AppServices> bootstrap({
     guide: GuideSessionController(prefs)..load(),
     counters: CounterController(prefs)..load(),
     checklist: ChecklistController(prefs)..load(),
+    location: LocationController(location ?? const DeviceLocationService()),
   );
 }
 

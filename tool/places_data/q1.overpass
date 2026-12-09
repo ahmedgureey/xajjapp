@@ -1,0 +1,11 @@
+[out:json][timeout:90];
+(
+  nwr["name:en"](21.30,39.55,21.50,40.05)["amenity"="place_of_worship"];
+  nwr["name:en"](21.30,39.55,21.50,40.05)["natural"~"peak|cave_entrance|hill"];
+  nwr["name:en"](21.30,39.55,21.50,40.05)["landuse"="cemetery"];
+  nwr["name:en"](21.30,39.55,21.50,40.05)["amenity"="grave_yard"];
+  nwr["name:en"](21.30,39.55,21.50,40.05)["place"];
+  nwr["name:en"](21.30,39.55,21.50,40.05)["historic"];
+  nwr["name:en"](21.30,39.55,21.50,40.05)["tourism"];
+);
+out center tags;

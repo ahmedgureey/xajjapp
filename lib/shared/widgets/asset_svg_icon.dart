@@ -29,6 +29,7 @@ class AssetSvgIcon extends StatelessWidget {
     'tools',
     'guide',
     'miqat',
+    'places',
   ];
 
   /// Starts decoding the Home icons and the Xaj / Cumro scenes into the

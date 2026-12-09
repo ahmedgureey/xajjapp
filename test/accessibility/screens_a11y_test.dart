@@ -15,6 +15,23 @@ import '../helpers/test_app.dart';
 void main() {
   const List<String> routes = [
     AppRoutes.home,
+    // Places to Visit (P01–P15).
+    '/places',
+    '/places/city/makkah',
+    '/places/city/madinah',
+    '/places/browse',
+    '/places/browse?mode=search',
+    '/places/browse?mode=nearby',
+    '/place/masjid_al_haram',
+    '/place/rawdah',
+    '/places/map?area=makkah&focus=kaaba',
+    '/places/services',
+    '/places/directions/kaaba',
+    '/places/hotel',
+    '/places/hotel/edit',
+    '/places/saved',
+    '/places/visited',
+    '/places/location',
     AppRoutes.search,
     AppRoutes.bookmarks,
     AppRoutes.settings,

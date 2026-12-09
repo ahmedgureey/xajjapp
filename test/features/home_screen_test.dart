@@ -15,6 +15,7 @@ const Map<String, String> _entries = {
   'home-umrah': 'screen-S06',
   'home-mode-learning': 'screen-S05',
   'home-mode-guided': 'screen-S13a',
+  'home-places': 'screen-P01',
   'home-duas': 'screen-S15',
   'home-tawaf': 'screen-S19c',
   'home-sai': 'screen-S20c',
@@ -86,8 +87,9 @@ void main() {
 
     double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
     expect(y('home-mode-guided'), y('home-mode-learning'));
-    expect(y('home-duas'), y('home-mode-learning'));
-    expect(y('home-tawaf'), greaterThan(y('home-duas')));
+    expect(y('home-places'), y('home-mode-learning'));
+    expect(y('home-duas'), greaterThan(y('home-places')));
+    expect(y('home-tawaf'), y('home-duas'));
   });
 
   testWidgets('Home mirrors in Arabic and labels are translated', (

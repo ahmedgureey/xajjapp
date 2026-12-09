@@ -1,0 +1,229 @@
+{
+ "masjid_al_haram": {
+  "q": "Q428858",
+  "en": "Al-Masjid Al-Haram",
+  "ar": "المسجد الحرام",
+  "image": "Kaba (restored).jpg",
+  "commonsCat": "Masjid al-Haram",
+  "lat": 21.4225,
+  "lng": 39.82611111111111,
+  "enwiki": "Masjid al-Haram"
+ },
+ "kaaba": {
+  "q": "Q29466",
+  "en": "Kaaba",
+  "ar": "الكعبة",
+  "image": "Kaaba2.JPG",
+  "commonsCat": "Kaaba",
+  "lat": 21.4225,
+  "lng": 39.826166666667,
+  "enwiki": "Kaaba"
+ },
+ "jabal_al_nour": {
+  "q": "Q1033157",
+  "en": "Jabal al-Nour",
+  "ar": "جبل النور",
+  "image": "Jabal Nur.JPG",
+  "commonsCat": "Jabal al-Nour",
+  "lat": 21.458055555556,
+  "lng": 39.861388888889,
+  "enwiki": "Jabal al-Nour"
+ },
+ "ghar_hira": {
+  "q": "Q850602",
+  "en": "Hira",
+  "ar": "غار حراء",
+  "image": "Cave Hira.jpg",
+  "commonsCat": "Hira Cave",
+  "lat": 21.457555555556,
+  "lng": 39.859416666667,
+  "enwiki": "Cave of Hira"
+ },
+ "jabal_thawr": {
+  "q": "Q4116104",
+  "en": "Jabal Thawr",
+  "ar": "جبل ثور",
+  "image": "Jabele thor - panoramio.jpg",
+  "commonsCat": "Jabal Thawr",
+  "lat": 21.383333333333,
+  "lng": 39.85,
+  "enwiki": "Jabal Thawr"
+ },
+ "ghar_thawr": {
+  "q": "Q6025084",
+  "en": "Cave of Thor",
+  "ar": "غار ثور",
+  "commonsCat": "Cave of Thawr",
+  "lat": 21.37682,
+  "lng": 39.85004
+ },
+ "jannat_al_mualla": {
+  "q": "Q42004",
+  "en": "Jannat al-Mu'alla",
+  "ar": "مقبرة المعلاة",
+  "image": "Jannat-ul-Maualla at present.JPG",
+  "commonsCat": "Jannat-ul-Maualla",
+  "lat": 21.436991,
+  "lng": 39.829213,
+  "enwiki": "Jannat al-Mu'alla"
+ },
+ "mina": {
+  "q": "Q753276",
+  "en": "Mina",
+  "ar": "منى",
+  "image": "Mina Overview.JPG",
+  "commonsCat": "Mina",
+  "lat": 21.413333333333,
+  "lng": 39.893333333333,
+  "enwiki": "Mina, Saudi Arabia"
+ },
+ "arafat": {
+  "q": "Q16912386",
+  "en": "Plain of Arafat",
+  "ar": "عرفات",
+  "image": "Day of Hajj. Mecca, Saudi Arabia.jpg",
+  "commonsCat": "Plain of Arafat",
+  "lat": 21.354830555556,
+  "lng": 39.983886111111
+ },
+ "jabal_al_rahmah": {
+  "q": "Q216894",
+  "en": "Mount Arafat",
+  "ar": "جبل عرفة",
+  "image": "Hajj 1965 09.jpg",
+  "commonsCat": "Mount Arafat",
+  "lat": 21.354831,
+  "lng": 39.983886,
+  "enwiki": "Mount Arafat"
+ },
+ "muzdalifah": {
+  "q": "Q1788735",
+  "en": "Muzdalifah",
+  "ar": "مزدلفة",
+  "image": "Muzdalifa.JPG",
+  "lat": 21.3925,
+  "lng": 39.937777777778,
+  "enwiki": "Muzdalifah"
+ },
+ "jamarat": {
+  "q": "Q1261987",
+  "en": "Jamaraat Bridge",
+  "ar": "جسر الجمرات",
+  "image": "The sprawling Jamarat bridge - Flickr - Al Jazeera English.jpg",
+  "commonsCat": "Jamarat Bridge",
+  "lat": 21.4214,
+  "lng": 39.8728,
+  "enwiki": "Jamaraat Bridge"
+ },
+ "masjid_aisha": {
+  "q": "Q138050147",
+  "en": "Masjid Aisha “Umm al-Mumineen”(Masjid Al-Taneem)",
+  "lat": 21.4676694,
+  "lng": 39.8013397
+ },
+ "masjid_al_khayf": {
+  "q": "Q12242727",
+  "en": "Al-Khayf Mosque",
+  "ar": "مسجد الخيف",
+  "image": "مسجد الخيف.jpg",
+  "commonsCat": "Masjid Al-Khayf",
+  "lat": 21.4152705,
+  "lng": 39.8777986,
+  "enwiki": "Masjid Al-Khayf"
+ },
+ "masjid_namirah": {
+  "q": "Q12242853",
+  "en": "Masjid Namirah",
+  "ar": "مسجد نمرة",
+  "image": "Masjid al-Namira.jpg",
+  "commonsCat": "Namirah Mosque",
+  "lat": 21.352777777778,
+  "lng": 39.966111111111,
+  "enwiki": "Masjid al-Namirah"
+ },
+ "masjid_nabawi": {
+  "q": "Q486080",
+  "en": "Prophet's Mosque",
+  "ar": "المسجد النبوي",
+  "image": "Madeena masjid nabavi 12122008230.jpg",
+  "commonsCat": "Al-Masjid an-Nabawi",
+  "lat": 24.468333333333,
+  "lng": 39.610833333333,
+  "enwiki": "Prophet's Mosque"
+ },
+ "rawdah": {
+  "q": "Q12187922",
+  "en": "Al-Rawdah Al-Sharifah",
+  "ar": "الروضة الشريفة"
+ },
+ "masjid_quba": {
+  "q": "Q276569",
+  "en": "Quba Mosque",
+  "ar": "مسجد قباء",
+  "image": "Quba Mosque from Afar (2024).jpg",
+  "commonsCat": "Quba Mosque",
+  "lat": 24.439166666667,
+  "lng": 39.617222222222,
+  "enwiki": "Quba Mosque"
+ },
+ "masjid_qiblatayn": {
+  "q": "Q2334553",
+  "en": "Masjid al-Qiblatain",
+  "ar": "مسجد القبلتين",
+  "image": "Masjid al-Qiblatain.jpg",
+  "commonsCat": "Qiblatayn Mosque",
+  "lat": 24.4841,
+  "lng": 39.5789,
+  "enwiki": "Masjid al-Qiblatayn"
+ },
+ "jannat_al_baqi": {
+  "q": "Q154204",
+  "en": "Al-Baqi'",
+  "ar": "البقيع",
+  "image": "Al-Baqi Cemetery 2021.jpg",
+  "commonsCat": "Al-Baqi'",
+  "lat": 24.466944444444444,
+  "lng": 39.61638888888889,
+  "enwiki": "Al-Baqi Cemetery"
+ },
+ "jabal_uhud": {
+  "q": "Q1436040",
+  "en": "Mount Uhud",
+  "ar": "جبل أحد",
+  "image": "Mount Uhud.JPG",
+  "commonsCat": "Mount Uhud",
+  "lat": 24.510277777778,
+  "lng": 39.613888888889,
+  "enwiki": "Mount Uhud"
+ },
+ "seven_mosques": {
+  "q": "Q12192912",
+  "en": "The Seven Mosques",
+  "ar": "المساجد السبعة",
+  "image": "Sab'u Masajid.jpg",
+  "commonsCat": "The Seven Mosques (Madinah)",
+  "lat": 24.476747222222222,
+  "lng": 39.59580833333333,
+  "enwiki": "The Seven Mosques"
+ },
+ "masjid_ghamamah": {
+  "q": "Q12242769",
+  "en": "Mosque of Al-Ghamama",
+  "ar": "مسجد الغمامة",
+  "image": "Mezquita de Al-Ghamama, Medina, Arabia Saudita, 2025-05-22, DD 03.jpg",
+  "commonsCat": "Mosque of Al-Ghamama",
+  "lat": 24.465833333333332,
+  "lng": 39.606944444444444,
+  "enwiki": "Mosque of Al-Ghamama"
+ },
+ "dhul_hulayfah": {
+  "q": "Q6783320",
+  "en": "Masjid-u-Shajarah",
+  "ar": "ذا الحليفة",
+  "image": "Abiar Ali.jpg",
+  "commonsCat": "Dhul Hulaifah Miqat Mosque",
+  "lat": 24.41361111,
+  "lng": 39.54277778,
+  "enwiki": "Miqat Dhu al-Hulayfah"
+ }
+}

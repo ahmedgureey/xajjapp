@@ -49,6 +49,45 @@ abstract final class AppRoutes {
   static const String progress = '/tools/progress'; // S22
   static const String progressSteps = '/tools/progress/steps'; // S22b
 
+  // Places to Visit (full screen). Screen IDs P01–P15.
+  static const String places = '/places'; // P01
+  static String placesCity(String city) => '/places/city/$city'; // P02, P03
+
+  /// Browse with optional city, category and mode (search, nearby).
+  /// P04 categories, P05 search, P08 nearby.
+  static String placesBrowse({String? city, String? cat, String? mode}) {
+    final Map<String, String> q = {'city': ?city, 'cat': ?cat, 'mode': ?mode};
+    return Uri(
+      path: '/places/browse',
+      queryParameters: q.isEmpty ? null : q,
+    ).toString();
+  }
+
+  static const String placesSearch = '/places/browse?mode=search'; // P05
+  static const String placesNearby = '/places/browse?mode=nearby'; // P08
+  static String place(String id) => '/place/$id'; // P06
+
+  /// Offline map with an optional area and a focused place or service.
+  static String placesMap({String? area, String? focus}) {
+    final Map<String, String> q = {'area': ?area, 'focus': ?focus};
+    return Uri(
+      path: '/places/map',
+      queryParameters: q.isEmpty ? null : q,
+    ).toString(); // P07
+  }
+
+  static const String placesServices = '/places/services'; // P09
+
+  /// Direction to a place id, `svc:<id>` or `hotel`.
+  static String placeDirections(String target) =>
+      '/places/directions/${Uri.encodeComponent(target)}'; // P10
+  static const String placesHotel = '/places/hotel'; // P11
+  static const String placesHotelEdit = '/places/hotel/edit'; // P12
+  static const String placesSaved = '/places/saved'; // P13
+  static const String placesVisited = '/places/visited'; // P14
+  static const String placesLocation = '/places/location'; // P15
+  static const List<String> placeCities = ['makkah', 'madinah'];
+
   // Settings children (full screen)
   static const String about = '/settings/about'; // S30
   static const String privacy = '/settings/privacy'; // S30d

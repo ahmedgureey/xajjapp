@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Places to Visit: folded map with a location marker over a small dome -->
+  <path d="M5 13l11-4 16 5 11-4v26l-11 4-16-5-11 4z"/>
+  <path d="M16 9v26M32 14v26" opacity="0.45"/>
+  <path d="M24 33s-7-6.2-7-11.6a7 7 0 0 1 14 0C31 26.8 24 33 24 33z" fill="#C5A46D" stroke="none" opacity="0.35"/>
+  <path d="M24 33s-7-6.2-7-11.6a7 7 0 0 1 14 0C31 26.8 24 33 24 33z"/>
+  <path d="M21 23.5a3 3 0 0 1 6 0z" stroke="#C5A46D"/>
+</svg>

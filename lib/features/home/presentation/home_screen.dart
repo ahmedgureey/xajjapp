@@ -33,6 +33,12 @@ class HomeScreen extends StatelessWidget {
         onTap: () => context.push(AppRoutes.guidedMode),
       ),
       FeatureItem(
+        key: const ValueKey('home-places'),
+        label: l10n.placesTitle,
+        iconWidget: const AssetSvgIcon('places'),
+        onTap: () => context.push(AppRoutes.places),
+      ),
+      FeatureItem(
         key: const ValueKey('home-duas'),
         label: l10n.screenDuas,
         iconWidget: const AssetSvgIcon('duas'),

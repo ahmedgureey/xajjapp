@@ -1,0 +1,7 @@
+[out:json][timeout:90];
+(
+  nwr["landuse"="cemetery"](24.40,39.55,24.55,39.66);
+  nwr["amenity"="grave_yard"](24.40,39.55,24.55,39.66);
+  nwr["name"~"شهداء|سيد الشهداء|حمزة"](24.48,39.58,24.53,39.64);
+);
+out center tags;

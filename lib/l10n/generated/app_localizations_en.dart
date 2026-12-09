@@ -1990,4 +1990,488 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsOff => 'Off';
+
+  @override
+  String get placesTitle => 'Places to Visit';
+
+  @override
+  String get placesCityMakkah => 'Makkah';
+
+  @override
+  String get placesCityMadinah => 'Madinah';
+
+  @override
+  String placesCityCount(String count) {
+    return '$count places';
+  }
+
+  @override
+  String get placesCitiesSection => 'Cities';
+
+  @override
+  String get placesToolsSection => 'Maps and tools';
+
+  @override
+  String get placesCategoriesTitle => 'Categories';
+
+  @override
+  String get placesAll => 'All Places';
+
+  @override
+  String get placesCatMosque => 'Mosques';
+
+  @override
+  String get placesCatHistorical => 'Historical Places';
+
+  @override
+  String get placesCatRitual => 'Hajj Ritual Locations';
+
+  @override
+  String get placesCatMiqat => 'Miqat Locations';
+
+  @override
+  String get placesCatCemetery => 'Cemeteries';
+
+  @override
+  String get placesCatServices => 'Essential Services';
+
+  @override
+  String get placesNearby => 'Nearby Places';
+
+  @override
+  String get placesSaved => 'Saved Places';
+
+  @override
+  String get placesVisited => 'Visited Places';
+
+  @override
+  String get placesPlan => 'My list to visit';
+
+  @override
+  String get placesSearchHint => 'Search a place';
+
+  @override
+  String get placesSearchTitle => 'Search places';
+
+  @override
+  String get placesNoResults => 'No places found.';
+
+  @override
+  String get placesListView => 'List';
+
+  @override
+  String get placesMapView => 'Map';
+
+  @override
+  String get placesViewDetails => 'Details';
+
+  @override
+  String get placesDirections => 'Directions';
+
+  @override
+  String get placesSave => 'Save';
+
+  @override
+  String get placesUnsave => 'Saved';
+
+  @override
+  String get placesViewOnMap => 'View on map';
+
+  @override
+  String get placesShare => 'Copy location';
+
+  @override
+  String get placesShareCopied => 'Location copied. You can paste it to share.';
+
+  @override
+  String get placesAddPlan => 'Add to my list';
+
+  @override
+  String get placesRemovePlan => 'Remove from my list';
+
+  @override
+  String get placesMarkVisited => 'Mark as visited';
+
+  @override
+  String get placesUnmarkVisited => 'Visited ✓';
+
+  @override
+  String get placesVisitNote =>
+      'Visiting does not affect your Hajj or Umrah progress.';
+
+  @override
+  String get placesEmptySaved => 'No saved places yet.';
+
+  @override
+  String get placesEmptyVisited => 'No places marked as visited yet.';
+
+  @override
+  String get placesSectionLocation => 'Location';
+
+  @override
+  String get placesSectionHistory => 'History';
+
+  @override
+  String get placesSectionSignificance => 'Significance';
+
+  @override
+  String get placesSectionGuidance => 'Guidance';
+
+  @override
+  String get placesSectionReferences => 'References';
+
+  @override
+  String get placesSectionAccess => 'Accessibility';
+
+  @override
+  String get placesSectionPhoto => 'Photo';
+
+  @override
+  String get placesGuidanceSunnah => 'What the Sunnah establishes';
+
+  @override
+  String get placesGuidanceEtiquette => 'Etiquette';
+
+  @override
+  String get placesGuidanceMistake => 'Mistakes and misconceptions';
+
+  @override
+  String get placesGuidanceSafety => 'Safety';
+
+  @override
+  String get placesNoSpecialWorship =>
+      'No authentic evidence establishes a special virtue or act of worship for visiting this place.';
+
+  @override
+  String get placesNotRequired => 'Visiting is not required for Hajj or Umrah.';
+
+  @override
+  String get placesClassRitual => 'Hajj or Umrah ritual location';
+
+  @override
+  String get placesClassSunnah => 'Visit established in the Sunnah';
+
+  @override
+  String get placesClassHistorical => 'Historical place, no prescribed worship';
+
+  @override
+  String get placesClassService => 'Service location';
+
+  @override
+  String placesCoordinates(String coords) {
+    return 'Coordinates: $coords';
+  }
+
+  @override
+  String get placesCoordSource => 'Location source: OpenStreetMap (ODbL)';
+
+  @override
+  String placesPhotoCredit(String author, String license) {
+    return 'Photo: $author · $license · Wikimedia Commons';
+  }
+
+  @override
+  String get placesNoPhoto => 'No licensed photo available';
+
+  @override
+  String placesDistance(String distance) {
+    return '$distance · straight line';
+  }
+
+  @override
+  String placesMeters(String value) {
+    return '$value m';
+  }
+
+  @override
+  String placesKm(String value) {
+    return '$value km';
+  }
+
+  @override
+  String get placesStraightLineNote =>
+      'Distances are straight lines, not walking routes. The real path can be longer.';
+
+  @override
+  String placesReferenceQuran(String ref) {
+    return 'Quran $ref';
+  }
+
+  @override
+  String placesReferenceHadith(String collection, String number) {
+    return '$collection, no. $number (to be verified)';
+  }
+
+  @override
+  String placesCollectionName(String name) {
+    String _temp0 = intl.Intl.selectLogic(name, {
+      'bukhari': 'Sahih al-Bukhari',
+      'muslim': 'Sahih Muslim',
+      'tirmidhi': 'Sunan al-Tirmidhi',
+      'abu_dawud': 'Sunan Abi Dawud',
+      'ibn_majah': 'Sunan Ibn Majah',
+      'other': '$name',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String placesBookName(String name) {
+    String _temp0 = intl.Intl.selectLogic(name, {
+      'ibn_saad': 'Ibn Saad, al-Tabaqat al-Kubra (to be verified)',
+      'ibn_hisham': 'Ibn Hisham, al-Sirah al-Nabawiyyah (to be verified)',
+      'other': '$name',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String placesLastVerified(String date) {
+    return 'Location data: $date';
+  }
+
+  @override
+  String get mapTitle => 'Offline maps';
+
+  @override
+  String mapAreaName(String area) {
+    String _temp0 = intl.Intl.selectLogic(area, {
+      'makkah': 'Makkah',
+      'mina': 'Mina',
+      'muzdalifah': 'Muzdalifah',
+      'arafat': 'Arafat',
+      'madinah': 'Madinah',
+      'other': '$area',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get mapZoomIn => 'Zoom in';
+
+  @override
+  String get mapZoomOut => 'Zoom out';
+
+  @override
+  String get mapMyLocation => 'Centre on my location';
+
+  @override
+  String mapAttribution(String date) {
+    return '© OpenStreetMap contributors (ODbL) · data $date';
+  }
+
+  @override
+  String get mapOfflineWarning =>
+      'The map does not show temporary closures, Hajj crowd-control arrangements or restricted areas. Follow official instructions.';
+
+  @override
+  String get mapOutsideArea => 'Your location is outside this map.';
+
+  @override
+  String get mapShowServices => 'Services';
+
+  @override
+  String serviceType(String type) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'hospital': 'Hospital',
+      'clinic': 'Clinic',
+      'pharmacy': 'Pharmacy',
+      'wudu': 'Wudu area',
+      'restroom': 'Restroom',
+      'zamzam': 'Zamzam water',
+      'bus': 'Bus stop',
+      'transport': 'Transport station',
+      'emergency': 'Emergency services',
+      'other': 'Service',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get servicesAll => 'All services';
+
+  @override
+  String servicesLastVerified(String date) {
+    return 'OpenStreetMap data of $date. Not checked on site; we do not claim that a facility is open now.';
+  }
+
+  @override
+  String get servicesNearestFirst => 'Nearest first';
+
+  @override
+  String servicesUnnamed(String type) {
+    return '$type (unnamed)';
+  }
+
+  @override
+  String servicesGender(String gender) {
+    String _temp0 = intl.Intl.selectLogic(gender, {
+      'men': 'Men',
+      'women': 'Women',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String servicesShowing(String shown, String total) {
+    return '$shown of $total';
+  }
+
+  @override
+  String get servicesShowMore => 'Show more';
+
+  @override
+  String get locationTitle => 'Location and GPS';
+
+  @override
+  String get locationStatusOff => 'The phone\'s location (GPS) is off.';
+
+  @override
+  String get locationStatusDenied => 'Location permission is not granted.';
+
+  @override
+  String get locationStatusDeniedForever =>
+      'Location permission is blocked; change it in the phone settings.';
+
+  @override
+  String get locationStatusWaiting => 'Waiting for a GPS signal…';
+
+  @override
+  String locationStatusReady(String accuracy) {
+    return 'Location found (accurate to ±$accuracy m).';
+  }
+
+  @override
+  String get locationStatusUnsupported =>
+      'This device cannot provide a location.';
+
+  @override
+  String get locationStatusStale =>
+      'The last location is old; waiting for a new one.';
+
+  @override
+  String get locationAccuracyLow =>
+      'Accuracy is low; distances are approximate.';
+
+  @override
+  String get locationAllow => 'Allow location';
+
+  @override
+  String get locationOpenSettings => 'Open settings';
+
+  @override
+  String get locationTurnOn => 'Turn on GPS';
+
+  @override
+  String get locationPrivacy =>
+      'Your location is used on the phone only; it is never sent anywhere or stored.';
+
+  @override
+  String get locationBrowseWithout =>
+      'You can still browse all places and maps without your location.';
+
+  @override
+  String get locationOffline => 'GPS does not need the internet.';
+
+  @override
+  String get directionsTitle => 'Direction and distance';
+
+  @override
+  String directionsBearing(String degrees, String point) {
+    return '$degrees° from north · $point';
+  }
+
+  @override
+  String compassPoint(String point) {
+    String _temp0 = intl.Intl.selectLogic(point, {
+      'n': 'North',
+      'ne': 'North-east',
+      'e': 'East',
+      'se': 'South-east',
+      's': 'South',
+      'sw': 'South-west',
+      'w': 'West',
+      'nw': 'North-west',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get directionsArrowNote =>
+      'The arrow shows the direction from true north, not from where the phone points.';
+
+  @override
+  String get directionsNoRoute =>
+      'No verified walking route is available. This is not a route: it is the direction and straight-line distance.';
+
+  @override
+  String directionsTo(String name) {
+    return 'To: $name';
+  }
+
+  @override
+  String get directionsFrom => 'From: your current location';
+
+  @override
+  String get directionsNear => 'You are close to the place.';
+
+  @override
+  String get directionsNeedLocation =>
+      'Your location is needed to show the direction.';
+
+  @override
+  String get hotelTitle => 'Find My Hotel';
+
+  @override
+  String get hotelSaveTitle => 'Save hotel location';
+
+  @override
+  String get hotelNone => 'No hotel saved yet.';
+
+  @override
+  String get hotelAdd => 'Save my hotel';
+
+  @override
+  String get hotelEdit => 'Edit';
+
+  @override
+  String get hotelName => 'Hotel name';
+
+  @override
+  String get hotelNote => 'Note (room, floor, gate)';
+
+  @override
+  String get hotelUseGps => 'Use my current location';
+
+  @override
+  String get hotelLat => 'Latitude';
+
+  @override
+  String get hotelLng => 'Longitude';
+
+  @override
+  String get hotelInvalidCoords => 'Enter valid coordinates.';
+
+  @override
+  String get hotelNameRequired => 'Enter the hotel name.';
+
+  @override
+  String get hotelRemove => 'Remove hotel';
+
+  @override
+  String get hotelRemoveConfirm => 'Remove the saved hotel?';
+
+  @override
+  String hotelGpsUsed(String accuracy) {
+    return 'GPS location used (±$accuracy m).';
+  }
+
+  @override
+  String get hotelLocalOnly =>
+      'Hotel details are stored on this phone only and never sent anywhere.';
+
+  @override
+  String get hotelSaved => 'Hotel saved.';
 }
