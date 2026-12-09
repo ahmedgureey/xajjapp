@@ -70,3 +70,26 @@ No other narration is suggested here. The board decides which evidence each step
 | D-05 | Baseline methodology (A: Shafi'i baseline, or B: evidence-based with differences shown) | Hajj steps; rulings |
 | D-06 | Confirm the quorum (2 sharia + 1 language reviewer per language) | Any approval |
 | — | Appoint and register the reviewers | Any approval |
+
+## Phase 20 correction (2026-12-09)
+
+This document was written in Phase 06 and was not updated when content
+was imported later. The machine-readable registry
+(`assets/data/religious_sources.json`) is the current record. It now
+lists 15 sources, all with review status `draft`:
+
+| Id | Kind | Notes |
+|---|---|---|
+| `src_tanzil` | Quran text | quran-uthmani, retrieved via api.alquran.cloud (a mirror of Tanzil, not tanzil.net itself). Tanzil terms: verbatim copy, attribution and a link to tanzil.net, no changes. **Not yet diffed against the official Tanzil file; attribution is not shown in a production build** (see FINAL_AUDIT.md) |
+| `src_owner_home_verse` | Owner-provided | Home verse (`q:3:97`), simplified script; RCI-005 |
+| `src_hadith_api` | Hadith text | fawazahmed0/hadith-api via jsDelivr, declared "Unlicense". Arabic wording of some narrations is stored in `hadith.json` (see below). Rights in the underlying printed editions are not verified |
+| `src_bukhari` … `src_ibn_majah` | Hadith collections | References only; no edition chosen |
+| `src_badai`, `src_sharh_kabir`, `src_majmu`, `src_mughni` | Fiqh works | Citations only; nothing quoted |
+| `src_draft_translation` | Translation | Drafted by the development assistant (AI); not reviewed |
+
+`hadith.json` still carries the note "No hadith wording is stored until
+the board verifies each narration". That note is out of date: the file
+now holds Arabic text imported by script from `src_hadith_api`. The note
+was not changed in Phase 20 because content files are edited only through
+the import tooling and review flow; it is recorded here and in
+FINAL_AUDIT.md for the board.

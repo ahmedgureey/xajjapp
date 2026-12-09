@@ -1009,13 +1009,13 @@ abstract class AppLocalizations {
   /// Privacy: data on the device.
   ///
   /// In so, this message translates to:
-  /// **'Dejintaadu taleefankaaga ayay ku jiraan'**
+  /// **'Xogtaadu taleefankaaga ayay ku kaydsan tahay'**
   String get privacyLocalTitle;
 
   /// Privacy: data on the device (detail).
   ///
   /// In so, this message translates to:
-  /// **'Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan oo keliya, waana la tirtiraa marka app-ka la saaro.'**
+  /// **'Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan. App-ku meelna uma diro. Haddii kaydka taleefanka (Google ama iCloud) uu shidan yahay, taleefanku wuu ku dari karaa kaydkaas. Marka app-ka la saaro, qalabkan waa laga tirtiraa.'**
   String get privacyLocalBody;
 
   /// Section that is not written yet.
@@ -2971,7 +2971,7 @@ abstract class AppLocalizations {
   /// privacyStoredBody
   ///
   /// In so, this message translates to:
-  /// **'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. Waxba lagama diro qalabkan.'**
+  /// **'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. App-ku xogtan meelna uma diro; kaydka taleefankaaga, haddii aad shiday, wuu koobiyeyn karaa.'**
   String get privacyStoredBody;
 
   /// privacyDeleteTitle

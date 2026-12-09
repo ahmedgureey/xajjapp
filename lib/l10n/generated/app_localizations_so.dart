@@ -636,11 +636,12 @@ class AppLocalizationsSo extends AppLocalizations {
       'App-ku ma ururiyo, mana diro xog adiga kugu saabsan, mana isticmaalo falanqayn.';
 
   @override
-  String get privacyLocalTitle => 'Dejintaadu taleefankaaga ayay ku jiraan';
+  String get privacyLocalTitle =>
+      'Xogtaadu taleefankaaga ayay ku kaydsan tahay';
 
   @override
   String get privacyLocalBody =>
-      'Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan oo keliya, waana la tirtiraa marka app-ka la saaro.';
+      'Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan. App-ku meelna uma diro. Haddii kaydka taleefanka (Google ama iCloud) uu shidan yahay, taleefanku wuu ku dari karaa kaydkaas. Marka app-ka la saaro, qalabkan waa laga tirtiraa.';
 
   @override
   String get sectionPending =>
@@ -1976,7 +1977,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get privacyStoredBody =>
-      'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. Waxba lagama diro qalabkan.';
+      'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. App-ku xogtan meelna uma diro; kaydka taleefankaaga, haddii aad shiday, wuu koobiyeyn karaa.';
 
   @override
   String get privacyDeleteTitle => 'Sida xogta loo tirtiro';

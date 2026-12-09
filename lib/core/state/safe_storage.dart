@@ -15,7 +15,8 @@ Future<bool> safeWrite(
     await store.writeJson(key, value);
     return true;
   } on Object catch (e) {
-    debugPrint('Could not save $key: $e');
+    // Debug builds only: release builds write nothing to the device log.
+    if (kDebugMode) debugPrint('Could not save $key: $e');
     return false;
   }
 }

@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/content/content_models.dart';
 import '../../../core/content/content_policy.dart';
 import '../../../core/content/content_repository.dart';
+import '../../../core/content/content_types.dart';
 import '../../../core/state/app_scope.dart';
 import '../../../core/state/bookmarks_controller.dart';
 import '../../../core/theme/design_tokens.dart';
@@ -31,9 +32,12 @@ class DuaDetailScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return ContentBuilder(
       builder: (context, content) {
-        final RegExpMatch? sample = _sample.firstMatch(duaId);
+        // Phase 20: sample pages are dev-only; production never shows them
+        // or a raw id as the title.
+        final bool prod = content.policy.channel == PublicationChannel.prod;
+        final RegExpMatch? sample = prod ? null : _sample.firstMatch(duaId);
         final Dua? dua = sample != null ? null : content.dua(duaId);
-        if (dua == null) return _pending(context, sample);
+        if (dua == null) return _pending(context, sample, prod: prod);
         return DuaAudioBinding(
           key: ValueKey(dua.id),
           duaId: dua.id,
@@ -45,12 +49,18 @@ class DuaDetailScreen extends StatelessWidget {
   }
 
   /// A sample card or a dua that is not available in this build.
-  Widget _pending(BuildContext context, RegExpMatch? sample) {
+  Widget _pending(
+    BuildContext context,
+    RegExpMatch? sample, {
+    required bool prod,
+  }) {
     final AppLocalizations l10n = context.l10n;
     return AppScrollPage(
       screenId: 'S17',
       title: sample != null
           ? l10n.duaSampleTitle(int.parse(sample.group(1)!))
+          : prod
+          ? l10n.screenDuas
           : l10n.screenDua(duaId),
       children: [
         const PendingNotice.content(),

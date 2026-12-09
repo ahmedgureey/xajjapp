@@ -2,14 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/content/content_models.dart';
+import '../../../core/content/content_types.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
 /// S16 Duas of one category. Duas from the content files are listed with
-/// their review label. A category with none yet shows sample cards that
-/// are labelled "SAMPLE — NOT APPROVED CONTENT" on every card. Phase 11
+/// their review label. A category with none yet shows sample cards (dev
+/// channel only; never in production) that are labelled "SAMPLE — NOT APPROVED CONTENT" on every card. Phase 11
 /// adds the category note, each dua's kind and, only when a recording is
 /// bundled, an audio mark.
 class DuaListScreen extends StatelessWidget {
@@ -65,7 +66,10 @@ class DuaListScreen extends StatelessWidget {
               ),
               const ListGap(),
             ],
-            if (duas.isEmpty)
+            // Phase 20: sample cards are layout-only and never appear in a
+            // production build; there the pending notice above is enough.
+            if (duas.isEmpty &&
+                content.policy.channel != PublicationChannel.prod)
               for (int n = 1; n <= sampleCount; n++) ...[
                 AppListCard(
                   key: ValueKey('dua-sample-$n'),

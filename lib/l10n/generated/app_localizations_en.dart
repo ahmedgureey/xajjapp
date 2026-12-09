@@ -634,11 +634,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'The app does not collect or send any data about you and uses no analytics.';
 
   @override
-  String get privacyLocalTitle => 'Your settings stay on your phone';
+  String get privacyLocalTitle => 'Your data is kept on your phone';
 
   @override
   String get privacyLocalBody =>
-      'Language, theme and progress are stored only on this device and are removed when you uninstall the app.';
+      'Language, theme and progress are stored on this device. The app sends them nowhere. If your phone\'s own backup (Google or iCloud) is on, the phone may include them in that backup. Uninstalling the app removes them from this device.';
 
   @override
   String get sectionPending =>
@@ -1969,7 +1969,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyStoredBody =>
-      'Your language and settings, saved items, recent searches, travel checklist, learning and guide progress, and Tawaf and Sa\'i counters. Nothing leaves this device.';
+      'Your language and settings, saved items, recent searches, travel checklist, learning and guide progress, and Tawaf and Sa\'i counters. The app itself never sends this data anywhere; your phone\'s backup, if you turned it on, may copy it.';
 
   @override
   String get privacyDeleteTitle => 'How to delete your data';

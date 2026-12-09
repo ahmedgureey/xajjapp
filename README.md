@@ -1,17 +1,65 @@
-# xajjapp
+# Hagaha Xajka iyo Cumrada
 
-A new Flutter project.
+An offline Flutter guide to Hajj (Tamattu', Qiran, Ifrad) and Umrah, in
+Somali, English and Arabic. No backend, no account, no analytics, no
+network use at run time.
 
-## Getting Started
+**Status (Phase 20 final audit): not ready to publish.** All religious
+content is draft and waits for review by a qualified board; see
+[docs/RELEASE_BLOCKERS.md](docs/RELEASE_BLOCKERS.md) and
+[docs/FINAL_AUDIT.md](docs/FINAL_AUDIT.md).
 
-This project is a starting point for a Flutter application.
+## Setup
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter 3.47.7 (stable), Dart 3.13.5. Android SDK 36, JDK 17.
+- `flutter pub get`
+- Run (debug, dev content channel): `flutter run`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Details: [docs/PROJECT_SETUP_REPORT.md](docs/PROJECT_SETUP_REPORT.md).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Checks
+
+```
+dart format --output=none --set-exit-if-changed .
+flutter analyze
+flutter test
+dart run tool/validate_content.dart            # dev channel
+dart run tool/validate_content.dart --channel=prod
+dart run tool/release_gate.dart                # must not say BLOCKED before release
+```
+
+`tool/check.ps1` runs the usual set.
+
+## Build
+
+- Android release APK, production content channel:
+  `powershell -File tool/build_android.ps1`
+  (forces `--dart-define=CONTENT_CHANNEL=prod`; never build a release
+  with `CONTENT_CHANNEL=dev`, which would include draft content).
+- Release signing is **not configured**: the release build currently uses
+  the debug key. Never commit a keystore or `key.properties`.
+- iOS needs macOS with Xcode; no iOS build has been made yet.
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `lib/core` | Content loading, validation and publication policy, state controllers, storage, theme, audio |
+| `lib/features` | One folder per screen area |
+| `lib/navigation` | Routes (go_router) |
+| `lib/l10n` | ARB files (`app_so.arb` is the template) and generated code |
+| `assets/data` | Content JSON with review records |
+| `tool` | Validator, release gate, build scripts |
+| `docs` | Requirements, design system, content model, verification and test reports |
+
+Architecture and content rules: [docs/CONTENT_MODEL.md](docs/CONTENT_MODEL.md),
+[docs/RELIGIOUS_CONTENT_MODEL.md](docs/RELIGIOUS_CONTENT_MODEL.md),
+[docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md),
+[docs/LOCAL_STORAGE_REPORT.md](docs/LOCAL_STORAGE_REPORT.md).
+
+## Religious content
+
+Religious text is never typed by hand: Quran text is imported by script
+from Tanzil, hadith text from the hadith-api dataset, and everything is
+published only after approval by recorded reviewers. Automated checks
+are not scholarly verification.
