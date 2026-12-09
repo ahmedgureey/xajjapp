@@ -58,6 +58,7 @@ abstract final class AppRoutes {
   static String reference(String id) => '/ref/$id'; // S11
   static String dua(String id) => '/dua/$id'; // S17
   static String topic(String id) => '/topic/$id'; // S24b
+  static String mistake(String id) => '/mistake/$id'; // S25b
 
   // Development only (not registered in release builds)
   static const String designSystem = '/dev/design-system';

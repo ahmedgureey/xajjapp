@@ -721,8 +721,18 @@ Stored with `shared_preferences`, one JSON string per key. Each value has a `v` 
       "ritual": "umrah", "stepId": "umrah_tawaf", "count": 3,
       "status": "inProgress", "updatedAt": "…", "undo": [0, 1, 2] } } }
 
-// bookmarks.v1
-{ "v": 1, "items": [ { "type": "step", "id": "step_tawaf_umrah", "addedAt": "…" } ] }
+// bookmarks.v1 — schema 2 (Phase 15). Stable content keys only, never a
+// copy of religious text. Schema 1 (Phase 11: {"version":1,"items":["dua:<id>"]})
+// is migrated on load; the old value is kept once under "bookmarks.v1.backup".
+// A value with v > 2 is read but never overwritten.
+{ "v": 2, "items": [                               // newest first, no duplicates
+  { "id": "step:umrah_tawaf",                      // bookmark ID = type:contentId
+    "type": "step",                                // step | ruling | dua | evidence | topic | mistake
+    "contentId": "umrah_tawaf",
+    "addedAt": "2027-05-01T08:01:00.000Z" } ] }
+
+// search.v1 (Phase 15): recent queries on this device only (max 8)
+{ "v": 1, "recent": ["dawaaf", "طواف"] }
 
 // checklist.v1 (Phase 14). Item ids come from assets/data/checklist.json.
 { "v": 1, "checked": ["chk_passport"],

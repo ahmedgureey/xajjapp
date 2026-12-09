@@ -541,10 +541,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String searchFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'الكل',
-      'guides': 'الأدلة',
+      'hajj': 'الحج',
+      'umrah': 'العمرة',
       'duas': 'الأدعية',
-      'tools': 'الأدوات',
-      'settings': 'الإعدادات',
+      'evidence': 'الأدلة',
+      'rulings': 'الأحكام',
+      'special': 'الحالات الخاصة',
       'other': 'الكل',
     });
     return '$_temp0';
@@ -555,14 +557,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get searchStartBody =>
-      'يمكنك الآن البحث في أسماء الصفحات. البحث في كل المحتوى يأتي في تحديث لاحق.';
+      'ابحث في الخطوات والأدعية والأدلة والأحكام والحالات الخاصة. يمكنك الكتابة بالصومالية أو الإنجليزية أو العربية.';
 
   @override
   String get searchNoResultsTitle => 'لا توجد نتائج';
 
   @override
   String searchNoResultsBody(String query) {
-    return 'لا توجد صفحة تطابق «$query». جرّب كلمة أو تصفية أخرى.';
+    return 'لا توجد نتائج لـ “$query”. جرّب كلمة أو تهجئة أو تصفية أخرى.';
   }
 
   @override
@@ -581,16 +583,18 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get searchSuggestions => 'الصفحات الرئيسية';
+  String get searchSuggestions => 'كلمات مقترحة';
 
   @override
   String bookmarkFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'الكل',
-      'duas': 'الأدعية',
-      'evidence': 'الأدلة',
       'hajj': 'الحج',
       'umrah': 'العمرة',
+      'duas': 'الأدعية',
+      'evidence': 'الأدلة',
+      'rulings': 'الأحكام',
+      'special': 'الحالات الخاصة',
       'other': 'الكل',
     });
     return '$_temp0';
@@ -601,7 +605,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get bookmarksEmptyBody =>
-      'ستظهر هنا الأدعية التي تحفظها. استخدم زر الحفظ في الدعاء لحفظه.';
+      'ستظهر هنا الخطوات والأدعية والأدلة والأحكام التي تحفظها. اضغط زر الحفظ في الصفحة لحفظها.';
 
   @override
   String get settingsTextSize => 'حجم الخط';
@@ -1594,4 +1598,134 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get checklistRingLabel => 'جاهز';
+
+  @override
+  String get searchSuggestionTerms =>
+      'طواف, سعي, إحرام, عرفة, تلبية, حيض, ميقات, طواف الوداع';
+
+  @override
+  String get searchRecent => 'عمليات البحث الأخيرة';
+
+  @override
+  String get searchClearHistory => 'مسح السجل';
+
+  @override
+  String get searchClearHistoryTitle => 'مسح سجل البحث؟';
+
+  @override
+  String get searchClearHistoryBody =>
+      'ستُحذف عمليات البحث الأخيرة من هذا الجهاز.';
+
+  @override
+  String get searchClearHistoryConfirm => 'مسح';
+
+  @override
+  String searchRemoveRecent(String query) {
+    return 'إزالة “$query”';
+  }
+
+  @override
+  String searchKind(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'guide': 'دليل المناسك',
+      'step': 'خطوة',
+      'ruling': 'حكم',
+      'dua': 'دعاء',
+      'evidence': 'دليل شرعي',
+      'topic': 'موضوع',
+      'mistake': 'خطأ شائع',
+      'page': 'صفحة',
+      'other': 'صفحة',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get searchMatchInText => 'ورد في نص الآية أو الحديث أو الدعاء';
+
+  @override
+  String searchResultLabel(String kind, String title) {
+    return '$kind: $title';
+  }
+
+  @override
+  String bookmarksCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count عنصرًا محفوظًا',
+      few: '$count عناصر محفوظة',
+      two: 'عنصران محفوظان',
+      one: 'عنصر محفوظ واحد',
+      zero: 'لا توجد عناصر محفوظة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksSearchHint => 'ابحث في المحفوظات…';
+
+  @override
+  String bookmarksSort(String sort) {
+    String _temp0 = intl.Intl.selectLogic(sort, {
+      'recent': 'الأحدث',
+      'title': 'العنوان',
+      'other': 'الأحدث',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksSortLabel => 'الترتيب حسب';
+
+  @override
+  String get bookmarksClearAll => 'حذف الكل';
+
+  @override
+  String get bookmarksClearTitle => 'حذف جميع المحفوظات؟';
+
+  @override
+  String bookmarksClearBody(int count) {
+    return 'ستتم إزالة $count من المحفوظات. لا يتأثر المحتوى نفسه.';
+  }
+
+  @override
+  String bookmarksUnavailable(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count من العناصر المحفوظة غير متاحة: تم تغييرها أو غير معتمدة في هذا الإصدار.',
+      few:
+          '$count عناصر محفوظة غير متاحة: تم تغييرها أو غير معتمدة في هذا الإصدار.',
+      two: 'عنصران محفوظان غير متاحين: تم تغييرهما أو غير معتمدين في هذا الإصدار.',
+      one: 'عنصر محفوظ واحد غير متاح: تم تغييره أو غير معتمد في هذا الإصدار.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksRemoveUnavailable => 'إزالة';
+
+  @override
+  String get bookmarksNoMatch => 'لا يوجد عنصر محفوظ مطابق.';
+
+  @override
+  String get contentUnavailableTitle => 'هذا المحتوى غير متاح';
+
+  @override
+  String get contentUnavailableBody =>
+      'ربما تم تغييره أو أنه غير معتمد في هذا الإصدار. إن كنت حفظته فيمكنك إزالته من المحفوظات.';
+
+  @override
+  String get mistakeDetailTitle => 'خطأ شائع';
+
+  @override
+  String get relatedStepsTitle => 'الخطوات ذات الصلة';
+
+  @override
+  String get rulingBookmarkLabel => 'احفظ هذا الحكم';
+
+  @override
+  String get rulingBookmarkRemove => 'إزالة هذا الحكم من المحفوظات';
 }

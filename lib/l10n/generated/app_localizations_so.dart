@@ -537,10 +537,12 @@ class AppLocalizationsSo extends AppLocalizations {
   String searchFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'Dhammaan',
-      'guides': 'Hagaha',
-      'duas': 'Ducooyinka',
-      'tools': 'Qalabka',
-      'settings': 'Dejinta',
+      'hajj': 'Xaj',
+      'umrah': 'Cumro',
+      'duas': 'Ducooyin',
+      'evidence': 'Daliillo',
+      'rulings': 'Axkaam',
+      'special': 'Xaaladaha gaarka ah',
       'other': 'Dhammaan',
     });
     return '$_temp0';
@@ -551,14 +553,14 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get searchStartBody =>
-      'Hadda waxaad raadin kartaa magacyada boggaga. Raadinta nuxurka oo dhan waxay iman doontaa cusboonaysiin dambe.';
+      'Raadi tallaabooyinka, ducooyinka, daliilada, axkaamta iyo xaaladaha gaarka ah. Waxaad u qori kartaa Af-Soomaali, Ingiriisi ama Carabi.';
 
   @override
   String get searchNoResultsTitle => 'Natiijo lama helin';
 
   @override
   String searchNoResultsBody(String query) {
-    return 'Ma jiro bog u dhigma “$query”. Isku day eray kale ama shaandhayn kale.';
+    return 'Wax u dhigma “$query” lama helin. Isku day eray kale, higaad kale ama shaandhayn kale.';
   }
 
   @override
@@ -574,16 +576,18 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get searchSuggestions => 'Boggaga muhiimka ah';
+  String get searchSuggestions => 'Erayo la soo jeediyay';
 
   @override
   String bookmarkFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'Dhammaan',
-      'duas': 'Ducooyinka',
-      'evidence': 'Daliilada',
-      'hajj': 'Xajka',
-      'umrah': 'Cumrada',
+      'hajj': 'Xaj',
+      'umrah': 'Cumro',
+      'duas': 'Ducooyin',
+      'evidence': 'Daliillo',
+      'rulings': 'Axkaam',
+      'special': 'Xaaladaha gaarka ah',
       'other': 'Dhammaan',
     });
     return '$_temp0';
@@ -594,7 +598,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get bookmarksEmptyBody =>
-      'Ducooyinka aad kaydiso halkan ayay ka muuqan doonaan. Badhanka kaydinta ee ducada riix si aad u kaydiso.';
+      'Tallaabooyinka, ducooyinka, daliilada iyo axkaamta aad kaydiso halkan ayay ka muuqan doonaan. Riix calaamadda kaydinta ee bogga si aad u kaydiso.';
 
   @override
   String get settingsTextSize => 'Cabbirka qoraalka';
@@ -1580,4 +1584,131 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get checklistRingLabel => 'Diyaar';
+
+  @override
+  String get searchSuggestionTerms =>
+      'Dawaaf, Saci, Ixraam, Carafo, Talbiyo, Xayd, Miiqaat, Dawaafka Macsalaamaynta';
+
+  @override
+  String get searchRecent => 'Raadintii u dambeysay';
+
+  @override
+  String get searchClearHistory => 'Tirtir taariikhda';
+
+  @override
+  String get searchClearHistoryTitle => 'Taariikhda raadinta ma la tirtiraa?';
+
+  @override
+  String get searchClearHistoryBody =>
+      'Raadintaada u dambeysay waa laga tirtirayaa qalabkan.';
+
+  @override
+  String get searchClearHistoryConfirm => 'Tirtir';
+
+  @override
+  String searchRemoveRecent(String query) {
+    return 'Ka saar “$query”';
+  }
+
+  @override
+  String searchKind(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'guide': 'Hage',
+      'step': 'Tallaabo',
+      'ruling': 'Xukun',
+      'dua': 'Duco',
+      'evidence': 'Daliil',
+      'topic': 'Mawduuc',
+      'mistake': 'Khalad caam ah',
+      'page': 'Bog',
+      'other': 'Bog',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get searchMatchInText =>
+      'Waxaa laga helay qoraalka aayadda, xadiiska ama ducada';
+
+  @override
+  String searchResultLabel(String kind, String title) {
+    return '$kind: $title';
+  }
+
+  @override
+  String bookmarksCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count shay oo la kaydiyay',
+      one: '1 shay oo la kaydiyay',
+      zero: 'Wax la kaydiyay ma jiro',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksSearchHint => 'Ka raadi waxa aad kaydisay…';
+
+  @override
+  String bookmarksSort(String sort) {
+    String _temp0 = intl.Intl.selectLogic(sort, {
+      'recent': 'Kuwii u dambeeyay',
+      'title': 'Magaca',
+      'other': 'Kuwii u dambeeyay',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksSortLabel => 'U kala horeysii';
+
+  @override
+  String get bookmarksClearAll => 'Tirtir dhammaan';
+
+  @override
+  String get bookmarksClearTitle =>
+      'Dhammaan waxa aad kaydisay ma la tirtiraa?';
+
+  @override
+  String bookmarksClearBody(int count) {
+    return '$count shay ayaa laga saarayaa kaydka. Nuxurka laftiisa waxba kama dhacaan.';
+  }
+
+  @override
+  String bookmarksUnavailable(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.',
+      one: '1 shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksRemoveUnavailable => 'Ka saar';
+
+  @override
+  String get bookmarksNoMatch => 'Wax la kaydiyay oo u dhigma lama helin.';
+
+  @override
+  String get contentUnavailableTitle => 'Nuxurkan lama heli karo';
+
+  @override
+  String get contentUnavailableBody =>
+      'Waxaa laga yaabaa in la beddelay ama aan loo oggolayn noocan. Haddii aad kaydisay, waxaad ka saari kartaa kaydka.';
+
+  @override
+  String get mistakeDetailTitle => 'Khalad caam ah';
+
+  @override
+  String get relatedStepsTitle => 'Tallaabooyinka la xiriira';
+
+  @override
+  String get rulingBookmarkLabel => 'Kaydi xukunkan';
+
+  @override
+  String get rulingBookmarkRemove => 'Ka saar xukunkan kaydka';
 }

@@ -93,6 +93,7 @@ void main() {
     await tester.tap(_tab('Raadi'));
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField), 'xyzzy');
+    await tester.pump(const Duration(milliseconds: 300)); // debounce
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('search-no-results')), findsOneWidget);
 

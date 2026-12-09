@@ -46,6 +46,8 @@ void main() {
     AppRoutes.checklist,
     AppRoutes.progress,
     AppRoutes.progressSteps,
+    '/ref/h:bukhari:1549',
+    '/mistake/mis_tawaf_direction',
     '/step/sample_step',
     '/ref/sample_ref',
     '/topic/sample_topic',

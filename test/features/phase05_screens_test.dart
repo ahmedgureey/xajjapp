@@ -159,10 +159,8 @@ void main() {
       expect(_key('pending-content'), findsOneWidget);
       expect(find.byType(ArabicText), findsNothing);
 
-      // Bookmark is visibly disabled with a "coming soon" tooltip.
-      final IconButton bookmark = tester.widget(_key('dua-bookmark'));
-      expect(bookmark.onPressed, isNull);
-      expect(bookmark.tooltip, 'Kaydintu dhawaan ayay iman doontaa');
+      // Nothing to save on a sample page (Phase 15).
+      expect(_key('dua-bookmark'), findsNothing);
 
       // Phase 11: no recording, so a notice and no player controls.
       await _reveal(tester, _key('dua-audio-missing'));
@@ -184,32 +182,52 @@ void main() {
     });
   });
 
+  // Phase 15 replaced the page-name search with the offline content
+  // search; these checks follow it (details in search_bookmarks tests).
   group('Search', () {
-    testWidgets('start state lists main pages and they open', (tester) async {
+    Future<void> type(WidgetTester tester, String text) async {
+      await tester.enterText(find.byType(TextField), text);
+      await tester.pump(const Duration(milliseconds: 300)); // debounce
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('start state offers suggestions that search', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.search);
       expect(_key('search-start'), findsOneWidget);
-      await _tapKey(tester, 'search-result-${AppRoutes.umrah}');
-      expect(_screen('S06'), findsOneWidget);
+      await _tapKey(tester, 'search-suggestion-0'); // Dawaaf
+      expect(_key('search-count'), findsOneWidget);
+      await _tapKey(tester, 'search-result-step:umrah_tawaf');
+      expect(_screen('S10'), findsOneWidget);
     });
 
-    testWidgets('typing filters results; filters narrow them', (tester) async {
+    testWidgets('typing finds content and pages; filters narrow them', (
+      tester,
+    ) async {
       await pumpApp(tester, initialLocation: AppRoutes.search);
-      await tester.enterText(find.byType(TextField), 'dawaaf');
-      await tester.pumpAndSettle();
+      await type(tester, 'dawaaf');
       expect(_key('search-count'), findsOneWidget);
-      expect(_key('search-result-${AppRoutes.tawafCounter}'), findsOneWidget);
-      expect(_key('search-result-/step/umrah_tawaf'), findsOneWidget);
+      expect(_key('search-result-step:umrah_tawaf'), findsOneWidget);
+      await _reveal(
+        tester,
+        _key('search-result-page:${AppRoutes.tawafCounter}'),
+      );
 
-      await tester.tap(_key('search-filter-tools'));
-      await tester.pumpAndSettle();
-      expect(_key('search-result-${AppRoutes.tawafCounter}'), findsOneWidget);
-      expect(_key('search-result-/step/umrah_tawaf'), findsNothing);
+      await tester.scrollUntilVisible(
+        _key('search-filter-umrah'),
+        -300,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await _tapKey(tester, 'search-filter-umrah');
+      expect(_key('search-result-step:umrah_tawaf'), findsOneWidget);
+      expect(
+        _key('search-result-page:${AppRoutes.tawafCounter}'),
+        findsNothing,
+      );
     });
 
     testWidgets('no results state names the query', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.search);
-      await tester.enterText(find.byType(TextField), 'qqqq');
-      await tester.pumpAndSettle();
+      await type(tester, 'qqqq');
       expect(_key('search-no-results'), findsOneWidget);
       expect(find.textContaining('“qqqq”'), findsOneWidget);
     });
@@ -222,24 +240,18 @@ void main() {
       await services.settings.setLocale('ar');
       await tester.pumpAndSettle();
       // "القران" without the kasra still finds "حج القِران".
-      await tester.enterText(find.byType(TextField), 'القران');
-      await tester.pumpAndSettle();
-      expect(
-        _key('search-result-${AppRoutes.hajjType('qiran')}'),
-        findsOneWidget,
+      await type(tester, 'القران');
+      await _reveal(
+        tester,
+        _key('search-result-page:${AppRoutes.hajjType('qiran')}'),
       );
     });
   });
 
-  testWidgets('Bookmarks shows the empty state under every filter', (
-    tester,
-  ) async {
+  testWidgets('Bookmarks shows the empty state', (tester) async {
     await pumpApp(tester, initialLocation: AppRoutes.bookmarks);
-    for (final String f in ['all', 'duas', 'evidence', 'hajj', 'umrah']) {
-      await tester.tap(_key('bookmark-filter-$f'));
-      await tester.pumpAndSettle();
-      expect(_key('bookmarks-empty'), findsOneWidget, reason: f);
-    }
+    expect(_key('bookmarks-empty'), findsOneWidget);
+    expect(find.text('Wax la kaydiyay ma jiro'), findsOneWidget);
   });
 
   group('Settings', () {

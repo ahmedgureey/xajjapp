@@ -883,7 +883,7 @@ abstract class AppLocalizations {
   /// Search filter chip.
   ///
   /// In so, this message translates to:
-  /// **'{filter, select, all{Dhammaan} guides{Hagaha} duas{Ducooyinka} tools{Qalabka} settings{Dejinta} other{Dhammaan}}'**
+  /// **'{filter, select, all{Dhammaan} hajj{Xaj} umrah{Cumro} duas{Ducooyin} evidence{Daliillo} rulings{Axkaam} special{Xaaladaha gaarka ah} other{Dhammaan}}'**
   String searchFilter(String filter);
 
   /// Search screen before typing.
@@ -895,7 +895,7 @@ abstract class AppLocalizations {
   /// Search screen before typing: what can be searched now.
   ///
   /// In so, this message translates to:
-  /// **'Hadda waxaad raadin kartaa magacyada boggaga. Raadinta nuxurka oo dhan waxay iman doontaa cusboonaysiin dambe.'**
+  /// **'Raadi tallaabooyinka, ducooyinka, daliilada, axkaamta iyo xaaladaha gaarka ah. Waxaad u qori kartaa Af-Soomaali, Ingiriisi ama Carabi.'**
   String get searchStartBody;
 
   /// Search: nothing matches.
@@ -907,7 +907,7 @@ abstract class AppLocalizations {
   /// Search: nothing matches the query.
   ///
   /// In so, this message translates to:
-  /// **'Ma jiro bog u dhigma “{query}”. Isku day eray kale ama shaandhayn kale.'**
+  /// **'Wax u dhigma “{query}” lama helin. Isku day eray kale, higaad kale ama shaandhayn kale.'**
   String searchNoResultsBody(String query);
 
   /// Number of search results.
@@ -919,13 +919,13 @@ abstract class AppLocalizations {
   /// Search: main pages listed before typing.
   ///
   /// In so, this message translates to:
-  /// **'Boggaga muhiimka ah'**
+  /// **'Erayo la soo jeediyay'**
   String get searchSuggestions;
 
   /// Bookmarks filter chip.
   ///
   /// In so, this message translates to:
-  /// **'{filter, select, all{Dhammaan} duas{Ducooyinka} evidence{Daliilada} hajj{Xajka} umrah{Cumrada} other{Dhammaan}}'**
+  /// **'{filter, select, all{Dhammaan} hajj{Xaj} umrah{Cumro} duas{Ducooyin} evidence{Daliillo} rulings{Axkaam} special{Xaaladaha gaarka ah} other{Dhammaan}}'**
   String bookmarkFilter(String filter);
 
   /// Bookmarks: nothing saved.
@@ -937,7 +937,7 @@ abstract class AppLocalizations {
   /// Bookmarks: what will appear here.
   ///
   /// In so, this message translates to:
-  /// **'Ducooyinka aad kaydiso halkan ayay ka muuqan doonaan. Badhanka kaydinta ee ducada riix si aad u kaydiso.'**
+  /// **'Tallaabooyinka, ducooyinka, daliilada iyo axkaamta aad kaydiso halkan ayay ka muuqan doonaan. Riix calaamadda kaydinta ee bogga si aad u kaydiso.'**
   String get bookmarksEmptyBody;
 
   /// Settings: text size.
@@ -2427,6 +2427,162 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Diyaar'**
   String get checklistRingLabel;
+
+  /// Suggested search terms, separated by ", ". Names of rites and topics only.
+  ///
+  /// In so, this message translates to:
+  /// **'Dawaaf, Saci, Ixraam, Carafo, Talbiyo, Xayd, Miiqaat, Dawaafka Macsalaamaynta'**
+  String get searchSuggestionTerms;
+
+  /// searchRecent
+  ///
+  /// In so, this message translates to:
+  /// **'Raadintii u dambeysay'**
+  String get searchRecent;
+
+  /// searchClearHistory
+  ///
+  /// In so, this message translates to:
+  /// **'Tirtir taariikhda'**
+  String get searchClearHistory;
+
+  /// searchClearHistoryTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Taariikhda raadinta ma la tirtiraa?'**
+  String get searchClearHistoryTitle;
+
+  /// searchClearHistoryBody
+  ///
+  /// In so, this message translates to:
+  /// **'Raadintaada u dambeysay waa laga tirtirayaa qalabkan.'**
+  String get searchClearHistoryBody;
+
+  /// searchClearHistoryConfirm
+  ///
+  /// In so, this message translates to:
+  /// **'Tirtir'**
+  String get searchClearHistoryConfirm;
+
+  /// searchRemoveRecent
+  ///
+  /// In so, this message translates to:
+  /// **'Ka saar “{query}”'**
+  String searchRemoveRecent(String query);
+
+  /// Type of a search result.
+  ///
+  /// In so, this message translates to:
+  /// **'{kind, select, guide{Hage} step{Tallaabo} ruling{Xukun} dua{Duco} evidence{Daliil} topic{Mawduuc} mistake{Khalad caam ah} page{Bog} other{Bog}}'**
+  String searchKind(String kind);
+
+  /// searchMatchInText
+  ///
+  /// In so, this message translates to:
+  /// **'Waxaa laga helay qoraalka aayadda, xadiiska ama ducada'**
+  String get searchMatchInText;
+
+  /// Screen reader label of a search result.
+  ///
+  /// In so, this message translates to:
+  /// **'{kind}: {title}'**
+  String searchResultLabel(String kind, String title);
+
+  /// bookmarksCount
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =0{Wax la kaydiyay ma jiro} =1{1 shay oo la kaydiyay} other{{count} shay oo la kaydiyay}}'**
+  String bookmarksCount(int count);
+
+  /// bookmarksSearchHint
+  ///
+  /// In so, this message translates to:
+  /// **'Ka raadi waxa aad kaydisay…'**
+  String get bookmarksSearchHint;
+
+  /// Sort order of saved items.
+  ///
+  /// In so, this message translates to:
+  /// **'{sort, select, recent{Kuwii u dambeeyay} title{Magaca} other{Kuwii u dambeeyay}}'**
+  String bookmarksSort(String sort);
+
+  /// bookmarksSortLabel
+  ///
+  /// In so, this message translates to:
+  /// **'U kala horeysii'**
+  String get bookmarksSortLabel;
+
+  /// bookmarksClearAll
+  ///
+  /// In so, this message translates to:
+  /// **'Tirtir dhammaan'**
+  String get bookmarksClearAll;
+
+  /// bookmarksClearTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Dhammaan waxa aad kaydisay ma la tirtiraa?'**
+  String get bookmarksClearTitle;
+
+  /// bookmarksClearBody
+  ///
+  /// In so, this message translates to:
+  /// **'{count} shay ayaa laga saarayaa kaydka. Nuxurka laftiisa waxba kama dhacaan.'**
+  String bookmarksClearBody(int count);
+
+  /// bookmarksUnavailable
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =1{1 shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.} other{{count} shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.}}'**
+  String bookmarksUnavailable(int count);
+
+  /// bookmarksRemoveUnavailable
+  ///
+  /// In so, this message translates to:
+  /// **'Ka saar'**
+  String get bookmarksRemoveUnavailable;
+
+  /// bookmarksNoMatch
+  ///
+  /// In so, this message translates to:
+  /// **'Wax la kaydiyay oo u dhigma lama helin.'**
+  String get bookmarksNoMatch;
+
+  /// contentUnavailableTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Nuxurkan lama heli karo'**
+  String get contentUnavailableTitle;
+
+  /// contentUnavailableBody
+  ///
+  /// In so, this message translates to:
+  /// **'Waxaa laga yaabaa in la beddelay ama aan loo oggolayn noocan. Haddii aad kaydisay, waxaad ka saari kartaa kaydka.'**
+  String get contentUnavailableBody;
+
+  /// mistakeDetailTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Khalad caam ah'**
+  String get mistakeDetailTitle;
+
+  /// relatedStepsTitle
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyinka la xiriira'**
+  String get relatedStepsTitle;
+
+  /// rulingBookmarkLabel
+  ///
+  /// In so, this message translates to:
+  /// **'Kaydi xukunkan'**
+  String get rulingBookmarkLabel;
+
+  /// rulingBookmarkRemove
+  ///
+  /// In so, this message translates to:
+  /// **'Ka saar xukunkan kaydka'**
+  String get rulingBookmarkRemove;
 }
 
 class _AppLocalizationsDelegate

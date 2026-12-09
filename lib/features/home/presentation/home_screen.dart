@@ -88,6 +88,8 @@ class HomeScreen extends StatelessWidget {
               ),
               children: [
                 const _HomeHeader(),
+                const SizedBox(height: AppSpacing.sm),
+                const _HomeSearchEntry(),
                 const SizedBox(height: AppSpacing.md),
                 IntrinsicHeight(
                   child: Row(
@@ -437,6 +439,59 @@ class _HomeHeader extends StatelessWidget {
             },
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Opens the Search tab (Phase 15): a compact field-like button.
+class _HomeSearchEntry extends StatelessWidget {
+  const _HomeSearchEntry();
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final String hint = context.l10n.searchHint;
+    return Semantics(
+      button: true,
+      label: context.l10n.screenSearch,
+      excludeSemantics: true,
+      child: AppSurface(
+        key: const ValueKey('home-search'),
+        padding: EdgeInsets.zero,
+        child: InkWell(
+          borderRadius: AppRadius.lgAll,
+          onTap: () {
+            final StatefulNavigationShellState? shell =
+                StatefulNavigationShell.maybeOf(context);
+            if (shell != null) {
+              shell.goBranch(1);
+            } else {
+              context.go(AppRoutes.search);
+            }
+          },
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(
+              minHeight: AppSizes.minTouchTarget + AppSpacing.xs,
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
+              child: Row(
+                children: [
+                  Icon(AppIcons.search, color: p.textSecondary),
+                  const SizedBox(width: AppSpacing.sm),
+                  Expanded(
+                    child: Text(
+                      hint,
+                      style: Theme.of(context).textTheme.bodyLarge!
+                          .copyWith(color: p.textSecondary),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
       ),
     );
   }

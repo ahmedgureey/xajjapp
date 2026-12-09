@@ -683,7 +683,7 @@
   "@bookmarkComingSoon": {
     "description": "Tooltip of the disabled bookmark button."
   },
-  "searchFilter": "{filter, select, all{Dhammaan} guides{Hagaha} duas{Ducooyinka} tools{Qalabka} settings{Dejinta} other{Dhammaan}}",
+  "searchFilter": "{filter, select, all{Dhammaan} hajj{Xaj} umrah{Cumro} duas{Ducooyin} evidence{Daliillo} rulings{Axkaam} special{Xaaladaha gaarka ah} other{Dhammaan}}",
   "@searchFilter": {
     "description": "Search filter chip.",
     "placeholders": {
@@ -696,7 +696,7 @@
   "@searchStartTitle": {
     "description": "Search screen before typing."
   },
-  "searchStartBody": "Hadda waxaad raadin kartaa magacyada boggaga. Raadinta nuxurka oo dhan waxay iman doontaa cusboonaysiin dambe.",
+  "searchStartBody": "Raadi tallaabooyinka, ducooyinka, daliilada, axkaamta iyo xaaladaha gaarka ah. Waxaad u qori kartaa Af-Soomaali, Ingiriisi ama Carabi.",
   "@searchStartBody": {
     "description": "Search screen before typing: what can be searched now."
   },
@@ -704,7 +704,7 @@
   "@searchNoResultsTitle": {
     "description": "Search: nothing matches."
   },
-  "searchNoResultsBody": "Ma jiro bog u dhigma “{query}”. Isku day eray kale ama shaandhayn kale.",
+  "searchNoResultsBody": "Wax u dhigma “{query}” lama helin. Isku day eray kale, higaad kale ama shaandhayn kale.",
   "@searchNoResultsBody": {
     "description": "Search: nothing matches the query.",
     "placeholders": {
@@ -722,11 +722,11 @@
       }
     }
   },
-  "searchSuggestions": "Boggaga muhiimka ah",
+  "searchSuggestions": "Erayo la soo jeediyay",
   "@searchSuggestions": {
     "description": "Search: main pages listed before typing."
   },
-  "bookmarkFilter": "{filter, select, all{Dhammaan} duas{Ducooyinka} evidence{Daliilada} hajj{Xajka} umrah{Cumrada} other{Dhammaan}}",
+  "bookmarkFilter": "{filter, select, all{Dhammaan} hajj{Xaj} umrah{Cumro} duas{Ducooyin} evidence{Daliillo} rulings{Axkaam} special{Xaaladaha gaarka ah} other{Dhammaan}}",
   "@bookmarkFilter": {
     "description": "Bookmarks filter chip.",
     "placeholders": {
@@ -739,7 +739,7 @@
   "@bookmarksEmptyTitle": {
     "description": "Bookmarks: nothing saved."
   },
-  "bookmarksEmptyBody": "Ducooyinka aad kaydiso halkan ayay ka muuqan doonaan. Badhanka kaydinta ee ducada riix si aad u kaydiso.",
+  "bookmarksEmptyBody": "Tallaabooyinka, ducooyinka, daliilada iyo axkaamta aad kaydiso halkan ayay ka muuqan doonaan. Riix calaamadda kaydinta ee bogga si aad u kaydiso.",
   "@bookmarksEmptyBody": {
     "description": "Bookmarks: what will appear here."
   },
@@ -2021,5 +2021,147 @@
   },
   "@checklistRingLabel": {
     "description": "Label inside the checklist ring."
+  },
+  "searchSuggestionTerms": "Dawaaf, Saci, Ixraam, Carafo, Talbiyo, Xayd, Miiqaat, Dawaafka Macsalaamaynta",
+  "@searchSuggestionTerms": {
+    "description": "Suggested search terms, separated by \", \". Names of rites and topics only."
+  },
+  "searchRecent": "Raadintii u dambeysay",
+  "@searchRecent": {
+    "description": "searchRecent"
+  },
+  "searchClearHistory": "Tirtir taariikhda",
+  "@searchClearHistory": {
+    "description": "searchClearHistory"
+  },
+  "searchClearHistoryTitle": "Taariikhda raadinta ma la tirtiraa?",
+  "@searchClearHistoryTitle": {
+    "description": "searchClearHistoryTitle"
+  },
+  "searchClearHistoryBody": "Raadintaada u dambeysay waa laga tirtirayaa qalabkan.",
+  "@searchClearHistoryBody": {
+    "description": "searchClearHistoryBody"
+  },
+  "searchClearHistoryConfirm": "Tirtir",
+  "@searchClearHistoryConfirm": {
+    "description": "searchClearHistoryConfirm"
+  },
+  "searchRemoveRecent": "Ka saar “{query}”",
+  "@searchRemoveRecent": {
+    "description": "searchRemoveRecent",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchKind": "{kind, select, guide{Hage} step{Tallaabo} ruling{Xukun} dua{Duco} evidence{Daliil} topic{Mawduuc} mistake{Khalad caam ah} page{Bog} other{Bog}}",
+  "@searchKind": {
+    "description": "Type of a search result.",
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMatchInText": "Waxaa laga helay qoraalka aayadda, xadiiska ama ducada",
+  "@searchMatchInText": {
+    "description": "searchMatchInText"
+  },
+  "searchResultLabel": "{kind}: {title}",
+  "@searchResultLabel": {
+    "description": "Screen reader label of a search result.",
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "bookmarksCount": "{count, plural, =0{Wax la kaydiyay ma jiro} =1{1 shay oo la kaydiyay} other{{count} shay oo la kaydiyay}}",
+  "@bookmarksCount": {
+    "description": "bookmarksCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksSearchHint": "Ka raadi waxa aad kaydisay…",
+  "@bookmarksSearchHint": {
+    "description": "bookmarksSearchHint"
+  },
+  "bookmarksSort": "{sort, select, recent{Kuwii u dambeeyay} title{Magaca} other{Kuwii u dambeeyay}}",
+  "@bookmarksSort": {
+    "description": "Sort order of saved items.",
+    "placeholders": {
+      "sort": {
+        "type": "String"
+      }
+    }
+  },
+  "bookmarksSortLabel": "U kala horeysii",
+  "@bookmarksSortLabel": {
+    "description": "bookmarksSortLabel"
+  },
+  "bookmarksClearAll": "Tirtir dhammaan",
+  "@bookmarksClearAll": {
+    "description": "bookmarksClearAll"
+  },
+  "bookmarksClearTitle": "Dhammaan waxa aad kaydisay ma la tirtiraa?",
+  "@bookmarksClearTitle": {
+    "description": "bookmarksClearTitle"
+  },
+  "bookmarksClearBody": "{count} shay ayaa laga saarayaa kaydka. Nuxurka laftiisa waxba kama dhacaan.",
+  "@bookmarksClearBody": {
+    "description": "bookmarksClearBody",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksUnavailable": "{count, plural, =1{1 shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.} other{{count} shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.}}",
+  "@bookmarksUnavailable": {
+    "description": "bookmarksUnavailable",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksRemoveUnavailable": "Ka saar",
+  "@bookmarksRemoveUnavailable": {
+    "description": "bookmarksRemoveUnavailable"
+  },
+  "bookmarksNoMatch": "Wax la kaydiyay oo u dhigma lama helin.",
+  "@bookmarksNoMatch": {
+    "description": "bookmarksNoMatch"
+  },
+  "contentUnavailableTitle": "Nuxurkan lama heli karo",
+  "@contentUnavailableTitle": {
+    "description": "contentUnavailableTitle"
+  },
+  "contentUnavailableBody": "Waxaa laga yaabaa in la beddelay ama aan loo oggolayn noocan. Haddii aad kaydisay, waxaad ka saari kartaa kaydka.",
+  "@contentUnavailableBody": {
+    "description": "contentUnavailableBody"
+  },
+  "mistakeDetailTitle": "Khalad caam ah",
+  "@mistakeDetailTitle": {
+    "description": "mistakeDetailTitle"
+  },
+  "relatedStepsTitle": "Tallaabooyinka la xiriira",
+  "@relatedStepsTitle": {
+    "description": "relatedStepsTitle"
+  },
+  "rulingBookmarkLabel": "Kaydi xukunkan",
+  "@rulingBookmarkLabel": {
+    "description": "rulingBookmarkLabel"
+  },
+  "rulingBookmarkRemove": "Ka saar xukunkan kaydka",
+  "@rulingBookmarkRemove": {
+    "description": "rulingBookmarkRemove"
   }
 }

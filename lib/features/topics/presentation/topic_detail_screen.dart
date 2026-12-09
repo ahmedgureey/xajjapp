@@ -94,11 +94,9 @@ class _TopicPage extends StatelessWidget {
       screenId: 'S24b',
       title: title,
       actions: [
-        IconButton(
+        BookmarkButton(
           key: const ValueKey('topic-bookmark'),
-          tooltip: l10n.bookmarkComingSoon,
-          onPressed: null,
-          icon: const Icon(AppIcons.bookmark),
+          bookmarkKey: g.bookmarkKey,
         ),
       ],
       children: [

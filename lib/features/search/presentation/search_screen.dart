@@ -1,186 +1,258 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/content/content_types.dart';
+import '../../../core/state/app_scope.dart';
+import '../../../core/state/search_history_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../search_index.dart';
+import '../search_preview.dart';
+import 'search_result_card.dart';
 
-/// One searchable page.
-class _Entry {
-  const _Entry(this.filter, this.title, this.route, this.icon);
-
-  final String filter;
-  final String title;
-  final String route;
-  final IconData icon;
-}
-
-/// S26 Search: input, filters, results, and the empty / no-results states.
+/// S26 Search (Phase 15): offline search over the bundled content the
+/// build may show, plus the names of the app's pages.
 ///
-/// Phase 05 searches the names of the app's pages (in the current
-/// language), so every result opens a real screen. Searching inside the
-/// religious content is added with that content (Phase 15).
+/// The search runs on the device over [SearchIndex]; nothing is sent
+/// anywhere and no answer is generated. Input is debounced. The screen is
+/// a tab of the shell, so the query, filter and scroll position are kept
+/// while a result is open.
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
 
-  static const List<String> filters = [
-    'all',
-    'guides',
-    'duas',
-    'tools',
-    'settings',
-  ];
+  static const List<String> filters = SearchCategory.filters;
 
-  /// Lower-case, without Arabic diacritics or tatweel, for matching.
-  static String normalize(String s) =>
-      s.toLowerCase().replaceAll(RegExp('[ً-ْٰـ]'), '');
+  /// Time to wait after the last key press before searching.
+  static const Duration debounce = Duration(milliseconds: 250);
 
   @override
   State<SearchScreen> createState() => _SearchScreenState();
 }
 
 class _SearchScreenState extends State<SearchScreen> {
+  final TextEditingController _controller = TextEditingController();
+  Timer? _timer;
   String _query = '';
-  String _filter = 'all';
+  String _filter = SearchCategory.all;
 
-  List<_Entry> _entries(AppLocalizations l10n) => [
-    _Entry('guides', l10n.modeLearning, AppRoutes.guides, AppIcons.learn),
-    _Entry('guides', l10n.umrahGuideTitle, AppRoutes.umrah, AppIcons.learn),
-    _Entry('guides', l10n.hajjGuideTitle, AppRoutes.hajj, AppIcons.hajj),
-    for (final String t in AppRoutes.hajjTypes)
-      _Entry(
-        'guides',
-        l10n.hajjTypeTitle(t),
-        AppRoutes.hajjType(t),
-        AppIcons.hajj,
-      ),
-    for (final String s in AppRoutes.umrahSteps)
-      _Entry('guides', l10n.stepTitle(s), AppRoutes.step(s), AppIcons.learn),
-    _Entry(
-      'guides',
-      l10n.guidanceMenWomen,
-      AppRoutes.audience,
-      AppIcons.audience,
-    ),
-    _Entry(
-      'guides',
-      l10n.specialCircumstances,
-      AppRoutes.special,
-      AppIcons.special,
-    ),
-    _Entry('guides', l10n.commonMistakes, AppRoutes.mistakes, AppIcons.info),
-    for (final String r in AppRoutes.evidenceRituals)
-      _Entry(
-        'guides',
-        l10n.evidenceFor(r),
-        AppRoutes.evidence(r),
-        AppIcons.evidence,
-      ),
-    _Entry('guides', l10n.modeGuided, AppRoutes.guidedMode, AppIcons.guided),
-    _Entry('duas', l10n.screenDuas, AppRoutes.duas, AppIcons.duas),
-    for (final String c in AppRoutes.duaCategories)
-      _Entry(
-        'duas',
-        l10n.duaCategory(c),
-        AppRoutes.duaCategory(c),
-        AppIcons.duas,
-      ),
-    _Entry('tools', l10n.screenTools, AppRoutes.tools, AppIcons.tools),
-    _Entry(
-      'tools',
-      l10n.screenTawafCounter,
-      AppRoutes.tawafCounter,
-      AppIcons.tawafCounter,
-    ),
-    _Entry(
-      'tools',
-      l10n.screenSaiCounter,
-      AppRoutes.saiCounter,
-      AppIcons.saiCounter,
-    ),
-    _Entry(
-      'tools',
-      l10n.screenChecklist,
-      AppRoutes.checklist,
-      AppIcons.checklist,
-    ),
-    _Entry('tools', l10n.screenProgress, AppRoutes.progress, AppIcons.progress),
-    _Entry('settings', l10n.screenAbout, AppRoutes.about, AppIcons.about),
-    _Entry('settings', l10n.screenPrivacy, AppRoutes.privacy, AppIcons.privacy),
-  ];
+  @override
+  void dispose() {
+    _timer?.cancel();
+    _controller.dispose();
+    super.dispose();
+  }
+
+  void _onChanged(String v) {
+    _timer?.cancel();
+    if (v.trim().isEmpty) {
+      setState(() => _query = '');
+      return;
+    }
+    _timer = Timer(SearchScreen.debounce, () {
+      if (mounted) setState(() => _query = v);
+    });
+  }
+
+  void _searchNow(String v) {
+    _timer?.cancel();
+    _controller.value = TextEditingValue(
+      text: v,
+      selection: TextSelection.collapsed(offset: v.length),
+    );
+    setState(() => _query = v);
+    AppScope.of(context).searchHistory.add(v);
+  }
+
+  /// Page names in the current language (they have no content record).
+  List<SearchDoc> _pages(AppLocalizations l10n, String locale) {
+    SearchDoc page(String title, String route, Set<String> cats) => SearchDoc(
+      key: 'page:$route',
+      kind: SearchKind.page,
+      categories: cats,
+      title: LocalizedText({locale: title}),
+      route: route,
+      bookmarkable: false,
+    );
+    const String h = SearchCategory.hajj;
+    const String u = SearchCategory.umrah;
+    return [
+      page(l10n.modeLearning, AppRoutes.guides, {h, u}),
+      page(l10n.umrahGuideTitle, AppRoutes.umrah, {u}),
+      page(l10n.hajjGuideTitle, AppRoutes.hajj, {h}),
+      for (final String t in AppRoutes.hajjTypes)
+        page(l10n.hajjTypeTitle(t), AppRoutes.hajjType(t), {h}),
+      page(l10n.guidanceMenWomen, AppRoutes.audience, {SearchCategory.rulings}),
+      page(l10n.specialCircumstances, AppRoutes.special, {
+        SearchCategory.special,
+      }),
+      page(l10n.commonMistakes, AppRoutes.mistakes, {h, u}),
+      for (final String r in AppRoutes.evidenceRituals)
+        page(l10n.evidenceFor(r), AppRoutes.evidence(r), {
+          SearchCategory.evidence,
+        }),
+      page(l10n.modeGuided, AppRoutes.guidedMode, {h, u}),
+      page(l10n.screenDuas, AppRoutes.duas, {SearchCategory.duas}),
+      for (final String c in AppRoutes.duaCategories)
+        page(l10n.duaCategory(c), AppRoutes.duaCategory(c), {
+          SearchCategory.duas,
+        }),
+      page(l10n.screenTools, AppRoutes.tools, {}),
+      page(l10n.screenTawafCounter, AppRoutes.tawafCounter, {}),
+      page(l10n.screenSaiCounter, AppRoutes.saiCounter, {}),
+      page(l10n.screenChecklist, AppRoutes.checklist, {}),
+      page(l10n.screenProgress, AppRoutes.progress, {}),
+      page(l10n.screenAbout, AppRoutes.about, {}),
+      page(l10n.screenPrivacy, AppRoutes.privacy, {}),
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
-    final TextTheme t = Theme.of(context).textTheme;
-    final String q = SearchScreen.normalize(_query.trim());
-    final List<_Entry> inFilter = _entries(l10n)
-        .where((e) => _filter == 'all' || e.filter == _filter)
-        .toList();
-    final List<_Entry> results = q.isEmpty
-        ? inFilter
-        : inFilter
-              .where((e) => SearchScreen.normalize(e.title).contains(q))
-              .toList();
-
-    return AppScrollPage(
-      screenId: 'S26',
-      title: l10n.screenSearch,
-      children: [
-        AppSearchField(
-          key: const ValueKey('search-field'),
-          hint: l10n.searchHint,
-          onChanged: (v) => setState(() => _query = v),
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        FilterChips(
-          keyPrefix: 'search-filter',
-          ids: SearchScreen.filters,
-          selected: _filter,
-          labelOf: l10n.searchFilter,
-          onSelected: (id) => setState(() => _filter = id),
-        ),
-        const SizedBox(height: AppSpacing.md),
-        if (q.isEmpty) ...[
-          Text(l10n.searchStartTitle, style: t.titleMedium),
-          const SizedBox(height: AppSpacing.xxs),
-          Text(
-            l10n.searchStartBody,
-            key: const ValueKey('search-start'),
-            style: t.bodyMedium!.copyWith(color: context.palette.textSecondary),
-          ),
-          SectionHeader(title: l10n.searchSuggestions),
-        ] else if (results.isEmpty)
-          EmptyState(
-            key: const ValueKey('search-no-results'),
-            icon: AppIcons.search,
-            title: l10n.searchNoResultsTitle,
-            message: l10n.searchNoResultsBody(_query.trim()),
-          )
-        else
-          Padding(
-            padding: const EdgeInsets.only(bottom: AppSpacing.sm),
-            child: Semantics(
-              liveRegion: true,
-              child: Text(
-                l10n.searchResultsCount(results.length),
-                key: const ValueKey('search-count'),
-                style: t.titleSmall,
-              ),
+    final String locale = Localizations.localeOf(context).languageCode;
+    return ContentBuilder(
+      builder: (context, content) {
+        final String q = _query.trim();
+        final List<SearchHit> hits = q.isEmpty
+            ? const []
+            : SearchIndex.of(content)
+                  .search(q, filter: _filter, extra: _pages(l10n, locale));
+        return AppScrollPage(
+          screenId: 'S26',
+          title: l10n.screenSearch,
+          children: [
+            AppSearchField(
+              key: const ValueKey('search-field'),
+              controller: _controller,
+              hint: l10n.searchHint,
+              onChanged: _onChanged,
+              onSubmitted: _searchNow,
             ),
-          ),
-        for (final _Entry e in results) ...[
-          AppListCard(
-            key: ValueKey('search-result-${e.route}'),
-            leading: Icon(e.icon),
-            title: e.title,
-            subtitle: l10n.searchFilter(e.filter),
-            onTap: () => context.push(e.route),
-          ),
-          const ListGap(),
-        ],
-      ],
+            const SizedBox(height: AppSpacing.sm),
+            FilterChips(
+              keyPrefix: 'search-filter',
+              ids: SearchScreen.filters,
+              selected: _filter,
+              labelOf: l10n.searchFilter,
+              onSelected: (id) => setState(() => _filter = id),
+            ),
+            const SizedBox(height: AppSpacing.md),
+            if (q.isEmpty)
+              ..._start(context, l10n)
+            else if (hits.isEmpty)
+              EmptyState(
+                key: const ValueKey('search-no-results'),
+                icon: AppIcons.search,
+                title: l10n.searchNoResultsTitle,
+                message: l10n.searchNoResultsBody(q),
+              )
+            else ...[
+              Padding(
+                padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+                child: Semantics(
+                  liveRegion: true,
+                  child: Text(
+                    l10n.searchResultsCount(hits.length),
+                    key: const ValueKey('search-count'),
+                    style: Theme.of(context).textTheme.titleSmall,
+                  ),
+                ),
+              ),
+              for (final SearchHit h in hits) ...[
+                SearchResultCard(
+                  key: ValueKey('search-result-${h.doc.key}'),
+                  doc: h.doc,
+                  title: SearchPreview.title(h.doc, locale, h.terms),
+                  preview: SearchPreview.preview(h.doc, locale, h.terms),
+                  inQuote: SearchPreview.matchedInQuote(h.doc, h.terms),
+                  draft:
+                      h.doc.draft && content.channel == PublicationChannel.dev,
+                  onTap: () {
+                    AppScope.of(context).searchHistory.add(q);
+                    context.push(h.doc.route);
+                  },
+                ),
+                const ListGap(),
+              ],
+            ],
+          ],
+        );
+      },
     );
+  }
+
+  List<Widget> _start(BuildContext context, AppLocalizations l10n) {
+    final TextTheme t = Theme.of(context).textTheme;
+    final SearchHistoryController history = AppScope.of(context).searchHistory;
+    final List<String> suggestions = l10n.searchSuggestionTerms
+        .split(',')
+        .map((s) => s.trim())
+        .where((s) => s.isNotEmpty)
+        .toList();
+    return [
+      Text(l10n.searchStartTitle, style: t.titleMedium),
+      const SizedBox(height: AppSpacing.xxs),
+      Text(
+        l10n.searchStartBody,
+        key: const ValueKey('search-start'),
+        style: t.bodyMedium!.copyWith(color: context.palette.textSecondary),
+      ),
+      ListenableBuilder(
+        listenable: history,
+        builder: (context, _) {
+          if (history.recent.isEmpty) return const SizedBox.shrink();
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              SectionHeader(
+                title: l10n.searchRecent,
+                actionLabel: l10n.searchClearHistory,
+                onAction: () async {
+                  final bool ok = await showAppConfirmDialog(
+                    context,
+                    title: l10n.searchClearHistoryTitle,
+                    message: l10n.searchClearHistoryBody,
+                    confirmLabel: l10n.searchClearHistoryConfirm,
+                  );
+                  if (ok) await history.clear();
+                },
+              ),
+              for (int i = 0; i < history.recent.length; i++)
+                ListTile(
+                  key: ValueKey('search-recent-$i'),
+                  contentPadding: EdgeInsets.zero,
+                  minTileHeight: AppSizes.minTouchTarget,
+                  leading: const Icon(Icons.history_rounded),
+                  title: Text(history.recent[i]),
+                  onTap: () => _searchNow(history.recent[i]),
+                  trailing: IconButton(
+                    key: ValueKey('search-recent-remove-$i'),
+                    tooltip: l10n.searchRemoveRecent(history.recent[i]),
+                    icon: const Icon(AppIcons.close),
+                    onPressed: () => history.remove(history.recent[i]),
+                  ),
+                ),
+            ],
+          );
+        },
+      ),
+      SectionHeader(title: l10n.searchSuggestions),
+      Wrap(
+        spacing: AppSpacing.xs,
+        runSpacing: AppSpacing.xs,
+        children: [
+          for (int i = 0; i < suggestions.length; i++)
+            ActionChip(
+              key: ValueKey('search-suggestion-$i'),
+              label: Text(suggestions[i]),
+              onPressed: () => _searchNow(suggestions[i]),
+            ),
+        ],
+      ),
+    ];
   }
 }

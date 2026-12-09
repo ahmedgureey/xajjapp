@@ -535,10 +535,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String searchFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'All',
-      'guides': 'Guides',
+      'hajj': 'Hajj',
+      'umrah': 'Umrah',
       'duas': 'Duas',
-      'tools': 'Tools',
-      'settings': 'Settings',
+      'evidence': 'Evidence',
+      'rulings': 'Rulings',
+      'special': 'Special circumstances',
       'other': 'All',
     });
     return '$_temp0';
@@ -549,14 +551,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get searchStartBody =>
-      'For now you can search page names. Searching all content comes in a later update.';
+      'Search steps, duas, evidence, rulings and special circumstances. You can type in Somali, English or Arabic.';
 
   @override
   String get searchNoResultsTitle => 'No results';
 
   @override
   String searchNoResultsBody(String query) {
-    return 'No page matches “$query”. Try another word or filter.';
+    return 'Nothing matches “$query”. Try another word, spelling or filter.';
   }
 
   @override
@@ -572,16 +574,18 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get searchSuggestions => 'Main pages';
+  String get searchSuggestions => 'Suggested searches';
 
   @override
   String bookmarkFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'All',
-      'duas': 'Duas',
-      'evidence': 'Evidence',
       'hajj': 'Hajj',
       'umrah': 'Umrah',
+      'duas': 'Duas',
+      'evidence': 'Evidence',
+      'rulings': 'Rulings',
+      'special': 'Special circumstances',
       'other': 'All',
     });
     return '$_temp0';
@@ -592,7 +596,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bookmarksEmptyBody =>
-      'Duas you save will appear here. Use the bookmark button on a dua to save it.';
+      'Steps, duas, evidence and rulings you save will appear here. Tap the bookmark button on a page to save it.';
 
   @override
   String get settingsTextSize => 'Text size';
@@ -1576,4 +1580,130 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get checklistRingLabel => 'Ready';
+
+  @override
+  String get searchSuggestionTerms =>
+      'Tawaf, Sa\'i, Ihram, Arafah, Talbiyah, Menstruation, Miqat, Farewell Tawaf';
+
+  @override
+  String get searchRecent => 'Recent searches';
+
+  @override
+  String get searchClearHistory => 'Clear history';
+
+  @override
+  String get searchClearHistoryTitle => 'Clear search history?';
+
+  @override
+  String get searchClearHistoryBody =>
+      'Your recent searches will be removed from this device.';
+
+  @override
+  String get searchClearHistoryConfirm => 'Clear';
+
+  @override
+  String searchRemoveRecent(String query) {
+    return 'Remove “$query”';
+  }
+
+  @override
+  String searchKind(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'guide': 'Guide',
+      'step': 'Step',
+      'ruling': 'Ruling',
+      'dua': 'Dua',
+      'evidence': 'Evidence',
+      'topic': 'Topic',
+      'mistake': 'Common mistake',
+      'page': 'Page',
+      'other': 'Page',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get searchMatchInText =>
+      'Found in the text of the verse, hadith or dua';
+
+  @override
+  String searchResultLabel(String kind, String title) {
+    return '$kind: $title';
+  }
+
+  @override
+  String bookmarksCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count saved items',
+      one: '1 saved item',
+      zero: 'Nothing saved',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksSearchHint => 'Search saved items…';
+
+  @override
+  String bookmarksSort(String sort) {
+    String _temp0 = intl.Intl.selectLogic(sort, {
+      'recent': 'Recently saved',
+      'title': 'Title',
+      'other': 'Recently saved',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksSortLabel => 'Sort by';
+
+  @override
+  String get bookmarksClearAll => 'Clear all';
+
+  @override
+  String get bookmarksClearTitle => 'Remove all saved items?';
+
+  @override
+  String bookmarksClearBody(int count) {
+    return '$count items will be removed from Saved. The content itself is not affected.';
+  }
+
+  @override
+  String bookmarksUnavailable(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count saved items are not available: they were changed or are not approved for this version.',
+      one: '1 saved item is not available: it was changed or is not approved for this version.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bookmarksRemoveUnavailable => 'Remove';
+
+  @override
+  String get bookmarksNoMatch => 'No saved item matches.';
+
+  @override
+  String get contentUnavailableTitle => 'This content is not available';
+
+  @override
+  String get contentUnavailableBody =>
+      'It may have been changed or is not approved for this version. If you saved it, you can remove it from Saved.';
+
+  @override
+  String get mistakeDetailTitle => 'Common mistake';
+
+  @override
+  String get relatedStepsTitle => 'Related steps';
+
+  @override
+  String get rulingBookmarkLabel => 'Save this ruling';
+
+  @override
+  String get rulingBookmarkRemove => 'Remove this ruling from Saved';
 }

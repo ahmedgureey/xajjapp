@@ -8,6 +8,7 @@ import '../../core/state/app_scope.dart';
 import '../../core/theme/design_tokens.dart';
 import '../../l10n/l10n.dart';
 import 'arabic_text.dart';
+import 'bookmark_button.dart';
 import 'pending_notice.dart';
 import 'review_status_label.dart';
 
@@ -24,7 +25,11 @@ class EvidenceView extends StatelessWidget {
     required this.evidence,
     required this.content,
     this.ruling,
+    this.showBookmark = true,
   });
+
+  /// S11 has the bookmark in its top bar instead.
+  final bool showBookmark;
 
   final Evidence evidence;
   final ContentSnapshot content;
@@ -77,6 +82,14 @@ class EvidenceView extends StatelessWidget {
                 if (content.needsLabel(e.review)) const ReviewStatusLabel(),
               ],
             ),
+            if (showBookmark)
+              Align(
+                alignment: AlignmentDirectional.centerEnd,
+                child: BookmarkButton(
+                  key: ValueKey('evidence-bookmark-${e.id}'),
+                  bookmarkKey: 'evidence:${e.id}',
+                ),
+              ),
             if (e.arabic != null) ...[
               const SizedBox(height: AppSpacing.sm),
               ArabicText(e.arabic!, size: 26),

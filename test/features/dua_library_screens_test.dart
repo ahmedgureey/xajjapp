@@ -236,7 +236,9 @@ void main() {
       await tester.tap(_key('dua-bookmark'));
       await tester.pumpAndSettle();
       expect(s.bookmarks.contains('dua:dua_return'), isTrue);
-      expect(store.readJson('bookmarks.v1')!['items'], ['dua:dua_return']);
+      final List<Object?> items =
+          store.readJson('bookmarks.v1')!['items']! as List<Object?>;
+      expect((items.single! as Map)['id'], 'dua:dua_return');
       final IconButton b = tester.widget(_key('dua-bookmark'));
       expect(b.tooltip, 'Ka saar kaydka');
 

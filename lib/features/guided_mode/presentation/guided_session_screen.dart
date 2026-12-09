@@ -146,6 +146,11 @@ class _GuidedStepPage extends StatelessWidget {
         title: title,
         overline: l10n.ritualName(ritual),
         actions: [
+          // Saving a step never changes the guide's progress.
+          BookmarkButton(
+            key: const ValueKey('guided-bookmark'),
+            bookmarkKey: 'step:${step.id}',
+          ),
           IconButton(
             key: const ValueKey('guided-steps'),
             tooltip: l10n.guidedSteps,

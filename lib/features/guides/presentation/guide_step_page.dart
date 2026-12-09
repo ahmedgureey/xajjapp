@@ -80,6 +80,12 @@ class GuideStepPage extends StatelessWidget {
       screenId: 'S10',
       title: title,
       overline: l10n.stepOfTotal(index + 1, steps.length),
+      actions: [
+        BookmarkButton(
+          key: const ValueKey('step-bookmark'),
+          bookmarkKey: 'step:${step.id}',
+        ),
+      ],
       children: [
         Semantics(
           label: l10n.stepOfTotal(index + 1, steps.length),
@@ -216,11 +222,19 @@ class GuideStepPage extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (content.needsLabel(ruling.review))
-                  const Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: ReviewStatusLabel(),
-                  ),
+                Row(
+                  children: [
+                    if (content.needsLabel(ruling.review))
+                      const ReviewStatusLabel(),
+                    const Spacer(),
+                    BookmarkButton(
+                      key: const ValueKey('ruling-bookmark'),
+                      bookmarkKey: 'ruling:${ruling.id}',
+                      addLabel: l10n.rulingBookmarkLabel,
+                      removeLabel: l10n.rulingBookmarkRemove,
+                    ),
+                  ],
+                ),
                 for (final RulingPosition pos in ruling.positions)
                   RulingPositionLine(position: pos, content: content),
               ],

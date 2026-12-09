@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../core/content/content_models.dart';
-
 import '../features/bookmarks/presentation/bookmarks_screen.dart';
 import '../features/checklist/presentation/checklist_screen.dart';
 import '../features/counters/presentation/sai_counter_screen.dart';
@@ -21,6 +20,7 @@ import '../features/guides/presentation/guides_hub_screen.dart';
 import '../features/guides/presentation/hajj_comparison_screen.dart';
 import '../features/guides/presentation/hajj_overview_screen.dart';
 import '../features/guides/presentation/hajj_types_screen.dart';
+import '../features/guides/presentation/mistake_detail_screen.dart';
 import '../features/guides/presentation/step_detail_screen.dart';
 import '../features/guides/presentation/umrah_complete_screen.dart';
 import '../features/guides/presentation/umrah_overview_screen.dart';
@@ -251,6 +251,11 @@ GoRouter createAppRouter({
       GoRoute(
         path: '/topic/:id',
         builder: (_, s) => TopicDetailScreen(topicId: s.pathParameters['id']!),
+      ),
+      GoRoute(
+        path: '/mistake/:id',
+        builder: (_, s) =>
+            MistakeDetailScreen(mistakeId: s.pathParameters['id']!),
       ),
       GoRoute(
         path: AppRoutes.guidedMode,

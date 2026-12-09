@@ -113,10 +113,14 @@ void main() {
     ]) {
       await _reveal(tester, _key(k));
     }
-    // Bookmark is ready but not active yet.
-    final IconButton bookmark = tester.widget(_key('topic-bookmark'));
-    expect(bookmark.onPressed, isNull);
-    expect(bookmark.tooltip, isNotEmpty);
+    // The topic can be saved (Phase 15).
+    expect(
+      find.descendant(
+        of: _key('topic-bookmark'),
+        matching: find.byType(IconButton),
+      ),
+      findsOneWidget,
+    );
   });
 
   testWidgets('evidence opens on tap; a related step link works', (

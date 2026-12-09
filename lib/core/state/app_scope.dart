@@ -8,6 +8,7 @@ import 'bookmarks_controller.dart';
 import 'checklist_controller.dart';
 import 'counter_controller.dart';
 import 'guide_session_controller.dart';
+import 'search_history_controller.dart';
 import 'settings_controller.dart';
 
 /// App-wide services created once in `bootstrap()`.
@@ -23,7 +24,10 @@ class AppServices {
     required this.guide,
     required this.counters,
     ChecklistController? checklist,
-  }) : checklist = checklist ?? (ChecklistController(store)..load());
+    SearchHistoryController? searchHistory,
+  }) : checklist = checklist ?? (ChecklistController(store)..load()),
+       searchHistory =
+           searchHistory ?? (SearchHistoryController(store)..load());
 
   final SettingsController settings;
   final AssetJsonLoader jsonLoader;
@@ -48,6 +52,9 @@ class AppServices {
 
   /// Travel checklist (Phase 14).
   final ChecklistController checklist;
+
+  /// Recent search queries (Phase 15).
+  final SearchHistoryController searchHistory;
 }
 
 /// Exposes [AppServices] to the widget tree without a third-party package
@@ -64,6 +71,10 @@ class AppScope extends InheritedWidget {
     assert(scope != null, 'AppScope not found in the widget tree');
     return scope!.services;
   }
+
+  /// The services, or null outside the app (isolated widget tests).
+  static AppServices? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<AppScope>()?.services;
 
   @override
   bool updateShouldNotify(AppScope oldWidget) => services != oldWidget.services;

@@ -51,14 +51,6 @@ class DuaDetailScreen extends StatelessWidget {
       title: sample != null
           ? l10n.duaSampleTitle(int.parse(sample.group(1)!))
           : l10n.screenDua(duaId),
-      actions: [
-        IconButton(
-          key: const ValueKey('dua-bookmark'),
-          tooltip: l10n.bookmarkComingSoon,
-          onPressed: null,
-          icon: const Icon(AppIcons.bookmark),
-        ),
-      ],
       children: [
         const PendingNotice.content(),
         SectionHeader(title: l10n.arabicTextLabel),

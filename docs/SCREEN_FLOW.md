@@ -127,7 +127,7 @@ Full-screen routes
 | S09 | Day timeline | `/guides/hajj/:type/days` | 6 days, each with its name (Yawm al-Tarwiyah …), place and main actions | timeline list | FR-HAJ-03 |
 | S09b | Day detail | `/guides/hajj/:type/days/:day` | Steps for that day, in order; whether the order may change (Nahr day) | StepCard | FR-HAJ-07 |
 | S10 | Step detail | `/step/:id` | The core content screen (see §4) | RulingBadge, IllustrationView, AudienceSection, DuaCard, EvidencePanel, ScholarlyDifferenceNote | FR-HAJ-04 |
-| S11 | Reference detail | `/ref/:id` | Quran verse block or hadith with grading and source; "Used in" (back-links) | QuranVerseBlock, ArabicText | FR-REF |
+| S11 | Reference detail | `/ref/:id` | One evidence record in the shared EvidenceView (Arabic, translation, reference, grading), bookmark, related steps; "not available" state with remove-bookmark (Phase 15) | EvidenceView | FR-REF |
 | S12 | Illustration viewer | `/illustration/:id` | Full screen, pinch-zoom, caption, alt text | InteractiveViewer | FR-ILL-04 |
 | S13a | Guided mode hub | `/guided` | Open guide (continue / resume / reset) and the four rituals: Tamattu', Qiraan, Ifraad, Umrah (Phase 12) | GuideSessionCard | FR-MOD-02 |
 | S13b | Review before starting | `/guided/:ritual/review` | The chosen ritual's own steps in order; "Start guide"; confirmation before replacing another open guide | — | FR-MOD-02 |
@@ -147,10 +147,11 @@ Full-screen routes
 | S24 | Special circumstances | `/guides/special` | List of topics, grouped (health, women, mistakes in rites, crowds) | NavTile | FR-SPC-01 |
 | S24b | Topic detail | `/topic/:id` | Ruling, explanation, evidence, scholars' difference, "ask a scholar" note | EvidencePanel | FR-SPC-02 |
 | S25 | Common mistakes | `/guides/mistakes` | List: mistake ➝ correct practice | — | FR-SPC-03 |
+| S25b | Common mistake | `/mistake/:id` | One MistakeCard, bookmark, related steps (Phase 15; opened from search and Saved) | MistakeCard | FR-SPC-03 |
 | S25b | Mistake detail | `/mistake/:id` | The mistake, why, the correct practice, evidence, link to the step | EvidencePanel | FR-SPC-03 |
-| S26 | Search | `/search` (tab 2) | Search field (autofocus), results grouped: steps, duas, topics, mistakes, glossary | result tiles | FR-SRC |
+| S26 | Search | `/search` (tab 2) | Debounced field with clear, filters (Dhammaan, Xaj, Cumro, Ducooyin, Daliillo, Axkaam, Xaaladaha gaarka ah), recent searches (remove, clear with confirm), suggested terms, result count, ranked results: icon, highlighted title, type · category, preview, bookmark; no-results state (Phase 15) | SearchResultCard | FR-SRC |
 | ~~S27~~ | ~~More hub~~ (removed in Phase 03) | — | Bookmarks, Settings, About, Sources, Reviewers, Licences | NavTile | — |
-| S27b | Bookmarks | `/bookmarks` (tab 3) | Saved items grouped by type; remove | — | FR-SRC-05 |
+| S27b | Bookmarks | `/bookmarks` (tab 3) | Count, clear all (confirm), unavailable-items notice with remove, search within, category filters, sort recent / title, cards with remove; empty state (Phase 15) | SearchResultCard | FR-SRC-05 |
 | S28 | Settings | `/settings` (tab 4) | Language, theme, text size, profile, transliteration, Arabic text, reduce motion, reset all | settings rows | FR-SET |
 | S28b | Language | `/settings/language` | Same as S02 | — | FR-SET-01 |
 | S28c | Profile | `/settings/profile` | Same as S03 | — | FR-SET-04 |
