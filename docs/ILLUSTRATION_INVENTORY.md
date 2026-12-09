@@ -4,7 +4,8 @@ Status: **all 41 illustrations are drafts** (`review.status: draft`, no approval
 They show in the development build with a "Draft" label. The production
 channel hides them, so production users still see the placeholder frame.
 
-- Metadata: `assets/data/illustrations.json` (41 records, schemaVersion 1)
+- Metadata: `assets/data/illustrations.json` (41 records, schemaVersion 1), built by
+  `dart run tool/build_illustration_metadata.dart`. Rebuilding keeps each record's existing `review` block.
 - Assets: `assets/images/{diagrams,umrah,hajj,men,women,common_mistakes}/*.svg`
 - Generator: `tool/generate_illustrations.dart` (run `dart run tool/generate_illustrations.dart`)
 - Format: SVG, 320×180 viewBox (16:9), each under 24 KB, no text except numbers in badges, no links

@@ -93,7 +93,9 @@ The validator (`dart run tool/validate_content.dart`) checks each record:
 ## 7. Adding or changing an illustration
 
 1. Edit `tool/generate_illustrations.dart`, then run it.
-2. Add or update the record in `illustrations.json`. Raise `review.revision`, add a
-   `history` entry and set the status back to `draft`.
+2. Add or update the record in `tool/build_illustration_metadata.dart`, then run it.
+   The tool keeps existing `review` blocks and lists each record whose content
+   changed (`CHANGED …`). For each one, raise `review.revision`, add a `history`
+   entry and set the status back to `draft` in `illustrations.json`.
 3. Run `dart format .`, `flutter analyze`, `flutter test` and the validator.
 4. Send the illustration for review (see the verification report). Never set it to approved yourself.
