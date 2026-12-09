@@ -22,6 +22,7 @@ abstract final class IssueCode {
   static const String duplicatedText = 'C12_duplicated_text_mismatch';
   static const String rulingEvidence = 'C13_ruling_without_evidence';
   static const String revisionHistory = 'C14_revision_history';
+  static const String languageApproval = 'C15_language_approval_missing';
 }
 
 class ContentIssue {

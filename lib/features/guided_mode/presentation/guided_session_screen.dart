@@ -9,6 +9,7 @@ import '../../../core/state/guide_session_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
+import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../../progress/guide_actions.dart';
 import 'guided_counter_slot.dart';
@@ -166,13 +167,13 @@ class _GuidedStepPage extends StatelessWidget {
                   await openLearning();
                 case 'pause':
                   await guide.pause();
-                  if (context.mounted) context.go(AppRoutes.guidedMode);
+                  if (context.mounted) context.goViaHome(AppRoutes.guidedMode);
                 case 'exit':
                   context.go(AppRoutes.home);
                 case 'reset':
                   if (await confirmGuideReset(context, ritual) &&
                       context.mounted) {
-                    context.go(AppRoutes.guidedMode);
+                    context.goViaHome(AppRoutes.guidedMode);
                   }
               }
             },

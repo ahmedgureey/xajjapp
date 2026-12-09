@@ -858,6 +858,17 @@ class ContentValidator {
 
   // ----------------------------------------- C06, C07, C08, C11, C14
 
+  /// Item kinds whose display texts are written per UI language.
+  static const Set<String> _localizedKinds = {
+    'guide',
+    'step',
+    'dua',
+    'ruling',
+    'mistake',
+    'guidance',
+    'illustration',
+  };
+
   void _review(ReviewedItem item) {
     final Review r = item.review;
     final String f = item.file, id = item.id;
@@ -950,6 +961,30 @@ class ContentValidator {
       );
     }
 
+    // C15 (Phase 19, BUG-004): records whose own texts are shown in every
+    // UI language (guides, steps, duas, rulings, mistakes, guidance topics,
+    // illustration captions)
+    // need one language approval per language before they are approved.
+    // isApproved checks only the sharia quorum, so without this an approved
+    // step could ship English or Arabic text no language reviewer read.
+    if (r.status == ReviewStatus.approved &&
+        _localizedKinds.contains(item.kind)) {
+      final List<String> missing = [
+        for (final String l in ContentLocales.all)
+          if (policy.languageApprovals(r, l) <
+              ContentPolicy.requiredLanguageApprovals)
+            l,
+      ];
+      if (missing.isNotEmpty) {
+        _add(
+          IssueCode.languageApproval,
+          f,
+          id,
+          'approved without a language approval for ${missing.join(', ')}',
+        );
+      }
+    }
+
     if (channel == PublicationChannel.prod &&
         r.status != ReviewStatus.approved) {
       _add(
@@ -997,6 +1032,19 @@ class ContentValidator {
           hero['ayahFrom'] != e.ayahStart ||
           hero['ayahTo'] != e.ayahEnd) {
         bad('surah/ayah differ from ${e.file}');
+      }
+      // Phase 19, BUG-015: the Home verse is read from home_hero.json, not
+      // through the publication policy, so the release gate never saw it.
+      // A production build may ship it only once the board has approved
+      // the linked Quran record. The screen itself is unchanged.
+      if (channel == PublicationChannel.prod && !policy.isApproved(e.review)) {
+        _add(
+          IssueCode.unapprovedInProduction,
+          ContentFiles.homeHero,
+          e.id,
+          'the Home verse is shown in production but its Quran record '
+          '${e.id} is not approved',
+        );
       }
     }
   }

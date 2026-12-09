@@ -36,7 +36,13 @@ class SearchHistoryController extends ChangeNotifier {
   Future<void> add(String query) async {
     String q = query.trim().replaceAll(RegExp(r'\s+'), ' ');
     if (q.isEmpty) return;
-    if (q.length > maxLength) q = q.substring(0, maxLength);
+    if (q.length > maxLength) {
+      // Never cut between the two halves of an emoji (Phase 19, BUG-012).
+      int end = maxLength;
+      final int last = q.codeUnitAt(end - 1);
+      if (last >= 0xD800 && last <= 0xDBFF) end--;
+      q = q.substring(0, end);
+    }
     final String low = q.toLowerCase();
     _recent = List.unmodifiable(
       [q, ..._recent.where((r) => r.toLowerCase() != low)].take(limit),

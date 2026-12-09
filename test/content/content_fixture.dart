@@ -33,6 +33,23 @@ Map<String, Object?> approved([int revision = 1]) => {
   'history': [for (int r = 1; r <= revision; r++) history(r)],
 };
 
+/// [approved] plus one language approval for every UI language (rule C15:
+/// guides, steps, duas, rulings, mistakes, guidance, illustrations).
+Map<String, Object?> approvedLocalized([int revision = 1]) => {
+  ...approved(revision),
+  'approvals': [
+    sharia('rev_a', revision),
+    sharia('rev_b', revision),
+    {
+      'reviewerId': 'rev_t',
+      'role': 'language',
+      'revision': revision,
+      'date': date,
+      'locales': ['so', 'en', 'ar'],
+    },
+  ],
+};
+
 Map<String, Object?> draft() => {
   'status': 'draft',
   'revision': 1,
@@ -101,7 +118,7 @@ Map<String, Object?> _guide(String ritual, List<Map<String, Object?>> steps) =>
               row: row == 'tawaf' ? null : tri('CMP $row'),
           },
         'steps': steps,
-        'review': approved(),
+        'review': approvedLocalized(),
       },
     });
 
@@ -116,7 +133,7 @@ Map<String, Object?> step(
   'rulingId': rulingId,
   'evidenceIds': evidenceIds,
   'instructions': <Object?>[],
-  'review': approved(),
+  'review': approvedLocalized(),
 };
 
 /// A complete, fully approved bundle: one Quran record, one hadith, one
@@ -154,6 +171,14 @@ Map<String, Object?> fixtureFiles() {
           'name': 'FIXTURE Language Reviewer',
           'roles': ['language'],
           'locales': ['so', 'en'],
+          'qualifications': 'fixture',
+          'active': true,
+        },
+        {
+          'id': 'rev_t',
+          'name': 'FIXTURE Language Reviewer (all)',
+          'roles': ['language'],
+          'locales': ['so', 'en', 'ar'],
           'qualifications': 'fixture',
           'active': true,
         },
@@ -247,7 +272,7 @@ Map<String, Object?> fixtureFiles() {
               'scholarlySourceIds': ['src_fiqh'],
             },
           ],
-          'review': approved(),
+          'review': approvedLocalized(),
         },
       ],
     }),

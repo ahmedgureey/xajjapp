@@ -12,6 +12,7 @@ import '../../../core/state/guide_session_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
+import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../counter_steps.dart';
 import 'counter_parts.dart';
@@ -26,7 +27,7 @@ import 'counter_parts.dart';
 ///
 /// Counting is only by the pilgrim's taps. Reaching 7 marks nothing in the
 /// guide; marking the step is a separate button.
-class CounterScreen extends StatelessWidget {
+class CounterScreen extends StatefulWidget {
   const CounterScreen({
     super.key,
     required this.type,
@@ -43,6 +44,29 @@ class CounterScreen extends StatelessWidget {
   final bool choose;
 
   String get screenId => type == CounterType.tawaf ? 'S19' : 'S20';
+
+  @override
+  State<CounterScreen> createState() => _CounterScreenState();
+}
+
+class _CounterScreenState extends State<CounterScreen> {
+  /// The default session, chosen once when the screen opens (Phase 19,
+  /// BUG-001). Choosing it again on every rebuild made the screen jump to
+  /// another step or to the chooser as soon as a count reached 7 or 0.
+  CounterRef? _defaultRef;
+
+  CounterType get type => widget.type;
+  String get screenId => widget.screenId;
+
+  @override
+  void didUpdateWidget(CounterScreen old) {
+    super.didUpdateWidget(old);
+    if (old.type != widget.type ||
+        old.ritual != widget.ritual ||
+        old.stepId != widget.stepId) {
+      _defaultRef = null;
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -67,9 +91,9 @@ class CounterScreen extends StatelessWidget {
   }
 
   CounterRef? _resolve(ContentSnapshot content, AppServices s) {
-    if (practice) return CounterRef.practice(type);
-    if (choose) return null;
-    final String? id = stepId;
+    if (widget.practice) return CounterRef.practice(type);
+    if (widget.choose) return null;
+    final String? id = widget.stepId;
     if (id != null) {
       final (String, GuideStep)? found = content.step(id);
       if (found != null && CounterSteps.typeOf(found.$2) == type) {
@@ -77,12 +101,12 @@ class CounterScreen extends StatelessWidget {
       }
       return null;
     }
-    return CounterSteps.defaultRef(
+    return _defaultRef ??= CounterSteps.defaultRef(
       content,
       s.guide,
       s.counters,
       type,
-      ritual: ritual,
+      ritual: widget.ritual,
     );
   }
 }
@@ -358,7 +382,7 @@ class _CounterPageState extends State<CounterPage> {
             label: l10n.counterBackToGuide,
             onPressed: () => context.canPop()
                 ? context.pop()
-                : context.go(AppRoutes.guided(ref.ritual!)),
+                : context.goViaHome(AppRoutes.guided(ref.ritual!)),
           ),
         ],
         SectionHeader(title: l10n.sectionIllustrations),

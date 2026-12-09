@@ -33,8 +33,15 @@ class SharedPreferencesStore implements PreferencesStore {
       SharedPreferencesStore(await SharedPreferences.getInstance());
 
   @override
-  Map<String, Object?>? readJson(String key) =>
-      decodeJsonObject(_prefs.getString(key));
+  Map<String, Object?>? readJson(String key) {
+    // A value of another type under our key reads as missing instead of
+    // throwing in bootstrap (Phase 19, BUG-010).
+    try {
+      return decodeJsonObject(_prefs.getString(key));
+    } on Object {
+      return null;
+    }
+  }
 
   @override
   Future<void> writeJson(String key, Map<String, Object?> value) =>

@@ -29,7 +29,15 @@ class ContentRepository {
   ContentSnapshot? loaded;
 
   /// Loads, parses and validates every file (once; later calls reuse it).
-  Future<ContentSnapshot> load() => _snapshot ??= _load();
+  /// A failed load is not cached (Phase 19, BUG-008), so Retry can try
+  /// again instead of keeping every content screen on its placeholder.
+  Future<ContentSnapshot> load() => _snapshot ??= _load().then(
+    (ContentSnapshot s) => s,
+    onError: (Object e, StackTrace st) {
+      _snapshot = null;
+      Error.throwWithStackTrace(e, st);
+    },
+  );
 
   Future<ContentSnapshot> _load() async {
     // Files are read in parallel (Phase 18); a failure stays per file.
@@ -241,6 +249,17 @@ class ContentSnapshot {
         for (final MapEntry<String, Translation> t in e.translations.entries)
           if (channel == PublicationChannel.dev ||
               !report.idsWithErrors.contains('${e.id}/${t.key}'))
+            t.key: t.value,
+      }, locale);
+
+  /// The translation of [d] to show in [locale], with the same production
+  /// rule as [translation]: a translation with a validation error is
+  /// skipped (Phase 19, BUG-007; duas used to bypass this check).
+  ResolvedTranslation? duaTranslation(Dua d, String locale) =>
+      policy.translationFor({
+        for (final MapEntry<String, Translation> t in d.translations.entries)
+          if (channel == PublicationChannel.dev ||
+              !report.idsWithErrors.contains('${d.id}/${t.key}'))
             t.key: t.value,
       }, locale);
 

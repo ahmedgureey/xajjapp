@@ -7,6 +7,7 @@ import '../../../core/state/guide_session_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
+import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
 
 /// S13c End of the guide (Phase 12). It lists any steps not marked as
@@ -66,7 +67,7 @@ class GuidedCompleteScreen extends StatelessWidget {
                       await guide.goTo(x.id);
                       await guide.resume();
                       if (context.mounted) {
-                        context.go(AppRoutes.guided(ritual));
+                        context.goViaHome(AppRoutes.guided(ritual));
                       }
                     },
                   ),

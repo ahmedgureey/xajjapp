@@ -308,4 +308,54 @@ void main() {
     quranRecord(f)['id'] = 'quran-2-1';
     expect(codes(validate(f)), contains(IssueCode.invalidValue));
   });
+
+  group('C15 language approval (Phase 19, BUG-004)', () {
+    test('an approved step without language approvals is an error', () {
+      final Map<String, Object?> f = fixtureFiles();
+      umrahStep(f)['review'] = approved();
+      expect(codes(validate(f)), contains(IssueCode.languageApproval));
+    });
+
+    test('one missing language is enough to block', () {
+      final Map<String, Object?> f = fixtureFiles();
+      final Map<String, Object?> review = approvedLocalized();
+      final List<Object?> approvals = list(review['approvals']);
+      obj(approvals.last)['locales'] = ['so', 'en'];
+      umrahStep(f)['review'] = review;
+      expect(codes(validate(f)), contains(IssueCode.languageApproval));
+    });
+
+    test('drafts are not checked', () {
+      final Map<String, Object?> f = fixtureFiles();
+      umrahStep(f)['review'] = draft();
+      expect(codes(validate(f)), isNot(contains(IssueCode.languageApproval)));
+    });
+  });
+
+  group('Home verse in production (Phase 19, BUG-015)', () {
+    bool flagged(ValidationReport r) => r.errors.any(
+      (i) =>
+          i.code == IssueCode.unapprovedInProduction &&
+          i.file == ContentFiles.homeHero,
+    );
+
+    test('blocked while its Quran record is not approved', () {
+      final Map<String, Object?> f = fixtureFiles();
+      quranRecord(f)['review'] = draft();
+      expect(flagged(validate(f, PublicationChannel.prod)), isTrue);
+    });
+
+    test('allowed once the record is approved', () {
+      expect(
+        flagged(validate(fixtureFiles(), PublicationChannel.prod)),
+        isFalse,
+      );
+    });
+
+    test('not reported in the dev channel', () {
+      final Map<String, Object?> f = fixtureFiles();
+      quranRecord(f)['review'] = draft();
+      expect(flagged(validate(f)), isFalse);
+    });
+  });
 }

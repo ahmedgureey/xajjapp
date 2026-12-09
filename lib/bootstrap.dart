@@ -27,9 +27,19 @@ Future<AppServices> bootstrap({
   final AudioController audio = AudioController(
     audioEngine ?? JustAudioEngine.new,
   );
-  // Settings hold the default speed, repeat and volume (Phase 16).
+  // Settings hold the default speed, repeat and volume (Phase 16). They
+  // are applied only when one of them changes (Phase 19, BUG-014): a
+  // theme or language change used to reset the speed chosen in the player.
+  (double, bool, double)? applied;
   void applyAudio() {
     final AppSettings s = settings.settings;
+    final (double, bool, double) now = (
+      s.audioSpeed,
+      s.audioRepeat,
+      s.audioVolume,
+    );
+    if (now == applied) return;
+    applied = now;
     audio.applyPreferences(
       speed: s.audioSpeed,
       repeat: s.audioRepeat,

@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/content/content_models.dart';
+import '../../../core/content/content_repository.dart';
+import '../../../core/content/content_types.dart';
 import '../../../core/state/app_scope.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
@@ -39,16 +41,26 @@ class StepDetailScreen extends StatelessWidget {
             ),
           );
         }
-        return _fallback(context);
+        return _fallback(context, content);
       },
     );
   }
 
-  Widget _fallback(BuildContext context) {
+  Widget _fallback(BuildContext context, ContentSnapshot content) {
     final AppLocalizations l10n = context.l10n;
     const List<String> steps = AppRoutes.umrahSteps;
     final int index = steps.indexOf(stepId);
     final bool known = index >= 0;
+    // An unknown or hidden step in production shows "not available"
+    // (Phase 19, BUG-006). It used to show the raw id as the title and the
+    // development sample links (sample reference, dua and topic).
+    if (!known && content.policy.channel == PublicationChannel.prod) {
+      return AppScrollPage(
+        screenId: 'S10',
+        title: l10n.sectionSteps,
+        children: [ContentUnavailable(bookmarkKey: 'step:$stepId')],
+      );
+    }
     final String title = known
         ? l10n.stepTitle(stepId)
         : l10n.screenStep(stepId);

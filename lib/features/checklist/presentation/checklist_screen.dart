@@ -70,6 +70,14 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
     final String locale = Localizations.localeOf(context).languageCode;
     final ({int done, int total}) n = c.countIn(catalog);
     final List<Widget> sections = [];
+    // A custom item whose category is no longer in the catalog (content
+    // update or damaged data) is shown in the first category, so it can
+    // still be seen, edited and deleted (Phase 19, BUG-005). It used to be
+    // hidden while still counted in the total.
+    final Set<String> known = {for (final c in catalog.categories) c.id};
+    final String? firstCategory = catalog.categories.firstOrNull?.id;
+    String categoryOf(CustomChecklistItem i) =>
+        known.contains(i.category) ? i.category : (firstCategory ?? i.category);
     for (final ChecklistCategory cat in catalog.categories) {
       if (_filter != null && _filter != cat.id) continue;
       final List<Widget> rows = [
@@ -84,7 +92,7 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
               onToggle: () => c.toggle(i.id),
             ),
         for (final CustomChecklistItem i in c.custom)
-          if (i.category == cat.id && !(c.hideCompleted && i.checked))
+          if (categoryOf(i) == cat.id && !(c.hideCompleted && i.checked))
             _ItemRow(
               id: i.id,
               title: i.text,

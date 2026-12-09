@@ -10,6 +10,7 @@ import '../../../core/state/guide_session_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
+import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../../counters/counter_steps.dart';
 
@@ -346,7 +347,7 @@ class _LearningModeNote extends StatelessWidget {
             icon: AppIcons.guided,
             onPressed: () async {
               await guide.resume();
-              if (context.mounted) context.go(AppRoutes.guided(ritual));
+              if (context.mounted) context.goViaHome(AppRoutes.guided(ritual));
             },
           ),
           const SizedBox(height: AppSpacing.sm),

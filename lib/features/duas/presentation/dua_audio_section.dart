@@ -98,7 +98,21 @@ class DuaAudioSection extends StatelessWidget {
       listenable: audio,
       builder: (context, _) {
         final bool mine = audio.isFor(dua.id);
-        final AudioStatus status = mine ? audio.status : AudioStatus.loading;
+        // Another page may have loaded its own recording while this one
+        // was covered (Phase 19, BUG-013). This page is then idle, not
+        // "loading", and its first tap loads its recording again.
+        final AudioStatus status = mine ? audio.status : AudioStatus.idle;
+        Future<void> reopenThen(Future<void> Function() action) async {
+          if (!audio.isFor(dua.id) && record.path != null) {
+            await audio.open(
+              dua.id,
+              record.path!,
+              knownDuration: record.duration,
+            );
+          }
+          await action();
+        }
+
         final String? reciter = record.reciter.pick(locale);
         return AppSurface(
           key: const ValueKey('dua-audio'),
@@ -136,7 +150,7 @@ class DuaAudioSection extends StatelessWidget {
                       : (record.duration ?? Duration.zero),
                   isPlaying: mine && audio.isPlaying,
                   speed: audio.speed,
-                  onPlayPause: audio.togglePlay,
+                  onPlayPause: () => reopenThen(audio.togglePlay),
                   onSeek: audio.seek,
                   onSpeedTap: audio.cycleSpeed,
                   onPrevious: onPrevious,
@@ -148,7 +162,7 @@ class DuaAudioSection extends StatelessWidget {
                   children: [
                     TextButton.icon(
                       key: const ValueKey('dua-audio-restart'),
-                      onPressed: audio.restart,
+                      onPressed: () => reopenThen(audio.restart),
                       icon: const Icon(Icons.replay),
                       label: Text(l10n.audioRestart),
                     ),

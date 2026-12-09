@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../constants/app_locales.dart';
 import '../constants/storage_keys.dart';
 import '../storage/preferences_store.dart';
+import 'safe_storage.dart';
 
 /// Text size chosen in Settings. It multiplies the system text scale, so
 /// the phone's own accessibility size is always kept.
@@ -229,6 +230,8 @@ class SettingsController extends ChangeNotifier {
     _settings = next;
     notifyListeners();
     if (_readOnly) return;
-    await _store.writeJson(StorageKeys.settings, next.toJson());
+    // A storage failure keeps the in-memory value and never throws into
+    // the UI (Phase 19, BUG-009: onboarding used to stop on a failed write).
+    await safeWrite(_store, StorageKeys.settings, next.toJson());
   }
 }

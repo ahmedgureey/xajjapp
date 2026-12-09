@@ -167,7 +167,11 @@ class ChecklistController extends ChangeNotifier {
       final Object? c = json['checked'];
       if (c is List) _checked.addAll(c.whereType<String>());
       final Set<String> ids = {};
-      for (final Object? raw in (json['custom'] as List?) ?? const []) {
+      // A damaged value of the wrong type is ignored, never cast: a cast
+      // here used to throw in bootstrap and stop the app at the splash
+      // (Phase 19, BUG-002).
+      final Object? cu = json['custom'];
+      for (final Object? raw in cu is List ? cu : const <Object?>[]) {
         final CustomChecklistItem? i = CustomChecklistItem.fromJson(raw);
         if (i != null && ids.add(i.id)) _custom.add(i);
       }

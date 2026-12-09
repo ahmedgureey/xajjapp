@@ -24,7 +24,8 @@ class DuaDetailScreen extends StatelessWidget {
 
   final String duaId;
 
-  static final RegExp _sample = RegExp(r'^[a-z_]+_sample_(\d+)$');
+  // At most 6 digits, so int.parse can never overflow (Phase 19, BUG-011).
+  static final RegExp _sample = RegExp(r'^[a-z_]+_sample_(\d{1,6})$');
 
   @override
   Widget build(BuildContext context) {
@@ -82,10 +83,7 @@ class _DuaPage extends StatelessWidget {
     final String locale = Localizations.localeOf(context).languageCode;
     final BookmarksController bookmarks = AppScope.of(context).bookmarks;
     final String title = dua.title.pick(locale) ?? dua.id;
-    final ResolvedTranslation? tr = content.policy.translationFor(
-      dua.translations,
-      locale,
-    );
+    final ResolvedTranslation? tr = content.duaTranslation(dua, locale);
     final String? when = dua.context.pick(locale);
     final List<Evidence> evidence = [
       for (final String id in dua.evidenceIds) ?content.evidence(id),
