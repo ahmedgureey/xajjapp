@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -28,7 +30,13 @@ class _SplashScreenState extends State<SplashScreen> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
-      final bool onboarded = AppScope.of(context).settings.onboarded;
+      final AppServices services = AppScope.of(context);
+      // Deferred until the first frame is drawn (Phase 18): warm the Home
+      // artwork and start loading the content in the background, so the
+      // first guide or search opens without a loading frame.
+      AssetSvgIcon.precacheHome(context);
+      unawaited(services.content.load());
+      final bool onboarded = services.settings.onboarded;
       context.go(onboarded ? AppRoutes.home : AppRoutes.onboardingLanguage);
     });
   }

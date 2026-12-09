@@ -184,6 +184,12 @@ class GuideStepPage extends StatelessWidget {
             ),
           ],
         ],
+        // Warnings sit right after the instructions (Phase 18), not at the
+        // end of the page, so they are seen before the long sections.
+        if (warnings.isNotEmpty) ...[
+          SectionHeader(title: l10n.sectionWarnings),
+          for (final String w in warnings) _Warning(text: w),
+        ],
         if (illustrations.length > 1) ...[
           SectionHeader(title: l10n.sectionIllustrations),
           IllustrationGrid(
@@ -258,10 +264,6 @@ class GuideStepPage extends StatelessWidget {
             ),
             const ListGap(),
           ],
-        if (warnings.isNotEmpty) ...[
-          SectionHeader(title: l10n.sectionWarnings),
-          for (final String w in warnings) _Warning(text: w),
-        ],
         const SizedBox(height: AppSpacing.lg),
         _LearningModeNote(ritual: ritual, stepId: step.id),
         Row(

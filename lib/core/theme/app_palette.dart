@@ -102,6 +102,13 @@ class AppPalette extends ThemeExtension<AppPalette> {
 
   bool get isDark => brightness == Brightness.dark;
 
+  /// Text and icons on a [success] fill (Phase 18: white failed on the
+  /// light dark-mode green).
+  Color get onSuccess => isDark ? background : onPrimary;
+
+  /// Text and icons on an [error] fill.
+  Color get onError => isDark ? background : onPrimary;
+
   static const AppPalette light = AppPalette(
     brightness: Brightness.light,
     background: AppColors.cream50,

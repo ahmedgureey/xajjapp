@@ -260,7 +260,10 @@ class SaiPassageList extends StatelessWidget {
               : ''}',
         ),
         constraints: const BoxConstraints(minWidth: 40, minHeight: 52),
-        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
+        padding: const EdgeInsets.symmetric(
+          horizontal: AppSpacing.xxs,
+          vertical: AppSpacing.xxs,
+        ),
         decoration: BoxDecoration(
           color: done ? p.success : p.surface,
           borderRadius: AppRadius.smAll,
@@ -276,14 +279,14 @@ class SaiPassageList extends StatelessWidget {
             Text(
               '$n',
               style: Theme.of(context).textTheme.labelLarge!
-                  .copyWith(color: done ? p.onPrimary : p.textPrimary),
+                  .copyWith(color: done ? p.onSuccess : p.textPrimary),
             ),
             Icon(
               from == SaiPlace.safa
                   ? Icons.arrow_forward_rounded
                   : Icons.arrow_back_rounded,
               size: 18,
-              color: done ? p.onPrimary : p.textSecondary,
+              color: done ? p.onSuccess : p.textSecondary,
             ),
           ],
         ),

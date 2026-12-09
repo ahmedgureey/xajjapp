@@ -18,6 +18,34 @@ class AssetSvgIcon extends StatelessWidget {
 
   /// File name without extension, e.g. `duas`.
   final String name;
+
+  /// Icons on the Home screen (feature grid, modes, continue cards).
+  static const List<String> homeIcons = [
+    'duas',
+    'tawaf_counter',
+    'sai_counter',
+    'checklist',
+    'progress',
+    'tools',
+    'guide',
+    'miqat',
+  ];
+
+  /// Starts decoding the Home icons and the Xaj / Cumro scenes into the
+  /// flutter_svg cache (Phase 18), so Home draws them in its first frame
+  /// instead of popping them in a few frames later. Not awaited: it runs
+  /// while the splash frame is on screen. The cache key includes the
+  /// colour, so this uses the same palette colour as [build].
+  static void precacheHome(BuildContext context) {
+    final SvgTheme theme = SvgTheme(currentColor: context.palette.featureIcon);
+    for (final String n in homeIcons) {
+      SvgAssetLoader(AssetPaths.homeIcon(n), theme: theme).loadBytes(context);
+    }
+    for (final String scene in const ['hajj_scene', 'umrah_scene']) {
+      SvgAssetLoader(AssetPaths.homeImage(scene)).loadBytes(context);
+    }
+  }
+
   final double size;
   final Color? color;
 

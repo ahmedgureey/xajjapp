@@ -101,6 +101,7 @@ class HomeScreen extends StatelessWidget {
                           label: l10n.homeCardHajj,
                           hint: l10n.homeCardHajjHint,
                           scene: 'hajj_scene',
+                          gold: false,
                           onTap: () => context.push(AppRoutes.hajj),
                         ),
                       ),
@@ -111,6 +112,7 @@ class HomeScreen extends StatelessWidget {
                           label: l10n.homeCardUmrah,
                           hint: l10n.homeCardUmrahHint,
                           scene: 'umrah_scene',
+                          gold: true,
                           onTap: () => context.push(AppRoutes.umrah),
                         ),
                       ),
@@ -263,8 +265,11 @@ class _ContinueSection extends StatelessWidget {
   }
 }
 
-/// Big image card for Xaj / Cumro: original illustration (bundled SVG,
-/// not a photo) with the label on a dark gradient for contrast.
+/// Big card for Xaj / Cumro (Phase 18 refinement): the original
+/// illustration (bundled SVG, not a photo) fully visible on top, the label
+/// on a solid band below: green for Xaj, gold for Cumro, as in the design
+/// reference. No gradient over the artwork, so the Kaaba and Arafat stay
+/// visible, and the text contrast comes from tested palette pairs.
 ///
 /// The picture is never mirrored in Arabic: the Umrah scene shows the
 /// counter-clockwise direction of Tawaf.
@@ -274,79 +279,73 @@ class _RitualCard extends StatelessWidget {
     required this.label,
     required this.hint,
     required this.scene,
+    required this.gold,
     required this.onTap,
   });
 
   final String label;
   final String hint;
   final String scene;
+  final bool gold;
   final VoidCallback onTap;
+
+  /// Height of the artwork band at 100% text (the label band grows).
+  static const double artHeight = 112;
 
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
     final TextTheme t = Theme.of(context).textTheme;
-    final bool strongScrim =
-        MediaQuery.highContrastOf(context) ||
-        (AppScope.maybeOf(context)?.settings.highContrast ?? false);
+    final Color band = gold ? p.goldContainer : p.primary;
+    final Color fg = gold ? p.onGoldContainer : p.onPrimary;
     return Semantics(
       button: true,
       label: label,
       hint: hint,
       excludeSemantics: true,
       child: Material(
-        color: p.scrim,
+        color: band,
         borderRadius: AppRadius.xlAll,
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: onTap,
-          child: Stack(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Positioned.fill(
+              SizedBox(
+                height: artHeight,
                 child: SvgPicture.asset(
                   AssetPaths.homeImage(scene),
                   fit: BoxFit.cover,
-                  alignment: Alignment.topCenter,
+                  // The subject (Kaaba, Jabal al-Rahmah) is in the lower
+                  // part of each scene.
+                  alignment: Alignment.bottomCenter,
+                  excludeFromSemantics: true,
                 ),
               ),
-              Positioned.fill(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      begin: Alignment.topCenter,
-                      end: Alignment.bottomCenter,
-                      // A light veil over the whole picture keeps the
-                      // white title readable (WCAG 3:1 for large text);
-                      // stronger in high contrast (Phase 16 audit).
-                      stops: const [0.0, 0.85],
-                      colors: [
-                        p.scrim.withValues(alpha: strongScrim ? 0.5 : 0.3),
-                        p.scrim.withValues(alpha: 0.92),
-                      ],
-                    ),
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(
+                    AppSpacing.md,
+                    AppSpacing.sm,
+                    AppSpacing.md,
+                    AppSpacing.md,
                   ),
-                ),
-              ),
-              Container(
-                constraints: const BoxConstraints(minHeight: 176),
-                alignment: AlignmentDirectional.bottomStart,
-                padding: const EdgeInsets.all(AppSpacing.md),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      label,
-                      style: t.headlineSmall!.copyWith(
-                        color: p.onPrimary,
-                        fontWeight: FontWeight.w700,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        label,
+                        style: t.headlineSmall!.copyWith(
+                          color: fg,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
-                    ),
-                    Text(
-                      hint,
-                      style: t.bodyMedium!.copyWith(color: p.onPrimary),
-                    ),
-                  ],
+                      const SizedBox(height: AppSpacing.xxs),
+                      Text(hint, style: t.bodyMedium!.copyWith(color: fg)),
+                    ],
+                  ),
                 ),
               ),
             ],
@@ -362,15 +361,32 @@ class _RitualCard extends StatelessWidget {
 ///
 /// The verse text is loaded from `assets/data/home_hero.json`, unchanged,
 /// so no Quranic text is typed in code. It is always laid out RTL.
-class _HomeHeader extends StatelessWidget {
+class _HomeHeader extends StatefulWidget {
   const _HomeHeader();
+
+  @override
+  State<_HomeHeader> createState() => _HomeHeaderState();
+}
+
+class _HomeHeaderState extends State<_HomeHeader> {
+  // Created once (Phase 18). A new future on every rebuild made the
+  // FutureBuilder show its placeholder for a frame after each theme,
+  // language or text-size change: a visible layout shift.
+  Future<Map<String, Object?>>? _verse;
+  Map<String, Object?>? _data;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _verse ??= AppScope.of(context).jsonLoader
+        .loadObject(AssetPaths.homeHero)
+        .then((v) => _data = v);
+  }
 
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
     final TextTheme t = Theme.of(context).textTheme;
-    final Future<Map<String, Object?>> verse = AppScope.of(context).jsonLoader
-        .loadObject(AssetPaths.homeHero);
 
     return Container(
       key: const ValueKey('home-header'),
@@ -400,7 +416,8 @@ class _HomeHeader extends StatelessWidget {
           ),
           const SizedBox(height: AppSpacing.sm),
           FutureBuilder<Map<String, Object?>>(
-            future: verse,
+            future: _verse,
+            initialData: _data,
             builder: (context, snapshot) {
               final Map<String, Object?>? data = snapshot.data;
               final Object? text = data?['textAr'];
@@ -431,11 +448,13 @@ class _HomeHeader extends StatelessWidget {
                           reference,
                           textAlign: TextAlign.center,
                           locale: const Locale('ar'),
-                          style: AppTypography.arabic(
-                            size: 20,
-                            weight: FontWeight.w700,
+                          // A citation, not Quran text: the UI Arabic font
+                          // (Phase 18; Amiri Bold was bundled only for this).
+                          style: t.titleMedium!.copyWith(
                             color: p.gold,
-                          ).copyWith(height: 1.4),
+                            fontWeight: FontWeight.w700,
+                            height: 1.4,
+                          ),
                         ),
                       ],
                     ],

@@ -32,10 +32,20 @@ class FeatureTile extends StatelessWidget {
     required this.item,
     this.horizontal = false,
     this.width,
+    this.labelScale,
   });
 
   /// Tile width set by [FeatureGrid]; lets long words shrink to fit.
   final double? width;
+
+  /// One label scale for the whole grid (Phase 18: tiles used to shrink
+  /// long labels each on its own, so label sizes differed between tiles).
+  final double? labelScale;
+
+  /// Label style of a vertical tile.
+  static TextStyle labelStyle(BuildContext context) =>
+      Theme.of(context).textTheme.labelMedium!
+          .copyWith(color: context.palette.textPrimary, height: 1.25);
 
   final FeatureItem item;
   final bool horizontal;
@@ -59,8 +69,7 @@ class FeatureTile extends StatelessWidget {
             Icon(item.icon, size: AppSizes.iconLg, color: p.featureIcon),
       ),
     );
-    final TextStyle style = Theme.of(context).textTheme.labelMedium!
-        .copyWith(color: p.textPrimary, height: 1.25);
+    final TextStyle style = labelStyle(context);
     final Widget label = horizontal
         ? Text(item.label, textAlign: TextAlign.start, style: style)
         : WordSafeText(
@@ -68,6 +77,7 @@ class FeatureTile extends StatelessWidget {
             style: style,
             textAlign: TextAlign.center,
             maxWidth: width == null ? null : width! - 2 * AppSpacing.xs,
+            factor: labelScale,
           );
 
     return AppSurface(
@@ -120,6 +130,20 @@ class FeatureGrid extends StatelessWidget {
             .floor()
             .clamp(1, 4);
         final double tileWidth = (width - gap * (columns - 1)) / columns;
+        // The smallest scale any label needs, used by every tile.
+        final TextStyle style = FeatureTile.labelStyle(context);
+        double labelScale = 1;
+        if (columns > 1) {
+          for (final FeatureItem item in items) {
+            final double f = WordSafeText.fitFactor(
+              context,
+              item.label,
+              style,
+              tileWidth - 2 * AppSpacing.xs,
+            );
+            if (f < labelScale) labelScale = f;
+          }
+        }
         final List<Widget> rows = [];
         for (int i = 0; i < items.length; i += columns) {
           final List<FeatureItem> row = items.sublist(
@@ -143,6 +167,7 @@ class FeatureGrid extends StatelessWidget {
                                 item: row[j],
                                 horizontal: columns == 1,
                                 width: tileWidth,
+                                labelScale: labelScale,
                               )
                             : const SizedBox.shrink(),
                       ),
@@ -170,6 +195,7 @@ class WordSafeText extends StatelessWidget {
     this.textAlign,
     this.maxWidth,
     this.minScale = 0.75,
+    this.factor,
   });
 
   /// Space for the text. Given by the parent instead of measured, so the
@@ -181,28 +207,43 @@ class WordSafeText extends StatelessWidget {
   final TextAlign? textAlign;
   final double minScale;
 
-  @override
-  Widget build(BuildContext context) {
+  /// Fixed scale, set by [FeatureGrid] so every tile uses one size.
+  final double? factor;
+
+  /// Scale (minScale…1) at which the longest word of [text] fits
+  /// [available].
+  static double fitFactor(
+    BuildContext context,
+    String text,
+    TextStyle style,
+    double available, {
+    double minScale = 0.75,
+  }) {
+    if (available <= 0) return 1;
     final TextScaler scaler = MediaQuery.textScalerOf(context);
     final TextDirection direction = Directionality.of(context);
-    double factor = 1;
-    final double? available = maxWidth;
-    if (available != null && available > 0) {
-      double widest = 0;
-      for (final String word in text.split(RegExp(r'\s+'))) {
-        final TextPainter painter = TextPainter(
-          text: TextSpan(text: word, style: style),
-          textDirection: direction,
-          textScaler: scaler,
-          maxLines: 1,
-        )..layout();
-        if (painter.width > widest) widest = painter.width;
-        painter.dispose();
-      }
-      if (widest > available) {
-        factor = (available / widest).clamp(minScale, 1.0);
-      }
+    double widest = 0;
+    for (final String word in text.split(RegExp(r'\s+'))) {
+      final TextPainter painter = TextPainter(
+        text: TextSpan(text: word, style: style),
+        textDirection: direction,
+        textScaler: scaler,
+        maxLines: 1,
+      )..layout();
+      if (painter.width > widest) widest = painter.width;
+      painter.dispose();
     }
+    return widest > available ? (available / widest).clamp(minScale, 1.0) : 1;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final double? available = maxWidth;
+    final double factor =
+        this.factor ??
+        (available == null
+            ? 1
+            : fitFactor(context, text, style, available, minScale: minScale));
     return Text(
       text,
       textAlign: textAlign,

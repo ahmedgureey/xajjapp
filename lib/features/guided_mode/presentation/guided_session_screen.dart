@@ -307,7 +307,7 @@ class _GuidedStepPage extends StatelessWidget {
                 type: MaterialType.transparency,
                 child: InkWell(
                   key: ValueKey('guided-dua-${d.id}'),
-                  borderRadius: BorderRadius.circular(AppRadius.lg),
+                  borderRadius: AppRadius.lgAll,
                   onTap: () => context.push(AppRoutes.dua(d.id)),
                   child: AppSurface(
                     padding: const EdgeInsets.all(AppSpacing.md),
@@ -515,6 +515,7 @@ class _GuidedBar extends StatelessWidget {
                           style: FilledButton.styleFrom(
                             minimumSize: big,
                             backgroundColor: p.success,
+                            foregroundColor: p.onSuccess,
                           ),
                           onPressed: onToggle,
                           icon: const Icon(AppIcons.checkCircle),

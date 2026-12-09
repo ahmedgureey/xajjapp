@@ -222,7 +222,7 @@ class _Marker extends StatelessWidget {
           child: Icon(
             ok ? AppIcons.correct : AppIcons.wrong,
             size: 16,
-            color: Colors.white,
+            color: ok ? p.onSuccess : p.onError,
           ),
         ),
       );
@@ -238,10 +238,10 @@ class _Marker extends StatelessWidget {
       ),
       child: Text(
         legend.marker ?? '',
-        style: TextStyle(
-          fontSize: 12,
+        style: Theme.of(context).textTheme.labelSmall!.copyWith(
           fontWeight: FontWeight.w700,
           color: p.goldText,
+          height: 1,
         ),
       ),
     );

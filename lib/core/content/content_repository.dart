@@ -32,14 +32,20 @@ class ContentRepository {
   Future<ContentSnapshot> load() => _snapshot ??= _load();
 
   Future<ContentSnapshot> _load() async {
-    final Map<String, Object?> files = {};
-    for (final String name in [...ContentFiles.all, ContentFiles.homeHero]) {
-      try {
-        files[name] = await _loader.loadObject(ContentFiles.path(name));
-      } catch (e) {
-        files[name] = ContentLoadFailure('could not load: $e');
-      }
-    }
+    // Files are read in parallel (Phase 18); a failure stays per file.
+    final List<String> names = [...ContentFiles.all, ContentFiles.homeHero];
+    final List<Object?> results = await Future.wait([
+      for (final String name in names)
+        _loader
+            .loadObject(ContentFiles.path(name))
+            .then<Object?>(
+              (v) => v,
+              onError: (Object e) => ContentLoadFailure('could not load: $e'),
+            ),
+    ]);
+    final Map<String, Object?> files = {
+      for (int i = 0; i < names.length; i++) names[i]: results[i],
+    };
     return loaded = ContentSnapshot.build(ContentBundle.parse(files), channel);
   }
 }

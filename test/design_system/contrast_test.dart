@@ -35,6 +35,8 @@ void main() {
       'navUnselected on surface': (p.navUnselected, p.surface, 4.5),
       'onGold icon on gold (large)': (p.onGold, p.gold, 3.0),
       'success icon on surface': (p.success, p.surface, 3.0),
+      'onSuccess text on success': (p.onSuccess, p.success, 4.5),
+      'onError icon on error': (p.onError, p.error, 3.0),
       'white text on artwork scrim': (const Color(0xFFFFFFFF), p.scrim, 4.5),
       'accent on artwork scrim': (p.gold, p.scrim, 4.5),
       'featureIcon on surface': (p.featureIcon, p.surface, 3.0),

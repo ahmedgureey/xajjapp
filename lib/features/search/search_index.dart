@@ -101,6 +101,11 @@ class SearchDoc {
   late final String _body;
   late final Set<String> _bodyWords;
 
+  // Sorted copies for prefix lookups by binary search (Phase 18): the
+  // linear "any word starts with" scan was the slowest part of a query.
+  late final List<String> _titleSorted = _titleWords.toList()..sort();
+  late final List<String> _bodySorted = _bodyWords.toList()..sort();
+
   String get id => key.substring(key.indexOf(':') + 1);
 }
 
@@ -375,12 +380,27 @@ class SearchIndex {
     return hits;
   }
 
+  /// Whether a word in [sorted] starts with [prefix] (binary search for
+  /// the first word not less than [prefix]).
+  static bool _hasPrefix(List<String> sorted, String prefix) {
+    int lo = 0, hi = sorted.length;
+    while (lo < hi) {
+      final int mid = (lo + hi) >> 1;
+      if (sorted[mid].compareTo(prefix) < 0) {
+        lo = mid + 1;
+      } else {
+        hi = mid;
+      }
+    }
+    return lo < sorted.length && sorted[lo].startsWith(prefix);
+  }
+
   static double _score(SearchDoc d, String term) {
     if (d._titleWords.contains(term)) return 100;
-    if (d._titleWords.any((w) => w.startsWith(term))) return 60;
+    if (_hasPrefix(d._titleSorted, term)) return 60;
     if (term.length >= 4 && d._titles.any((t) => t.contains(term))) return 30;
     if (d._bodyWords.contains(term)) return 20;
-    if (d._bodyWords.any((w) => w.startsWith(term))) return 10;
+    if (_hasPrefix(d._bodySorted, term)) return 10;
     if (term.length >= 4 && d._body.contains(term)) return 5;
     return 0;
   }

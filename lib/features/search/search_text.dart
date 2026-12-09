@@ -55,46 +55,107 @@ abstract final class SearchText {
 
   /// Apostrophes and ayn/hamza signs in transliteration (Sa'i, Tamattu').
   static const String _dropped = "'’‘`ʿʾ";
-  static const String _vowels = 'aeiou';
+
+  // Code-unit lookups built once (Phase 18): the loop below runs over
+  // every character of the content when the search index is built, so it
+  // avoids creating a String per character.
+  static final Set<int> _droppedUnits = _dropped.codeUnits.toSet();
+  static final Map<int, String> _latinUnits = {
+    for (final MapEntry<String, String> e in _latin.entries)
+      e.key.codeUnitAt(0): e.value,
+  };
+  static const int _a = 0x61, _e = 0x65, _i = 0x69, _o = 0x6F, _u = 0x75;
+  static bool _isVowel(int u) =>
+      u == _a || u == _e || u == _i || u == _o || u == _u;
 
   /// Lower case; Latin accents removed; apostrophes removed; doubled Latin
   /// vowels written once (Dawaaf = Dawaf); Arabic diacritics, tatweel and
   /// Quranic marks removed; alef, yeh, teh marbuta, hamza seats unified.
-  static NormalizedText map(String s) {
+  static NormalizedText map(String s) => _map(s, true);
+
+  static NormalizedText _map(String s, bool withOrigins) {
     final StringBuffer out = StringBuffer();
     final List<int> origins = [];
     int last = -1;
+    void emit(int u, int i) {
+      if (_isVowel(u) && u == last) return;
+      out.writeCharCode(u);
+      if (withOrigins) origins.add(i);
+      last = u;
+    }
+
     for (int i = 0; i < s.length; i++) {
       final int c = s.codeUnitAt(i);
-      if (_isArabicMark(c)) continue;
-      final String ch = String.fromCharCode(c);
-      if (_dropped.contains(ch)) continue;
-      String n;
+      if (_isArabicMark(c) || _droppedUnits.contains(c)) continue;
       if (_arabic[c] case final int a) {
-        n = String.fromCharCode(a);
+        emit(a, i);
+      } else if (c < 0x80) {
+        // ASCII fast path: A–Z to lower case, "-" to a space.
+        emit(
+          c >= 0x41 && c <= 0x5A
+              ? c + 0x20
+              : c == 0x2D
+              ? 0x20
+              : c,
+          i,
+        );
       } else {
-        final String lower = ch.toLowerCase();
-        n = _latin[lower] ?? (ch == '-' ? ' ' : lower);
-      }
-      for (final int u in n.codeUnits) {
-        if (_vowels.contains(String.fromCharCode(u)) && u == last) continue;
-        out.writeCharCode(u);
-        origins.add(i);
-        last = u;
+        final String lower = String.fromCharCode(c).toLowerCase();
+        final String n = _latinUnits[lower.codeUnitAt(0)] ?? lower;
+        for (final int u in n.codeUnits) {
+          emit(u, i);
+        }
       }
     }
     return NormalizedText(out.toString(), origins, s.length);
   }
 
-  static String normalize(String s) => map(s).text;
+  /// [map] without the origin table (used to build the index).
+  static String normalize(String s) => _map(s, false).text;
 
-  static final RegExp _separators = RegExp(r'[^\p{L}\p{N}]+', unicode: true);
+  static final RegExp _wordChar = RegExp(r'[\p{L}\p{N}]', unicode: true);
+  static final Map<int, bool> _wordCache = {};
 
-  /// Words of an already normalized text.
-  static List<String> words(String normalized) => [
-    for (final String w in normalized.split(_separators))
-      if (w.isNotEmpty) w,
-  ];
+  /// Whether code point [c] is a letter or a digit (\p{L} or \p{N}).
+  /// ASCII is decided inline; other code points once, then cached.
+  static bool _isWordRune(int c) {
+    if (c < 0x80) {
+      return (c >= 0x30 && c <= 0x39) ||
+          (c >= 0x41 && c <= 0x5A) ||
+          (c >= 0x61 && c <= 0x7A);
+    }
+    return _wordCache[c] ??= _wordChar.hasMatch(String.fromCharCode(c));
+  }
+
+  /// Words of an already normalized text: maximal runs of letters and
+  /// digits. A manual scan (Phase 18) replaces a Unicode RegExp split that
+  /// took most of the search index build time; the result is the same
+  /// (test/features/search_words_test.dart).
+  static List<String> words(String normalized) {
+    final List<String> out = [];
+    int start = -1;
+    int i = 0;
+    while (i < normalized.length) {
+      int c = normalized.codeUnitAt(i);
+      int width = 1;
+      if (c >= 0xD800 && c <= 0xDBFF && i + 1 < normalized.length) {
+        final int lo = normalized.codeUnitAt(i + 1);
+        if (lo >= 0xDC00 && lo <= 0xDFFF) {
+          c = 0x10000 + ((c - 0xD800) << 10) + (lo - 0xDC00);
+          width = 2;
+        }
+      }
+      if (_isWordRune(c)) {
+        if (start < 0) start = i;
+      } else if (start >= 0) {
+        out.add(normalized.substring(start, i));
+        start = -1;
+      }
+      i += width;
+    }
+    if (start >= 0) out.add(normalized.substring(start));
+    return out;
+  }
 
   /// [word] and its base form: for Arabic without a leading article
   /// (ال، وال، بال، فال، كال، لل), so الطواف also matches طواف; for Somali
@@ -108,7 +169,7 @@ abstract final class SearchText {
         return;
       }
     }
-    if (word.length >= 6 && _latinWord.hasMatch(word)) {
+    if (word.length >= 6 && _isLatinWord(word)) {
       for (final String e in const ['ka', 'ga', 'ta', 'da', 'ha', 'ku', 'gu']) {
         if (word.endsWith(e)) {
           yield word.substring(0, word.length - 2);
@@ -122,5 +183,12 @@ abstract final class SearchText {
   static String base(String normalized) =>
       words(normalized).map((w) => variants(w).last).join(' ');
 
-  static final RegExp _latinWord = RegExp(r'^[a-z]+$');
+  /// Only a–z (was a RegExp; a code-unit check is cheaper per word).
+  static bool _isLatinWord(String w) {
+    for (int i = 0; i < w.length; i++) {
+      final int c = w.codeUnitAt(i);
+      if (c < 0x61 || c > 0x7A) return false;
+    }
+    return w.isNotEmpty;
+  }
 }
