@@ -1,15 +1,22 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+import 'core/audio/audio_controller.dart';
+import 'core/audio/audio_engine.dart';
 import 'core/content/content_repository.dart';
 import 'core/data/asset_json_loader.dart';
 import 'core/state/app_scope.dart';
+import 'core/state/bookmarks_controller.dart';
 import 'core/state/settings_controller.dart';
 import 'core/storage/preferences_store.dart';
 
 /// Creates app services before the first frame, so the stored language
 /// and theme are applied immediately (no flash of the wrong locale).
-Future<AppServices> bootstrap({PreferencesStore? store}) async {
+/// [audioEngine] replaces the `just_audio` backend (tests).
+Future<AppServices> bootstrap({
+  PreferencesStore? store,
+  AudioEngine Function()? audioEngine,
+}) async {
   _registerFontLicenses();
   final PreferencesStore prefs = store ?? await SharedPreferencesStore.create();
   final SettingsController settings = SettingsController(prefs)..load();
@@ -19,6 +26,8 @@ Future<AppServices> bootstrap({PreferencesStore? store}) async {
     jsonLoader: loader,
     store: prefs,
     content: ContentRepository(loader),
+    bookmarks: BookmarksController(prefs)..load(),
+    audio: AudioController(audioEngine ?? JustAudioEngine.new),
   );
 }
 

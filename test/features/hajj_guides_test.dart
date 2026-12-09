@@ -74,7 +74,8 @@ void main() {
       expect(_key('step-day-location'), findsOneWidget);
       for (final String k in [
         'step-actions',
-        'step-duas-pending',
+        // Phase 11: takbir with each pebble (dua_tashreeq).
+        'step-dua-dua_tashreeq',
         'step-ruling',
         'evidence-h:muslim:1218',
         'step-order-note',
@@ -123,6 +124,8 @@ void main() {
       expect(_screen('S17'), findsOneWidget);
       expect(_key('draft-content'), findsOneWidget);
       expect(_key('dua-arabic'), findsOneWidget);
+      // Phase 11: the evidence is behind an expandable header.
+      await _tap(tester, 'dua-evidence');
       await _reveal(tester, _key('evidence-q:2:125'));
       await _reveal(tester, _key('evidence-h:muslim:1218'));
     });

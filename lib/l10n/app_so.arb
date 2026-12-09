@@ -633,7 +633,7 @@
   "@duaCategoriesSection": {
     "description": "Duas screen: list of categories."
   },
-  "duaCategory": "{category, select, talbiyah{Talbiyada} tawaf{Ducooyinka Dawaafka} safa_marwah{Ducada Safa iyo Marwa} arafah{Ducada Carafo} general{Adkaarta guud} other{Ducooyin}}",
+  "duaCategory": "{category, select, travel{Safarka} miqat_ihram{Miiqaatka iyo ixraamka} talbiyah{Talbiyada} mosque{Gelitaanka masjidka} tawaf{Dawaafka} safa_marwah{Safa iyo Marwa} arafah{Carafo} muzdalifah{Muzdalifa} mina_jamarat{Minaa iyo Jamaraadka} general{Ducooyin guud} morning_evening{Adkaarta subaxa iyo fiidka} return_travel{Ka soo noqoshada safarka} other{Ducooyin} other{Ducooyin}}",
   "@duaCategory": {
     "description": "Name of a dua category.",
     "placeholders": {
@@ -739,7 +739,7 @@
   "@bookmarksEmptyTitle": {
     "description": "Bookmarks: nothing saved."
   },
-  "bookmarksEmptyBody": "Ducooyinka, daliilada iyo tallaabooyinka aad kaydiso halkan ayay ka muuqan doonaan. Kaydintu waxay furmi doontaa marka nuxurka lagu daro.",
+  "bookmarksEmptyBody": "Ducooyinka aad kaydiso halkan ayay ka muuqan doonaan. Badhanka kaydinta ee ducada riix si aad u kaydiso.",
   "@bookmarksEmptyBody": {
     "description": "Bookmarks: what will appear here."
   },
@@ -1140,5 +1140,100 @@
         "type": "int"
       }
     }
+  },
+  "duaCount": "{count, plural, =0{Weli duco ma jirto} =1{1 duco} other{{count} duco}}",
+  "@duaCount": {
+    "description": "Number of duas in a category.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "duaKind": "{kind, select, ritual{Caddeyntiisu waxay ku xirtaa cibaadadan} general{Duco guud, waqti kasta} other{Duco}}",
+  "@duaKind": {
+    "description": "Whether a dua is tied to a rite or general.",
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "duaGeneralNote": "Tani waa duco guud oo sax ah. Qayb waajib ah kama aha cibaado kasta.",
+  "duaContextLabel": "Goorta la dhaho",
+  "duaCopy": "Koobi qoraalka Carabiga",
+  "duaCopied": "Qoraalka Carabiga waa la koobiyay",
+  "bookmarkAdd": "Kaydi",
+  "bookmarkRemove": "Ka saar kaydka",
+  "bookmarkSavedNote": "Waa la kaydiyay",
+  "bookmarkRemovedNote": "Kaydka waa laga saaray",
+  "duaRelatedSteps": "Tallaabooyinka Xajka iyo Cumrada ee la xiriira",
+  "duaPrevious": "Ducadii hore",
+  "duaNext": "Ducada xigta",
+  "audioNotAvailable": "Weli cod lama hayo. Cod waxaa lagu daraa oo keliya marka cod akhriye ruqsad leh laga hubiyo inuu u dhigmo qoraalkan.",
+  "audioError": "Codkan lama shidi karo.",
+  "audioRestart": "Ka bilow bilowga",
+  "audioRepeat": "Ku celi",
+  "audioReciter": "Akhriyaha: {name}",
+  "@audioReciter": {
+    "description": "Name of the reciter of a recording.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "audioLoading": "Codka waa la soo rarayaa…",
+  "bookmarksFilterEmpty": "Weli wax lagu kaydiyay qaybtan ma jiraan.",
+  "@duaGeneralNote": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@duaContextLabel": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@duaCopy": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@duaCopied": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@bookmarkAdd": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@bookmarkRemove": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@bookmarkSavedNote": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@bookmarkRemovedNote": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@duaRelatedSteps": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@duaPrevious": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@duaNext": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@audioNotAvailable": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@audioError": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@audioRestart": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@audioRepeat": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@audioLoading": {
+    "description": "Phase 11 dua library / audio player."
+  },
+  "@bookmarksFilterEmpty": {
+    "description": "Phase 11 dua library / audio player."
   }
 }

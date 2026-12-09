@@ -255,7 +255,9 @@
         ],
         "rulingId": null,
         "evidenceIds": [],
-        "duaIds": [],
+        "duaIds": [
+          "dua_travel"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -327,7 +329,8 @@
           "h:muslim:1181"
         ],
         "duaIds": [
-          "dua_talbiyah"
+          "dua_talbiyah",
+          "dua_ihram_condition"
         ],
         "review": {
           "status": "draft",
@@ -470,7 +473,8 @@
           "h:muslim:1218"
         ],
         "duaIds": [
-          "dua_safa"
+          "dua_safa",
+          "dua_safa_dhikr"
         ],
         "review": {
           "status": "draft",
@@ -866,7 +870,9 @@
           "h:muslim:1290",
           "h:abu_dawud:1950"
         ],
-        "duaIds": [],
+        "duaIds": [
+          "dua_mashar"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -940,7 +946,9 @@
           "h:muslim:1218",
           "h:muslim:1306"
         ],
-        "duaIds": [],
+        "duaIds": [
+          "dua_tashreeq"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -1216,7 +1224,8 @@
           "h:muslim:1218"
         ],
         "duaIds": [
-          "dua_safa"
+          "dua_safa",
+          "dua_safa_dhikr"
         ],
         "review": {
           "status": "draft",
@@ -1300,7 +1309,9 @@
           "h:muslim:1218",
           "h:muslim:1315"
         ],
-        "duaIds": [],
+        "duaIds": [
+          "dua_tashreeq"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -1376,7 +1387,9 @@
           "h:muslim:1218",
           "h:muslim:1315"
         ],
-        "duaIds": [],
+        "duaIds": [
+          "dua_tashreeq"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -1455,7 +1468,9 @@
           "q:2:203",
           "h:bukhari:1751"
         ],
-        "duaIds": [],
+        "duaIds": [
+          "dua_tashreeq"
+        ],
         "review": {
           "status": "draft",
           "revision": 1,
@@ -1525,7 +1540,8 @@
           "h:muslim:1328"
         ],
         "duaIds": [
-          "dua_between_corners"
+          "dua_between_corners",
+          "dua_return"
         ],
         "review": {
           "status": "draft",

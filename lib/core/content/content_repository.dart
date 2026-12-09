@@ -206,6 +206,27 @@ class ContentSnapshot {
       if (d.categoryId == categoryId && isVisible(d.id, d.review)) d,
   ];
 
+  /// The category [id] (title and optional note), if listed.
+  LabelledItem? duaCategory(String id) =>
+      bundle.duaCategories.where((c) => c.id == id).firstOrNull;
+
+  /// The recording of [d], if one is bundled and may be shown.
+  AudioRecord? audioFor(Dua d) {
+    final AudioRecord? a = d.audioId == null ? null : bundle.audio[d.audioId];
+    return a != null && a.duaId == d.id && isVisible(a.id, a.review) ? a : null;
+  }
+
+  /// The guide [stepId] belongs to.
+  Guide? guideOfStep(String stepId) => bundle.guides.values
+      .where((g) => g.steps.any((s) => s.id == stepId))
+      .firstOrNull;
+
+  /// Visible guide steps that list [d], in guide order.
+  List<GuideStep> stepsOfDua(Dua d) => [
+    for (final GuideStep s in bundle.steps.values)
+      if (s.duaIds.contains(d.id) && isVisible(s.id, s.review)) s,
+  ];
+
   /// The translation of [e] to show in [locale] (null: none available).
   /// In production a translation with a validation error is skipped (the
   /// Somali fallback may then apply).

@@ -216,6 +216,10 @@ Map<String, Object?> fixtureFiles() {
       ],
       'records': <Object?>[],
     }),
+    ContentFiles.adhkar: _envelope('adhkar', {'records': <Object?>[]}),
+    ContentFiles.audioManifest: _envelope('audio_manifest', {
+      'records': <Object?>[],
+    }),
     ContentFiles.rulings: _envelope('rulings', {
       'classifications': [
         for (final RulingCategory c in RulingCategory.values)

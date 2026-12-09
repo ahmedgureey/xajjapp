@@ -483,11 +483,19 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String duaCategory(String category) {
     String _temp0 = intl.Intl.selectLogic(category, {
+      'travel': 'Travel',
+      'miqat_ihram': 'Miqat and ihram',
       'talbiyah': 'Talbiyah',
-      'tawaf': 'Duas of Tawaf',
-      'safa_marwah': 'At Safa and Marwah',
-      'arafah': 'Day of Arafah',
-      'general': 'General adhkar',
+      'mosque': 'Entering the mosque',
+      'tawaf': 'Tawaf',
+      'safa_marwah': 'Safa and Marwah',
+      'arafah': 'Arafah',
+      'muzdalifah': 'Muzdalifah',
+      'mina_jamarat': 'Mina and the Jamarat',
+      'general': 'General supplications',
+      'morning_evening': 'Morning and evening adhkar',
+      'return_travel': 'Returning from travel',
+      'other': 'Duas',
       'other': 'Duas',
     });
     return '$_temp0';
@@ -584,7 +592,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bookmarksEmptyBody =>
-      'Duas, evidence and steps you save will appear here. Saving becomes available once content is added.';
+      'Duas you save will appear here. Use the bookmark button on a dua to save it.';
 
   @override
   String get settingsTextSize => 'Text size';
@@ -917,4 +925,84 @@ class AppLocalizationsEn extends AppLocalizations {
   String topicEvidenceHeader(int count) {
     return 'Evidence ($count)';
   }
+
+  @override
+  String duaCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count duas',
+      one: '1 dua',
+      zero: 'No duas yet',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duaKind(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'ritual': 'Linked to this rite by its evidence',
+      'general': 'General supplication, any time',
+      'other': 'Supplication',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get duaGeneralNote =>
+      'This is a general authentic supplication. It is not a required part of any rite.';
+
+  @override
+  String get duaContextLabel => 'When it is said';
+
+  @override
+  String get duaCopy => 'Copy Arabic text';
+
+  @override
+  String get duaCopied => 'Arabic text copied';
+
+  @override
+  String get bookmarkAdd => 'Save';
+
+  @override
+  String get bookmarkRemove => 'Remove from saved';
+
+  @override
+  String get bookmarkSavedNote => 'Saved';
+
+  @override
+  String get bookmarkRemovedNote => 'Removed from saved';
+
+  @override
+  String get duaRelatedSteps => 'Related Hajj and Umrah steps';
+
+  @override
+  String get duaPrevious => 'Previous dua';
+
+  @override
+  String get duaNext => 'Next dua';
+
+  @override
+  String get audioNotAvailable =>
+      'No recording yet. A recording is added only after a licensed reciter’s audio has been checked against this text.';
+
+  @override
+  String get audioError => 'This recording could not be played.';
+
+  @override
+  String get audioRestart => 'Restart';
+
+  @override
+  String get audioRepeat => 'Repeat';
+
+  @override
+  String audioReciter(String name) {
+    return 'Reciter: $name';
+  }
+
+  @override
+  String get audioLoading => 'Loading recording…';
+
+  @override
+  String get bookmarksFilterEmpty => 'Nothing saved in this filter yet.';
 }

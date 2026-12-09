@@ -9,7 +9,9 @@ import '../../../shared/widgets/widgets.dart';
 
 /// S16 Duas of one category. Duas from the content files are listed with
 /// their review label. A category with none yet shows sample cards that
-/// are labelled "SAMPLE — NOT APPROVED CONTENT" on every card.
+/// are labelled "SAMPLE — NOT APPROVED CONTENT" on every card. Phase 11
+/// adds the category note, each dua's kind and, only when a recording is
+/// bundled, an audio mark.
 class DuaListScreen extends StatelessWidget {
   const DuaListScreen({super.key, required this.category});
 
@@ -28,6 +30,7 @@ class DuaListScreen extends StatelessWidget {
     return ContentBuilder(
       builder: (context, content) {
         final List<Dua> duas = content.duasIn(category);
+        final String? note = content.duaCategory(category)?.note.pick(locale);
         return AppScrollPage(
           screenId: 'S16',
           title: l10n.duaCategory(category),
@@ -36,15 +39,28 @@ class DuaListScreen extends StatelessWidget {
               const PendingNotice.content()
             else
               const DraftContentNotice(),
+            if (note != null && duas.isNotEmpty) ...[
+              const SizedBox(height: AppSpacing.sm),
+              InfoNote(key: const ValueKey('dua-category-note'), text: note),
+            ],
             const SizedBox(height: AppSpacing.md),
             for (final Dua d in duas) ...[
               AppListCard(
                 key: ValueKey('dua-${d.id}'),
                 leading: const SvgIconBadge('duas'),
                 title: d.title.pick(locale) ?? d.id,
-                subtitle: content.needsLabel(d.review)
+                subtitle: l10n.duaKind(d.kind ?? ''),
+                description: content.needsLabel(d.review)
                     ? l10n.draftNotReviewed
                     : null,
+                // The audio mark appears only when a recording is bundled.
+                trailing: content.audioFor(d) == null
+                    ? null
+                    : Icon(
+                        AppIcons.audio,
+                        key: ValueKey('dua-has-audio-${d.id}'),
+                        color: context.palette.textSecondary,
+                      ),
                 onTap: () => context.push(AppRoutes.dua(d.id)),
               ),
               const ListGap(),
@@ -56,10 +72,6 @@ class DuaListScreen extends StatelessWidget {
                   leading: const Icon(AppIcons.duas),
                   title: l10n.duaSampleTitle(n),
                   subtitle: l10n.placeholderSampleLabel,
-                  trailing: Icon(
-                    AppIcons.audio,
-                    color: context.palette.textSecondary,
-                  ),
                   onTap: () =>
                       context.push(AppRoutes.dua(sampleId(category, n))),
                 ),

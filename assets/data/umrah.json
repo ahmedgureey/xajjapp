@@ -77,7 +77,9 @@
           "h:tirmidhi:830",
           "h:bukhari:1539"
         ],
-        "duaIds": [],
+        "duaIds": [
+          "dua_travel"
+        ],
         "instructions": [
           {
             "text": {
@@ -264,7 +266,9 @@
           "q:2:197",
           "h:bukhari:1542"
         ],
-        "duaIds": [],
+        "duaIds": [
+          "dua_ihram_condition"
+        ],
         "instructions": [
           {
             "text": {
@@ -415,7 +419,8 @@
           "h:abu_dawud:465"
         ],
         "duaIds": [
-          "dua_masjid_entry"
+          "dua_masjid_entry",
+          "dua_masjid_protection"
         ],
         "instructions": [
           {
@@ -599,7 +604,8 @@
           "h:muslim:1218"
         ],
         "duaIds": [
-          "dua_safa"
+          "dua_safa",
+          "dua_safa_dhikr"
         ],
         "instructions": [
           {

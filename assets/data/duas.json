@@ -4,6 +4,27 @@
   "contentVersion": "0.2.0-dev",
   "categories": [
     {
+      "id": "travel",
+      "title": {
+        "so": "Ducooyinka safarka",
+        "en": "Travel",
+        "ar": "أدعية السفر"
+      }
+    },
+    {
+      "id": "miqat_ihram",
+      "title": {
+        "so": "Miiqaatka iyo ixraamka",
+        "en": "Miqat and ihram",
+        "ar": "الميقات والإحرام"
+      },
+      "note": {
+        "so": "Ixraamku duco gaar ah uma laha talbiyada mooyee.",
+        "en": "Ihram has no special supplication besides the talbiyah.",
+        "ar": "ليس للإحرام دعاء خاص غير التلبية."
+      }
+    },
+    {
       "id": "talbiyah",
       "title": {
         "so": "Talbiyada",
@@ -12,35 +33,90 @@
       }
     },
     {
+      "id": "mosque",
+      "title": {
+        "so": "Gelitaanka masjidka",
+        "en": "Entering the mosque",
+        "ar": "دخول المسجد"
+      }
+    },
+    {
       "id": "tawaf",
       "title": {
-        "so": "Ducooyinka Dawaafka",
-        "en": "Duas of Tawaf",
-        "ar": "أدعية الطواف"
+        "so": "Dawaafka",
+        "en": "Tawaf",
+        "ar": "الطواف"
+      },
+      "note": {
+        "so": "Wareeg kasta duco gaar ah looma qorin. Xusid iyo duco kasta oo aad doorato waa banaan.",
+        "en": "No supplication is fixed for each round. Any remembrance or supplication you choose is allowed.",
+        "ar": "لا دعاء مخصوص لكل شوط، ويجوز كل ذكر ودعاء."
       }
     },
     {
       "id": "safa_marwah",
       "title": {
-        "so": "Ducada Safa iyo Marwa",
-        "en": "At Safa and Marwah",
-        "ar": "على الصفا والمروة"
+        "so": "Safa iyo Marwa",
+        "en": "Safa and Marwah",
+        "ar": "الصفا والمروة"
+      },
+      "note": {
+        "so": "Socod kasta duco gaar ah looma qorin.",
+        "en": "No supplication is fixed for each passage.",
+        "ar": "لا دعاء مخصوص لكل شوط."
       }
     },
     {
       "id": "arafah",
       "title": {
-        "so": "Ducada Carafo",
-        "en": "Day of Arafah",
-        "ar": "يوم عرفة"
+        "so": "Carafo",
+        "en": "Arafah",
+        "ar": "عرفة"
+      }
+    },
+    {
+      "id": "muzdalifah",
+      "title": {
+        "so": "Muzdalifa",
+        "en": "Muzdalifah",
+        "ar": "مزدلفة"
+      }
+    },
+    {
+      "id": "mina_jamarat",
+      "title": {
+        "so": "Minaa iyo Jamaraadka",
+        "en": "Mina and the Jamarat",
+        "ar": "منى والجمرات"
       }
     },
     {
       "id": "general",
       "title": {
-        "so": "Adkaarta guud",
-        "en": "General adhkar",
-        "ar": "أذكار عامة"
+        "so": "Ducooyin guud oo sax ah",
+        "en": "General authentic supplications",
+        "ar": "أدعية عامة صحيحة"
+      },
+      "note": {
+        "so": "Ducooyinkan cibaado gaar ah kuma xirna; waqti kasta waa la dhihi karaa.",
+        "en": "These are not tied to a particular rite; they may be said at any time.",
+        "ar": "لا تختص بنسك معين، وتقال في كل وقت."
+      }
+    },
+    {
+      "id": "morning_evening",
+      "title": {
+        "so": "Adkaarta subaxa iyo fiidka",
+        "en": "Morning and evening adhkar",
+        "ar": "أذكار الصباح والمساء"
+      }
+    },
+    {
+      "id": "return_travel",
+      "title": {
+        "so": "Ka soo noqoshada safarka",
+        "en": "Returning from travel",
+        "ar": "الرجوع من السفر"
       }
     }
   ],
@@ -48,15 +124,17 @@
     {
       "id": "dua_talbiyah",
       "categoryId": "talbiyah",
+      "kind": "ritual",
       "title": {
         "so": "Talbiyada",
         "en": "The Talbiyah",
         "ar": "التلبية"
       },
-      "evidenceIds": [
-        "h:bukhari:1549",
-        "h:muslim:1184"
-      ],
+      "arabic": {
+        "text": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ",
+        "evidenceId": "h:bukhari:1549",
+        "isExcerpt": true
+      },
       "translations": {
         "so": {
           "text": "Waa ii jooga, Allow, waa ii jooga. Waa ii jooga, shariig ma lihid, waa ii jooga. Mahadda, nicmadda iyo xukunkaba adigaa leh; shariig ma lihid.",
@@ -93,9 +171,29 @@
           }
         }
       },
+      "context": {
+        "so": "Ixraamka kadib, si joogto ah ayaa loo celceliyaa; goorta ay dhammaato eeg tallaabada talbiyada. Raggu codkooda kor bay u qaadaan, dumarkuna hoos.",
+        "en": "After entering ihram, repeated often; see the talbiyah step for when it ends. Men raise their voices; women keep theirs low.",
+        "ar": "بعد الإحرام ويكثر منها، وانظر خطوة التلبية لوقت قطعها، يرفع الرجال أصواتهم وتخفض النساء."
+      },
+      "evidenceIds": [
+        "h:bukhari:1549",
+        "h:muslim:1184"
+      ],
+      "relatedStepIds": [
+        "umrah_talbiyah",
+        "tamattu_ihram_umrah",
+        "tamattu_ihram_hajj",
+        "tamattu_mina8",
+        "qiran_ihram",
+        "qiran_mina8",
+        "ifrad_ihram",
+        "ifrad_mina8"
+      ],
+      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -109,32 +207,91 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic cut by script from the wording of Bukhari 1549 (hadith-api), words \"لبيك اللهم\" … \"لا شريك لك\". Not typed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 11: category talbiyah, kind, recitation context and related steps added. Still draft; not reviewed."
           }
         ]
-      },
-      "arabic": {
-        "text": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ"
       }
     },
     {
       "id": "dua_between_corners",
       "categoryId": "tawaf",
+      "kind": "ritual",
       "title": {
         "so": "Inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow",
         "en": "Between the Yemeni Corner and the Black Stone",
         "ar": "بين الركن اليماني والحجر الأسود"
       },
+      "arabic": {
+        "text": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ",
+        "evidenceId": "q:2:201",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Rabbiyow, adduunka wanaag na sii, aakhirana wanaag na sii, cadaabka Naartana naga dhowr.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow (Abuu Daawuud 1892). Wareeg kasta duco gaar ah looma qorin; inta kale xusid iyo duco kasta.",
+        "en": "Between the Yemeni Corner and the Black Stone (Abu Dawud 1892). No supplication is fixed for each round; otherwise any remembrance or supplication.",
+        "ar": "بين الركن اليماني والحجر الأسود (أبو داود ١٨٩٢)، ولا دعاء مخصوص لكل شوط، وفيما عدا ذلك يذكر ويدعو بما شاء."
+      },
       "evidenceIds": [
         "q:2:201",
         "h:abu_dawud:1892"
       ],
-      "arabic": {
-        "text": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ"
-      },
-      "translations": {},
+      "relatedStepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "tamattu_ifadah",
+        "tamattu_farewell",
+        "qiran_qudum",
+        "qiran_ifadah",
+        "qiran_farewell",
+        "ifrad_qudum",
+        "ifrad_ifadah",
+        "ifrad_farewell"
+      ],
+      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -142,6 +299,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic is an excerpt copied by tooling from the Tanzil text of the linked verse. The link between this place and the words, and the hadith reference, are AI-drafted and must be verified. Not tied to any tawaf round."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 11: category tawaf, kind, recitation context, Somali and English drafts and related steps added. Still draft; not reviewed."
           }
         ]
       }
@@ -149,22 +312,75 @@
     {
       "id": "dua_maqam",
       "categoryId": "tawaf",
+      "kind": "ritual",
       "title": {
         "so": "Markaad u socoto Maqaamka Ibraahim",
         "en": "Going to the Station of Ibrahim",
         "ar": "عند التوجه إلى مقام إبراهيم"
       },
+      "arabic": {
+        "text": "وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى",
+        "evidenceId": "q:2:125",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Maqaamka Ibraahimna ka yeesha meel lagu tukado.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "And take the Station of Ibrahim as a place of prayer.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Markuu dawaafka dhammeeyay Nabigu ﷺ wuxuu u socday Maqaamka isagoo akhrinaya aayaddan (Muslim 1218 — tixraac).",
+        "en": "After tawaf the Prophet ﷺ went to the Station reciting this verse (Muslim 1218 — reference).",
+        "ar": "بعد الطواف تقدّم النبي ﷺ إلى المقام وقرأ هذه الآية (مسلم ١٢١٨ — مرجع)."
+      },
       "evidenceIds": [
         "q:2:125",
         "h:muslim:1218"
       ],
-      "arabic": {
-        "text": "وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى"
-      },
-      "translations": {},
+      "relatedStepIds": [
+        "umrah_tawaf",
+        "tamattu_umrah_tawaf",
+        "tamattu_ifadah",
+        "qiran_qudum",
+        "qiran_ifadah",
+        "ifrad_qudum",
+        "ifrad_ifadah"
+      ],
+      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -172,6 +388,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic is an excerpt copied by tooling from the Tanzil text of the linked verse. The link between this place and the words, and the hadith reference, are AI-drafted and must be verified. Not tied to any tawaf round."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 11: category tawaf, kind, recitation context, Somali and English drafts and related steps added. Still draft; not reviewed."
           }
         ]
       }
@@ -179,22 +401,76 @@
     {
       "id": "dua_safa",
       "categoryId": "safa_marwah",
+      "kind": "ritual",
       "title": {
         "so": "Markaad Safa u dhowaato",
         "en": "Approaching Safa",
         "ar": "عند الدنو من الصفا"
       },
+      "arabic": {
+        "text": "إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ",
+        "evidenceId": "q:2:158",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Hubaal Safa iyo Marwa waxay ka mid yihiin calaamadaha Alle.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Indeed, Safa and Marwah are among the symbols of Allah.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Marka Safa loo dhowaado bilowga saciga (Abuu Daawuud 1905).",
+        "en": "When approaching Safa at the start of sa’i (Abu Dawud 1905).",
+        "ar": "عند الدنو من الصفا أول السعي (أبو داود ١٩٠٥)."
+      },
       "evidenceIds": [
         "q:2:158",
-        "h:muslim:1218"
+        "h:muslim:1218",
+        "h:abu_dawud:1905"
       ],
-      "arabic": {
-        "text": "إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ"
-      },
-      "translations": {},
+      "relatedStepIds": [
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "tamattu_sai_hajj",
+        "qiran_sai_early",
+        "qiran_sai_late",
+        "ifrad_sai_early",
+        "ifrad_sai_late"
+      ],
+      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -202,6 +478,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic is an excerpt copied by tooling from the Tanzil text of the linked verse. The link between this place and the words, and the hadith reference, are AI-drafted and must be verified. Not tied to any tawaf round."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 11: category safa_marwah, kind, recitation context, Somali and English drafts, evidence h:abu_dawud:1905 and related steps added. Still draft; not reviewed."
           }
         ]
       }
@@ -209,18 +491,70 @@
     {
       "id": "dua_arafah",
       "categoryId": "arafah",
+      "kind": "ritual",
       "title": {
         "so": "Ducada ugu fiican maalinta Carafo",
         "en": "The best supplication on the Day of Arafah",
         "ar": "خير الدعاء دعاء يوم عرفة"
       },
+      "arabic": {
+        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+        "evidenceId": "h:tirmidhi:3585",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Ilaah aan Alle ahayn ma jiro, keligiis, shariig ma leh; xukunka iyo mahaddaba isagaa leh, wax kastana wuu karaa.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "There is no god but Allah alone, without partner; His is the dominion and His is the praise, and He has power over all things.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "“Ducada ugu fiican waa ducada maalinta Carafo” (at-Tirmidi 3585). At-Tirmidi wuxuu ku tilmaamay xasan ghariib, mid ka mid ah werinta-yaashana ma xoog badna.",
+        "en": "“The best supplication is that of the Day of Arafah” (al-Tirmidhi 3585). Al-Tirmidhi grades it hasan gharib and notes a narrator who is not strong.",
+        "ar": "«خير الدعاء دعاء يوم عرفة» (الترمذي ٣٥٨٥)، وقال الترمذي حسن غريب وفي إسناده من ليس بالقوي."
+      },
       "evidenceIds": [
         "h:tirmidhi:3585"
       ],
-      "translations": {},
+      "relatedStepIds": [
+        "tamattu_arafah",
+        "qiran_arafah",
+        "ifrad_arafah"
+      ],
+      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -234,26 +568,29 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic cut by script from the wording of Tirmidhi 3585 (hadith-api), words \"لا إله\" … \"قدير\". Not typed. The hadith’s grading is disputed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 11: category arafah, kind, recitation context, Somali and English drafts and related steps added. Still draft; not reviewed."
           }
         ]
-      },
-      "arabic": {
-        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ"
       }
     },
     {
       "id": "dua_masjid_entry",
-      "categoryId": "general",
+      "categoryId": "mosque",
+      "kind": "general",
       "title": {
         "so": "Ducada gelitaanka masjidka",
         "en": "Entering the mosque",
         "ar": "دعاء دخول المسجد"
       },
-      "evidenceIds": [
-        "h:abu_dawud:465"
-      ],
       "arabic": {
-        "text": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ"
+        "text": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+        "evidenceId": "h:abu_dawud:465",
+        "isExcerpt": true
       },
       "translations": {
         "so": {
@@ -291,9 +628,21 @@
           }
         }
       },
+      "context": {
+        "so": "Marka masjid kasta la galo, oo ay ku jirto al-Masjid al-Xaraam, kadib salaanta Nabiga ﷺ (Abuu Daawuud 465).",
+        "en": "On entering any mosque, including al-Masjid al-Haram, after greeting the Prophet ﷺ (Abu Dawud 465).",
+        "ar": "عند دخول أي مسجد ومنه المسجد الحرام بعد السلام على النبي ﷺ (أبو داود ٤٦٥)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:465"
+      ],
+      "relatedStepIds": [
+        "umrah_arrival"
+      ],
+      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -301,6 +650,1183 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic cut by script from the wording of Abu Dawud 465 (hadith-api). Not typed. The hadith also mentions greeting the Prophet ﷺ first."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 11: category mosque, kind, recitation context and related steps added. Still draft; not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_travel",
+      "categoryId": "travel",
+      "kind": "ritual",
+      "title": {
+        "so": "Ducada safarka",
+        "en": "The supplication of travel",
+        "ar": "دعاء السفر"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا اللَّهُمَّ اطْوِ لَنَا الْبُعْدَ اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ وَالْمَالِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:2599",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, safarkan aan ku jirno waxaan kaa weydiisanayaa wanaag iyo cabsi Alle, iyo camal aad raalli ka tahay. Allow, safarkan noo fududee. Allow, fogaanta noo soo gaabi. Allow, adigaa ah saaxiibka safarka iyo kan ka dambeeya qoyska iyo hantida.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, I ask You on this journey of ours for righteousness and piety, and for deeds that please You. O Allah, make this journey easy for us. O Allah, shorten the distance for us. O Allah, You are the Companion on the journey and the One who looks after the family and property.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Marka safar loo ambabaxo: Nabigu ﷺ saddex jeer ayuu takbiiri jiray, akhriyi jiray Az-Zukhruf 43:13–14, kadibna ducadan (Abuu Daawuud 2599).",
+        "en": "When setting out on a journey: the Prophet ﷺ said takbir three times, recited Az-Zukhruf 43:13–14, then this supplication (Abu Dawud 2599).",
+        "ar": "عند الخروج إلى السفر: كبّر النبي ﷺ ثلاثًا، وقرأ آيتي الزخرف ١٣–١٤، ثم دعا بهذا (أبو داود ٢٥٩٩)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:2599",
+        "q:43:13",
+        "q:43:14"
+      ],
+      "relatedStepIds": [
+        "umrah_prep",
+        "tamattu_prep",
+        "qiran_prep",
+        "ifrad_prep"
+      ],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_farewell_traveller",
+      "categoryId": "travel",
+      "kind": "general",
+      "title": {
+        "so": "Sagootinta musaafirka",
+        "en": "Bidding farewell to a traveller",
+        "ar": "توديع المسافر"
+      },
+      "arabic": {
+        "text": "أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:2600",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Alle ayaan u dhiibayaa diintaada, ammaanadaada iyo dhammaadka camalkaaga.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "I entrust to Allah your religion, your trust and the last of your deeds.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Waxaa loo yiraahdaa qofka safar u ambabaxaya (Abuu Daawuud 2600).",
+        "en": "Said to someone setting out on a journey (Abu Dawud 2600).",
+        "ar": "يقال لمن يريد السفر (أبو داود ٢٦٠٠)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:2600"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_ihram_condition",
+      "categoryId": "miqat_ihram",
+      "kind": "ritual",
+      "title": {
+        "so": "Shardiga ixraamka",
+        "en": "The condition in ihram",
+        "ar": "الاشتراط في الإحرام"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ مَحِلِّي حَيْثُ حَبَسْتَنِي",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:5089",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, meesha aan ixraamka ka baxayo waa meesha aad igu celiso.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, my place of leaving ihram is wherever You hold me back.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Qofka ka cabsi qaba inuu dhammaystiri waayo (cudur iwm.) ayaa dhaha marka uu ixraamayo. Shaaficiyada iyo Xanbaliyada saameyn bay u yeelaan; Xanafiyada iyo Maalikiyada ma u yeelaan. Ixraamka laftiisa duco gaar ah uma laha talbiyada mooyee.",
+        "en": "Said on entering ihram by one who fears being unable to complete (illness, etc.). Shafi’is and Hanbalis give it effect; Hanafis and Malikis do not. Ihram itself has no special supplication besides the talbiyah.",
+        "ar": "يقوله عند الإحرام من خاف ألا يتم لمرض ونحوه، وله أثر عند الشافعية والحنابلة دون الحنفية والمالكية. وليس للإحرام دعاء خاص غير التلبية."
+      },
+      "evidenceIds": [
+        "h:bukhari:5089"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram"
+      ],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_masjid_exit",
+      "categoryId": "mosque",
+      "kind": "general",
+      "title": {
+        "so": "Ducada ka bixitaanka masjidka",
+        "en": "Leaving the mosque",
+        "ar": "دعاء الخروج من المسجد"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:465",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, waxaan kaa baryayaa fadligaaga.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, I ask You of Your bounty.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Marka masjid kasta laga baxo (Abuu Daawuud 465).",
+        "en": "On leaving any mosque (Abu Dawud 465).",
+        "ar": "عند الخروج من أي مسجد (أبو داود ٤٦٥)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:465"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_masjid_protection",
+      "categoryId": "mosque",
+      "kind": "general",
+      "title": {
+        "so": "Magan-galka marka masjidka la galo",
+        "en": "Seeking refuge on entering the mosque",
+        "ar": "الاستعاذة عند دخول المسجد"
+      },
+      "arabic": {
+        "text": "أَعُوذُ بِاللَّهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:466",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Waxaan magan u galayaa Alle weyn, Wejigiisa sharafta leh iyo awooddiisa weligeed jirtay, shaydaanka la fogeeyay.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "I seek refuge in Allah the Almighty, in His noble Face and His eternal authority, from Satan the outcast.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Marka masjid kasta la galo, oo ay ku jirto al-Masjid al-Xaraam (Abuu Daawuud 466).",
+        "en": "On entering any mosque, including al-Masjid al-Haram (Abu Dawud 466).",
+        "ar": "عند دخول أي مسجد ومنه المسجد الحرام (أبو داود ٤٦٦)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:466"
+      ],
+      "relatedStepIds": [
+        "umrah_arrival"
+      ],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_safa_dhikr",
+      "categoryId": "safa_marwah",
+      "kind": "ritual",
+      "title": {
+        "so": "Dikriga Safa iyo Marwa",
+        "en": "Remembrance on Safa and Marwah",
+        "ar": "الذكر على الصفا والمروة"
+      },
+      "arabic": {
+        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:1905",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Ilaah aan Alle ahayn ma jiro, keligiis, shariig ma leh; xukunka iyo mahaddaba isagaa leh; wuu nooleeyaa, wuuna dilaa, wax kastana wuu karaa. Ilaah aan Alle ahayn ma jiro, keligiis; ballantiisii wuu oofiyay, addoonkiisii wuu u gargaaray, kooxihii cadowgana keligiis ayuu jebiyay.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "There is no god but Allah alone, without partner; His is the dominion and His is the praise; He gives life and causes death, and He has power over all things. There is no god but Allah alone; He fulfilled His promise, aided His servant, and alone defeated the confederates.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Safa dushiisa, isagoo Kacbada u jeeda: takbiir, kadibna dikrigan, kadibna duco; saddex jeer. Marwana sidoo kale (Abuu Daawuud 1905).",
+        "en": "On Safa, facing the House: takbir, then this remembrance, then supplication, three times; likewise on Marwah (Abu Dawud 1905).",
+        "ar": "على الصفا مستقبل البيت: يكبّر ثم يقول هذا ثم يدعو، ثلاث مرات، ويفعل على المروة مثل ذلك (أبو داود ١٩٠٥)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:1905"
+      ],
+      "relatedStepIds": [
+        "umrah_sai",
+        "tamattu_umrah_sai",
+        "tamattu_sai_hajj",
+        "qiran_sai_early",
+        "qiran_sai_late",
+        "ifrad_sai_early",
+        "ifrad_sai_late"
+      ],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_mashar",
+      "categoryId": "muzdalifah",
+      "kind": "ritual",
+      "title": {
+        "so": "Xusidda Alle ee al-Mashcar al-Xaraam",
+        "en": "Remembrance at al-Mash’ar al-Haram",
+        "ar": "الذكر عند المشعر الحرام"
+      },
+      "arabic": {
+        "text": "فَٱذْكُرُوا۟ ٱللَّهَ عِندَ ٱلْمَشْعَرِ ٱلْحَرَامِ",
+        "sourceId": "src_tanzil",
+        "evidenceId": "q:2:198",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Alle ku xusa al-Mashcar al-Xaraam.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Remember Allah at al-Mash’ar al-Haram.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Aayaddu waxay amraysaa xusidda Alle; erey go’an lama soo werin. Fajarka kadib Nabigu ﷺ qiblada ayuu u jeestay, Alle ayuu ammaanay, takbiiray oo tahliilay, wuuna sii joogay ilaa ay aad u iftiintay (Abuu Daawuud 1905).",
+        "en": "The verse commands remembrance; no fixed wording is reported. After Fajr the Prophet ﷺ faced the qiblah, praised Allah, said takbir and tahlil, and remained standing until it was very bright (Abu Dawud 1905).",
+        "ar": "الآية تأمر بالذكر ولم يرد لفظ محدد، وبعد الفجر استقبل النبي ﷺ القبلة فحمد الله وكبّره وهلّله ولم يزل واقفًا حتى أسفر جدًا (أبو داود ١٩٠٥)."
+      },
+      "evidenceIds": [
+        "q:2:198",
+        "h:abu_dawud:1905"
+      ],
+      "relatedStepIds": [
+        "tamattu_muzdalifah",
+        "qiran_muzdalifah",
+        "ifrad_muzdalifah"
+      ],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_tashreeq",
+      "categoryId": "mina_jamarat",
+      "kind": "ritual",
+      "title": {
+        "so": "Xusidda Alle maalmaha Tashriiqa iyo tuurista",
+        "en": "Remembrance in the days of Tashreeq and at the Jamarat",
+        "ar": "الذكر في أيام التشريق وعند الجمرات"
+      },
+      "arabic": {
+        "text": "وَٱذْكُرُوا۟ ٱللَّهَ فِىٓ أَيَّامٍۢ مَّعْدُودَٰتٍۢ",
+        "sourceId": "src_tanzil",
+        "evidenceId": "q:2:203",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Alle ku xusa maalmo tiroobay.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Remember Allah during the appointed days.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Quruurux kasta takbiir (al-Bukhaari 1750). Jamrada koowaad iyo tan dhexe kadib, qiblada u jeeso oo duco dheer samee (al-Bukhaari 1751); ducadaas erey go’an lama soo werin.",
+        "en": "Takbir with every pebble (al-Bukhari 1750). After the first and middle jamrah, face the qiblah and supplicate at length (al-Bukhari 1751); no fixed wording is reported for that supplication.",
+        "ar": "يكبّر مع كل حصاة (البخاري ١٧٥٠)، ويقف بعد الجمرة الأولى والوسطى مستقبل القبلة يدعو طويلًا (البخاري ١٧٥١) ولم يرد لذلك الدعاء لفظ محدد."
+      },
+      "evidenceIds": [
+        "q:2:203",
+        "h:bukhari:1750",
+        "h:bukhari:1751"
+      ],
+      "relatedStepIds": [
+        "tamattu_aqabah",
+        "tamattu_mina11",
+        "tamattu_day12",
+        "tamattu_day13",
+        "qiran_aqabah",
+        "qiran_mina11",
+        "qiran_day12",
+        "qiran_day13",
+        "ifrad_aqabah",
+        "ifrad_mina11",
+        "ifrad_day12",
+        "ifrad_day13"
+      ],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_taqabbal",
+      "categoryId": "general",
+      "kind": "general",
+      "title": {
+        "so": "Rabbanaa taqabbal minnaa",
+        "en": "Our Lord, accept from us",
+        "ar": "ربنا تقبل منا"
+      },
+      "arabic": {
+        "text": "رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+        "sourceId": "src_tanzil",
+        "evidenceId": "q:2:127",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Rabbiyow, naga aqbal; adiga ayaa ah Maqle, Ogaal.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Our Lord, accept from us; You are the All-Hearing, the All-Knowing.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Ducadii Ibraahim iyo Ismaaciil markay dhisayeen aasaaska Kacbada. Waqti kasta waa la dhihi karaa; cibaado gaar ah kuma xirna.",
+        "en": "The supplication of Ibrahim and Ismail as they raised the foundations of the House. It may be said at any time and is not tied to a rite.",
+        "ar": "دعاء إبراهيم وإسماعيل عند رفع القواعد من البيت، يقال في كل وقت ولا يختص بنسك."
+      },
+      "evidenceIds": [
+        "q:2:127"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_la_tuakhidhna",
+      "categoryId": "general",
+      "kind": "general",
+      "title": {
+        "so": "Rabbanaa laa tu’aakhidnaa",
+        "en": "Our Lord, do not take us to task",
+        "ar": "ربنا لا تؤاخذنا"
+      },
+      "arabic": {
+        "text": "رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+        "sourceId": "src_tanzil",
+        "evidenceId": "q:2:286",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Rabbiyow, ha na qabanin haddaan illowno ama qaldanno. Rabbiyow, culays ha nagu saarin sidii aad u saartay kuwii naga horreeyay. Rabbiyow, ha na saarin wax aanaan awood u lahayn. Naga cafi, noo dhaaf, noona naxariiso. Adigaa ah Mawlaheenna, ee noogu gargaar qoomka gaalada ah.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Our Lord, do not take us to task if we forget or err. Our Lord, do not lay upon us a burden like that which You laid upon those before us. Our Lord, do not burden us with what we have no strength to bear. Pardon us, forgive us and have mercy on us. You are our Protector, so grant us victory over the disbelieving people.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Dhammaadka Suuradda al-Baqarah; waqti kasta.",
+        "en": "The end of Surat al-Baqarah; at any time.",
+        "ar": "خواتيم سورة البقرة، في كل وقت."
+      },
+      "evidenceIds": [
+        "q:2:286"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_la_tuzigh",
+      "categoryId": "general",
+      "kind": "general",
+      "title": {
+        "so": "Rabbanaa laa tuzigh quluubanaa",
+        "en": "Our Lord, do not let our hearts deviate",
+        "ar": "ربنا لا تزغ قلوبنا"
+      },
+      "arabic": {
+        "text": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+        "sourceId": "src_tanzil",
+        "evidenceId": "q:3:8",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Rabbiyow, quluubteenna ha leexin intaad na hanuunisay kadib, naxariis xaggaaga ah na sii; adigaa ah Bixiyaha badan.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself. You are the Bestower.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Waqti kasta.",
+        "en": "At any time.",
+        "ar": "في كل وقت."
+      },
+      "evidenceIds": [
+        "q:3:8"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_zalamna",
+      "categoryId": "general",
+      "kind": "general",
+      "title": {
+        "so": "Rabbanaa zalamnaa anfusanaa",
+        "en": "Our Lord, we have wronged ourselves",
+        "ar": "ربنا ظلمنا أنفسنا"
+      },
+      "arabic": {
+        "text": "رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ",
+        "sourceId": "src_tanzil",
+        "evidenceId": "q:7:23",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Rabbiyow, nafteenna ayaan dulminay; haddaadan noo dhaafin oo noo naxariisan, waxaan noqon doonnaa kuwa khasaaray.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "Our Lord, we have wronged ourselves; if You do not forgive us and have mercy on us, we will surely be among the losers.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Ducadii Aadam iyo Xaawa; waqti kasta.",
+        "en": "The supplication of Adam and Hawwa; at any time.",
+        "ar": "دعاء آدم وحواء، في كل وقت."
+      },
+      "evidenceIds": [
+        "q:7:23"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_dhikr_shukr",
+      "categoryId": "general",
+      "kind": "general",
+      "title": {
+        "so": "Allow, i caawi inaan ku xuso",
+        "en": "O Allah, help me to remember You",
+        "ar": "اللهم أعني على ذكرك"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:1522",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, i caawi inaan ku xuso, inaan kugu mahadiyo iyo inaan si wanaagsan kuu caabudo.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, help me to remember You, to thank You and to worship You well.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Nabigu ﷺ wuxuu Mucaad kula dardaarmay inuu dhaho salaad kasta kadib (Abuu Daawuud 1522).",
+        "en": "The Prophet ﷺ advised Mu’adh to say it after every prayer (Abu Dawud 1522).",
+        "ar": "أوصى النبي ﷺ معاذًا أن يقوله دبر كل صلاة (أبو داود ١٥٢٢)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:1522"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_afw",
+      "categoryId": "general",
+      "kind": "general",
+      "title": {
+        "so": "Allow, adigu waxaad tahay Cafiye",
+        "en": "O Allah, You are Pardoning",
+        "ar": "اللهم إنك عفو"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:tirmidhi:3513",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, adigu waxaad tahay Cafiye deeqsi ah, cafiskana waad jeceshahay, ee i cafi.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, You are Pardoning and Generous; You love to pardon, so pardon me.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Waxaa Caa’isha loo baray Laylatul-Qadr (at-Tirmidi 3513); waqti kasta waa la dhihi karaa. Darajada xadiiska waa la isku khilaafay (eeg caddeynta).",
+        "en": "Taught to Aishah for Laylat al-Qadr (al-Tirmidhi 3513); it may be said at any time. Its grading is disputed (see the evidence).",
+        "ar": "علّمه النبي ﷺ عائشة لليلة القدر (الترمذي ٣٥١٣)، ويقال في كل وقت، وفي درجته خلاف (انظر الدليل)."
+      },
+      "evidenceIds": [
+        "h:tirmidhi:3513"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dua_return",
+      "categoryId": "return_travel",
+      "kind": "ritual",
+      "title": {
+        "so": "Dikriga ka soo noqoshada Xajka ama Cumrada",
+        "en": "Remembrance on returning from Hajj or Umrah",
+        "ar": "ذكر الرجوع من الحج أو العمرة"
+      },
+      "arabic": {
+        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، آيِبُونَ تَائِبُونَ عَابِدُونَ سَاجِدُونَ لِرَبِّنَا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:1797",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Ilaah aan Alle ahayn ma jiro, keligiis, shariig ma leh; xukunka iyo mahaddaba isagaa leh, wax kastana wuu karaa. Waan soo noqonaynaa, toobad keenaynaa, caabudaynaa, sujuudaynaa, Rabbigeennana mahadinaynaa. Alle ballantiisii wuu rumeeyay, addoonkiisii wuu u gargaaray, kooxihii cadowgana keligiis ayuu jebiyay.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "There is no god but Allah alone, without partner; His is the dominion and His is the praise, and He has power over all things. We return, repenting, worshipping, prostrating and praising our Lord. Allah fulfilled His promise, aided His servant and alone defeated the confederates.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Marka laga soo noqdo Xaj ama Cumro: meel kasta oo sare saddex takbiir, kadibna dikrigan (al-Bukhaari 1797).",
+        "en": "When returning from Hajj or Umrah: on every rise in the land, takbir three times, then this remembrance (al-Bukhari 1797).",
+        "ar": "عند الرجوع من الحج أو العمرة: يكبّر على كل شرف ثلاثًا ثم يقول هذا (البخاري ١٧٩٧)."
+      },
+      "evidenceIds": [
+        "h:bukhari:1797"
+      ],
+      "relatedStepIds": [
+        "tamattu_farewell",
+        "qiran_farewell",
+        "ifrad_farewell"
+      ],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
           }
         ]
       }

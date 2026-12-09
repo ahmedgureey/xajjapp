@@ -3745,6 +3745,728 @@
           }
         ]
       }
+    },
+    {
+      "id": "h:abu_dawud:2599",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "2599",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Shuaib Al Arnaut: Hasan Sahih; Zubair Ali Zai: Sahih Muslim (1342)",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي أَبُو الزُّبَيْرِ، أَنَّ عَلِيًّا الأَزْدِيَّ، أَخْبَرَهُ أَنَّ ابْنَ عُمَرَ عَلَّمَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا اسْتَوَى عَلَى بَعِيرِهِ خَارِجًا إِلَى سَفَرٍ كَبَّرَ ثَلاَثًا ثُمَّ قَالَ \" { سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ * وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ } اللَّهُمَّ إِنِّي أَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا اللَّهُمَّ اطْوِ لَنَا الْبُعْدَ اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ وَالْمَالِ \" . وَإِذَا رَجَعَ قَالَهُنَّ وَزَادَ فِيهِنَّ \" آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ \" . وَكَانَ النَّبِيُّ صلى الله عليه وسلم وَجُيُوشُهُ إِذَا عَلَوُا الثَّنَايَا كَبَّرُوا وَإِذَا هَبَطُوا سَبَّحُوا فَوُضِعَتِ الصَّلاَةُ عَلَى ذَلِكَ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 2599 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 2599 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ٢٥٩٩ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Markuu safar u ambabaxo Nabigu ﷺ wuxuu saddex jeer takbiiri jiray, akhriyi jiray Az-Zukhruf 43:13–14, kadibna ducada safarka; markuu soo noqdana wuu ku dari jiray “aayibuuna taa’ibuuna…”.",
+          "en": "Setting out on a journey, the Prophet ﷺ said takbir three times, recited Az-Zukhruf 43:13–14, then the supplication of travel; on returning he added “returning, repenting…”.",
+          "ar": "كان النبي ﷺ إذا استوى على بعيره خارجًا إلى سفر كبّر ثلاثًا وقرأ آيتي الزخرف ثم دعا دعاء السفر، وإذا رجع زاد: آيبون تائبون…"
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 2599; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:2600",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "2600",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Qazaca, ka sheegay Ibn Cumar",
+        "en": "Qaza’ah, from Ibn Umar",
+        "ar": "قزعة عن ابن عمر"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Zubair Ali Zai: Sahih",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، عَنْ عَبْدِ الْعَزِيزِ بْنِ عُمَرَ، عَنْ إِسْمَاعِيلَ بْنِ جَرِيرٍ، عَنْ قَزَعَةَ، قَالَ قَالَ لِي ابْنُ عُمَرَ هَلُمَّ أُوَدِّعْكَ كَمَا وَدَّعَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 2600 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 2600 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ٢٦٠٠ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Ibn Cumar wuxuu qof u sagootiyay sidii Nabigu ﷺ u sagootin jiray: “Alle ayaan u dhiibayaa diintaada…”.",
+          "en": "Ibn Umar bade someone farewell as the Prophet ﷺ used to: “I entrust to Allah your religion…”.",
+          "ar": "ودّع ابن عمر رجلًا كما كان النبي ﷺ يودّع: أستودع الله دينك…"
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 2600; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:466",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "466",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Cuqba ibn Muslim, ka sheegay Cabdullaahi ibn Camr",
+        "en": "Uqbah ibn Muslim, from Abdullah ibn Amr",
+        "ar": "عقبة بن مسلم عن عبد الله بن عمرو"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Zubair Ali Zai: Isnaad Sahih",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ بِشْرِ بْنِ مَنْصُورٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، عَنْ حَيْوَةَ بْنِ شُرَيْحٍ، قَالَ لَقِيتُ عُقْبَةَ بْنَ مُسْلِمٍ فَقُلْتُ لَهُ بَلَغَنِي أَنَّكَ حَدَّثْتَ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ كَانَ إِذَا دَخَلَ الْمَسْجِدَ قَالَ \" أَعُوذُ بِاللَّهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ \" . قَالَ أَقَطُّ قُلْتُ نَعَمْ . قَالَ فَإِذَا قَالَ ذَلِكَ قَالَ الشَّيْطَانُ حُفِظَ مِنِّي سَائِرَ الْيَوْمِ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 466 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 466 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ٤٦٦ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Markuu masjidka galo Nabigu ﷺ wuxuu ka magan geli jiray Alle shaydaanka la fogeeyay.",
+          "en": "On entering the mosque the Prophet ﷺ sought refuge in Allah from Satan the outcast.",
+          "ar": "كان النبي ﷺ إذا دخل المسجد استعاذ بالله من الشيطان الرجيم."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 466; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1905",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1905",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Jaabir ibn Cabdillaah",
+        "en": "Jabir ibn Abdillah",
+        "ar": "جابر بن عبد الله"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Zubair Ali Zai: Sahih Muslim (1218)",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ النُّفَيْلِيُّ، وَعُثْمَانُ بْنُ أَبِي شَيْبَةَ، وَهِشَامُ بْنُ عَمَّارٍ، وَسُلَيْمَانُ بْنُ عَبْدِ الرَّحْمَنِ الدِّمَشْقِيَّانِ، - وَرُبَّمَا زَادَ بَعْضُهُمْ عَلَى بَعْضٍ الْكَلِمَةَ وَالشَّىْءَ - قَالُوا حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ حَدَّثَنَا جَعْفَرُ بْنُ مُحَمَّدٍ عَنْ أَبِيهِ قَالَ دَخَلْنَا عَلَى جَابِرِ بْنِ عَبْدِ اللَّهِ فَلَمَّا انْتَهَيْنَا إِلَيْهِ سَأَلَ عَنِ الْقَوْمِ حَتَّى انْتَهَى إِلَىَّ فَقُلْتُ أَنَا مُحَمَّدُ بْنُ عَلِيِّ بْنِ حُسَيْنٍ . فَأَهْوَى بِيَدِهِ إِلَى رَأْسِي فَنَزَعَ زِرِّي الأَعْلَى ثُمَّ نَزَعَ زِرِّي الأَسْفَلَ ثُمَّ وَضَعَ كَفَّهُ بَيْنَ ثَدْيَىَّ وَأَنَا يَوْمَئِذٍ غُلاَمٌ شَابٌّ . فَقَالَ مَرْحَبًا بِكَ وَأَهْلاً يَا ابْنَ أَخِي سَلْ عَمَّا شِئْتَ . فَسَأَلْتُهُ وَهُوَ أَعْمَى وَجَاءَ وَقْتُ الصَّلاَةِ فَقَامَ فِي نِسَاجَةٍ مُلْتَحِفًا بِهَا يَعْنِي ثَوْبًا مُلَفَّقًا كُلَّمَا وَضَعَهَا عَلَى مَنْكِبِهِ رَجَعَ طَرَفَاهَا إِلَيْهِ مِنْ صِغَرِهَا فَصَلَّى بِنَا وَرِدَاؤُهُ إِلَى جَنْبِهِ عَلَى الْمِشْجَبِ . فَقُلْتُ أَخْبِرْنِي عَنْ حَجَّةِ رَسُولِ اللَّهِ صلى الله عليه وسلم . فَقَالَ بِيَدِهِ فَعَقَدَ تِسْعًا . ثُمَّ قَالَ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم مَكَثَ تِسْعَ سِنِينَ لَمْ يَحُجَّ ثُمَّ أُذِّنَ فِي النَّاسِ فِي الْعَاشِرَةِ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم حَاجٌّ فَقَدِمَ الْمَدِينَةَ بَشَرٌ كَثِيرٌ كُلُّهُمْ يَلْتَمِسُ أَنْ يَأْتَمَّ بِرَسُولِ اللَّهِ صلى الله عليه وسلم وَيَعْمَلَ بِمِثْلِ عَمَلِهِ فَخَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَخَرَجْنَا مَعَهُ حَتَّى أَتَيْنَا ذَا الْحُلَيْفَةِ فَوَلَدَتْ أَسْمَاءُ بِنْتُ عُمَيْسٍ مُحَمَّدَ بْنَ أَبِي بَكْرٍ فَأَرْسَلَتْ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم كَيْفَ أَصْنَعُ قَالَ \" اغْتَسِلِي وَاسْتَذْفِرِي بِثَوْبٍ وَأَحْرِمِي \" . فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم فِي الْمَسْجِدِ ثُمَّ رَكِبَ الْقَصْوَاءَ حَتَّى إِذَا اسْتَوَتْ بِهِ نَاقَتُهُ عَلَى الْبَيْدَاءِ . قَالَ جَابِرٌ نَظَرْتُ إِلَى مَدِّ بَصَرِي مِنْ بَيْنِ يَدَيْهِ مِنْ رَاكِبٍ وَمَاشٍ وَعَنْ يَمِينِهِ مِثْلَ ذَلِكَ وَعَنْ يَسَارِهِ مِثْلَ ذَلِكَ وَمِنْ خَلْفِهِ مِثْلَ ذَلِكَ وَرَسُولُ اللَّهِ صلى الله عليه وسلم بَيْنَ أَظْهُرِنَا وَعَلَيْهِ يَنْزِلُ الْقُرْآنُ وَهُوَ يَعْلَمُ تَأْوِيلَهُ فَمَا عَمِلَ بِهِ مِنْ شَىْءٍ عَمِلْنَا بِهِ فَأَهَلَّ رَسُولُ اللَّهِ صلى الله عليه وسلم بِالتَّوْحِيدِ \" لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لاَ شَرِيكَ لَكَ \" . وَأَهَلَّ النَّاسُ بِهَذَا الَّذِي يُهِلُّونَ بِهِ فَلَمْ يَرُدَّ عَلَيْهِمْ رَسُولُ اللَّهِ صلى الله عليه وسلم شَيْئًا مِنْهُ وَلَزِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم تَلْبِيَتَهُ . قَالَ جَابِرٌ لَسْنَا نَنْوِي إِلاَّ الْحَجَّ لَسْنَا نَعْرِفُ الْعُمْرَةَ حَتَّى إِذَا أَتَيْنَا الْبَيْتَ مَعَهُ اسْتَلَمَ الرُّكْنَ فَرَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا ثُمَّ تَقَدَّمَ إِلَى مَقَامِ إِبْرَاهِيمَ فَقَرَأَ { وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى } فَجَعَلَ الْمَقَامَ بَيْنَهُ وَبَيْنَ الْبَيْتِ قَالَ فَكَانَ أَبِي يَقُولُ قَالَ ابْنُ نُفَيْلٍ وَعُثْمَانُ وَلاَ أَعْلَمُهُ ذَكَرَهُ إِلاَّ عَنِ النَّبِيِّ صلى الله عليه وسلم . قَالَ سُلَيْمَانُ وَلاَ أَعْلَمُهُ إِلاَّ قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَقْرَأُ فِي الرَّكْعَتَيْنِ بِـ { قُلْ هُوَ اللَّهُ أَحَدٌ } وَبِـ { قُلْ يَا أَيُّهَا الْكَافِرُونَ } ثُمَّ رَجَعَ إِلَى الْبَيْتِ فَاسْتَلَمَ الرُّكْنَ ثُمَّ خَرَجَ مِنَ الْبَابِ إِلَى الصَّفَا فَلَمَّا دَنَا مِنَ الصَّفَا قَرَأَ { إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ } \" نَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ \" . فَبَدَأَ بِالصَّفَا فَرَقِيَ عَلَيْهِ حَتَّى رَأَى الْبَيْتَ فَكَبَّرَ اللَّهَ وَوَحَّدَهُ وَقَالَ \" لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ \" . ثُمَّ دَعَا بَيْنَ ذَلِكَ وَقَالَ مِثْلَ هَذَا ثَلاَثَ مَرَّاتٍ ثُمَّ نَزَلَ إِلَى الْمَرْوَةِ حَتَّى إِذَا انْصَبَّتْ قَدَمَاهُ رَمَلَ فِي بَطْنِ الْوَادِي حَتَّى إِذَا صَعِدَ مَشَى حَتَّى أَتَى الْمَرْوَةَ فَصَنَعَ عَلَى الْمَرْوَةِ مِثْلَ مَا صَنَعَ عَلَى الصَّفَا حَتَّى إِذَا كَانَ آخِرُ الطَّوَافِ عَلَى الْمَرْوَةِ قَالَ \" إِنِّي لَوِ اسْتَقْبَلْتُ مِنْ أَمْرِي مَا اسْتَدْبَرْتُ لَمْ أَسُقِ الْهَدْىَ وَلَجَعَلْتُهَا عُمْرَةً فَمَنْ كَانَ مِنْكُمْ لَيْسَ مَعَهُ هَدْىٌ فَلْيَحْلِلْ وَلْيَجْعَلْهَا عُمْرَةً \" . فَحَلَّ النَّاسُ كُلُّهُمْ وَقَصَّرُوا إِلاَّ النَّبِيَّ صلى الله عليه وسلم وَمَنْ كَانَ مَعَهُ هَدْىٌ فَقَامَ سُرَاقَةُ بْنُ جُعْشُمٍ فَقَالَ يَا رَسُولَ اللَّهِ أَلِعَامِنَا هَذَا أَمْ لِلأَبَدِ فَشَبَّكَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَصَابِعَهُ فِي الأُخْرَى ثُمَّ قَالَ \" دَخَلَتِ الْعُمْرَةُ فِي الْحَجِّ \" . هَكَذَا مَرَّتَيْنِ \" لاَ بَلْ لأَبَدِ أَبَدٍ لاَ بَلْ لأَبَدِ أَبَدٍ \" . قَالَ وَقَدِمَ عَلِيٌّ - رضى الله عنه - مِنَ الْيَمَنِ بِبُدْنِ النَّبِيِّ صلى الله عليه وسلم فَوَجَدَ فَاطِمَةَ - رضى الله عنها - مِمَّنْ حَلَّ وَلَبِسَتْ ثِيَابًا صَبِيغًا وَاكْتَحَلَتْ فَأَنْكَرَ عَلِيٌّ ذَلِكَ عَلَيْهَا وَقَالَ مَنْ أَمَرَكِ بِهَذَا فَقَالَتْ أَبِي . فَكَانَ عَلِيٌّ يَقُولُ بِالْعِرَاقِ ذَهَبْتُ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم مُحَرِّشًا عَلَى فَاطِمَةَ فِي الأَمْرِ الَّذِي صَنَعَتْهُ مُسْتَفْتِيًا لِرَسُولِ اللَّهِ صلى الله عليه وسلم فِي الَّذِي ذَكَرَتْ عَنْهُ فَأَخْبَرْتُهُ أَنِّي أَنْكَرْتُ ذَلِكَ عَلَيْهَا فَقَالَتْ إِنَّ أَبِي أَمَرَنِي بِهَذَا . فَقَالَ \" صَدَقَتْ صَدَقَتْ مَاذَا قُلْتَ حِينَ فَرَضْتَ الْحَجَّ \" . قَالَ قُلْتُ اللَّهُمَّ إِنِّي أُهِلُّ بِمَا أَهَلَّ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم . قَالَ \" فَإِنَّ مَعِيَ الْهَدْىَ فَلاَ تَحْلِلْ \" . قَالَ وَكَانَ جَمَاعَةُ الْهَدْىِ الَّذِي قَدِمَ بِهِ عَلِيٌّ مِنَ الْيَمَنِ وَالَّذِي أَتَى بِهِ النَّبِيُّ صلى الله عليه وسلم مِنَ الْمَدِينَةِ مِائَةً فَحَلَّ النَّاسُ كُلُّهُمْ وَقَصَّرُوا إِلاَّ النَّبِيَّ صلى الله عليه وسلم وَمَنْ كَانَ مَعَهُ هَدْىٌ قَالَ فَلَمَّا كَانَ يَوْمُ التَّرْوِيَةِ وَوَجَّهُوا إِلَى مِنًى أَهَلُّوا بِالْحَجِّ فَرَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَصَلَّى بِمِنًى الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالصُّبْحَ ثُمَّ مَكَثَ قَلِيلاً حَتَّى طَلَعَتِ الشَّمْسُ وَأَمَرَ بِقُبَّةٍ لَهُ مِنْ شَعَرٍ فَضُرِبَتْ بِنَمِرَةَ فَسَارَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَلاَ تَشُكُّ قُرَيْشٌ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاقِفٌ عِنْدَ الْمَشْعَرِ الْحَرَامِ بِالْمُزْدَلِفَةِ كَمَا كَانَتْ قُرَيْشٌ تَصْنَعُ فِي الْجَاهِلِيَّةِ فَأَجَازَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى أَتَى عَرَفَةَ فَوَجَدَ الْقُبَّةَ قَدْ ضُرِبَتْ لَهُ بِنَمِرَةَ فَنَزَلَ بِهَا حَتَّى إِذَا زَاغَتِ الشَّمْسُ أَمَرَ بِالْقَصْوَاءِ فَرُحِلَتْ لَهُ فَرَكِبَ حَتَّى أَتَى بَطْنَ الْوَادِي فَخَطَبَ النَّاسَ فَقَالَ \" إِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ عَلَيْكُمْ حَرَامٌ كَحُرْمَةِ يَوْمِكُمْ هَذَا فِي شَهْرِكُمْ هَذَا فِي بَلَدِكُمْ هَذَا أَلاَ إِنَّ كُلَّ شَىْءٍ مِنْ أَمْرِ الْجَاهِلِيَّةِ تَحْتَ قَدَمَىَّ مَوْضُوعٌ وَدِمَاءُ الْجَاهِلِيَّةِ مَوْضُوعَةٌ وَأَوَّلُ دَمٍ أَضَعُهُ دِمَاؤُنَا دَمُ \" . قَالَ عُثْمَانُ \" دَمُ ابْنِ رَبِيعَةَ \" . وَقَالَ سُلَيْمَانُ \" دَمُ رَبِيعَةَ بْنِ الْحَارِثِ بْنِ عَبْدِ الْمُطَّلِبِ \" . وَقَالَ بَعْضُ هَؤُلاَءِ كَانَ مُسْتَرْضَعًا فِي بَنِي سَعْدٍ فَقَتَلَتْهُ هُذَيْلٌ \" وَرِبَا الْجَاهِلِيَّةِ مَوْضُوعٌ وَأَوَّلُ رِبًا أَضَعُهُ رِبَانَا رِبَا عَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ فَإِنَّهُ مَوْضُوعٌ كُلُّهُ اتَّقُوا اللَّهَ فِي النِّسَاءِ فَإِنَّكُمْ أَخَذْتُمُوهُنَّ بِأَمَانَةِ اللَّهِ وَاسْتَحْلَلْتُمْ فُرُوجَهُنَّ بِكَلِمَةِ اللَّهِ وَإِنَّ لَكُمْ عَلَيْهِنَّ أَنْ لاَ يُوطِئْنَ فُرُشَكُمْ أَحَدًا تَكْرَهُونَهُ فَإِنْ فَعَلْنَ فَاضْرِبُوهُنَّ ضَرْبًا غَيْرَ مُبَرِّحٍ وَلَهُنَّ عَلَيْكُمْ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِالْمَعْرُوفِ وَإِنِّي قَدْ تَرَكْتُ فِيكُمْ مَا لَنْ تَضِلُّوا بَعْدَهُ إِنِ اعْتَصَمْتُمْ بِهِ كِتَابَ اللَّهِ وَأَنْتُمْ مَسْئُولُونَ عَنِّي فَمَا أَنْتُمْ قَائِلُونَ \" . قَالُوا نَشْهَدُ أَنَّكَ قَدْ بَلَّغْتَ وَأَدَّيْتَ وَنَصَحْتَ . ثُمَّ قَالَ بِأُصْبُعِهِ السَّبَّابَةِ يَرْفَعُهَا إِلَى السَّمَاءِ وَيَنْكِبُهَا إِلَى النَّاسِ \" اللَّهُمَّ اشْهَدِ اللَّهُمَّ اشْهَدِ اللَّهُمَّ اشْهَدْ \" . ثُمَّ أَذَّنَ بِلاَلٌ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا ثُمَّ رَكِبَ الْقَصْوَاءَ حَتَّى أَتَى الْمَوْقِفَ فَجَعَلَ بَطْنَ نَاقَتِهِ الْقَصْوَاءَ إِلَى الصَّخَرَاتِ وَجَعَلَ حَبْلَ الْمُشَاةِ بَيْنَ يَدَيْهِ فَاسْتَقْبَلَ الْقِبْلَةَ فَلَمْ يَزَلْ وَاقِفًا حَتَّى غَرَبَتِ الشَّمْسُ وَذَهَبَتِ الصُّفْرَةُ قَلِيلاً حِينَ غَابَ الْقُرْصُ وَأَرْدَفَ أُسَامَةَ خَلْفَهُ فَدَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَقَدْ شَنَقَ لِلْقَصْوَاءِ الزِّمَامَ حَتَّى إِنَّ رَأْسَهَا لَيُصِيبُ مَوْرِكَ رَحْلِهِ وَهُوَ يَقُولُ بِيَدِهِ الْيُمْنَى \" السَّكِينَةَ أَيُّهَا النَّاسُ السَّكِينَةَ أَيُّهَا النَّاسُ \" . كُلَّمَا أَتَى حَبْلاً مِنَ الْحِبَالِ أَرْخَى لَهَا قَلِيلاً حَتَّى تَصْعَدَ حَتَّى أَتَى الْمُزْدَلِفَةَ فَجَمَعَ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ - قَالَ عُثْمَانُ وَلَمْ يُسَبِّحْ بَيْنَهُمَا شَيْئًا ثُمَّ اتَّفَقُوا - ثُمَّ اضْطَجَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى طَلَعَ الْفَجْرُ فَصَلَّى الْفَجْرَ حِينَ تَبَيَّنَ لَهُ الصُّبْحُ - قَالَ سُلَيْمَانُ بِنِدَاءٍ وَإِقَامَةٍ ثُمَّ اتَّفَقُوا - ثُمَّ رَكِبَ الْقَصْوَاءَ حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَرَقِيَ عَلَيْهِ قَالَ عُثْمَانُ وَسُلَيْمَانُ فَاسْتَقْبَلَ الْقِبْلَةَ فَحَمِدَ اللَّهَ وَكَبَّرَهُ وَهَلَّلَهُ زَادَ عُثْمَانُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا ثُمَّ دَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ وَأَرْدَفَ الْفَضْلَ بْنَ عَبَّاسٍ وَكَانَ رَجُلاً حَسَنَ الشَّعْرِ أَبْيَضَ وَسِيمًا فَلَمَّا دَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَرَّ الظُّعُنُ يَجْرِينَ فَطَفِقَ الْفَضْلُ يَنْظُرُ إِلَيْهِنَّ فَوَضَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَهُ عَلَى وَجْهِ الْفَضْلِ وَصَرَفَ الْفَضْلُ وَجْهَهُ إِلَى الشِّقِّ الآخَرِ وَحَوَّلَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَهُ إِلَى الشِّقِّ الآخَرِ وَصَرَفَ الْفَضْلُ وَجْهَهُ إِلَى الشِّقِّ الآخَرِ يَنْظُرُ حَتَّى أَتَى مُحَسِّرًا فَحَرَّكَ قَلِيلاً ثُمَّ سَلَكَ الطَّرِيقَ الْوُسْطَى الَّذِي يُخْرِجُكَ إِلَى الْجَمْرَةِ الْكُبْرَى حَتَّى أَتَى الْجَمْرَةَ الَّتِي عِنْدَ الشَّجَرَةِ فَرَمَاهَا بِسَبْعِ حَصَيَاتٍ يُكَبِّرُ مَعَ كُلِّ حَصَاةٍ مِنْهَا بِمِثْلِ حَصَى الْخَذْفِ فَرَمَى مِنْ بَطْنِ الْوَادِي ثُمَّ انْصَرَفَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَى الْمَنْحَرِ فَنَحَرَ بِيَدِهِ ثَلاَثًا وَسِتِّينَ وَأَمَرَ عَلِيًّا فَنَحَرَ مَا غَبَرَ - يَقُولُ مَا بَقِيَ - وَأَشْرَكَهُ فِي هَدْيِهِ ثُمَّ أَمَرَ مِنْ كُلِّ بَدَنَةٍ بِبَضْعَةٍ فَجُعِلَتْ فِي قِدْرٍ فَطُبِخَتْ فَأَكَلاَ مِنْ لَحْمِهَا وَشَرِبَا مِنْ مَرَقِهَا قَالَ سُلَيْمَانُ ثُمَّ رَكِبَ ثُمَّ أَفَاضَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَى الْبَيْتِ فَصَلَّى بِمَكَّةَ الظُّهْرَ ثُمَّ أَتَى بَنِي عَبْدِ الْمُطَّلِبِ وَهُمْ يَسْقُونَ عَلَى زَمْزَمَ فَقَالَ \" انْزِعُوا بَنِي عَبْدِ الْمُطَّلِبِ فَلَوْلاَ أَنْ يَغْلِبَكُمُ النَّاسُ عَلَى سِقَايَتِكُمْ لَنَزَعْتُ مَعَكُمْ \" . فَنَاوَلُوهُ دَلْوًا فَشَرِبَ مِنْهُ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1905 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 1905 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ١٩٠٥ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Xadiiska dheer ee Jaabir oo qeexaya Xajkii Nabiga ﷺ: Safa iyo Marwa, Carafo, Muzdalifa iyo al-Mashcar al-Xaraam.",
+          "en": "Jabir’s long hadith describing the Prophet’s ﷺ Hajj: Safa and Marwah, Arafah, Muzdalifah and al-Mash’ar al-Haram.",
+          "ar": "حديث جابر الطويل في صفة حجة النبي ﷺ: الصفا والمروة وعرفة والمزدلفة والمشعر الحرام."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 1905; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:1522",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "1522",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Mucaad ibn Jabal",
+        "en": "Mu’adh ibn Jabal",
+        "ar": "معاذ بن جبل"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Shuaib Al Arnaut: Sahih; Zubair Ali Zai: Isnaad Sahih",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ بْنِ مَيْسَرَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ الْمُقْرِئُ، حَدَّثَنَا حَيْوَةُ بْنُ شُرَيْحٍ، قَالَ سَمِعْتُ عُقْبَةَ بْنَ مُسْلِمٍ، يَقُولُ حَدَّثَنِي أَبُو عَبْدِ الرَّحْمَنِ الْحُبُلِيُّ، عَنِ الصُّنَابِحِيِّ، عَنْ مُعَاذِ بْنِ جَبَلٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَخَذَ بِيَدِهِ وَقَالَ \" يَا مُعَاذُ وَاللَّهِ إِنِّي لأُحِبُّكَ وَاللَّهِ إِنِّي لأُحِبُّكَ \" . فَقَالَ \" أُوصِيكَ يَا مُعَاذُ لاَ تَدَعَنَّ فِي دُبُرِ كُلِّ صَلاَةٍ تَقُولُ اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ \" . وَأَوْصَى بِذَلِكَ مُعَاذٌ الصُّنَابِحِيَّ وَأَوْصَى بِهِ الصُّنَابِحِيُّ أَبَا عَبْدِ الرَّحْمَنِ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 1522 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 1522 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ١٥٢٢ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nabigu ﷺ wuxuu Mucaad kula dardaarmay inuu salaad kasta kadib dhaho “Allow, i caawi…”.",
+          "en": "The Prophet ﷺ advised Mu’adh to say after every prayer: “O Allah, help me…”.",
+          "ar": "أوصى النبي ﷺ معاذًا أن يقول دبر كل صلاة: اللهم أعني…"
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 1522; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:5088",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "5088",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Cuthmaan ibn Caffaan",
+        "en": "Uthman ibn Affan",
+        "ar": "عثمان بن عفان"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Zubair Ali Zai: Sahih",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، حَدَّثَنَا أَبُو مَوْدُودٍ، عَمَّنْ سَمِعَ أَبَانَ بْنَ عُثْمَانَ، يَقُولُ سَمِعْتُ عُثْمَانَ، - يَعْنِي ابْنَ عَفَّانَ - يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" مَنْ قَالَ بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ ثَلاَثَ مَرَّاتٍ لَمْ تُصِبْهُ فَجْأَةُ بَلاَءٍ حَتَّى يُصْبِحَ وَمَنْ قَالَهَا حِينَ يُصْبِحُ ثَلاَثَ مَرَّاتٍ لَمْ تُصِبْهُ فَجْأَةُ بَلاَءٍ حَتَّى يُمْسِيَ \" . قَالَ فَأَصَابَ أَبَانَ بْنَ عُثْمَانَ الْفَالِجُ فَجَعَلَ الرَّجُلُ الَّذِي سَمِعَ مِنْهُ الْحَدِيثَ يَنْظُرُ إِلَيْهِ فَقَالَ لَهُ مَا لَكَ تَنْظُرُ إِلَىَّ فَوَاللَّهِ مَا كَذَبْتُ عَلَى عُثْمَانَ وَلاَ كَذَبَ عُثْمَانُ عَلَى النَّبِيِّ صلى الله عليه وسلم وَلَكِنَّ الْيَوْمَ الَّذِي أَصَابَنِي فِيهِ مَا أَصَابَنِي غَضِبْتُ فَنَسِيتُ أَنْ أَقُولَهَا",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 5088 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 5088 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ٥٠٨٨ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "“Bismillaahil-ladii laa yadurru…” saddex jeer subaxa iyo fiidka.",
+          "en": "“In the name of Allah, with whose name nothing harms…” three times in the morning and evening.",
+          "ar": "بسم الله الذي لا يضر مع اسمه شيء… ثلاث مرات صباحًا ومساءً."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 5088; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:5068",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "5068",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Abuu Hurayra",
+        "en": "Abu Hurayrah",
+        "ar": "أبو هريرة"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Shuaib Al Arnaut: Sahih; Zubair Ali Zai: Isnaad Sahih",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا سُهَيْلٌ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ كَانَ يَقُولُ إِذَا أَصْبَحَ \" اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ \" . وَإِذَا أَمْسَى قَالَ \" اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 5068 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 5068 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ٥٠٦٨ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Waxa Nabigu ﷺ dhihi jiray marka uu waabariisto iyo marka uu fiidsado: “Allow, adiga ayaan kugu…”.",
+          "en": "What the Prophet ﷺ said on entering the morning and the evening: “O Allah, by You we…”.",
+          "ar": "ما كان النبي ﷺ يقوله إذا أصبح وإذا أمسى: اللهم بك أصبحنا…"
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 5068; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:abu_dawud:5074",
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "number": "5074",
+      "numberingScheme": "muhyi_al_din_abd_al_hamid",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Shuaib Al Arnaut: Sahih; Zubair Ali Zai: Isnaad Sahih",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا يَحْيَى بْنُ مُوسَى الْبَلْخِيُّ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، - الْمَعْنَى - حَدَّثَنَا ابْنُ نُمَيْرٍ، قَالاَ حَدَّثَنَا عُبَادَةُ بْنُ مُسْلِمٍ الْفَزَارِيُّ، عَنْ جُبَيْرِ بْنِ أَبِي سُلَيْمَانَ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، قَالَ سَمِعْتُ ابْنَ عُمَرَ، يَقُولُ لَمْ يَكُنْ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَعُ هَؤُلاَءِ الدَّعَوَاتِ حِينَ يُمْسِي وَحِينَ يُصْبِحُ \" اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَاىَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَتِي \" . وَقَالَ عُثْمَانُ \" عَوْرَاتِي وَآمِنْ رَوْعَاتِي اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَىَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي \" . قَالَ أَبُو دَاوُدَ قَالَ وَكِيعٌ يَعْنِي الْخَسْفَ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_abu_dawud",
+      "reference": {
+        "so": "Sunan Abii Daawuud, lambar 5074 (tirsiga Muxyiddiin Cabdulxamiid)",
+        "en": "Sunan Abi Dawud, no. 5074 (Muhyi al-Din Abd al-Hamid numbering)",
+        "ar": "سنن أبي داود، رقم ٥٠٧٤ (ترقيم محيي الدين عبد الحميد)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Ducooyin Nabigu ﷺ aanu ka tegi jirin subax iyo fiid: weydiisashada caafimaadka iyo dhawrista.",
+          "en": "Supplications the Prophet ﷺ never left morning and evening: asking for well-being and protection.",
+          "ar": "دعوات لم يكن النبي ﷺ يدعهن حين يمسي وحين يصبح: سؤال العافية والحفظ."
+        },
+        "sourceIds": [
+          "src_abu_dawud"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-abudawud 5074; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:1797",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "1797",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Cabdullaahi ibn Cumar",
+        "en": "Abdullah ibn Umar",
+        "ar": "عبد الله بن عمر"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا قَفَلَ مِنْ غَزْوٍ أَوْ حَجٍّ أَوْ عُمْرَةٍ يُكَبِّرُ عَلَى كُلِّ شَرَفٍ مِنَ الأَرْضِ ثَلاَثَ تَكْبِيرَاتٍ، ثُمَّ يَقُولُ \" لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، آيِبُونَ تَائِبُونَ عَابِدُونَ سَاجِدُونَ لِرَبِّنَا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 1797 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 1797 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ١٧٩٧ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Markuu ka soo noqdo duullaan, Xaj ama Cumro, Nabigu ﷺ meel kasta oo sare wuxuu ku takbiiri jiray saddex jeer, kadibna dikriga soo noqoshada.",
+          "en": "Returning from an expedition, Hajj or Umrah, the Prophet ﷺ said takbir three times on every rise, then the remembrance of return.",
+          "ar": "كان النبي ﷺ إذا قفل من غزو أو حج أو عمرة يكبّر على كل شرف ثلاثًا ثم يقول ذكر الرجوع."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 1797; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:bukhari:6306",
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "number": "6306",
+      "numberingScheme": "fath_al_bari",
+      "narrator": {
+        "so": "Shaddaad ibn Aws",
+        "en": "Shaddad ibn Aws",
+        "ar": "شداد بن أوس"
+      },
+      "grading": {
+        "grade": "sahih"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا أَبُو مَعْمَرٍ، حَدَّثَنَا عَبْدُ الْوَارِثِ، حَدَّثَنَا الْحُسَيْنُ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، عَنْ بُشَيْرِ بْنِ كَعْبٍ الْعَدَوِيِّ، قَالَ حَدَّثَنِي شَدَّادُ بْنُ أَوْسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم \" سَيِّدُ الاِسْتِغْفَارِ أَنْ تَقُولَ اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ \". قَالَ \" وَمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الْجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهْوَ مُوقِنٌ بِهَا، فَمَاتَ قَبْلَ أَنْ يُصْبِحَ، فَهْوَ مِنْ أَهْلِ الْجَنَّةِ \"",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_bukhari",
+      "reference": {
+        "so": "Saxiix al-Bukhaari, lambar 6306 (tirsiga Fath al-Baari)",
+        "en": "Sahih al-Bukhari, no. 6306 (Fath al-Bari numbering)",
+        "ar": "صحيح البخاري، رقم ٦٣٠٦ (ترقيم فتح الباري)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Sayyidul-istighfaar (ugu sarreysa dambi-dhaaf weydiisashada), maalin iyo habeen.",
+          "en": "The chief supplication for forgiveness (sayyid al-istighfar), by day and by night.",
+          "ar": "سيد الاستغفار نهارًا وليلًا."
+        },
+        "sourceIds": [
+          "src_bukhari"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-bukhari 6306; number, narrator and topic checked against it. Needs comparison with a printed edition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "h:tirmidhi:3513",
+      "type": "hadith",
+      "collection": "jami_tirmidhi",
+      "number": "3513",
+      "numberingScheme": "ahmad_shakir",
+      "narrator": {
+        "so": "Caa’isha",
+        "en": "Aishah",
+        "ar": "عائشة"
+      },
+      "grading": {
+        "grade": "sahih",
+        "gradedBy": "Ahmad Muhammad Shakir: Sahih; Al-Albani: Sahih; Bashar Awad Maarouf: Hasan Sahih; Zubair Ali Zai: Daif (disputed)",
+        "sourceId": "src_hadith_api"
+      },
+      "arabic": {
+        "text": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ الضُّبَعِيُّ، عَنْ كَهْمَسِ بْنِ الْحَسَنِ، عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ، عَنْ عَائِشَةَ، قَالَتْ قُلْتُ يَا رَسُولَ اللَّهِ أَرَأَيْتَ إِنْ عَلِمْتُ أَىُّ لَيْلَةٍ لَيْلَةُ الْقَدْرِ مَا أَقُولُ فِيهَا قَالَ \" قُولِي اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي \" . قَالَ هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ",
+        "sourceId": "src_hadith_api",
+        "isExcerpt": false
+      },
+      "translations": {},
+      "sourceId": "src_tirmidhi",
+      "reference": {
+        "so": "Jaamic at-Tirmidi, lambar 3513 (tirsiga Axmad Shaakir)",
+        "en": "Jami’ al-Tirmidhi, no. 3513 (Ahmad Shakir numbering)",
+        "ar": "جامع الترمذي، رقم ٣٥١٣ (ترقيم أحمد شاكر)"
+      },
+      "relatedStepIds": [],
+      "explanation": {
+        "text": {
+          "so": "Nabigu ﷺ wuxuu Caa’isha baray ducada Laylatul-Qadr: “Allow, adigu waxaad tahay Cafiye…”.",
+          "en": "The Prophet ﷺ taught Aishah the supplication for Laylat al-Qadr: “O Allah, You are Pardoning…”.",
+          "ar": "علّم النبي ﷺ عائشة دعاء ليلة القدر: اللهم إنك عفو…"
+        },
+        "sourceIds": [
+          "src_tirmidhi"
+        ],
+        "review": {
+          "status": "draft",
+          "revision": 1,
+          "approvals": [],
+          "history": [
+            {
+              "revision": 1,
+              "date": "2026-12-09",
+              "by": "editor:ai-draft",
+              "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            }
+          ]
+        }
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic wording imported by script from hadith-api ara-tirmidhi 3513; number, narrator and topic checked against it. Gradings as listed by that dataset. Needs comparison with a printed edition."
+          }
+        ]
+      }
     }
   ]
 }

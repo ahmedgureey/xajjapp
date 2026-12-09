@@ -76,11 +76,19 @@ abstract final class AppRoutes {
     'umrah_hair',
   ];
 
+  /// The 12 dua and adhkar categories (Phase 11), in pilgrimage order.
   static const List<String> duaCategories = [
+    'travel',
+    'miqat_ihram',
     'talbiyah',
+    'mosque',
     'tawaf',
     'safa_marwah',
     'arafah',
+    'muzdalifah',
+    'mina_jamarat',
     'general',
+    'morning_evening',
+    'return_travel',
   ];
 }

@@ -490,11 +490,19 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String duaCategory(String category) {
     String _temp0 = intl.Intl.selectLogic(category, {
+      'travel': 'السفر',
+      'miqat_ihram': 'الميقات والإحرام',
       'talbiyah': 'التلبية',
-      'tawaf': 'أدعية الطواف',
-      'safa_marwah': 'على الصفا والمروة',
-      'arafah': 'يوم عرفة',
-      'general': 'أذكار عامة',
+      'mosque': 'دخول المسجد',
+      'tawaf': 'الطواف',
+      'safa_marwah': 'الصفا والمروة',
+      'arafah': 'عرفة',
+      'muzdalifah': 'مزدلفة',
+      'mina_jamarat': 'منى والجمرات',
+      'general': 'أدعية عامة',
+      'morning_evening': 'أذكار الصباح والمساء',
+      'return_travel': 'الرجوع من السفر',
+      'other': 'أدعية',
       'other': 'أدعية',
     });
     return '$_temp0';
@@ -593,7 +601,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get bookmarksEmptyBody =>
-      'ستظهر هنا الأدعية والأدلة والخطوات التي تحفظها. يصبح الحفظ متاحًا بعد إضافة المحتوى.';
+      'ستظهر هنا الأدعية التي تحفظها. استخدم زر الحفظ في الدعاء لحفظه.';
 
   @override
   String get settingsTextSize => 'حجم الخط';
@@ -927,4 +935,87 @@ class AppLocalizationsAr extends AppLocalizations {
   String topicEvidenceHeader(int count) {
     return 'الأدلة ($count)';
   }
+
+  @override
+  String duaCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count دعاء',
+      many: '$count دعاءً',
+      few: '$count أدعية',
+      two: 'دعاءان',
+      one: 'دعاء واحد',
+      zero: 'لا أدعية بعد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duaKind(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'ritual': 'مرتبط بهذا النسك بدليله',
+      'general': 'دعاء عام في كل وقت',
+      'other': 'دعاء',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get duaGeneralNote =>
+      'هذا دعاء عام صحيح، وليس جزءًا واجبًا من أي نسك.';
+
+  @override
+  String get duaContextLabel => 'متى يقال';
+
+  @override
+  String get duaCopy => 'نسخ النص العربي';
+
+  @override
+  String get duaCopied => 'تم نسخ النص العربي';
+
+  @override
+  String get bookmarkAdd => 'حفظ';
+
+  @override
+  String get bookmarkRemove => 'إزالة من المحفوظات';
+
+  @override
+  String get bookmarkSavedNote => 'تم الحفظ';
+
+  @override
+  String get bookmarkRemovedNote => 'أزيل من المحفوظات';
+
+  @override
+  String get duaRelatedSteps => 'خطوات الحج والعمرة المرتبطة';
+
+  @override
+  String get duaPrevious => 'الدعاء السابق';
+
+  @override
+  String get duaNext => 'الدعاء التالي';
+
+  @override
+  String get audioNotAvailable =>
+      'لا يوجد تسجيل بعد. لا يضاف تسجيل إلا بعد مطابقة صوت قارئ مرخّص لهذا النص.';
+
+  @override
+  String get audioError => 'تعذّر تشغيل هذا التسجيل.';
+
+  @override
+  String get audioRestart => 'من البداية';
+
+  @override
+  String get audioRepeat => 'تكرار';
+
+  @override
+  String audioReciter(String name) {
+    return 'القارئ: $name';
+  }
+
+  @override
+  String get audioLoading => 'جارٍ تحميل التسجيل…';
+
+  @override
+  String get bookmarksFilterEmpty => 'لا محفوظات في هذا التصنيف بعد.';
 }

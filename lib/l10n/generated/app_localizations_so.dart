@@ -484,11 +484,19 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String duaCategory(String category) {
     String _temp0 = intl.Intl.selectLogic(category, {
+      'travel': 'Safarka',
+      'miqat_ihram': 'Miiqaatka iyo ixraamka',
       'talbiyah': 'Talbiyada',
-      'tawaf': 'Ducooyinka Dawaafka',
-      'safa_marwah': 'Ducada Safa iyo Marwa',
-      'arafah': 'Ducada Carafo',
-      'general': 'Adkaarta guud',
+      'mosque': 'Gelitaanka masjidka',
+      'tawaf': 'Dawaafka',
+      'safa_marwah': 'Safa iyo Marwa',
+      'arafah': 'Carafo',
+      'muzdalifah': 'Muzdalifa',
+      'mina_jamarat': 'Minaa iyo Jamaraadka',
+      'general': 'Ducooyin guud',
+      'morning_evening': 'Adkaarta subaxa iyo fiidka',
+      'return_travel': 'Ka soo noqoshada safarka',
+      'other': 'Ducooyin',
       'other': 'Ducooyin',
     });
     return '$_temp0';
@@ -586,7 +594,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get bookmarksEmptyBody =>
-      'Ducooyinka, daliilada iyo tallaabooyinka aad kaydiso halkan ayay ka muuqan doonaan. Kaydintu waxay furmi doontaa marka nuxurka lagu daro.';
+      'Ducooyinka aad kaydiso halkan ayay ka muuqan doonaan. Badhanka kaydinta ee ducada riix si aad u kaydiso.';
 
   @override
   String get settingsTextSize => 'Cabbirka qoraalka';
@@ -921,4 +929,86 @@ class AppLocalizationsSo extends AppLocalizations {
   String topicEvidenceHeader(int count) {
     return 'Caddeynta ($count)';
   }
+
+  @override
+  String duaCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count duco',
+      one: '1 duco',
+      zero: 'Weli duco ma jirto',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duaKind(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'ritual': 'Caddeyntiisu waxay ku xirtaa cibaadadan',
+      'general': 'Duco guud, waqti kasta',
+      'other': 'Duco',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get duaGeneralNote =>
+      'Tani waa duco guud oo sax ah. Qayb waajib ah kama aha cibaado kasta.';
+
+  @override
+  String get duaContextLabel => 'Goorta la dhaho';
+
+  @override
+  String get duaCopy => 'Koobi qoraalka Carabiga';
+
+  @override
+  String get duaCopied => 'Qoraalka Carabiga waa la koobiyay';
+
+  @override
+  String get bookmarkAdd => 'Kaydi';
+
+  @override
+  String get bookmarkRemove => 'Ka saar kaydka';
+
+  @override
+  String get bookmarkSavedNote => 'Waa la kaydiyay';
+
+  @override
+  String get bookmarkRemovedNote => 'Kaydka waa laga saaray';
+
+  @override
+  String get duaRelatedSteps =>
+      'Tallaabooyinka Xajka iyo Cumrada ee la xiriira';
+
+  @override
+  String get duaPrevious => 'Ducadii hore';
+
+  @override
+  String get duaNext => 'Ducada xigta';
+
+  @override
+  String get audioNotAvailable =>
+      'Weli cod lama hayo. Cod waxaa lagu daraa oo keliya marka cod akhriye ruqsad leh laga hubiyo inuu u dhigmo qoraalkan.';
+
+  @override
+  String get audioError => 'Codkan lama shidi karo.';
+
+  @override
+  String get audioRestart => 'Ka bilow bilowga';
+
+  @override
+  String get audioRepeat => 'Ku celi';
+
+  @override
+  String audioReciter(String name) {
+    return 'Akhriyaha: $name';
+  }
+
+  @override
+  String get audioLoading => 'Codka waa la soo rarayaa…';
+
+  @override
+  String get bookmarksFilterEmpty =>
+      'Weli wax lagu kaydiyay qaybtan ma jiraan.';
 }

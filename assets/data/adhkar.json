@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "file": "adhkar",
+  "contentVersion": "0.2.0-dev",
+  "note": "Morning and evening adhkar (Phase 11). Same record shape as duas.json; categories are listed in duas.json. Arabic cut by script from imported hadith text; everything else AI-drafted. Draft: not reviewed.",
+  "records": [
+    {
+      "id": "adh_sayyid_istighfar",
+      "categoryId": "morning_evening",
+      "kind": "general",
+      "title": {
+        "so": "Sayyidul-istighfaar",
+        "en": "The chief supplication for forgiveness",
+        "ar": "سيد الاستغفار"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:6306",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, adigaa Rabbigay ah, ilaah aan adiga ahayn ma jiro. Adigaa i abuuray, anna waxaan ahay addoonkaaga, waxaanan ku taaganahay ballantaada iyo yabooha inta aan karo. Waxaan kaa magan galayaa sharka waxaan sameeyay. Waan qirayaa nicmadaada aad igu galisay, waanan qirayaa dembigayga, ee ii dambi dhaaf, maxaa yeelay dembiyada cid aan adiga ahayn ma dhaafto.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I hold to Your covenant and promise as far as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins but You.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Maalintii iyo habeenkii (al-Bukhaari 6306).",
+        "en": "By day and by night (al-Bukhari 6306).",
+        "ar": "نهارًا وليلًا (البخاري ٦٣٠٦)."
+      },
+      "evidenceIds": [
+        "h:bukhari:6306"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adh_bismillah",
+      "categoryId": "morning_evening",
+      "kind": "general",
+      "title": {
+        "so": "Bismillaahil-ladii laa yadurru",
+        "en": "In the name of Allah, with whose name nothing harms",
+        "ar": "بسم الله الذي لا يضر مع اسمه شيء"
+      },
+      "arabic": {
+        "text": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:5088",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Magaca Alle oo magaciisa la jira aan waxba dhulka iyo samada wax ku yeelayn, isaguna waa Maqle, Ogaal.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Saddex jeer fiidka iyo saddex jeer subaxa, sida xadiisku sheegay (Abuu Daawuud 5088).",
+        "en": "Three times in the evening and three times in the morning, as the hadith states (Abu Dawud 5088).",
+        "ar": "ثلاث مرات مساءً وثلاثًا صباحًا كما في الحديث (أبو داود ٥٠٨٨)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:5088"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adh_morning",
+      "categoryId": "morning_evening",
+      "kind": "general",
+      "title": {
+        "so": "Dikriga subaxa",
+        "en": "Remembrance of the morning",
+        "ar": "ذكر الصباح"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:5068",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, adiga ayaan kugu waabariisannay, adiga ayaan kugu fiidnay, adiga ayaan kugu noolnahay, adiga ayaan kugu dhimanaynaa, xaggaagana waa soo bixidda.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, by You we enter the morning and by You we enter the evening, by You we live and by You we die, and to You is the resurrection.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Subaxa (Abuu Daawuud 5068).",
+        "en": "In the morning (Abu Dawud 5068).",
+        "ar": "إذا أصبح (أبو داود ٥٠٦٨)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:5068"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adh_evening",
+      "categoryId": "morning_evening",
+      "kind": "general",
+      "title": {
+        "so": "Dikriga fiidka",
+        "en": "Remembrance of the evening",
+        "ar": "ذكر المساء"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:5068",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, adiga ayaan kugu fiidnay, adiga ayaan kugu noolnahay, adiga ayaan kugu dhimanaynaa, xaggaagana waa soo bixidda.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, by You we enter the evening, by You we live and by You we die, and to You is the resurrection.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Fiidka (Abuu Daawuud 5068).",
+        "en": "In the evening (Abu Dawud 5068).",
+        "ar": "إذا أمسى (أبو داود ٥٠٦٨)."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:5068"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adh_afiyah",
+      "categoryId": "morning_evening",
+      "kind": "general",
+      "title": {
+        "so": "Weydiisashada caafimaadka",
+        "en": "Asking for well-being",
+        "ar": "سؤال العافية"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَاىَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَتِي",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:5074",
+        "isExcerpt": true
+      },
+      "translations": {
+        "so": {
+          "text": "Allow, waxaan kaa weydiisanayaa caafimaad adduunka iyo aakhiro. Allow, waxaan kaa weydiisanayaa cafis iyo caafimaad diintayda, adduunkayga, qoyskayga iyo hantidayda. Allow, ceebahayga qari.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted Somali meaning for review (Phase 11)."
+              }
+            ]
+          }
+        },
+        "en": {
+          "text": "O Allah, I ask You for well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion, my worldly life, my family and my property. O Allah, conceal my faults.",
+          "sourceId": "src_draft_translation",
+          "review": {
+            "status": "draft",
+            "revision": 1,
+            "approvals": [],
+            "history": [
+              {
+                "revision": 1,
+                "date": "2026-12-09",
+                "by": "editor:ai-draft",
+                "change": "AI-drafted English meaning for review (Phase 11)."
+              }
+            ]
+          }
+        }
+      },
+      "context": {
+        "so": "Subax iyo fiid (Abuu Daawuud 5074). Qaybta hore oo kaliya; inta ka dambeysa waxaa ku jira kala duwanaansho riwaayadeed, waxaana go’aamin doona dib-u-eegista.",
+        "en": "Morning and evening (Abu Dawud 5074). The first part only; the rest contains a narrators’ variant and is left to the review.",
+        "ar": "صباحًا ومساءً (أبو داود ٥٠٧٤). الجزء الأول فقط، وما بعده فيه اختلاف رواة يُترك للمراجعة."
+      },
+      "evidenceIds": [
+        "h:abu_dawud:5074"
+      ],
+      "relatedStepIds": [],
+      "audioId": null,
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          }
+        ]
+      }
+    }
+  ]
+}

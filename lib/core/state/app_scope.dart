@@ -1,8 +1,10 @@
 import 'package:flutter/widgets.dart';
 
+import '../audio/audio_controller.dart';
 import '../content/content_repository.dart';
 import '../data/asset_json_loader.dart';
 import '../storage/preferences_store.dart';
+import 'bookmarks_controller.dart';
 import 'settings_controller.dart';
 
 /// App-wide services created once in `bootstrap()`.
@@ -13,6 +15,8 @@ class AppServices {
     required this.jsonLoader,
     required this.store,
     required this.content,
+    required this.bookmarks,
+    required this.audio,
   });
 
   final SettingsController settings;
@@ -23,6 +27,12 @@ class AppServices {
 
   /// Bundled religious content (Phase 06).
   final ContentRepository content;
+
+  /// Saved duas, topics … (Phase 11).
+  final BookmarksController bookmarks;
+
+  /// The single player for bundled recordings (Phase 11).
+  final AudioController audio;
 }
 
 /// Exposes [AppServices] to the widget tree without a third-party package

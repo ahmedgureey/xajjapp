@@ -823,7 +823,7 @@ abstract class AppLocalizations {
   /// Name of a dua category.
   ///
   /// In so, this message translates to:
-  /// **'{category, select, talbiyah{Talbiyada} tawaf{Ducooyinka Dawaafka} safa_marwah{Ducada Safa iyo Marwa} arafah{Ducada Carafo} general{Adkaarta guud} other{Ducooyin}}'**
+  /// **'{category, select, travel{Safarka} miqat_ihram{Miiqaatka iyo ixraamka} talbiyah{Talbiyada} mosque{Gelitaanka masjidka} tawaf{Dawaafka} safa_marwah{Safa iyo Marwa} arafah{Carafo} muzdalifah{Muzdalifa} mina_jamarat{Minaa iyo Jamaraadka} general{Ducooyin guud} morning_evening{Adkaarta subaxa iyo fiidka} return_travel{Ka soo noqoshada safarka} other{Ducooyin} other{Ducooyin}}'**
   String duaCategory(String category);
 
   /// Title of a sample (layout-only) dua card.
@@ -937,7 +937,7 @@ abstract class AppLocalizations {
   /// Bookmarks: what will appear here.
   ///
   /// In so, this message translates to:
-  /// **'Ducooyinka, daliilada iyo tallaabooyinka aad kaydiso halkan ayay ka muuqan doonaan. Kaydintu waxay furmi doontaa marka nuxurka lagu daro.'**
+  /// **'Ducooyinka aad kaydiso halkan ayay ka muuqan doonaan. Badhanka kaydinta ee ducada riix si aad u kaydiso.'**
   String get bookmarksEmptyBody;
 
   /// Settings: text size.
@@ -1389,6 +1389,126 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Caddeynta ({count})'**
   String topicEvidenceHeader(int count);
+
+  /// Number of duas in a category.
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =0{Weli duco ma jirto} =1{1 duco} other{{count} duco}}'**
+  String duaCount(int count);
+
+  /// Whether a dua is tied to a rite or general.
+  ///
+  /// In so, this message translates to:
+  /// **'{kind, select, ritual{Caddeyntiisu waxay ku xirtaa cibaadadan} general{Duco guud, waqti kasta} other{Duco}}'**
+  String duaKind(String kind);
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Tani waa duco guud oo sax ah. Qayb waajib ah kama aha cibaado kasta.'**
+  String get duaGeneralNote;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Goorta la dhaho'**
+  String get duaContextLabel;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Koobi qoraalka Carabiga'**
+  String get duaCopy;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Qoraalka Carabiga waa la koobiyay'**
+  String get duaCopied;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Kaydi'**
+  String get bookmarkAdd;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Ka saar kaydka'**
+  String get bookmarkRemove;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la kaydiyay'**
+  String get bookmarkSavedNote;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Kaydka waa laga saaray'**
+  String get bookmarkRemovedNote;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Tallaabooyinka Xajka iyo Cumrada ee la xiriira'**
+  String get duaRelatedSteps;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Ducadii hore'**
+  String get duaPrevious;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Ducada xigta'**
+  String get duaNext;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Weli cod lama hayo. Cod waxaa lagu daraa oo keliya marka cod akhriye ruqsad leh laga hubiyo inuu u dhigmo qoraalkan.'**
+  String get audioNotAvailable;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Codkan lama shidi karo.'**
+  String get audioError;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Ka bilow bilowga'**
+  String get audioRestart;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku celi'**
+  String get audioRepeat;
+
+  /// Name of the reciter of a recording.
+  ///
+  /// In so, this message translates to:
+  /// **'Akhriyaha: {name}'**
+  String audioReciter(String name);
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Codka waa la soo rarayaa…'**
+  String get audioLoading;
+
+  /// Phase 11 dua library / audio player.
+  ///
+  /// In so, this message translates to:
+  /// **'Weli wax lagu kaydiyay qaybtan ma jiraan.'**
+  String get bookmarksFilterEmpty;
 }
 
 class _AppLocalizationsDelegate

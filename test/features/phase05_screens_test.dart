@@ -144,11 +144,11 @@ void main() {
         await _reveal(tester, _key('dua-category-$c'));
       }
 
-      // Every category now lists draft duas (Phase 08 added the mosque
-      // entry dua to "general"), so no samples are shown.
-      await _tapKey(tester, 'dua-category-general');
+      // Every category lists draft duas (Phase 11), so no samples are
+      // shown; the last one is still on screen after the loop.
+      await _tapKey(tester, 'dua-category-return_travel');
       expect(_screen('S16'), findsOneWidget);
-      expect(_key('dua-dua_masjid_entry'), findsOneWidget);
+      expect(_key('dua-dua_return'), findsOneWidget);
       expect(_key('dua-sample-1'), findsNothing);
     });
 
@@ -164,13 +164,9 @@ void main() {
       expect(bookmark.onPressed, isNull);
       expect(bookmark.tooltip, 'Kaydintu dhawaan ayay iman doontaa');
 
-      // Audio controls are shown but cannot be used.
-      final Finder audio = _key('dua-audio-disabled');
-      await _reveal(tester, audio);
-      expect(
-        find.ancestor(of: audio, matching: find.byType(IgnorePointer)),
-        findsWidgets,
-      );
+      // Phase 11: no recording, so a notice and no player controls.
+      await _reveal(tester, _key('dua-audio-missing'));
+      expect(find.byType(AudioPlayerControls), findsNothing);
     });
   });
 
@@ -183,6 +179,7 @@ void main() {
       expect(_screen('S17'), findsOneWidget);
       // Wording cut by tooling from the imported hadith text.
       expect(_key('dua-arabic'), findsOneWidget);
+      await _tapKey(tester, 'dua-evidence');
       await _reveal(tester, _key('evidence-h:bukhari:1549'));
     });
   });

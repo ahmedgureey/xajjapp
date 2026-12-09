@@ -187,6 +187,7 @@ class GuideStepPage extends StatelessWidget {
             AppListCard(
               key: ValueKey('step-dua-${d.id}'),
               title: d.title.pick(locale) ?? d.id,
+              subtitle: l10n.duaKind(d.kind ?? ''),
               leading: const SvgIconBadge('duas'),
               onTap: () => context.push(AppRoutes.dua(d.id)),
             ),

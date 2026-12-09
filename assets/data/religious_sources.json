@@ -439,7 +439,7 @@
       "license": "Released by its author for free use (Unlicense); text to be compared with a printed edition.",
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -453,6 +453,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 10: more hadith imported from ara-bukhari, ara-abudawud, ara-tirmidhi and ara-ibnmajah."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 11: hadith imported from ara-bukhari, ara-abudawud and ara-tirmidhi for duas and adhkar."
           }
         ]
       }

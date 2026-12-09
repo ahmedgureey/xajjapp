@@ -48,6 +48,11 @@ flutter:
     - assets/images/men/
     - assets/images/women/
     - assets/audio/
+    - assets/audio/duas/
+    - assets/audio/adhkar/
+    - assets/audio/talbiyah/
+    - assets/audio/hajj/
+    - assets/audio/umrah/
     - assets/icons/
     - assets/icons/home/
     - assets/licenses/
