@@ -13,10 +13,9 @@ import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/features/places/geo.dart';
 import 'package:xajjapp/features/places/location_service.dart';
-import 'package:xajjapp/features/places/places_controller.dart';
 import 'package:xajjapp/features/places/places_models.dart';
 import 'package:xajjapp/features/places/places_repository.dart';
-import 'package:xajjapp/features/places/presentation/places_browse_screen.dart';
+import 'package:xajjapp/features/places/places_search.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
 import '../helpers/test_app.dart';
@@ -81,7 +80,7 @@ void main() {
       data = await PlacesRepository(AssetJsonLoader()).load();
     });
 
-    test('loads every place and service without issues', () {
+    test('loads every place without issues', () {
       expect(data.issues, isEmpty);
       final int makkah = data.places
           .where((p) => p.city == PlaceCity.makkah)
@@ -93,8 +92,6 @@ void main() {
       // is listed apart from Muzdalifah.
       expect(makkah, 18);
       expect(madinah, 11);
-      expect(data.services.length, greaterThan(500));
-      expect(data.servicesDate, isNotNull);
     });
 
     test('each place has three names, coordinates in its city and a '
@@ -116,6 +113,27 @@ void main() {
       }
     });
 
+    test('each place has a summary and titled sections in so, en, ar', () {
+      for (final Place p in data.places) {
+        final List<LocalizedText> texts = [
+          p.summary,
+          for (final PlaceSection s in p.sections) ...[
+            s.title,
+            ...s.paragraphs,
+            ...s.bullets,
+          ],
+        ];
+        expect(p.sections, isNotEmpty, reason: p.id);
+        for (final LocalizedText t in texts) {
+          for (final String l in ['so', 'en', 'ar']) {
+            expect(t[l], isNotNull, reason: '${p.id} $l');
+          }
+        }
+        // Quran wording is never written by hand (references only).
+        expect(texts.any((t) => (t['ar'] ?? '').contains('﴿')), isFalse);
+      }
+    });
+
     test('no place is approved: all wait for scholarly review', () {
       for (final Place p in data.places) {
         expect(p.review.status, isNot(ReviewStatus.approved), reason: p.id);
@@ -123,7 +141,7 @@ void main() {
       }
     });
 
-    test('production hides religious text of unapproved places', () {
+    test('production hides the text of unapproved places', () {
       const ContentPolicy prod = ContentPolicy(PublicationChannel.prod, {});
       const ContentPolicy dev = ContentPolicy(PublicationChannel.dev, {});
       for (final Place p in data.places) {
@@ -176,43 +194,6 @@ void main() {
       expect(placeMatches(quba, 'قباء'), isTrue);
       expect(placeMatches(quba, 'Arafat'), isFalse);
       expect(normalizeForSearch('قُبَاء'), normalizeForSearch('قباء'));
-    });
-  });
-
-  group('PlacesController', () {
-    test('saved, to-visit and visited persist locally only', () async {
-      final InMemoryPreferencesStore store = InMemoryPreferencesStore();
-      final PlacesController c = PlacesController(store)..load();
-      await c.toggleSaved('kaaba');
-      await c.togglePlan('masjid_quba');
-      await c.toggleVisited('masjid_quba');
-      final PlacesController again = PlacesController(store)..load();
-      expect(again.isSaved('kaaba'), isTrue);
-      expect(again.isPlanned('masjid_quba'), isTrue);
-      expect(again.isVisited('masjid_quba'), isTrue);
-      // Only the places key is written: Hajj/Umrah progress is untouched.
-      expect(store.rawValue('progress.v1'), isNull);
-      await again.toggleSaved('kaaba');
-      expect(again.isSaved('kaaba'), isFalse);
-    });
-
-    test('hotel is saved, edited and removed', () async {
-      final InMemoryPreferencesStore store = InMemoryPreferencesStore();
-      final PlacesController c = PlacesController(store)..load();
-      await c.saveHotel(
-        SavedHotel(
-          name: 'Hotel A',
-          point: const GeoPoint(21.42, 39.82),
-          savedAt: DateTime(2026, 12, 10),
-          note: 'Room 5',
-        ),
-      );
-      expect(PlacesController(store).hotel, isNull); // not loaded yet
-      final PlacesController loaded = PlacesController(store)..load();
-      expect(loaded.hotel!.name, 'Hotel A');
-      expect(loaded.hotel!.note, 'Room 5');
-      await loaded.removeHotel();
-      expect((PlacesController(store)..load()).hotel, isNull);
     });
   });
 
@@ -270,37 +251,56 @@ void main() {
       );
     });
 
-    testWidgets('category filter and search narrow the list', (tester) async {
-      await pumpApp(
-        tester,
-        initialLocation: AppRoutes.placesBrowse(cat: 'cemetery'),
-      );
-      expect(
-        find.byKey(
-          const ValueKey('place-card-jannat_al_baqi'),
-          skipOffstage: false,
-        ),
-        findsOneWidget,
-      );
-      expect(
-        find.byKey(const ValueKey('place-card-kaaba'), skipOffstage: false),
-        findsNothing,
-      );
-      await tester.tap(find.byKey(const ValueKey('places-filter-all')));
-      await tester.pumpAndSettle();
+    testWidgets('search sits on top of Places and finds both cities', (
+      tester,
+    ) async {
+      await pumpApp(tester, initialLocation: AppRoutes.places);
+      expect(find.byKey(const ValueKey('places-search')), findsOneWidget);
+      expect(find.byKey(const ValueKey('places-city-makkah')), findsOneWidget);
       await tester.enterText(find.byType(TextField), 'quba');
       await tester.pumpAndSettle();
       expect(
         find.byKey(const ValueKey('place-card-masjid_quba')),
         findsOneWidget,
       );
+      expect(find.byKey(const ValueKey('places-city-makkah')), findsNothing);
+      await tester.enterText(find.byType(TextField), 'zzzz');
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('places-empty')), findsOneWidget);
+      // Removed tools are gone.
+      await tester.enterText(find.byType(TextField), '');
+      await tester.pumpAndSettle();
+      for (final String k in ['services', 'nearby', 'hotel', 'saved']) {
+        expect(find.byKey(ValueKey('places-tool-$k')), findsNothing);
+      }
+    });
+
+    testWidgets('city chips switch between Makkah and Madinah places', (
+      tester,
+    ) async {
+      await pumpApp(tester, initialLocation: AppRoutes.placesCity('makkah'));
+      expect(find.byKey(const ValueKey('screen-P02')), findsOneWidget);
       expect(
-        find.byKey(const ValueKey('place-card-kaaba'), skipOffstage: false),
+        find.byKey(const ValueKey('place-card-masjid_al_haram')),
+        findsOneWidget,
+      );
+      await tester.tap(find.byKey(const ValueKey('places-city-madinah')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('screen-P03')), findsOneWidget);
+      expect(
+        find.byKey(const ValueKey('place-card-masjid_nabawi')),
+        findsOneWidget,
+      );
+      expect(
+        find.byKey(
+          const ValueKey('place-card-masjid_al_haram'),
+          skipOffstage: false,
+        ),
         findsNothing,
       );
     });
 
-    testWidgets('denied location still lists places and offers Allow', (
+    testWidgets('denied location: the GPS screen still offers Allow', (
       tester,
     ) async {
       final FakeLocationService svc = FakeLocationService(
@@ -309,70 +309,42 @@ void main() {
       );
       await pumpApp(
         tester,
-        initialLocation: AppRoutes.placesNearby,
+        initialLocation: AppRoutes.placesLocation,
         location: svc,
       );
       expect(find.byKey(const ValueKey('location-banner')), findsOneWidget);
-      expect(
-        find.byKey(const ValueKey('place-card-masjid_al_haram')),
-        findsOneWidget,
-      );
       await tester.tap(find.byKey(const ValueKey('location-action')));
       await tester.pumpAndSettle();
       expect(svc.requests, 1);
     });
 
-    testWidgets('nearby sorts by straight-line distance', (tester) async {
+    testWidgets('detail: hero, photo credit and information card; '
+        'summary and sections', (tester) async {
       await pumpApp(
-        tester,
-        initialLocation: AppRoutes.placesNearby,
-        location: FakeLocationService(fix: nearHaram),
-      );
-      await tester.pumpAndSettle();
-      // The first card is the closest place to a point beside the Haram.
-      final List<String> order = [
-        for (final Element e
-            in find
-                .byWidgetPredicate(
-                  (w) =>
-                      w.key is ValueKey<String> &&
-                      (w.key! as ValueKey<String>).value.startsWith(
-                        'place-card-',
-                      ),
-                )
-                .evaluate())
-          (e.widget.key! as ValueKey<String>).value,
-      ];
-      expect(order, isNotEmpty);
-      expect(
-        order.first,
-        anyOf('place-card-masjid_al_haram', 'place-card-kaaba'),
-      );
-      expect(find.textContaining('xariiq toos ah'), findsWidgets);
-    });
-
-    testWidgets('detail: photo credit, save and visited stay local', (
-      tester,
-    ) async {
-      final AppServices s = await pumpApp(
         tester,
         initialLocation: AppRoutes.place('masjid_quba'),
         location: FakeLocationService(status: LocationStatus.denied),
       );
       expect(find.byKey(const ValueKey('screen-P06')), findsOneWidget);
       expect(find.byKey(const ValueKey('place-photo-credit')), findsOneWidget);
-      await tester.ensureVisible(find.byKey(const ValueKey('place-save')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const ValueKey('place-save')));
-      await tester.pumpAndSettle();
-      expect(s.places.isSaved('masjid_quba'), isTrue);
+      expect(find.byKey(const ValueKey('place-info')), findsOneWidget);
+      expect(find.text('Masaafada Masjidka Nabiga'), findsOneWidget);
+      // Tests build the dev channel, which shows drafts (production
+      // hides them: see placeTextVisible above).
+      expect(find.byKey(const ValueKey('place-summary')), findsOneWidget);
       await tester.scrollUntilVisible(
-        find.byKey(const ValueKey('place-visited')),
-        100,
+        find.byKey(const ValueKey('place-section-0')),
+        200,
       );
-      await tester.tap(find.byKey(const ValueKey('place-visited')));
-      await tester.pumpAndSettle();
-      expect(s.places.isVisited('masjid_quba'), isTrue);
+      expect(find.byKey(const ValueKey('place-section-0')), findsOneWidget);
+      // Removed actions are gone.
+      for (final String k in [
+        'place-save',
+        'place-visited',
+        'place-directions',
+      ]) {
+        expect(find.byKey(ValueKey(k)), findsNothing);
+      }
     });
 
     testWidgets('place without a licensed photo shows a plain tile', (
@@ -388,85 +360,6 @@ void main() {
         findsOneWidget,
       );
       expect(find.byKey(const ValueKey('place-photo-credit')), findsNothing);
-    });
-
-    testWidgets('directions show arrow, distance and the no-route note', (
-      tester,
-    ) async {
-      await pumpApp(
-        tester,
-        initialLocation: AppRoutes.placeDirections('kaaba'),
-        location: FakeLocationService(fix: nearHaram),
-      );
-      await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey('directions-arrow')), findsOneWidget);
-      expect(find.byKey(const ValueKey('directions-distance')), findsOneWidget);
-      expect(find.byKey(const ValueKey('directions-bearing')), findsOneWidget);
-      expect(find.textContaining('Woqooyi'), findsWidgets);
-    });
-
-    testWidgets('hotel: save with manual coordinates, then remove', (
-      tester,
-    ) async {
-      final AppServices s = await pumpApp(
-        tester,
-        initialLocation: AppRoutes.placesHotel,
-        location: FakeLocationService(status: LocationStatus.denied),
-      );
-      expect(find.byKey(const ValueKey('hotel-none')), findsOneWidget);
-      await tester.tap(find.byKey(const ValueKey('hotel-add')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const ValueKey('hotel-save')));
-      await tester.pumpAndSettle();
-      expect(s.places.hotel, isNull); // validation stops an empty form
-      await tester.enterText(
-        find.byKey(const ValueKey('hotel-name')),
-        'Hotel A',
-      );
-      await tester.enterText(
-        find.byKey(const ValueKey('hotel-lat')),
-        '21.4201',
-      );
-      await tester.enterText(
-        find.byKey(const ValueKey('hotel-lng')),
-        '39.8250',
-      );
-      await tester.ensureVisible(find.byKey(const ValueKey('hotel-save')));
-      await tester.tap(find.byKey(const ValueKey('hotel-save')));
-      await tester.pumpAndSettle();
-      expect(s.places.hotel!.name, 'Hotel A');
-      expect(find.byKey(const ValueKey('hotel-card')), findsOneWidget);
-      await tester.ensureVisible(find.byKey(const ValueKey('hotel-remove')));
-      await tester.tap(find.byKey(const ValueKey('hotel-remove')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Tirtir hoteelka').last);
-      await tester.pumpAndSettle();
-      expect(s.places.hotel, isNull);
-    });
-
-    testWidgets('services list shows the data date and no opening hours', (
-      tester,
-    ) async {
-      await pumpApp(
-        tester,
-        initialLocation: AppRoutes.placesServices,
-        location: FakeLocationService(fix: nearHaram),
-      );
-      await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey('screen-P09')), findsOneWidget);
-      expect(find.textContaining('OpenStreetMap'), findsWidgets);
-      await tester.scrollUntilVisible(
-        find.byKey(const ValueKey('services-count')),
-        200,
-      );
-      expect(find.byKey(const ValueKey('services-count')), findsOneWidget);
-      await tester.ensureVisible(
-        find.byKey(const ValueKey('services-type-hospital')),
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const ValueKey('services-type-hospital')));
-      await tester.pumpAndSettle();
-      expect(find.textContaining('Isbitaal'), findsWidgets);
     });
 
     testWidgets('offline map draws streets and markers with no tiles', (

@@ -2535,14 +2535,6 @@
   "@placesToolsSection": {
     "description": "placesToolsSection"
   },
-  "placesCategoriesTitle": "Qaybaha",
-  "@placesCategoriesTitle": {
-    "description": "placesCategoriesTitle"
-  },
-  "placesAll": "Dhammaan",
-  "@placesAll": {
-    "description": "placesAll"
-  },
   "placesCatMosque": "Masaajid",
   "@placesCatMosque": {
     "description": "placesCatMosque"
@@ -2563,33 +2555,9 @@
   "@placesCatCemetery": {
     "description": "placesCatCemetery"
   },
-  "placesCatServices": "Adeegyada muhiimka ah",
-  "@placesCatServices": {
-    "description": "placesCatServices"
-  },
-  "placesNearby": "Goobaha kuu dhow",
-  "@placesNearby": {
-    "description": "placesNearby"
-  },
-  "placesSaved": "Goobaha la keydiyay",
-  "@placesSaved": {
-    "description": "placesSaved"
-  },
-  "placesVisited": "Goobaha la booqday",
-  "@placesVisited": {
-    "description": "placesVisited"
-  },
-  "placesPlan": "Liiskayga booqashada",
-  "@placesPlan": {
-    "description": "placesPlan"
-  },
   "placesSearchHint": "Raadi goob",
   "@placesSearchHint": {
     "description": "placesSearchHint"
-  },
-  "placesSearchTitle": "Raadi goobaha",
-  "@placesSearchTitle": {
-    "description": "placesSearchTitle"
   },
   "placesNoResults": "Wax goob ah lama helin.",
   "@placesNoResults": {
@@ -2607,126 +2575,6 @@
   "@placesViewDetails": {
     "description": "placesViewDetails"
   },
-  "placesDirections": "Jihada",
-  "@placesDirections": {
-    "description": "placesDirections"
-  },
-  "placesSave": "Keydi",
-  "@placesSave": {
-    "description": "placesSave"
-  },
-  "placesUnsave": "La keydiyay",
-  "@placesUnsave": {
-    "description": "placesUnsave"
-  },
-  "placesViewOnMap": "Ku eeg khariidadda",
-  "@placesViewOnMap": {
-    "description": "placesViewOnMap"
-  },
-  "placesShare": "Koobiyee goobta",
-  "@placesShare": {
-    "description": "placesShare"
-  },
-  "placesShareCopied": "Goobta waa la koobiyeeyay. Waad la wadaagi kartaa.",
-  "@placesShareCopied": {
-    "description": "placesShareCopied"
-  },
-  "placesAddPlan": "Ku dar liiskayga",
-  "@placesAddPlan": {
-    "description": "placesAddPlan"
-  },
-  "placesRemovePlan": "Ka saar liiskayga",
-  "@placesRemovePlan": {
-    "description": "placesRemovePlan"
-  },
-  "placesMarkVisited": "Waan booqday",
-  "@placesMarkVisited": {
-    "description": "placesMarkVisited"
-  },
-  "placesUnmarkVisited": "La booqday ✓",
-  "@placesUnmarkVisited": {
-    "description": "placesUnmarkVisited"
-  },
-  "placesVisitNote": "Booqashadu saamayn kuma laha horumarka Xajka ama Cumrada.",
-  "@placesVisitNote": {
-    "description": "placesVisitNote"
-  },
-  "placesEmptySaved": "Weli goob ma keydin.",
-  "@placesEmptySaved": {
-    "description": "placesEmptySaved"
-  },
-  "placesEmptyVisited": "Weli goob lama calaamadin \"la booqday\".",
-  "@placesEmptyVisited": {
-    "description": "placesEmptyVisited"
-  },
-  "placesSectionLocation": "Goobta",
-  "@placesSectionLocation": {
-    "description": "placesSectionLocation"
-  },
-  "placesSectionHistory": "Taariikhda",
-  "@placesSectionHistory": {
-    "description": "placesSectionHistory"
-  },
-  "placesSectionSignificance": "Muhiimadda",
-  "@placesSectionSignificance": {
-    "description": "placesSectionSignificance"
-  },
-  "placesSectionGuidance": "Hagitaan",
-  "@placesSectionGuidance": {
-    "description": "placesSectionGuidance"
-  },
-  "placesSectionReferences": "Tixraacyo",
-  "@placesSectionReferences": {
-    "description": "placesSectionReferences"
-  },
-  "placesSectionAccess": "Gaaritaanka",
-  "@placesSectionAccess": {
-    "description": "placesSectionAccess"
-  },
-  "placesSectionPhoto": "Sawirka",
-  "@placesSectionPhoto": {
-    "description": "placesSectionPhoto"
-  },
-  "placesGuidanceSunnah": "Waxa sunnada ku sugan",
-  "@placesGuidanceSunnah": {
-    "description": "placesGuidanceSunnah"
-  },
-  "placesGuidanceEtiquette": "Edebta",
-  "@placesGuidanceEtiquette": {
-    "description": "placesGuidanceEtiquette"
-  },
-  "placesGuidanceMistake": "Khaladaad iyo fahan qaldan",
-  "@placesGuidanceMistake": {
-    "description": "placesGuidanceMistake"
-  },
-  "placesGuidanceSafety": "Badbaadada",
-  "@placesGuidanceSafety": {
-    "description": "placesGuidanceSafety"
-  },
-  "placesNoSpecialWorship": "Ma jiro caddeyn sugan oo sheegaysa fadli gaar ah ama cibaado gaar ah oo booqashada goobtan leh.",
-  "@placesNoSpecialWorship": {
-    "description": "placesNoSpecialWorship"
-  },
-  "placesNotRequired": "Booqashadu shardi uma aha Xajka ama Cumrada.",
-  "@placesNotRequired": {
-    "description": "placesNotRequired"
-  },
-  "placesClassRitual": "Goob cibaadada Xajka ama Cumrada",
-  "@placesClassRitual": {
-    "description": "placesClassRitual"
-  },
-  "placesClassSunnah": "Booqasho sunnada ku sugan",
-  "@placesClassSunnah": {
-    "description": "placesClassSunnah"
-  },
-  "placesClassHistorical": "Goob taariikhi ah, cibaado gaar ah ma leh",
-  "@placesClassHistorical": {
-    "description": "placesClassHistorical"
-  },
-  "placesClassService": "Goob adeeg",
-  "@placesClassService": {
-    "description": "placesClassService"
-  },
   "placesCoordinates": "Isku-duwayaasha: {coords}",
   "@placesCoordinates": {
     "description": "placesCoordinates",
@@ -2735,10 +2583,6 @@
         "type": "String"
       }
     }
-  },
-  "placesCoordSource": "Isha goobta: OpenStreetMap (ODbL)",
-  "@placesCoordSource": {
-    "description": "placesCoordSource"
   },
   "placesPhotoCredit": "Sawir: {author} · {license} · Wikimedia Commons",
   "@placesPhotoCredit": {
@@ -2779,58 +2623,6 @@
     "description": "placesKm",
     "placeholders": {
       "value": {
-        "type": "String"
-      }
-    }
-  },
-  "placesStraightLineNote": "Masaafadu waa xariiq toos ah, ma aha jidka lugta. Jidka dhabta ahi wuu ka dheeraan karaa.",
-  "@placesStraightLineNote": {
-    "description": "placesStraightLineNote"
-  },
-  "placesReferenceQuran": "Qur'aanka {ref}",
-  "@placesReferenceQuran": {
-    "description": "placesReferenceQuran",
-    "placeholders": {
-      "ref": {
-        "type": "String"
-      }
-    }
-  },
-  "placesReferenceHadith": "{collection}, lambar {number} (la hubiyo)",
-  "@placesReferenceHadith": {
-    "description": "placesReferenceHadith",
-    "placeholders": {
-      "collection": {
-        "type": "String"
-      },
-      "number": {
-        "type": "String"
-      }
-    }
-  },
-  "placesCollectionName": "{name, select, bukhari{Saxiix al-Bukhaari} muslim{Saxiix Muslim} tirmidhi{Sunan at-Tirmidhi} abu_dawud{Sunan Abii Daawuud} ibn_majah{Sunan Ibn Maajah} other{{name}}}",
-  "@placesCollectionName": {
-    "description": "placesCollectionName",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "placesBookName": "{name, select, ibn_saad{Ibn Sacd, at-Tabaqaat al-Kubraa (la hubiyo)} ibn_hisham{Ibn Hishaam, as-Siirah an-Nabawiyyah (la hubiyo)} other{{name}}}",
-  "@placesBookName": {
-    "description": "placesBookName",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "placesLastVerified": "Xogta goobta: {date}",
-  "@placesLastVerified": {
-    "description": "placesLastVerified",
-    "placeholders": {
-      "date": {
         "type": "String"
       }
     }
@@ -2876,70 +2668,6 @@
   "mapOutsideArea": "Goobtaadu waxay ka baxsan tahay khariidaddan.",
   "@mapOutsideArea": {
     "description": "mapOutsideArea"
-  },
-  "mapShowServices": "Adeegyada",
-  "@mapShowServices": {
-    "description": "mapShowServices"
-  },
-  "serviceType": "{type, select, hospital{Isbitaal} clinic{Rug caafimaad} pharmacy{Farmashiye} wudu{Meel weysa} restroom{Musqul} zamzam{Biyaha Zamzam} bus{Boosteejo bas} transport{Saldhig gaadiid} emergency{Gurmad degdeg ah} other{Adeeg}}",
-  "@serviceType": {
-    "description": "serviceType",
-    "placeholders": {
-      "type": {
-        "type": "String"
-      }
-    }
-  },
-  "servicesAll": "Dhammaan adeegyada",
-  "@servicesAll": {
-    "description": "servicesAll"
-  },
-  "servicesLastVerified": "Xogta OpenStreetMap ee {date}. Goobaha lama hubin; ma sheegayno in adeeg hadda furan yahay.",
-  "@servicesLastVerified": {
-    "description": "servicesLastVerified",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "servicesNearestFirst": "Kuwa ugu dhow ayaa ugu horreeya",
-  "@servicesNearestFirst": {
-    "description": "servicesNearestFirst"
-  },
-  "servicesUnnamed": "{type} (magac la'aan)",
-  "@servicesUnnamed": {
-    "description": "servicesUnnamed",
-    "placeholders": {
-      "type": {
-        "type": "String"
-      }
-    }
-  },
-  "servicesGender": "{gender, select, men{Ragga} women{Haweenka} other{}}",
-  "@servicesGender": {
-    "description": "servicesGender",
-    "placeholders": {
-      "gender": {
-        "type": "String"
-      }
-    }
-  },
-  "servicesShowing": "{shown} ka mid ah {total}",
-  "@servicesShowing": {
-    "description": "servicesShowing",
-    "placeholders": {
-      "shown": {
-        "type": "String"
-      },
-      "total": {
-        "type": "String"
-      }
-    }
-  },
-  "servicesShowMore": "Tus kuwo kale",
-  "@servicesShowMore": {
-    "description": "servicesShowMore"
   },
   "locationTitle": "Goobta iyo GPS",
   "@locationTitle": {
@@ -3006,22 +2734,6 @@
   "@locationOffline": {
     "description": "locationOffline"
   },
-  "directionsTitle": "Jihada iyo masaafada",
-  "@directionsTitle": {
-    "description": "directionsTitle"
-  },
-  "directionsBearing": "{degrees}° laga bilaabo woqooyiga · {point}",
-  "@directionsBearing": {
-    "description": "directionsBearing",
-    "placeholders": {
-      "degrees": {
-        "type": "String"
-      },
-      "point": {
-        "type": "String"
-      }
-    }
-  },
   "compassPoint": "{point, select, n{Woqooyi} ne{Woqooyi-bari} e{Bari} se{Koonfur-bari} s{Koonfur} sw{Koonfur-galbeed} w{Galbeed} nw{Woqooyi-galbeed} other{}}",
   "@compassPoint": {
     "description": "compassPoint",
@@ -3031,106 +2743,36 @@
       }
     }
   },
-  "directionsArrowNote": "Fallaadhu waxay tilmaamaysaa jihada marka laga eego woqooyiga dhabta ah, ma aha jihada taleefanka.",
-  "@directionsArrowNote": {
-    "description": "directionsArrowNote"
+  "placesSummary": "Soo koobid",
+  "@placesSummary": {
+    "description": "placesSummary"
   },
-  "directionsNoRoute": "Jid lugeed oo la hubiyay lama hayo. Tani ma aha jid: waa jihada iyo masaafada xariiqda tooska ah.",
-  "@directionsNoRoute": {
-    "description": "directionsNoRoute"
+  "placesInfo": "Macluumaad",
+  "@placesInfo": {
+    "description": "placesInfo"
   },
-  "directionsTo": "Ilaa: {name}",
-  "@directionsTo": {
-    "description": "directionsTo",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
+  "placesInfoLocation": "Goobta",
+  "@placesInfoLocation": {
+    "description": "placesInfoLocation"
   },
-  "directionsFrom": "Ka: goobtaada hadda",
-  "@directionsFrom": {
-    "description": "directionsFrom"
+  "placesInfoType": "Nooca",
+  "@placesInfoType": {
+    "description": "placesInfoType"
   },
-  "directionsNear": "Waxaad u dhowdahay goobta.",
-  "@directionsNear": {
-    "description": "directionsNear"
+  "placesInfoFromHaram": "Masaafada Xaramka",
+  "@placesInfoFromHaram": {
+    "description": "placesInfoFromHaram"
   },
-  "directionsNeedLocation": "Si jihada loo muujiyo, waxaa loo baahan yahay goobtaada.",
-  "@directionsNeedLocation": {
-    "description": "directionsNeedLocation"
+  "placesInfoFromNabawi": "Masaafada Masjidka Nabiga",
+  "@placesInfoFromNabawi": {
+    "description": "placesInfoFromNabawi"
   },
-  "hotelTitle": "Hel hoteelkayga",
-  "@hotelTitle": {
-    "description": "hotelTitle"
+  "placesCityFilterMakkah": "Goobaha Makka",
+  "@placesCityFilterMakkah": {
+    "description": "placesCityFilterMakkah"
   },
-  "hotelSaveTitle": "Keydi goobta hoteelka",
-  "@hotelSaveTitle": {
-    "description": "hotelSaveTitle"
-  },
-  "hotelNone": "Weli hoteel ma keydin.",
-  "@hotelNone": {
-    "description": "hotelNone"
-  },
-  "hotelAdd": "Keydi hoteelkayga",
-  "@hotelAdd": {
-    "description": "hotelAdd"
-  },
-  "hotelEdit": "Wax ka beddel",
-  "@hotelEdit": {
-    "description": "hotelEdit"
-  },
-  "hotelName": "Magaca hoteelka",
-  "@hotelName": {
-    "description": "hotelName"
-  },
-  "hotelNote": "Qoraal (qol, dabaq, albaab)",
-  "@hotelNote": {
-    "description": "hotelNote"
-  },
-  "hotelUseGps": "Isticmaal goobtayda hadda",
-  "@hotelUseGps": {
-    "description": "hotelUseGps"
-  },
-  "hotelLat": "Loolka (latitude)",
-  "@hotelLat": {
-    "description": "hotelLat"
-  },
-  "hotelLng": "Dhererka (longitude)",
-  "@hotelLng": {
-    "description": "hotelLng"
-  },
-  "hotelInvalidCoords": "Geli isku-duwayaal sax ah.",
-  "@hotelInvalidCoords": {
-    "description": "hotelInvalidCoords"
-  },
-  "hotelNameRequired": "Geli magaca hoteelka.",
-  "@hotelNameRequired": {
-    "description": "hotelNameRequired"
-  },
-  "hotelRemove": "Tirtir hoteelka",
-  "@hotelRemove": {
-    "description": "hotelRemove"
-  },
-  "hotelRemoveConfirm": "Hoteelka la keydiyay ma la tirtiraa?",
-  "@hotelRemoveConfirm": {
-    "description": "hotelRemoveConfirm"
-  },
-  "hotelGpsUsed": "Goobta GPS ayaa la isticmaalay (±{accuracy} m).",
-  "@hotelGpsUsed": {
-    "description": "hotelGpsUsed",
-    "placeholders": {
-      "accuracy": {
-        "type": "String"
-      }
-    }
-  },
-  "hotelLocalOnly": "Xogta hoteelka waxay ku keydsan tahay taleefankan oo keliya; meelna looma diro.",
-  "@hotelLocalOnly": {
-    "description": "hotelLocalOnly"
-  },
-  "hotelSaved": "Hoteelka waa la keydiyay.",
-  "@hotelSaved": {
-    "description": "hotelSaved"
+  "placesCityFilterMadinah": "Goobaha Madiina",
+  "@placesCityFilterMadinah": {
+    "description": "placesCityFilterMadinah"
   }
 }

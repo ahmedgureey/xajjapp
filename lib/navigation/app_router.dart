@@ -26,11 +26,11 @@ import '../features/guides/presentation/umrah_complete_screen.dart';
 import '../features/guides/presentation/umrah_overview_screen.dart';
 import '../features/home/presentation/home_screen.dart';
 import '../features/onboarding/presentation/language_screen.dart';
+import '../features/places/presentation/location_status_screen.dart';
 import '../features/places/presentation/place_detail_screen.dart';
 import '../features/places/presentation/places_browse_screen.dart';
 import '../features/places/presentation/places_home_screen.dart';
 import '../features/places/presentation/places_map_screen.dart';
-import '../features/places/presentation/places_tools_screens.dart';
 import '../features/progress/presentation/progress_screen.dart';
 import '../features/progress/presentation/progress_steps_screen.dart';
 import '../features/references/presentation/reference_detail_screen.dart';
@@ -267,40 +267,11 @@ GoRouter createAppRouter({
                 PlacesBrowseScreen(city: s.pathParameters['city']),
           ),
           GoRoute(
-            path: 'browse',
-            builder: (_, s) => PlacesBrowseScreen(
-              city: s.uri.queryParameters['city'],
-              category: s.uri.queryParameters['cat'],
-              mode: s.uri.queryParameters['mode'],
-            ),
-          ),
-          GoRoute(
             path: 'map',
             builder: (_, s) => PlacesMapScreen(
               area: s.uri.queryParameters['area'],
               focus: s.uri.queryParameters['focus'],
             ),
-          ),
-          GoRoute(path: 'services', builder: (_, _) => const ServicesScreen()),
-          GoRoute(
-            path: 'directions/:target',
-            builder: (_, s) =>
-                DirectionsScreen(target: s.pathParameters['target']!),
-          ),
-          GoRoute(
-            path: 'hotel',
-            builder: (_, _) => const HotelScreen(),
-            routes: [
-              GoRoute(path: 'edit', builder: (_, _) => const HotelEditScreen()),
-            ],
-          ),
-          GoRoute(
-            path: 'saved',
-            builder: (_, _) => const SavedPlacesScreen(visited: false),
-          ),
-          GoRoute(
-            path: 'visited',
-            builder: (_, _) => const SavedPlacesScreen(visited: true),
           ),
           GoRoute(
             path: 'location',

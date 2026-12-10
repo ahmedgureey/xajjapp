@@ -29,56 +29,12 @@ extension PlaceLabels on AppLocalizations {
     PlaceCategory.cemetery => placesCatCemetery,
   };
 
-  String visitClassName(VisitClass v) => switch (v) {
-    VisitClass.hajjRitual => placesClassRitual,
-    VisitClass.sunnahVisit => placesClassSunnah,
-    VisitClass.historical => placesClassHistorical,
-    VisitClass.service => placesClassService,
-  };
-
-  String guidanceName(GuidanceKind k) => switch (k) {
-    GuidanceKind.sunnah => placesGuidanceSunnah,
-    GuidanceKind.etiquette => placesGuidanceEtiquette,
-    GuidanceKind.mistake => placesGuidanceMistake,
-    GuidanceKind.safety => placesGuidanceSafety,
-  };
-
   /// "350 m" / "1.2 km" (straight line; callers add the label).
   String distanceValue(double metres) {
     final (num v, bool km) = Geo.rounded(metres);
     return km ? placesKm(v.toString()) : placesMeters(v.toString());
   }
-
-  String referenceText(PlaceReference r) => switch (r.type) {
-    'quran' => placesReferenceQuran(
-      r.ayahEnd != null && r.ayahEnd != r.ayah
-          ? '${r.surah}:${r.ayah}–${r.ayahEnd}'
-          : '${r.surah}:${r.ayah}',
-    ),
-    'hadith' => placesReferenceHadith(
-      placesCollectionName(r.collection ?? ''),
-      r.number ?? '',
-    ),
-    _ => placesBookName(r.book ?? ''),
-  };
-
-  String serviceName(ServicePoint s, String locale) {
-    final String? n = s.names.pick(locale == 'so' ? 'en' : locale);
-    return n ?? servicesUnnamed(serviceType(s.type.wire));
-  }
 }
-
-IconData serviceIcon(ServiceType t) => switch (t) {
-  ServiceType.hospital => Icons.local_hospital_outlined,
-  ServiceType.clinic => Icons.medical_services_outlined,
-  ServiceType.pharmacy => Icons.local_pharmacy_outlined,
-  ServiceType.wudu => Icons.water_drop_outlined,
-  ServiceType.restroom => Icons.wc_outlined,
-  ServiceType.zamzam => Icons.local_drink_outlined,
-  ServiceType.bus => Icons.directions_bus_outlined,
-  ServiceType.transport => Icons.train_outlined,
-  ServiceType.emergency => Icons.emergency_outlined,
-};
 
 IconData categoryIcon(PlaceCategory c) => switch (c) {
   PlaceCategory.mosque => Icons.mosque_outlined,
@@ -256,8 +212,8 @@ class DistanceLabel extends StatelessWidget {
   }
 }
 
-/// Listing card: photo, name, city, category, short text, distance and
-/// three actions (save, details, directions).
+/// Listing card: photo, name, city, category, short text and distance.
+/// Tapping it opens the details.
 class PlaceCard extends StatelessWidget {
   const PlaceCard({
     super.key,
@@ -276,7 +232,6 @@ class PlaceCard extends StatelessWidget {
     final AppPalette p = context.palette;
     final TextTheme t = Theme.of(context).textTheme;
     final String locale = Localizations.localeOf(context).languageCode;
-    final AppServices app = AppScope.of(context);
     final bool textOk = placeTextVisible(place, content.policy);
     final String? summary = textOk ? place.summary.pick(locale) : null;
     void open() => context.push(AppRoutes.place(place.id));
@@ -301,7 +256,7 @@ class PlaceCard extends StatelessWidget {
                 AppSpacing.md,
                 AppSpacing.sm,
                 AppSpacing.md,
-                AppSpacing.xs,
+                AppSpacing.md,
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -331,38 +286,6 @@ class PlaceCard extends StatelessWidget {
                   DistanceLabel(target: place.point, fix: fix),
                 ],
               ),
-            ),
-            ListenableBuilder(
-              listenable: app.places,
-              builder: (context, _) {
-                final bool saved = app.places.isSaved(place.id);
-                return OverflowBar(
-                  alignment: MainAxisAlignment.start,
-                  children: [
-                    TextButton.icon(
-                      key: ValueKey('place-save-${place.id}'),
-                      onPressed: () => app.places.toggleSaved(place.id),
-                      icon: Icon(
-                        saved ? Icons.bookmark : Icons.bookmark_border,
-                      ),
-                      label: Text(saved ? l10n.placesUnsave : l10n.placesSave),
-                    ),
-                    TextButton.icon(
-                      key: ValueKey('place-details-${place.id}'),
-                      onPressed: open,
-                      icon: const Icon(Icons.info_outline),
-                      label: Text(l10n.placesViewDetails),
-                    ),
-                    TextButton.icon(
-                      key: ValueKey('place-directions-${place.id}'),
-                      onPressed: () =>
-                          context.push(AppRoutes.placeDirections(place.id)),
-                      icon: const Icon(Icons.explore_outlined),
-                      label: Text(l10n.placesDirections),
-                    ),
-                  ],
-                );
-              },
             ),
           ],
         ),

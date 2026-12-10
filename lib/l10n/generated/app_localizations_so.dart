@@ -2020,12 +2020,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get placesToolsSection => 'Khariidado iyo qalab';
 
   @override
-  String get placesCategoriesTitle => 'Qaybaha';
-
-  @override
-  String get placesAll => 'Dhammaan';
-
-  @override
   String get placesCatMosque => 'Masaajid';
 
   @override
@@ -2041,25 +2035,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get placesCatCemetery => 'Qabuuraha';
 
   @override
-  String get placesCatServices => 'Adeegyada muhiimka ah';
-
-  @override
-  String get placesNearby => 'Goobaha kuu dhow';
-
-  @override
-  String get placesSaved => 'Goobaha la keydiyay';
-
-  @override
-  String get placesVisited => 'Goobaha la booqday';
-
-  @override
-  String get placesPlan => 'Liiskayga booqashada';
-
-  @override
   String get placesSearchHint => 'Raadi goob';
-
-  @override
-  String get placesSearchTitle => 'Raadi goobaha';
 
   @override
   String get placesNoResults => 'Wax goob ah lama helin.';
@@ -2074,107 +2050,9 @@ class AppLocalizationsSo extends AppLocalizations {
   String get placesViewDetails => 'Faahfaahin';
 
   @override
-  String get placesDirections => 'Jihada';
-
-  @override
-  String get placesSave => 'Keydi';
-
-  @override
-  String get placesUnsave => 'La keydiyay';
-
-  @override
-  String get placesViewOnMap => 'Ku eeg khariidadda';
-
-  @override
-  String get placesShare => 'Koobiyee goobta';
-
-  @override
-  String get placesShareCopied =>
-      'Goobta waa la koobiyeeyay. Waad la wadaagi kartaa.';
-
-  @override
-  String get placesAddPlan => 'Ku dar liiskayga';
-
-  @override
-  String get placesRemovePlan => 'Ka saar liiskayga';
-
-  @override
-  String get placesMarkVisited => 'Waan booqday';
-
-  @override
-  String get placesUnmarkVisited => 'La booqday ✓';
-
-  @override
-  String get placesVisitNote =>
-      'Booqashadu saamayn kuma laha horumarka Xajka ama Cumrada.';
-
-  @override
-  String get placesEmptySaved => 'Weli goob ma keydin.';
-
-  @override
-  String get placesEmptyVisited => 'Weli goob lama calaamadin \"la booqday\".';
-
-  @override
-  String get placesSectionLocation => 'Goobta';
-
-  @override
-  String get placesSectionHistory => 'Taariikhda';
-
-  @override
-  String get placesSectionSignificance => 'Muhiimadda';
-
-  @override
-  String get placesSectionGuidance => 'Hagitaan';
-
-  @override
-  String get placesSectionReferences => 'Tixraacyo';
-
-  @override
-  String get placesSectionAccess => 'Gaaritaanka';
-
-  @override
-  String get placesSectionPhoto => 'Sawirka';
-
-  @override
-  String get placesGuidanceSunnah => 'Waxa sunnada ku sugan';
-
-  @override
-  String get placesGuidanceEtiquette => 'Edebta';
-
-  @override
-  String get placesGuidanceMistake => 'Khaladaad iyo fahan qaldan';
-
-  @override
-  String get placesGuidanceSafety => 'Badbaadada';
-
-  @override
-  String get placesNoSpecialWorship =>
-      'Ma jiro caddeyn sugan oo sheegaysa fadli gaar ah ama cibaado gaar ah oo booqashada goobtan leh.';
-
-  @override
-  String get placesNotRequired =>
-      'Booqashadu shardi uma aha Xajka ama Cumrada.';
-
-  @override
-  String get placesClassRitual => 'Goob cibaadada Xajka ama Cumrada';
-
-  @override
-  String get placesClassSunnah => 'Booqasho sunnada ku sugan';
-
-  @override
-  String get placesClassHistorical =>
-      'Goob taariikhi ah, cibaado gaar ah ma leh';
-
-  @override
-  String get placesClassService => 'Goob adeeg';
-
-  @override
   String placesCoordinates(String coords) {
     return 'Isku-duwayaasha: $coords';
   }
-
-  @override
-  String get placesCoordSource => 'Isha goobta: OpenStreetMap (ODbL)';
 
   @override
   String placesPhotoCredit(String author, String license) {
@@ -2197,48 +2075,6 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String placesKm(String value) {
     return '$value km';
-  }
-
-  @override
-  String get placesStraightLineNote =>
-      'Masaafadu waa xariiq toos ah, ma aha jidka lugta. Jidka dhabta ahi wuu ka dheeraan karaa.';
-
-  @override
-  String placesReferenceQuran(String ref) {
-    return 'Qur\'aanka $ref';
-  }
-
-  @override
-  String placesReferenceHadith(String collection, String number) {
-    return '$collection, lambar $number (la hubiyo)';
-  }
-
-  @override
-  String placesCollectionName(String name) {
-    String _temp0 = intl.Intl.selectLogic(name, {
-      'bukhari': 'Saxiix al-Bukhaari',
-      'muslim': 'Saxiix Muslim',
-      'tirmidhi': 'Sunan at-Tirmidhi',
-      'abu_dawud': 'Sunan Abii Daawuud',
-      'ibn_majah': 'Sunan Ibn Maajah',
-      'other': '$name',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String placesBookName(String name) {
-    String _temp0 = intl.Intl.selectLogic(name, {
-      'ibn_saad': 'Ibn Sacd, at-Tabaqaat al-Kubraa (la hubiyo)',
-      'ibn_hisham': 'Ibn Hishaam, as-Siirah an-Nabawiyyah (la hubiyo)',
-      'other': '$name',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String placesLastVerified(String date) {
-    return 'Xogta goobta: $date';
   }
 
   @override
@@ -2277,60 +2113,6 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get mapOutsideArea => 'Goobtaadu waxay ka baxsan tahay khariidaddan.';
-
-  @override
-  String get mapShowServices => 'Adeegyada';
-
-  @override
-  String serviceType(String type) {
-    String _temp0 = intl.Intl.selectLogic(type, {
-      'hospital': 'Isbitaal',
-      'clinic': 'Rug caafimaad',
-      'pharmacy': 'Farmashiye',
-      'wudu': 'Meel weysa',
-      'restroom': 'Musqul',
-      'zamzam': 'Biyaha Zamzam',
-      'bus': 'Boosteejo bas',
-      'transport': 'Saldhig gaadiid',
-      'emergency': 'Gurmad degdeg ah',
-      'other': 'Adeeg',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get servicesAll => 'Dhammaan adeegyada';
-
-  @override
-  String servicesLastVerified(String date) {
-    return 'Xogta OpenStreetMap ee $date. Goobaha lama hubin; ma sheegayno in adeeg hadda furan yahay.';
-  }
-
-  @override
-  String get servicesNearestFirst => 'Kuwa ugu dhow ayaa ugu horreeya';
-
-  @override
-  String servicesUnnamed(String type) {
-    return '$type (magac la\'aan)';
-  }
-
-  @override
-  String servicesGender(String gender) {
-    String _temp0 = intl.Intl.selectLogic(gender, {
-      'men': 'Ragga',
-      'women': 'Haweenka',
-      'other': '',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String servicesShowing(String shown, String total) {
-    return '$shown ka mid ah $total';
-  }
-
-  @override
-  String get servicesShowMore => 'Tus kuwo kale';
 
   @override
   String get locationTitle => 'Goobta iyo GPS';
@@ -2385,14 +2167,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get locationOffline => 'GPS-ku internet uma baahna.';
 
   @override
-  String get directionsTitle => 'Jihada iyo masaafada';
-
-  @override
-  String directionsBearing(String degrees, String point) {
-    return '$degrees° laga bilaabo woqooyiga · $point';
-  }
-
-  @override
   String compassPoint(String point) {
     String _temp0 = intl.Intl.selectLogic(point, {
       'n': 'Woqooyi',
@@ -2409,79 +2183,26 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get directionsArrowNote =>
-      'Fallaadhu waxay tilmaamaysaa jihada marka laga eego woqooyiga dhabta ah, ma aha jihada taleefanka.';
+  String get placesSummary => 'Soo koobid';
 
   @override
-  String get directionsNoRoute =>
-      'Jid lugeed oo la hubiyay lama hayo. Tani ma aha jid: waa jihada iyo masaafada xariiqda tooska ah.';
+  String get placesInfo => 'Macluumaad';
 
   @override
-  String directionsTo(String name) {
-    return 'Ilaa: $name';
-  }
+  String get placesInfoLocation => 'Goobta';
 
   @override
-  String get directionsFrom => 'Ka: goobtaada hadda';
+  String get placesInfoType => 'Nooca';
 
   @override
-  String get directionsNear => 'Waxaad u dhowdahay goobta.';
+  String get placesInfoFromHaram => 'Masaafada Xaramka';
 
   @override
-  String get directionsNeedLocation =>
-      'Si jihada loo muujiyo, waxaa loo baahan yahay goobtaada.';
+  String get placesInfoFromNabawi => 'Masaafada Masjidka Nabiga';
 
   @override
-  String get hotelTitle => 'Hel hoteelkayga';
+  String get placesCityFilterMakkah => 'Goobaha Makka';
 
   @override
-  String get hotelSaveTitle => 'Keydi goobta hoteelka';
-
-  @override
-  String get hotelNone => 'Weli hoteel ma keydin.';
-
-  @override
-  String get hotelAdd => 'Keydi hoteelkayga';
-
-  @override
-  String get hotelEdit => 'Wax ka beddel';
-
-  @override
-  String get hotelName => 'Magaca hoteelka';
-
-  @override
-  String get hotelNote => 'Qoraal (qol, dabaq, albaab)';
-
-  @override
-  String get hotelUseGps => 'Isticmaal goobtayda hadda';
-
-  @override
-  String get hotelLat => 'Loolka (latitude)';
-
-  @override
-  String get hotelLng => 'Dhererka (longitude)';
-
-  @override
-  String get hotelInvalidCoords => 'Geli isku-duwayaal sax ah.';
-
-  @override
-  String get hotelNameRequired => 'Geli magaca hoteelka.';
-
-  @override
-  String get hotelRemove => 'Tirtir hoteelka';
-
-  @override
-  String get hotelRemoveConfirm => 'Hoteelka la keydiyay ma la tirtiraa?';
-
-  @override
-  String hotelGpsUsed(String accuracy) {
-    return 'Goobta GPS ayaa la isticmaalay (±$accuracy m).';
-  }
-
-  @override
-  String get hotelLocalOnly =>
-      'Xogta hoteelka waxay ku keydsan tahay taleefankan oo keliya; meelna looma diro.';
-
-  @override
-  String get hotelSaved => 'Hoteelka waa la keydiyay.';
+  String get placesCityFilterMadinah => 'Goobaha Madiina';
 }

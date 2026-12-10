@@ -3046,18 +3046,6 @@ abstract class AppLocalizations {
   /// **'Khariidado iyo qalab'**
   String get placesToolsSection;
 
-  /// placesCategoriesTitle
-  ///
-  /// In so, this message translates to:
-  /// **'Qaybaha'**
-  String get placesCategoriesTitle;
-
-  /// placesAll
-  ///
-  /// In so, this message translates to:
-  /// **'Dhammaan'**
-  String get placesAll;
-
   /// placesCatMosque
   ///
   /// In so, this message translates to:
@@ -3088,47 +3076,11 @@ abstract class AppLocalizations {
   /// **'Qabuuraha'**
   String get placesCatCemetery;
 
-  /// placesCatServices
-  ///
-  /// In so, this message translates to:
-  /// **'Adeegyada muhiimka ah'**
-  String get placesCatServices;
-
-  /// placesNearby
-  ///
-  /// In so, this message translates to:
-  /// **'Goobaha kuu dhow'**
-  String get placesNearby;
-
-  /// placesSaved
-  ///
-  /// In so, this message translates to:
-  /// **'Goobaha la keydiyay'**
-  String get placesSaved;
-
-  /// placesVisited
-  ///
-  /// In so, this message translates to:
-  /// **'Goobaha la booqday'**
-  String get placesVisited;
-
-  /// placesPlan
-  ///
-  /// In so, this message translates to:
-  /// **'Liiskayga booqashada'**
-  String get placesPlan;
-
   /// placesSearchHint
   ///
   /// In so, this message translates to:
   /// **'Raadi goob'**
   String get placesSearchHint;
-
-  /// placesSearchTitle
-  ///
-  /// In so, this message translates to:
-  /// **'Raadi goobaha'**
-  String get placesSearchTitle;
 
   /// placesNoResults
   ///
@@ -3154,197 +3106,11 @@ abstract class AppLocalizations {
   /// **'Faahfaahin'**
   String get placesViewDetails;
 
-  /// placesDirections
-  ///
-  /// In so, this message translates to:
-  /// **'Jihada'**
-  String get placesDirections;
-
-  /// placesSave
-  ///
-  /// In so, this message translates to:
-  /// **'Keydi'**
-  String get placesSave;
-
-  /// placesUnsave
-  ///
-  /// In so, this message translates to:
-  /// **'La keydiyay'**
-  String get placesUnsave;
-
-  /// placesViewOnMap
-  ///
-  /// In so, this message translates to:
-  /// **'Ku eeg khariidadda'**
-  String get placesViewOnMap;
-
-  /// placesShare
-  ///
-  /// In so, this message translates to:
-  /// **'Koobiyee goobta'**
-  String get placesShare;
-
-  /// placesShareCopied
-  ///
-  /// In so, this message translates to:
-  /// **'Goobta waa la koobiyeeyay. Waad la wadaagi kartaa.'**
-  String get placesShareCopied;
-
-  /// placesAddPlan
-  ///
-  /// In so, this message translates to:
-  /// **'Ku dar liiskayga'**
-  String get placesAddPlan;
-
-  /// placesRemovePlan
-  ///
-  /// In so, this message translates to:
-  /// **'Ka saar liiskayga'**
-  String get placesRemovePlan;
-
-  /// placesMarkVisited
-  ///
-  /// In so, this message translates to:
-  /// **'Waan booqday'**
-  String get placesMarkVisited;
-
-  /// placesUnmarkVisited
-  ///
-  /// In so, this message translates to:
-  /// **'La booqday ✓'**
-  String get placesUnmarkVisited;
-
-  /// placesVisitNote
-  ///
-  /// In so, this message translates to:
-  /// **'Booqashadu saamayn kuma laha horumarka Xajka ama Cumrada.'**
-  String get placesVisitNote;
-
-  /// placesEmptySaved
-  ///
-  /// In so, this message translates to:
-  /// **'Weli goob ma keydin.'**
-  String get placesEmptySaved;
-
-  /// placesEmptyVisited
-  ///
-  /// In so, this message translates to:
-  /// **'Weli goob lama calaamadin \"la booqday\".'**
-  String get placesEmptyVisited;
-
-  /// placesSectionLocation
-  ///
-  /// In so, this message translates to:
-  /// **'Goobta'**
-  String get placesSectionLocation;
-
-  /// placesSectionHistory
-  ///
-  /// In so, this message translates to:
-  /// **'Taariikhda'**
-  String get placesSectionHistory;
-
-  /// placesSectionSignificance
-  ///
-  /// In so, this message translates to:
-  /// **'Muhiimadda'**
-  String get placesSectionSignificance;
-
-  /// placesSectionGuidance
-  ///
-  /// In so, this message translates to:
-  /// **'Hagitaan'**
-  String get placesSectionGuidance;
-
-  /// placesSectionReferences
-  ///
-  /// In so, this message translates to:
-  /// **'Tixraacyo'**
-  String get placesSectionReferences;
-
-  /// placesSectionAccess
-  ///
-  /// In so, this message translates to:
-  /// **'Gaaritaanka'**
-  String get placesSectionAccess;
-
-  /// placesSectionPhoto
-  ///
-  /// In so, this message translates to:
-  /// **'Sawirka'**
-  String get placesSectionPhoto;
-
-  /// placesGuidanceSunnah
-  ///
-  /// In so, this message translates to:
-  /// **'Waxa sunnada ku sugan'**
-  String get placesGuidanceSunnah;
-
-  /// placesGuidanceEtiquette
-  ///
-  /// In so, this message translates to:
-  /// **'Edebta'**
-  String get placesGuidanceEtiquette;
-
-  /// placesGuidanceMistake
-  ///
-  /// In so, this message translates to:
-  /// **'Khaladaad iyo fahan qaldan'**
-  String get placesGuidanceMistake;
-
-  /// placesGuidanceSafety
-  ///
-  /// In so, this message translates to:
-  /// **'Badbaadada'**
-  String get placesGuidanceSafety;
-
-  /// placesNoSpecialWorship
-  ///
-  /// In so, this message translates to:
-  /// **'Ma jiro caddeyn sugan oo sheegaysa fadli gaar ah ama cibaado gaar ah oo booqashada goobtan leh.'**
-  String get placesNoSpecialWorship;
-
-  /// placesNotRequired
-  ///
-  /// In so, this message translates to:
-  /// **'Booqashadu shardi uma aha Xajka ama Cumrada.'**
-  String get placesNotRequired;
-
-  /// placesClassRitual
-  ///
-  /// In so, this message translates to:
-  /// **'Goob cibaadada Xajka ama Cumrada'**
-  String get placesClassRitual;
-
-  /// placesClassSunnah
-  ///
-  /// In so, this message translates to:
-  /// **'Booqasho sunnada ku sugan'**
-  String get placesClassSunnah;
-
-  /// placesClassHistorical
-  ///
-  /// In so, this message translates to:
-  /// **'Goob taariikhi ah, cibaado gaar ah ma leh'**
-  String get placesClassHistorical;
-
-  /// placesClassService
-  ///
-  /// In so, this message translates to:
-  /// **'Goob adeeg'**
-  String get placesClassService;
-
   /// placesCoordinates
   ///
   /// In so, this message translates to:
   /// **'Isku-duwayaasha: {coords}'**
   String placesCoordinates(String coords);
-
-  /// placesCoordSource
-  ///
-  /// In so, this message translates to:
-  /// **'Isha goobta: OpenStreetMap (ODbL)'**
-  String get placesCoordSource;
 
   /// placesPhotoCredit
   ///
@@ -3375,42 +3141,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'{value} km'**
   String placesKm(String value);
-
-  /// placesStraightLineNote
-  ///
-  /// In so, this message translates to:
-  /// **'Masaafadu waa xariiq toos ah, ma aha jidka lugta. Jidka dhabta ahi wuu ka dheeraan karaa.'**
-  String get placesStraightLineNote;
-
-  /// placesReferenceQuran
-  ///
-  /// In so, this message translates to:
-  /// **'Qur\'aanka {ref}'**
-  String placesReferenceQuran(String ref);
-
-  /// placesReferenceHadith
-  ///
-  /// In so, this message translates to:
-  /// **'{collection}, lambar {number} (la hubiyo)'**
-  String placesReferenceHadith(String collection, String number);
-
-  /// placesCollectionName
-  ///
-  /// In so, this message translates to:
-  /// **'{name, select, bukhari{Saxiix al-Bukhaari} muslim{Saxiix Muslim} tirmidhi{Sunan at-Tirmidhi} abu_dawud{Sunan Abii Daawuud} ibn_majah{Sunan Ibn Maajah} other{{name}}}'**
-  String placesCollectionName(String name);
-
-  /// placesBookName
-  ///
-  /// In so, this message translates to:
-  /// **'{name, select, ibn_saad{Ibn Sacd, at-Tabaqaat al-Kubraa (la hubiyo)} ibn_hisham{Ibn Hishaam, as-Siirah an-Nabawiyyah (la hubiyo)} other{{name}}}'**
-  String placesBookName(String name);
-
-  /// placesLastVerified
-  ///
-  /// In so, this message translates to:
-  /// **'Xogta goobta: {date}'**
-  String placesLastVerified(String date);
 
   /// mapTitle
   ///
@@ -3459,60 +3189,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Goobtaadu waxay ka baxsan tahay khariidaddan.'**
   String get mapOutsideArea;
-
-  /// mapShowServices
-  ///
-  /// In so, this message translates to:
-  /// **'Adeegyada'**
-  String get mapShowServices;
-
-  /// serviceType
-  ///
-  /// In so, this message translates to:
-  /// **'{type, select, hospital{Isbitaal} clinic{Rug caafimaad} pharmacy{Farmashiye} wudu{Meel weysa} restroom{Musqul} zamzam{Biyaha Zamzam} bus{Boosteejo bas} transport{Saldhig gaadiid} emergency{Gurmad degdeg ah} other{Adeeg}}'**
-  String serviceType(String type);
-
-  /// servicesAll
-  ///
-  /// In so, this message translates to:
-  /// **'Dhammaan adeegyada'**
-  String get servicesAll;
-
-  /// servicesLastVerified
-  ///
-  /// In so, this message translates to:
-  /// **'Xogta OpenStreetMap ee {date}. Goobaha lama hubin; ma sheegayno in adeeg hadda furan yahay.'**
-  String servicesLastVerified(String date);
-
-  /// servicesNearestFirst
-  ///
-  /// In so, this message translates to:
-  /// **'Kuwa ugu dhow ayaa ugu horreeya'**
-  String get servicesNearestFirst;
-
-  /// servicesUnnamed
-  ///
-  /// In so, this message translates to:
-  /// **'{type} (magac la\'aan)'**
-  String servicesUnnamed(String type);
-
-  /// servicesGender
-  ///
-  /// In so, this message translates to:
-  /// **'{gender, select, men{Ragga} women{Haweenka} other{}}'**
-  String servicesGender(String gender);
-
-  /// servicesShowing
-  ///
-  /// In so, this message translates to:
-  /// **'{shown} ka mid ah {total}'**
-  String servicesShowing(String shown, String total);
-
-  /// servicesShowMore
-  ///
-  /// In so, this message translates to:
-  /// **'Tus kuwo kale'**
-  String get servicesShowMore;
 
   /// locationTitle
   ///
@@ -3604,161 +3280,59 @@ abstract class AppLocalizations {
   /// **'GPS-ku internet uma baahna.'**
   String get locationOffline;
 
-  /// directionsTitle
-  ///
-  /// In so, this message translates to:
-  /// **'Jihada iyo masaafada'**
-  String get directionsTitle;
-
-  /// directionsBearing
-  ///
-  /// In so, this message translates to:
-  /// **'{degrees}° laga bilaabo woqooyiga · {point}'**
-  String directionsBearing(String degrees, String point);
-
   /// compassPoint
   ///
   /// In so, this message translates to:
   /// **'{point, select, n{Woqooyi} ne{Woqooyi-bari} e{Bari} se{Koonfur-bari} s{Koonfur} sw{Koonfur-galbeed} w{Galbeed} nw{Woqooyi-galbeed} other{}}'**
   String compassPoint(String point);
 
-  /// directionsArrowNote
+  /// placesSummary
   ///
   /// In so, this message translates to:
-  /// **'Fallaadhu waxay tilmaamaysaa jihada marka laga eego woqooyiga dhabta ah, ma aha jihada taleefanka.'**
-  String get directionsArrowNote;
+  /// **'Soo koobid'**
+  String get placesSummary;
 
-  /// directionsNoRoute
+  /// placesInfo
   ///
   /// In so, this message translates to:
-  /// **'Jid lugeed oo la hubiyay lama hayo. Tani ma aha jid: waa jihada iyo masaafada xariiqda tooska ah.'**
-  String get directionsNoRoute;
+  /// **'Macluumaad'**
+  String get placesInfo;
 
-  /// directionsTo
+  /// placesInfoLocation
   ///
   /// In so, this message translates to:
-  /// **'Ilaa: {name}'**
-  String directionsTo(String name);
+  /// **'Goobta'**
+  String get placesInfoLocation;
 
-  /// directionsFrom
+  /// placesInfoType
   ///
   /// In so, this message translates to:
-  /// **'Ka: goobtaada hadda'**
-  String get directionsFrom;
+  /// **'Nooca'**
+  String get placesInfoType;
 
-  /// directionsNear
+  /// placesInfoFromHaram
   ///
   /// In so, this message translates to:
-  /// **'Waxaad u dhowdahay goobta.'**
-  String get directionsNear;
+  /// **'Masaafada Xaramka'**
+  String get placesInfoFromHaram;
 
-  /// directionsNeedLocation
+  /// placesInfoFromNabawi
   ///
   /// In so, this message translates to:
-  /// **'Si jihada loo muujiyo, waxaa loo baahan yahay goobtaada.'**
-  String get directionsNeedLocation;
+  /// **'Masaafada Masjidka Nabiga'**
+  String get placesInfoFromNabawi;
 
-  /// hotelTitle
+  /// placesCityFilterMakkah
   ///
   /// In so, this message translates to:
-  /// **'Hel hoteelkayga'**
-  String get hotelTitle;
+  /// **'Goobaha Makka'**
+  String get placesCityFilterMakkah;
 
-  /// hotelSaveTitle
+  /// placesCityFilterMadinah
   ///
   /// In so, this message translates to:
-  /// **'Keydi goobta hoteelka'**
-  String get hotelSaveTitle;
-
-  /// hotelNone
-  ///
-  /// In so, this message translates to:
-  /// **'Weli hoteel ma keydin.'**
-  String get hotelNone;
-
-  /// hotelAdd
-  ///
-  /// In so, this message translates to:
-  /// **'Keydi hoteelkayga'**
-  String get hotelAdd;
-
-  /// hotelEdit
-  ///
-  /// In so, this message translates to:
-  /// **'Wax ka beddel'**
-  String get hotelEdit;
-
-  /// hotelName
-  ///
-  /// In so, this message translates to:
-  /// **'Magaca hoteelka'**
-  String get hotelName;
-
-  /// hotelNote
-  ///
-  /// In so, this message translates to:
-  /// **'Qoraal (qol, dabaq, albaab)'**
-  String get hotelNote;
-
-  /// hotelUseGps
-  ///
-  /// In so, this message translates to:
-  /// **'Isticmaal goobtayda hadda'**
-  String get hotelUseGps;
-
-  /// hotelLat
-  ///
-  /// In so, this message translates to:
-  /// **'Loolka (latitude)'**
-  String get hotelLat;
-
-  /// hotelLng
-  ///
-  /// In so, this message translates to:
-  /// **'Dhererka (longitude)'**
-  String get hotelLng;
-
-  /// hotelInvalidCoords
-  ///
-  /// In so, this message translates to:
-  /// **'Geli isku-duwayaal sax ah.'**
-  String get hotelInvalidCoords;
-
-  /// hotelNameRequired
-  ///
-  /// In so, this message translates to:
-  /// **'Geli magaca hoteelka.'**
-  String get hotelNameRequired;
-
-  /// hotelRemove
-  ///
-  /// In so, this message translates to:
-  /// **'Tirtir hoteelka'**
-  String get hotelRemove;
-
-  /// hotelRemoveConfirm
-  ///
-  /// In so, this message translates to:
-  /// **'Hoteelka la keydiyay ma la tirtiraa?'**
-  String get hotelRemoveConfirm;
-
-  /// hotelGpsUsed
-  ///
-  /// In so, this message translates to:
-  /// **'Goobta GPS ayaa la isticmaalay (±{accuracy} m).'**
-  String hotelGpsUsed(String accuracy);
-
-  /// hotelLocalOnly
-  ///
-  /// In so, this message translates to:
-  /// **'Xogta hoteelka waxay ku keydsan tahay taleefankan oo keliya; meelna looma diro.'**
-  String get hotelLocalOnly;
-
-  /// hotelSaved
-  ///
-  /// In so, this message translates to:
-  /// **'Hoteelka waa la keydiyay.'**
-  String get hotelSaved;
+  /// **'Goobaha Madiina'**
+  String get placesCityFilterMadinah;
 }
 
 class _AppLocalizationsDelegate

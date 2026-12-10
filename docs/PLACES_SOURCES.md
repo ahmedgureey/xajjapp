@@ -24,12 +24,7 @@ was downloaded. The scripts that fetched and converted the data are in
   Each file records its `source`, `bbox` and data date. Feature properties
   keep the OSM id (`osm`) and the Arabic and English names.
 - **Attribution in the app:** every map shows
-  "© OpenStreetMap contributors (ODbL) · data 2026-12-09". Each place detail
-  page shows "Location source: OpenStreetMap (ODbL)".
-- **Services:** `assets/data/services.json`, 668 points (hospital 45,
-  clinic 104, pharmacy 78, restroom 163, bus 142, transport 14,
-  emergency 110, zamzam 3, wudu 9). `verification: osm_import_unverified`,
-  `lastVerified: 2026-12-09` (the OSM data date, not a site visit).
+  "© OpenStreetMap contributors (ODbL) · data 2026-12-09".
 - **Share-alike:** the bundled GeoJSON is a derived database under ODbL. If
   the app is distributed, the derived data must remain available under ODbL
   (keeping the files and scripts in this repository meets that).
@@ -94,7 +89,7 @@ blurred Muzdalifah photo and a 1965 Jabal al-Rahmah photo.
 
 - `assets/icons/home/places.svg`: original line icon in the app's existing
   icon style (folded map with a marker).
-- Category and service icons inside Places are Material Icons (Apache 2.0,
+- Category icons inside Places are Material Icons (Apache 2.0,
   bundled with Flutter).
 
 ## Packages added
@@ -115,3 +110,6 @@ does not store it.
 
 The brief's reference app was used only as functional inspiration (the list
 of features). No source code, text, images, branding or UI design were copied.
+The details page follows the section structure the owner showed in
+screenshots (summary, information, titled sections). Its text is original
+wording; see `PLACES_CONTENT_AUDIT.md`.

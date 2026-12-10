@@ -15,7 +15,8 @@ enum PlaceCity {
       values.where((c) => c.wire == v).firstOrNull;
 }
 
-/// Browse categories of a place (a place may have several).
+/// Kind of a place (a place may have several), shown in the information
+/// card and used for the marker icon.
 enum PlaceCategory {
   mosque('mosque'),
   historical('historical'),
@@ -28,41 +29,6 @@ enum PlaceCategory {
 
   static PlaceCategory? parse(String? v) =>
       values.where((c) => c.wire == v).firstOrNull;
-}
-
-/// What a visit means religiously (section 8 of the feature brief).
-enum VisitClass {
-  /// A place where a rite of Hajj or Umrah is performed (or a miqat).
-  hajjRitual('hajj_ritual'),
-
-  /// A visit established in the Sunnah (the two mosques, Quba, graves).
-  sunnahVisit('sunnah_visit'),
-
-  /// A historical place without a prescribed act of worship.
-  historical('historical'),
-
-  /// A practical service location.
-  service('service');
-
-  const VisitClass(this.wire);
-  final String wire;
-
-  static VisitClass parse(String? v) =>
-      values.where((c) => c.wire == v).firstOrNull ?? VisitClass.historical;
-}
-
-/// Kinds of guidance lines on the details screen.
-enum GuidanceKind {
-  sunnah('sunnah'),
-  etiquette('etiquette'),
-  mistake('mistake'),
-  safety('safety');
-
-  const GuidanceKind(this.wire);
-  final String wire;
-
-  static GuidanceKind parse(String? v) =>
-      values.where((c) => c.wire == v).firstOrNull ?? GuidanceKind.etiquette;
 }
 
 @immutable
@@ -84,67 +50,6 @@ class GeoPoint {
 }
 
 @immutable
-class PlaceGuidance {
-  const PlaceGuidance(this.kind, this.text);
-
-  final GuidanceKind kind;
-  final LocalizedText text;
-}
-
-/// A citation. Quran and hadith are references only (no wording is
-/// stored); a history entry names a book.
-@immutable
-class PlaceReference {
-  const PlaceReference.quran(this.surah, this.ayah, this.ayahEnd)
-    : type = 'quran',
-      collection = null,
-      number = null,
-      book = null;
-
-  const PlaceReference.hadith(this.collection, this.number)
-    : type = 'hadith',
-      surah = null,
-      ayah = null,
-      ayahEnd = null,
-      book = null;
-
-  const PlaceReference.history(this.book)
-    : type = 'history',
-      surah = null,
-      ayah = null,
-      ayahEnd = null,
-      collection = null,
-      number = null;
-
-  final String type;
-  final int? surah;
-  final int? ayah;
-  final int? ayahEnd;
-  final String? collection;
-  final String? number;
-  final String? book;
-
-  static PlaceReference? fromJson(Map<String, Object?> m) {
-    switch (m['type']) {
-      case 'quran':
-        final int? s = (m['surah'] as num?)?.toInt();
-        final int? a = (m['ayah'] as num?)?.toInt();
-        if (s == null || a == null) return null;
-        return PlaceReference.quran(s, a, (m['ayahEnd'] as num?)?.toInt() ?? a);
-      case 'hadith':
-        final String? c = m['collection'] as String?;
-        final String? n = m['number'] as String?;
-        if (c == null || n == null) return null;
-        return PlaceReference.hadith(c, n);
-      case 'history':
-        final String? b = m['book'] as String?;
-        return b == null ? null : PlaceReference.history(b);
-    }
-    return null;
-  }
-}
-
-@immutable
 class PlaceImage {
   const PlaceImage({
     required this.file,
@@ -161,6 +66,34 @@ class PlaceImage {
   final String source;
 }
 
+/// A titled part of the details page: paragraphs, then bullet points.
+@immutable
+class PlaceSection {
+  const PlaceSection({
+    required this.title,
+    this.paragraphs = const [],
+    this.bullets = const [],
+  });
+
+  final LocalizedText title;
+  final List<LocalizedText> paragraphs;
+  final List<LocalizedText> bullets;
+
+  static PlaceSection? fromJson(Object? raw) {
+    if (raw is! Map<String, Object?>) return null;
+    final LocalizedText title = localizedOf(raw['title']);
+    if (title.values.isEmpty) return null;
+    List<LocalizedText> list(Object? v) => [
+      for (final Object? x in (v as List?) ?? const []) localizedOf(x),
+    ];
+    return PlaceSection(
+      title: title,
+      paragraphs: list(raw['paragraphs']),
+      bullets: list(raw['bullets']),
+    );
+  }
+}
+
 /// A place to visit (assets/data/places.json).
 @immutable
 class Place {
@@ -168,19 +101,13 @@ class Place {
     required this.id,
     required this.city,
     required this.categories,
-    required this.visitClass,
     required this.names,
     required this.point,
     required this.review,
     this.area,
     this.image,
     this.summary = LocalizedText.empty,
-    this.history = LocalizedText.empty,
-    this.significance = LocalizedText.empty,
-    this.accessibility = LocalizedText.empty,
-    this.guidance = const [],
-    this.references = const [],
-    this.noSpecialWorship = false,
+    this.sections = const [],
     this.osm,
     this.wikidata,
     this.lastVerified,
@@ -190,7 +117,6 @@ class Place {
   final PlaceCity city;
   final String? area;
   final List<PlaceCategory> categories;
-  final VisitClass visitClass;
 
   /// so / en / ar names. Names and coordinates are geography, not
   /// religious text, so they are shown in every channel.
@@ -198,17 +124,12 @@ class Place {
   final GeoPoint point;
   final PlaceImage? image;
 
-  /// Religious and historical text: shown only when [review] passes the
+  /// Summary and sections: shown only when [review] passes the
   /// publication policy (production: approved only).
   final LocalizedText summary;
-  final LocalizedText history;
-  final LocalizedText significance;
-  final List<PlaceGuidance> guidance;
-  final List<PlaceReference> references;
-  final bool noSpecialWorship;
+  final List<PlaceSection> sections;
   final Review review;
 
-  final LocalizedText accessibility;
   final String? osm;
   final String? wikidata;
   final String? lastVerified;
@@ -234,7 +155,6 @@ class Place {
         for (final Object? c in (m['categories'] as List?) ?? const [])
           ?PlaceCategory.parse(c as String?),
       ],
-      visitClass: VisitClass.parse(m['classification'] as String?),
       names: localizedOf(m['names']),
       point: GeoPoint(lat, lng),
       image: img == null
@@ -247,94 +167,14 @@ class Place {
               source: (img['source'] as String?) ?? '',
             ),
       summary: localizedOf(m['summary']),
-      history: localizedOf(m['history']),
-      significance: localizedOf(m['significance']),
-      accessibility: localizedOf(m['accessibility']),
-      guidance: [
-        for (final Object? g in (m['guidance'] as List?) ?? const [])
-          if (g is Map<String, Object?>)
-            PlaceGuidance(
-              GuidanceKind.parse(g['kind'] as String?),
-              localizedOf(g['text']),
-            ),
+      sections: [
+        for (final Object? s in (m['sections'] as List?) ?? const [])
+          ?PlaceSection.fromJson(s),
       ],
-      references: [
-        for (final Object? x in (m['references'] as List?) ?? const [])
-          if (x is Map<String, Object?>) ?PlaceReference.fromJson(x),
-      ],
-      noSpecialWorship: m['noSpecialWorship'] == true,
       review: Review.read(r, m['review'], id),
       osm: m['osm'] as String?,
       wikidata: m['wikidata'] as String?,
       lastVerified: m['lastVerified'] as String?,
-    );
-  }
-}
-
-/// Types of essential service points (assets/data/services.json).
-enum ServiceType {
-  hospital('hospital'),
-  clinic('clinic'),
-  pharmacy('pharmacy'),
-  wudu('wudu'),
-  restroom('restroom'),
-  zamzam('zamzam'),
-  bus('bus'),
-  transport('transport'),
-  emergency('emergency');
-
-  const ServiceType(this.wire);
-  final String wire;
-
-  static ServiceType? parse(String? v) =>
-      values.where((c) => c.wire == v).firstOrNull;
-}
-
-/// An essential service point imported from OpenStreetMap. Not field
-/// verified; opening hours and current access are never claimed.
-@immutable
-class ServicePoint {
-  const ServicePoint({
-    required this.id,
-    required this.type,
-    required this.city,
-    required this.point,
-    this.area,
-    this.names = LocalizedText.empty,
-    this.gender,
-    this.osm,
-  });
-
-  final String id;
-  final ServiceType type;
-  final PlaceCity city;
-  final String? area;
-  final GeoPoint point;
-  final LocalizedText names;
-
-  /// `men` or `women` when the source says so (wudu areas, toilets).
-  final String? gender;
-  final String? osm;
-
-  static ServicePoint? fromJson(Map<String, Object?> m) {
-    final ServiceType? type = ServiceType.parse(m['type'] as String?);
-    final PlaceCity? city = PlaceCity.parse(m['city'] as String?);
-    final double? lat = (m['lat'] as num?)?.toDouble();
-    final double? lng = (m['lng'] as num?)?.toDouble();
-    final String? id = m['id'] as String?;
-    if (type == null || city == null || lat == null || lng == null) {
-      return null;
-    }
-    if (id == null) return null;
-    return ServicePoint(
-      id: id,
-      type: type,
-      city: city,
-      area: m['area'] as String?,
-      point: GeoPoint(lat, lng),
-      names: localizedOf(m['name']),
-      gender: m['gender'] as String?,
-      osm: m['osm'] as String?,
     );
   }
 }

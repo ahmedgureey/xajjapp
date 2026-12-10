@@ -1,7 +1,6 @@
 import 'package:flutter/widgets.dart';
 
 import '../../features/places/location_service.dart';
-import '../../features/places/places_controller.dart';
 import '../../features/places/places_repository.dart';
 import '../audio/audio_controller.dart';
 import '../content/content_repository.dart';
@@ -29,13 +28,11 @@ class AppServices {
     ChecklistController? checklist,
     SearchHistoryController? searchHistory,
     PlacesRepository? placesData,
-    PlacesController? places,
     LocationController? location,
   }) : checklist = checklist ?? (ChecklistController(store)..load()),
        searchHistory =
            searchHistory ?? (SearchHistoryController(store)..load()),
        placesData = placesData ?? PlacesRepository(jsonLoader),
-       places = places ?? (PlacesController(store)..load()),
        location = location ?? LocationController(const DeviceLocationService());
 
   final SettingsController settings;
@@ -65,11 +62,8 @@ class AppServices {
   /// Recent search queries (Phase 15).
   final SearchHistoryController searchHistory;
 
-  /// Bundled places, service points and offline maps.
+  /// Bundled places and offline maps.
   final PlacesRepository placesData;
-
-  /// Saved, planned and visited places and the saved hotel (local only).
-  final PlacesController places;
 
   /// Device location, shared by the place screens (never stored).
   final LocationController location;

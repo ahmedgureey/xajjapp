@@ -411,15 +411,6 @@ MapPin placePin(Place place, String locale) => MapPin(
   label: place.name(locale),
 );
 
-/// Map pin for a service point.
-MapPin servicePin(ServicePoint s, String label) => MapPin(
-  id: s.id,
-  point: s.point,
-  icon: serviceIcon(s.type),
-  label: label,
-  gold: true,
-);
-
 /// Areas drawn for a city.
 List<String> areasFor(PlaceCity? city) => switch (city) {
   PlaceCity.madinah => const ['madinah'],

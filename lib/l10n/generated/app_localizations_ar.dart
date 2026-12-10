@@ -2034,12 +2034,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get placesToolsSection => 'الخرائط والأدوات';
 
   @override
-  String get placesCategoriesTitle => 'التصنيفات';
-
-  @override
-  String get placesAll => 'كل الأماكن';
-
-  @override
   String get placesCatMosque => 'المساجد';
 
   @override
@@ -2055,25 +2049,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get placesCatCemetery => 'المقابر';
 
   @override
-  String get placesCatServices => 'الخدمات الأساسية';
-
-  @override
-  String get placesNearby => 'الأماكن القريبة';
-
-  @override
-  String get placesSaved => 'الأماكن المحفوظة';
-
-  @override
-  String get placesVisited => 'الأماكن التي زرتها';
-
-  @override
-  String get placesPlan => 'قائمتي للزيارة';
-
-  @override
   String get placesSearchHint => 'ابحث عن مكان';
-
-  @override
-  String get placesSearchTitle => 'البحث عن الأماكن';
 
   @override
   String get placesNoResults => 'لم يُعثر على أماكن.';
@@ -2088,103 +2064,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get placesViewDetails => 'التفاصيل';
 
   @override
-  String get placesDirections => 'الاتجاه';
-
-  @override
-  String get placesSave => 'حفظ';
-
-  @override
-  String get placesUnsave => 'محفوظ';
-
-  @override
-  String get placesViewOnMap => 'عرض على الخريطة';
-
-  @override
-  String get placesShare => 'نسخ الموقع';
-
-  @override
-  String get placesShareCopied => 'تم نسخ الموقع، ويمكنك لصقه لمشاركته.';
-
-  @override
-  String get placesAddPlan => 'أضف إلى قائمتي';
-
-  @override
-  String get placesRemovePlan => 'إزالة من قائمتي';
-
-  @override
-  String get placesMarkVisited => 'تمت الزيارة';
-
-  @override
-  String get placesUnmarkVisited => 'تمت الزيارة ✓';
-
-  @override
-  String get placesVisitNote => 'الزيارة لا تؤثر على تقدمك في الحج أو العمرة.';
-
-  @override
-  String get placesEmptySaved => 'لا توجد أماكن محفوظة بعد.';
-
-  @override
-  String get placesEmptyVisited => 'لم تحدد أي مكان كمَزور بعد.';
-
-  @override
-  String get placesSectionLocation => 'الموقع';
-
-  @override
-  String get placesSectionHistory => 'التاريخ';
-
-  @override
-  String get placesSectionSignificance => 'الأهمية';
-
-  @override
-  String get placesSectionGuidance => 'الإرشادات';
-
-  @override
-  String get placesSectionReferences => 'المراجع';
-
-  @override
-  String get placesSectionAccess => 'إمكانية الوصول';
-
-  @override
-  String get placesSectionPhoto => 'الصورة';
-
-  @override
-  String get placesGuidanceSunnah => 'ما ثبت في السنة';
-
-  @override
-  String get placesGuidanceEtiquette => 'الآداب';
-
-  @override
-  String get placesGuidanceMistake => 'أخطاء ومفاهيم خاطئة';
-
-  @override
-  String get placesGuidanceSafety => 'السلامة';
-
-  @override
-  String get placesNoSpecialWorship =>
-      'لا يوجد دليل صحيح على فضل خاص أو عبادة مخصوصة لزيارة هذا المكان.';
-
-  @override
-  String get placesNotRequired => 'الزيارة ليست شرطًا للحج أو العمرة.';
-
-  @override
-  String get placesClassRitual => 'موضع من مناسك الحج أو العمرة';
-
-  @override
-  String get placesClassSunnah => 'زيارة ثابتة في السنة';
-
-  @override
-  String get placesClassHistorical => 'مكان تاريخي بلا عبادة مخصوصة';
-
-  @override
-  String get placesClassService => 'موقع خدمة';
-
-  @override
   String placesCoordinates(String coords) {
     return 'الإحداثيات: $coords';
   }
-
-  @override
-  String get placesCoordSource => 'مصدر الموقع: OpenStreetMap (ODbL)';
 
   @override
   String placesPhotoCredit(String author, String license) {
@@ -2207,48 +2089,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String placesKm(String value) {
     return '$value كم';
-  }
-
-  @override
-  String get placesStraightLineNote =>
-      'المسافات خطوط مستقيمة وليست طرق مشي، وقد يكون الطريق الفعلي أطول.';
-
-  @override
-  String placesReferenceQuran(String ref) {
-    return 'القرآن $ref';
-  }
-
-  @override
-  String placesReferenceHadith(String collection, String number) {
-    return '$collection، رقم $number (يُتحقق منه)';
-  }
-
-  @override
-  String placesCollectionName(String name) {
-    String _temp0 = intl.Intl.selectLogic(name, {
-      'bukhari': 'صحيح البخاري',
-      'muslim': 'صحيح مسلم',
-      'tirmidhi': 'سنن الترمذي',
-      'abu_dawud': 'سنن أبي داود',
-      'ibn_majah': 'سنن ابن ماجه',
-      'other': '$name',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String placesBookName(String name) {
-    String _temp0 = intl.Intl.selectLogic(name, {
-      'ibn_saad': 'ابن سعد، الطبقات الكبرى (يُتحقق منه)',
-      'ibn_hisham': 'ابن هشام، السيرة النبوية (يُتحقق منه)',
-      'other': '$name',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String placesLastVerified(String date) {
-    return 'بيانات الموقع: $date';
   }
 
   @override
@@ -2287,60 +2127,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get mapOutsideArea => 'موقعك خارج هذه الخريطة.';
-
-  @override
-  String get mapShowServices => 'الخدمات';
-
-  @override
-  String serviceType(String type) {
-    String _temp0 = intl.Intl.selectLogic(type, {
-      'hospital': 'مستشفى',
-      'clinic': 'مستوصف',
-      'pharmacy': 'صيدلية',
-      'wudu': 'مكان الوضوء',
-      'restroom': 'دورة مياه',
-      'zamzam': 'ماء زمزم',
-      'bus': 'موقف حافلات',
-      'transport': 'محطة نقل',
-      'emergency': 'خدمات الطوارئ',
-      'other': 'خدمة',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get servicesAll => 'كل الخدمات';
-
-  @override
-  String servicesLastVerified(String date) {
-    return 'بيانات OpenStreetMap بتاريخ $date. لم يُتحقق منها ميدانيًا، ولا ندّعي أن أي مرفق مفتوح الآن.';
-  }
-
-  @override
-  String get servicesNearestFirst => 'الأقرب أولًا';
-
-  @override
-  String servicesUnnamed(String type) {
-    return '$type (بلا اسم)';
-  }
-
-  @override
-  String servicesGender(String gender) {
-    String _temp0 = intl.Intl.selectLogic(gender, {
-      'men': 'للرجال',
-      'women': 'للنساء',
-      'other': '',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String servicesShowing(String shown, String total) {
-    return '$shown من $total';
-  }
-
-  @override
-  String get servicesShowMore => 'عرض المزيد';
 
   @override
   String get locationTitle => 'الموقع وGPS';
@@ -2393,14 +2179,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get locationOffline => 'لا يحتاج GPS إلى الإنترنت.';
 
   @override
-  String get directionsTitle => 'الاتجاه والمسافة';
-
-  @override
-  String directionsBearing(String degrees, String point) {
-    return '$degrees° من الشمال · $point';
-  }
-
-  @override
   String compassPoint(String point) {
     String _temp0 = intl.Intl.selectLogic(point, {
       'n': 'شمال',
@@ -2417,78 +2195,26 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get directionsArrowNote =>
-      'يشير السهم إلى الاتجاه بالنسبة إلى الشمال الحقيقي، لا إلى اتجاه الهاتف.';
+  String get placesSummary => 'ملخص';
 
   @override
-  String get directionsNoRoute =>
-      'لا يتوفر طريق مشي موثق. هذا ليس طريقًا، بل اتجاه ومسافة بخط مستقيم.';
+  String get placesInfo => 'معلومات';
 
   @override
-  String directionsTo(String name) {
-    return 'إلى: $name';
-  }
+  String get placesInfoLocation => 'الموقع';
 
   @override
-  String get directionsFrom => 'من: موقعك الحالي';
+  String get placesInfoType => 'النوع';
 
   @override
-  String get directionsNear => 'أنت قريب من المكان.';
+  String get placesInfoFromHaram => 'المسافة من الحرم';
 
   @override
-  String get directionsNeedLocation => 'يلزم موقعك لعرض الاتجاه.';
+  String get placesInfoFromNabawi => 'المسافة من المسجد النبوي';
 
   @override
-  String get hotelTitle => 'اعثر على فندقي';
+  String get placesCityFilterMakkah => 'أماكن مكة';
 
   @override
-  String get hotelSaveTitle => 'حفظ موقع الفندق';
-
-  @override
-  String get hotelNone => 'لم تحفظ فندقًا بعد.';
-
-  @override
-  String get hotelAdd => 'احفظ فندقي';
-
-  @override
-  String get hotelEdit => 'تعديل';
-
-  @override
-  String get hotelName => 'اسم الفندق';
-
-  @override
-  String get hotelNote => 'ملاحظة (غرفة، طابق، بوابة)';
-
-  @override
-  String get hotelUseGps => 'استخدم موقعي الحالي';
-
-  @override
-  String get hotelLat => 'خط العرض';
-
-  @override
-  String get hotelLng => 'خط الطول';
-
-  @override
-  String get hotelInvalidCoords => 'أدخل إحداثيات صحيحة.';
-
-  @override
-  String get hotelNameRequired => 'أدخل اسم الفندق.';
-
-  @override
-  String get hotelRemove => 'حذف الفندق';
-
-  @override
-  String get hotelRemoveConfirm => 'هل تريد حذف الفندق المحفوظ؟';
-
-  @override
-  String hotelGpsUsed(String accuracy) {
-    return 'تم استخدام موقع GPS (±$accuracy م).';
-  }
-
-  @override
-  String get hotelLocalOnly =>
-      'تُحفظ بيانات الفندق على هذا الهاتف فقط ولا تُرسل إلى أي جهة.';
-
-  @override
-  String get hotelSaved => 'تم حفظ الفندق.';
+  String get placesCityFilterMadinah => 'أماكن المدينة';
 }
