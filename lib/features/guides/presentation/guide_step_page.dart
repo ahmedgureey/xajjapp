@@ -210,13 +210,6 @@ class GuideStepPage extends StatelessWidget {
           SectionHeader(title: l10n.sectionWarnings),
           for (final String w in warnings) _Warning(text: w),
         ],
-        if (illustrations.length > 1) ...[
-          SectionHeader(title: l10n.sectionIllustrations),
-          IllustrationGrid(
-            illustrations: illustrations.skip(1).toList(),
-            content: content,
-          ),
-        ],
         if (duas.isNotEmpty) SectionHeader(title: l10n.sectionDuas),
         for (final Dua d in duas) ...[
           AppListCard(
@@ -326,11 +319,6 @@ class _LearningModeNote extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        InfoNote(
-          key: const ValueKey('learning-no-completion'),
-          text: l10n.learningNoCompletion,
-        ),
-        const SizedBox(height: AppSpacing.sm),
         // Study progress (Phase 14): "I have studied this" is never a
         // record of performing the rite.
         ListenableBuilder(

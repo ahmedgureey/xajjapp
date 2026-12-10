@@ -1766,5 +1766,5 @@ class AppLocalizationsSo extends AppLocalizations {
   String get contactCopied => 'Waa la koobiyay';
 
   @override
-  String get contactCopyHint => 'Riix si aad u koobiyeyso';
+  String get contactOpenHint => 'Riix si aad u furto';
 }

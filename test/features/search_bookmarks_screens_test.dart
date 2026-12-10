@@ -419,9 +419,15 @@ void main() {
     });
   });
 
-  testWidgets('Home opens the Search tab', (tester) async {
+  testWidgets('the bottom bar opens the Search tab', (tester) async {
     await pumpApp(tester);
-    await tester.tap(_key('home-search'));
+    expect(_key('home-search'), findsNothing);
+    await tester.tap(
+      find.descendant(
+        of: find.byType(NavigationBar),
+        matching: find.text('Raadi'),
+      ),
+    );
     await tester.pumpAndSettle();
     expect(_screen('S26'), findsOneWidget);
   });

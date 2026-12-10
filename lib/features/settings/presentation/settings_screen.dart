@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/config/app_info.dart';
 import '../../../core/constants/app_locales.dart';
@@ -17,8 +18,8 @@ import '../../../shared/widgets/widgets.dart';
 /// * Language: one card, a radio row per language in its own script.
 /// * Appearance: "Screen colour" as a three-part switch (light, dark, the
 ///   phone's setting).
-/// * Contact: WhatsApp number and email; a tap copies them (the app has no
-///   internet or launcher dependency).
+/// * Contact: WhatsApp number and email; a tap opens WhatsApp or the mail
+///   app, or copies the value when no app can open it.
 /// * About the app.
 ///
 /// Privacy and the open-source licence list were removed at the owner's
@@ -216,8 +217,8 @@ class _AppearanceCard extends StatelessWidget {
     final AppPalette p = context.palette;
     final TextTheme t = Theme.of(context).textTheme;
     final List<(ThemeMode, String, IconData)> options = [
-      (ThemeMode.light, l10n.themeLight, Icons.light_mode),
-      (ThemeMode.dark, l10n.themeDark, Icons.dark_mode),
+      (ThemeMode.light, l10n.themeLight, Icons.light_mode_outlined),
+      (ThemeMode.dark, l10n.themeDark, Icons.dark_mode_outlined),
       (ThemeMode.system, l10n.themeSystem, AppIcons.phone),
     ];
     return _Card(
@@ -227,38 +228,33 @@ class _AppearanceCard extends StatelessWidget {
         children: [
           Text(l10n.settingsScreenColor, style: t.titleSmall),
           const SizedBox(height: AppSpacing.sm),
-          // Three joined buttons; the labels wrap instead of overflowing
-          // at large text.
-          DecoratedBox(
+          // A soft track with three equal choices; the chosen one is a
+          // raised mint pill. Labels wrap instead of overflowing at large
+          // text.
+          Container(
+            padding: const EdgeInsets.all(AppSpacing.xxs),
             decoration: BoxDecoration(
-              borderRadius: AppRadius.mdAll,
-              border: Border.all(color: p.borderStrong),
+              color: p.surfaceMuted,
+              borderRadius: AppRadius.lgAll,
+              border: Border.all(color: p.border),
             ),
-            child: ClipRRect(
-              borderRadius: AppRadius.mdAll,
-              child: IntrinsicHeight(
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    for (int i = 0; i < options.length; i++) ...[
-                      if (i > 0)
-                        VerticalDivider(
-                          width: 1,
-                          thickness: 1,
-                          color: p.borderStrong,
-                        ),
-                      Expanded(
-                        child: _Segment(
-                          key: ValueKey('theme-${options[i].$1.name}'),
-                          label: options[i].$2,
-                          icon: options[i].$3,
-                          selected: settings.themeMode == options[i].$1,
-                          onTap: () => settings.setThemeMode(options[i].$1),
-                        ),
+            child: IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (int i = 0; i < options.length; i++) ...[
+                    if (i > 0) const SizedBox(width: AppSpacing.xxs),
+                    Expanded(
+                      child: _Segment(
+                        key: ValueKey('theme-${options[i].$1.name}'),
+                        label: options[i].$2,
+                        icon: options[i].$3,
+                        selected: settings.themeMode == options[i].$1,
+                        onTap: () => settings.setThemeMode(options[i].$1),
                       ),
-                    ],
+                    ),
                   ],
-                ),
+                ],
               ),
             ),
           ),
@@ -285,42 +281,63 @@ class _Segment extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
-    final Color fg = selected ? p.onPrimaryContainer : p.textPrimary;
+    final Color fg = selected ? p.primaryText : p.textSecondary;
     return Semantics(
       selected: selected,
       inMutuallyExclusiveGroup: true,
       button: true,
       label: label,
       excludeSemantics: true,
-      child: Material(
-        color: selected ? p.primaryContainer : Colors.transparent,
-        child: InkWell(
-          onTap: onTap,
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(
-              minHeight: AppSizes.minTouchTarget + AppSpacing.xs,
-            ),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.xxs,
-                vertical: AppSpacing.xs,
-              ),
-              child: Wrap(
-                alignment: WrapAlignment.center,
-                crossAxisAlignment: WrapCrossAlignment.center,
-                runAlignment: WrapAlignment.center,
-                spacing: AppSpacing.xxs,
-                children: [
-                  Icon(icon, size: AppSizes.iconSm, color: fg),
-                  Text(
-                    label,
-                    textAlign: TextAlign.center,
-                    style: Theme.of(context).textTheme.labelLarge!.copyWith(
-                      color: fg,
-                      fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-                    ),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 180),
+        curve: Curves.easeOut,
+        decoration: BoxDecoration(
+          color: selected ? p.primaryContainer : Colors.transparent,
+          borderRadius: AppRadius.mdAll,
+          border: Border.all(
+            color: selected
+                ? p.primary.withValues(alpha: 0.35)
+                : Colors.transparent,
+          ),
+          boxShadow: selected
+              ? [
+                  BoxShadow(
+                    color: p.shadow,
+                    blurRadius: 6,
+                    offset: const Offset(0, 1),
                   ),
-                ],
+                ]
+              : null,
+        ),
+        child: Material(
+          type: MaterialType.transparency,
+          child: InkWell(
+            borderRadius: AppRadius.mdAll,
+            onTap: onTap,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(
+                minHeight: AppSizes.minTouchTarget + AppSpacing.md,
+              ),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.xxs,
+                  vertical: AppSpacing.xs,
+                ),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(icon, size: AppSizes.iconMd, color: fg),
+                    const SizedBox(height: AppSpacing.xxs),
+                    Text(
+                      label,
+                      textAlign: TextAlign.center,
+                      style: Theme.of(context).textTheme.labelLarge!.copyWith(
+                        color: fg,
+                        fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
@@ -330,8 +347,8 @@ class _Segment extends StatelessWidget {
   }
 }
 
-/// "Contact": WhatsApp and email of the app's owner. A tap copies the
-/// value, so it works offline and needs no extra package.
+/// "Contact": WhatsApp and email of the app's owner. A tap opens WhatsApp
+/// or the mail app.
 class _ContactCard extends StatelessWidget {
   const _ContactCard();
 
@@ -359,6 +376,7 @@ class _ContactCard extends StatelessWidget {
             badge: p.successContainer,
             label: l10n.contactWhatsApp,
             value: AppInfo.contactWhatsApp,
+            uri: AppInfo.whatsAppUri,
           ),
           const SizedBox(height: AppSpacing.xs),
           _ContactRow(
@@ -368,6 +386,7 @@ class _ContactCard extends StatelessWidget {
             badge: p.primaryContainer,
             label: l10n.contactEmail,
             value: AppInfo.contactEmail,
+            uri: AppInfo.emailUri,
           ),
         ],
       ),
@@ -383,6 +402,7 @@ class _ContactRow extends StatelessWidget {
     required this.badge,
     required this.label,
     required this.value,
+    required this.uri,
   });
 
   final IconData icon;
@@ -390,6 +410,10 @@ class _ContactRow extends StatelessWidget {
   final Color badge;
   final String label;
   final String value;
+
+  /// Opened in WhatsApp or the mail app. If no app can open it, the value
+  /// is copied instead.
+  final Uri uri;
 
   @override
   Widget build(BuildContext context) {
@@ -400,11 +424,18 @@ class _ContactRow extends StatelessWidget {
       button: true,
       label: label,
       value: value,
-      hint: l10n.contactCopyHint,
+      hint: l10n.contactOpenHint,
       excludeSemantics: true,
       child: InkWell(
         borderRadius: AppRadius.lgAll,
         onTap: () async {
+          bool opened = false;
+          try {
+            opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
+          } on Exception {
+            opened = false;
+          }
+          if (opened) return;
           await Clipboard.setData(ClipboardData(text: value));
           if (!context.mounted) return;
           ScaffoldMessenger.of(context)

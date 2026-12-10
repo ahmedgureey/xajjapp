@@ -11,6 +11,7 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../../counters/counter_steps.dart';
+import '../../counters/presentation/counter_status_pill.dart';
 import '../guide_actions.dart';
 import '../ritual_progress.dart';
 
@@ -75,28 +76,13 @@ class _Dashboard extends StatelessWidget {
           ),
           const SizedBox(height: AppSpacing.sm),
         ],
-        if (current == null) ...[
-          InfoNote(
-            key: const ValueKey('progress-empty'),
-            text: l10n.progressEmpty,
-          ),
-          const SizedBox(height: AppSpacing.sm),
-          AppButton(
-            key: const ValueKey('progress-start'),
-            label: l10n.progressStartGuide,
-            icon: AppIcons.guided,
-            onPressed: () => context.push(AppRoutes.guidedMode),
-          ),
-        ] else ...[
+        if (current == null)
+          const _EmptyCard()
+        else ...[
           SectionHeader(title: l10n.progressCurrentTitle),
           _SessionCard(session: current, content: content),
           _CounterSection(ritual: current.ritual, content: content),
         ],
-        const SizedBox(height: AppSpacing.sm),
-        InfoNote(
-          key: const ValueKey('progress-no-validity'),
-          text: l10n.progressNoValidity,
-        ),
         if (others.isNotEmpty) ...[
           SectionHeader(title: l10n.progressOtherOpen),
           for (final GuideSession o in others) ...[
@@ -104,33 +90,91 @@ class _Dashboard extends StatelessWidget {
             const ListGap(),
           ],
         ],
-        SectionHeader(title: l10n.progressLearningTitle),
-        Text(l10n.progressLearningNote, style: t.bodyMedium),
-        const SizedBox(height: AppSpacing.sm),
-        if (studied.isEmpty)
-          Text(
-            l10n.progressLearningEmpty,
-            key: const ValueKey('progress-learning-empty'),
-            style: t.bodyLarge,
-          )
-        else
+        // Empty sections are left out instead of saying "nothing yet".
+        if (studied.isNotEmpty) ...[
+          SectionHeader(title: l10n.progressLearningTitle),
           for (final String r in studied) ...[
             _LearningCard(ritual: r, content: content),
             const ListGap(),
           ],
-        SectionHeader(title: l10n.progressHistoryTitle),
-        if (history.isEmpty)
-          Text(
-            l10n.progressHistoryEmpty,
-            key: const ValueKey('progress-history-empty'),
-            style: t.bodyLarge,
-          )
-        else
+        ],
+        if (history.isNotEmpty) ...[
+          SectionHeader(title: l10n.progressHistoryTitle),
           for (final GuideSession h in history) ...[
             _HistoryCard(session: h, content: content),
             const ListGap(),
           ],
+        ],
+        const SizedBox(height: AppSpacing.lg),
+        // One quiet footnote, said once.
+        Row(
+          key: const ValueKey('progress-no-validity'),
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Icon(
+              AppIcons.info,
+              size: AppSizes.iconSm,
+              color: context.palette.textSecondary,
+            ),
+            const SizedBox(width: AppSpacing.xs),
+            Expanded(
+              child: Text(
+                l10n.progressNoValidity,
+                style: t.bodySmall!.copyWith(
+                  color: context.palette.textSecondary,
+                ),
+              ),
+            ),
+          ],
+        ),
       ],
+    );
+  }
+}
+
+/// No guide in use yet: one card with a short line and the way to start.
+class _EmptyCard extends StatelessWidget {
+  const _EmptyCard();
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = context.l10n;
+    final TextTheme t = Theme.of(context).textTheme;
+    final AppPalette p = context.palette;
+    return AppSurface(
+      key: const ValueKey('progress-empty'),
+      padding: const EdgeInsets.all(AppSpacing.lg),
+      child: Column(
+        children: [
+          Container(
+            width: 64,
+            height: 64,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: p.primaryContainer,
+              shape: BoxShape.circle,
+            ),
+            child: Icon(
+              AppIcons.guided,
+              color: p.primaryText,
+              size: AppSizes.iconLg,
+            ),
+          ),
+          const SizedBox(height: AppSpacing.md),
+          Text(
+            l10n.progressEmpty,
+            textAlign: TextAlign.center,
+            style: t.bodyLarge,
+          ),
+          const SizedBox(height: AppSpacing.md),
+          AppButton(
+            key: const ValueKey('progress-start'),
+            label: l10n.progressStartGuide,
+            icon: AppIcons.guided,
+            onPressed: () => context.push(AppRoutes.guidedMode),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -197,13 +241,7 @@ class _SessionCard extends StatelessWidget {
               ),
             ],
           ),
-          const SizedBox(height: AppSpacing.sm),
-          Text(
-            l10n.guidedProgress(rp.completed, rp.total),
-            key: const ValueKey('progress-counts'),
-            style: t.bodyLarge,
-          ),
-          const SizedBox(height: AppSpacing.sm),
+          const SizedBox(height: AppSpacing.md),
           Row(
             children: [
               Expanded(
@@ -344,14 +382,7 @@ class _CounterSection extends StatelessWidget {
                 type == CounterType.tawaf ? 'tawaf_counter' : 'sai_counter',
               ),
               title: st.title.pick(locale) ?? st.id,
-              subtitle: switch (s.status) {
-                CounterStatus.notStarted => l10n.counterNotStarted,
-                CounterStatus.inProgress => l10n.counterFraction(
-                  s.count,
-                  CounterController.total,
-                ),
-                CounterStatus.complete => l10n.counterCompleteShort,
-              },
+              badge: CounterStatusPill.of(s),
               onTap: () => context.push(CounterSteps.routeFor(ref)),
             ),
           )
@@ -363,11 +394,6 @@ class _CounterSection extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         SectionHeader(title: l10n.progressCountersTitle),
-        Text(
-          l10n.progressCountersNote,
-          style: Theme.of(context).textTheme.bodyMedium,
-        ),
-        const SizedBox(height: AppSpacing.sm),
         ...rows,
       ],
     );

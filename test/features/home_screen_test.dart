@@ -91,9 +91,10 @@ void main() {
 
     double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
     double x(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dx;
-    // Order: title < search < cards < Tools < Guides.
-    expect(y('home-title'), lessThan(y('home-search')));
-    expect(y('home-search'), lessThan(y('home-hajj')));
+    // Order: title < cards < Tools < Guides. No search field on Home
+    // (the Search tab is in the bottom bar).
+    expect(find.byKey(const ValueKey('home-search')), findsNothing);
+    expect(y('home-title'), lessThan(y('home-hajj')));
     expect(y('home-hajj'), lessThan(y('home-section-tools')));
     expect(y('home-section-tools'), lessThan(y('home-checklist')));
     expect(y('home-progress'), lessThan(y('home-section-guides')));
@@ -135,7 +136,12 @@ void main() {
 
   testWidgets('the Tools hub is still reachable from Search', (tester) async {
     await pumpApp(tester);
-    await tester.tap(find.byKey(const ValueKey('home-search')));
+    await tester.tap(
+      find.descendant(
+        of: find.byType(NavigationBar),
+        matching: find.text('Raadi'),
+      ),
+    );
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField).first, 'Qalabka');
     await tester.pumpAndSettle();

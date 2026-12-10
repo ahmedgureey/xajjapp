@@ -76,16 +76,19 @@ void main() {
       );
     });
 
-    testWidgets('other illustrations appear as tiles', (tester) async {
+    testWidgets('no extra "Sawirro waxbarasho" section; mistakes keep theirs', (
+      tester,
+    ) async {
       await pumpApp(tester, initialLocation: AppRoutes.step('umrah_tawaf'));
+      await _reveal(tester, _key('illustration-tile-ill_cm_tawaf_route'));
+      expect(find.text('Sawirro waxbarasho'), findsNothing);
       for (final String id in [
         'ill_tawaf_start',
         'ill_black_stone_yemeni',
         'ill_idtiba_ramal',
         'ill_prayer_after_tawaf',
-        'ill_cm_tawaf_route',
       ]) {
-        await _reveal(tester, _key('illustration-tile-$id'));
+        expect(_key('illustration-tile-$id'), findsNothing, reason: id);
       }
     });
 

@@ -2267,8 +2267,8 @@
   "@contactCopied": {
     "description": "Snack bar after copying a contact value."
   },
-  "contactCopyHint": "Riix si aad u koobiyeyso",
-  "@contactCopyHint": {
+  "contactOpenHint": "Riix si aad u furto",
+  "@contactOpenHint": {
     "description": "Screen-reader hint on a contact row."
   }
 }

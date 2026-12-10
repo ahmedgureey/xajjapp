@@ -461,7 +461,8 @@ void main() {
       tester,
       initialLocation: AppRoutes.step('umrah_sai'),
     );
-    await _reveal(tester, _key('learning-no-completion'));
+    await _reveal(tester, _key('learning-studied'));
+    expect(_key('learning-no-completion'), findsNothing);
     expect(_key('step-to-guided'), findsNothing, reason: 'no open guide');
     expect(_key('guided-complete'), findsNothing);
     expect(s.guide.learning!.stepId, 'umrah_sai');

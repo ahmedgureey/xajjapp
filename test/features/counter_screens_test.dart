@@ -119,7 +119,8 @@ void main() {
       expect(_screen('S19'), findsOneWidget);
       expect(_value(tester), '0 / 7');
       expect(find.textContaining('Dhagaxa Madow'), findsWidgets);
-      expect(_key('illustration-ill_tawaf_top_view'), findsOneWidget);
+      // No "Sawirro waxbarasho" diagram on the counter (owner's request).
+      expect(_key('illustration-ill_tawaf_top_view'), findsNothing);
       for (int i = 1; i <= 7; i++) {
         await _plus(tester);
         expect(_value(tester), '$i / 7');
@@ -235,7 +236,7 @@ void main() {
     testWidgets('direction for every passage; ends at Marwah', (tester) async {
       await _pump(tester, '/tools/sai?step=umrah_sai');
       expect(_screen('S20'), findsOneWidget);
-      expect(_key('illustration-ill_sai_passages'), findsOneWidget);
+      expect(_key('illustration-ill_sai_passages'), findsNothing);
       for (int done = 0; done <= 7; done++) {
         final bool atSafa = done.isEven;
         expect(_value(tester), '$done / 7');
@@ -336,7 +337,12 @@ void main() {
     testWidgets('no guide, nothing started: choose a step', (tester) async {
       await _pump(tester, AppRoutes.tawafCounter);
       expect(_screen('S19c'), findsOneWidget);
+      // One ritual at a time: the first is shown, the others are picked.
       expect(_key('counter-choose-tamattu_farewell'), findsOneWidget);
+      expect(_key('counter-choose-umrah_tawaf'), findsNothing);
+      expect(find.text('Lama bilaabin'), findsNothing);
+      await _tap(tester, 'counter-ritual-umrah');
+      expect(_key('counter-choose-tamattu_farewell'), findsNothing);
       await _tap(tester, 'counter-choose-umrah_tawaf');
       expect(_screen('S19'), findsOneWidget);
       expect(find.text('Cumrada · Dawaafka'), findsOneWidget);

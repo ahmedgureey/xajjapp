@@ -68,6 +68,9 @@ Future<void> _tap(WidgetTester tester, String key) async {
   await tester.pumpAndSettle();
 }
 
+Finder _stat(String key, String value) =>
+    find.descendant(of: find.byKey(ValueKey(key)), matching: find.text(value));
+
 void main() {
   group('progress dashboard', () {
     testWidgets('no session: hint and a way to start', (tester) async {
@@ -98,10 +101,10 @@ void main() {
         initialLocation: AppRoutes.progress,
       );
       expect(tester.widget<Text>(_key('progress-ritual')).data, 'Cumrada');
-      expect(
-        find.text('2 ka mid ah 8 tallaabo ayaa la calaamadeeyay'),
-        findsOneWidget,
-      );
+      // Counts are shown once, as two stats (no repeated sentence).
+      expect(_stat('progress-completed', '2'), findsOneWidget);
+      expect(_stat('progress-remaining', '6'), findsOneWidget);
+      expect(_key('progress-counts'), findsNothing);
       expect(find.text('25%'), findsOneWidget);
       expect(find.textContaining('Tallaabada hadda: '), findsOneWidget);
       expect(find.text('La hakiyay'), findsOneWidget);
@@ -198,7 +201,9 @@ void main() {
       await tester.tap(find.text('Tirtir').last);
       await tester.pumpAndSettle();
       expect(s.guide.history, isEmpty);
-      expect(_key('progress-history-empty'), findsOneWidget);
+      // An empty history is left out, not described.
+      expect(_key('progress-history-old'), findsNothing);
+      expect(_key('progress-history-empty'), findsNothing);
     });
 
     testWidgets('Phase 12 data is migrated and shown', (tester) async {
@@ -213,7 +218,7 @@ void main() {
         initialLocation: AppRoutes.progress,
       );
       expect(find.text('Xajka Tamattuc'), findsWidgets);
-      expect(find.textContaining('1 ka mid ah'), findsOneWidget);
+      expect(_stat('progress-completed', '1'), findsOneWidget);
     });
   });
 

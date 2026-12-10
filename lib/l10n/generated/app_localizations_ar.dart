@@ -1775,5 +1775,5 @@ class AppLocalizationsAr extends AppLocalizations {
   String get contactCopied => 'تم النسخ';
 
   @override
-  String get contactCopyHint => 'انقر للنسخ';
+  String get contactOpenHint => 'انقر للفتح';
 }

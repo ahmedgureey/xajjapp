@@ -2,7 +2,7 @@ name: xajjapp
 description: "Hagaha Xajka iyo Cumrada — offline Hajj and Umrah guide."
 publish_to: 'none'
 
-version: 0.1.0+1
+version: 0.1.1+2
 
 environment:
   sdk: ^3.13.5
@@ -25,6 +25,7 @@ dependencies:
   flutter_map: ^8.4.0
   latlong2: ^0.10.1
   geolocator: ^14.2.0
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   flutter_test:

@@ -28,6 +28,16 @@ android {
         versionName = flutter.versionName
     }
 
+    // Sign with every scheme (v1 JAR + v2 + v3) so every Android 7+ package
+    // installer accepts the APK, including side-loaded copies.
+    signingConfigs {
+        getByName("debug") {
+            enableV1Signing = true
+            enableV2Signing = true
+            enableV3Signing = true
+        }
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.

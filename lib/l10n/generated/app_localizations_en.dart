@@ -1766,5 +1766,5 @@ class AppLocalizationsEn extends AppLocalizations {
   String get contactCopied => 'Copied';
 
   @override
-  String get contactCopyHint => 'Tap to copy';
+  String get contactOpenHint => 'Tap to open';
 }

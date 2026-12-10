@@ -16,6 +16,7 @@ import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../counter_steps.dart';
 import 'counter_parts.dart';
+import 'counter_status_pill.dart';
 
 /// S19 Tawaf counter and S20 Sa'i counter (Phase 13).
 ///
@@ -226,9 +227,6 @@ class _CounterPageState extends State<CounterPage> {
     final GuideStep? step = ref.stepId == null
         ? null
         : content.step(ref.stepId!)?.$2;
-    final Illustration? diagram = content.illustration(
-      tawaf ? 'ill_tawaf_top_view' : 'ill_sai_passages',
-    );
     final bool inGuide =
         !ref.isPractice && guide.isOpenGuideFor(ref.ritual ?? '');
     final bool stepMarked =
@@ -384,7 +382,7 @@ class _CounterPageState extends State<CounterPage> {
                 : context.goViaHome(AppRoutes.guided(ref.ritual!)),
           ),
         ],
-        SectionHeader(title: l10n.sectionIllustrations),
+        const SizedBox(height: AppSpacing.lg),
         if (tawaf) ...[
           _Line(icon: AppIcons.location, text: l10n.counterTawafStartEnd),
           _Line(icon: AppIcons.info, text: l10n.counterTawafDirection),
@@ -392,15 +390,6 @@ class _CounterPageState extends State<CounterPage> {
           _Line(icon: AppIcons.location, text: l10n.counterSaiStart),
           _Line(icon: AppIcons.info, text: l10n.counterSaiOneWay),
         ],
-        const SizedBox(height: AppSpacing.sm),
-        if (diagram != null)
-          IllustrationView(
-            illustration: diagram,
-            content: content,
-            title: _title(l10n, ref.type),
-          )
-        else
-          const PendingSection(),
         const SizedBox(height: AppSpacing.md),
         AppListCard(
           key: const ValueKey('counter-unsure'),
@@ -444,65 +433,111 @@ class _Line extends StatelessWidget {
 }
 
 /// S19c / S20c: which step to count (each step has its own session), or
-/// practice.
-class CounterChooser extends StatelessWidget {
+/// practice. One ritual is shown at a time, picked at the top, so step
+/// names that several rituals share are not listed again and again.
+class CounterChooser extends StatefulWidget {
   const CounterChooser({super.key, required this.type, required this.content});
 
   final CounterType type;
   final ContentSnapshot content;
 
   @override
+  State<CounterChooser> createState() => _CounterChooserState();
+}
+
+class _CounterChooserState extends State<CounterChooser> {
+  String? _ritual;
+
+  List<String> get _rituals => [
+    for (final String r in GuidedRituals.all)
+      if (CounterSteps.stepsOf(widget.content, r, widget.type).isNotEmpty) r,
+  ];
+
+  /// The guide in use, else a ritual with a count in progress, else the
+  /// first one.
+  String? _initial(List<String> rituals) {
+    final AppServices services = AppScope.of(context);
+    final String? current = services.guide.session?.ritual;
+    if (current != null && rituals.contains(current)) return current;
+    for (final String r in rituals) {
+      for (final GuideStep st in CounterSteps.stepsOf(
+        widget.content,
+        r,
+        widget.type,
+      )) {
+        final CounterSession s = services.counters.session(
+          CounterRef(widget.type, ritual: r, stepId: st.id),
+        );
+        if (s.status == CounterStatus.inProgress) return r;
+      }
+    }
+    return rituals.firstOrNull;
+  }
+
+  @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
     final String locale = Localizations.localeOf(context).languageCode;
     final CounterController counters = AppScope.of(context).counters;
-    final List<Widget> groups = [];
-    for (final String r in GuidedRituals.all) {
-      final List<GuideStep> steps = CounterSteps.stepsOf(content, r, type);
-      if (steps.isEmpty) continue;
-      groups.add(SectionHeader(title: l10n.ritualName(r)));
-      for (final GuideStep st in steps) {
-        final CounterRef ref = CounterRef(type, ritual: r, stepId: st.id);
-        final CounterSession s = counters.session(ref);
-        groups
-          ..add(
-            AppListCard(
-              key: ValueKey('counter-choose-${st.id}'),
-              leading: SvgIconBadge(
-                type == CounterType.tawaf ? 'tawaf_counter' : 'sai_counter',
-              ),
-              title: st.title.pick(locale) ?? st.id,
-              subtitle: switch (s.status) {
-                CounterStatus.notStarted => l10n.counterNotStarted,
-                CounterStatus.inProgress => l10n.counterFraction(
-                  s.count,
-                  CounterController.total,
-                ),
-                CounterStatus.complete => l10n.counterCompleteShort,
-              },
-              onTap: () => context.replace(CounterSteps.routeFor(ref)),
-            ),
-          )
-          ..add(const ListGap());
-      }
-    }
+    final CounterType type = widget.type;
+    final List<String> rituals = _rituals;
+    final String? ritual = (_ritual != null && rituals.contains(_ritual))
+        ? _ritual
+        : _initial(rituals);
+    final List<GuideStep> steps = ritual == null
+        ? const []
+        : CounterSteps.stepsOf(widget.content, ritual, type);
     return AppScrollPage(
       screenId: type == CounterType.tawaf ? 'S19c' : 'S20c',
-      title: l10n.counterChooseTitle,
-      overline: _title(l10n, type),
+      title: _title(l10n, type),
       children: [
-        Text(
-          l10n.counterChooseIntro,
-          style: Theme.of(context).textTheme.bodyLarge,
-        ),
-        if (groups.isEmpty) ...[
-          const SizedBox(height: AppSpacing.sm),
+        if (rituals.isEmpty)
           InfoNote(
             key: const ValueKey('counter-choose-empty'),
             text: l10n.counterChooseEmpty,
+          )
+        else ...[
+          Text(
+            l10n.counterChooseTitle,
+            style: Theme.of(context).textTheme.titleMedium,
           ),
+          const SizedBox(height: AppSpacing.sm),
+          Wrap(
+            spacing: AppSpacing.xs,
+            runSpacing: AppSpacing.xs,
+            children: [
+              for (final String r in rituals)
+                _RitualChip(
+                  key: ValueKey('counter-ritual-$r'),
+                  label: l10n.ritualName(r),
+                  selected: r == ritual,
+                  onTap: () => setState(() => _ritual = r),
+                ),
+            ],
+          ),
+          const SizedBox(height: AppSpacing.md),
+          for (final GuideStep st in steps) ...[
+            Builder(
+              builder: (context) {
+                final CounterRef ref = CounterRef(
+                  type,
+                  ritual: ritual,
+                  stepId: st.id,
+                );
+                return AppListCard(
+                  key: ValueKey('counter-choose-${st.id}'),
+                  leading: SvgIconBadge(
+                    type == CounterType.tawaf ? 'tawaf_counter' : 'sai_counter',
+                  ),
+                  title: st.title.pick(locale) ?? st.id,
+                  badge: CounterStatusPill.of(counters.session(ref)),
+                  onTap: () => context.replace(CounterSteps.routeFor(ref)),
+                );
+              },
+            ),
+            const ListGap(),
+          ],
         ],
-        ...groups,
         const SizedBox(height: AppSpacing.md),
         AppListCard(
           key: const ValueKey('counter-choose-practice'),
@@ -513,6 +548,78 @@ class CounterChooser extends StatelessWidget {
               context.replace(CounterSteps.routeFor(CounterRef.practice(type))),
         ),
       ],
+    );
+  }
+}
+
+/// One choice in the ritual picker: a rounded pill, mint when chosen.
+class _RitualChip extends StatelessWidget {
+  const _RitualChip({
+    super.key,
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    return Semantics(
+      selected: selected,
+      inMutuallyExclusiveGroup: true,
+      button: true,
+      label: label,
+      excludeSemantics: true,
+      child: Material(
+        color: selected ? p.primaryContainer : p.surface,
+        shape: StadiumBorder(
+          side: BorderSide(color: selected ? p.primary : p.border),
+        ),
+        child: InkWell(
+          customBorder: const StadiumBorder(),
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(
+              minHeight: AppSizes.minTouchTarget,
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.md,
+                vertical: AppSpacing.xxs,
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (selected) ...[
+                    Icon(
+                      AppIcons.check,
+                      size: AppSizes.iconSm,
+                      color: p.primaryText,
+                    ),
+                    const SizedBox(width: AppSpacing.xxs),
+                  ],
+                  // Wraps at large text instead of overflowing.
+                  Flexible(
+                    child: Text(
+                      label,
+                      style: Theme.of(context).textTheme.labelLarge!.copyWith(
+                        color: selected ? p.primaryText : p.textPrimary,
+                        fontWeight: selected
+                            ? FontWeight.w700
+                            : FontWeight.w500,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

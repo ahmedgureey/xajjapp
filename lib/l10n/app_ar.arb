@@ -435,5 +435,5 @@
   "contactWhatsApp": "واتساب",
   "contactEmail": "البريد الإلكتروني",
   "contactCopied": "تم النسخ",
-  "contactCopyHint": "انقر للنسخ"
+  "contactOpenHint": "انقر للفتح"
 }

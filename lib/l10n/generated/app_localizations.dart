@@ -2713,8 +2713,8 @@ abstract class AppLocalizations {
   /// Screen-reader hint on a contact row.
   ///
   /// In so, this message translates to:
-  /// **'Riix si aad u koobiyeyso'**
-  String get contactCopyHint;
+  /// **'Riix si aad u furto'**
+  String get contactOpenHint;
 }
 
 class _AppLocalizationsDelegate
