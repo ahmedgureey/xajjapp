@@ -85,7 +85,7 @@ void main() {
     addTearDown(tester.view.reset);
     await pumpApp(tester);
 
-    expect(find.text('Hagaha Xajka iyo Cumrada'), findsOneWidget);
+    expect(find.text('HAGAHA XAJKA'), findsOneWidget);
     expect(find.byKey(const ValueKey('home-tools')), findsNothing);
     expect(find.text('Gelitaan degdeg ah'), findsNothing);
 

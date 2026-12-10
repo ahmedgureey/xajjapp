@@ -1,8 +1,10 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/config/app_info.dart';
+import '../../../core/constants/app_locales.dart';
 import '../../../core/state/app_scope.dart';
 import '../../../core/state/settings_controller.dart';
 import '../../../core/theme/design_tokens.dart';
@@ -10,11 +12,17 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// The data actions of Settings → Data management, in screen order.
-enum DataAction { search, bookmarks, checklist, learning, ritual, preferences }
-
-/// S28 Settings (Phase 16): language, appearance and about. Every change applies at once and is saved
-/// on the device.
+/// S28 Settings (owner's design, after Phase 07): grouped cards.
+///
+/// * Language: one card, a radio row per language in its own script.
+/// * Appearance: "Screen colour" as a three-part switch (light, dark, the
+///   phone's setting).
+/// * Contact: WhatsApp number and email; a tap copies them (the app has no
+///   internet or launcher dependency).
+/// * About the app.
+///
+/// Privacy and the open-source licence list were removed at the owner's
+/// request. Every change applies at once and is saved on the device.
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
@@ -30,16 +38,28 @@ class SettingsScreen extends StatelessWidget {
           screenId: 'S28',
           title: l10n.settingsTitle,
           children: [
-            SectionHeader(title: l10n.settingsLanguage),
-            LanguageSelector(
-              selectedCode: settings.locale.languageCode,
-              onSelected: settings.setLocale,
+            _GroupLabel(l10n.settingsLanguage),
+            _LanguageCard(settings: settings),
+            _GroupLabel(l10n.settingsAppearance),
+            _AppearanceCard(settings: settings),
+            const SizedBox(height: AppSpacing.lg),
+            const _ContactCard(),
+            const SizedBox(height: AppSpacing.md),
+            AppListCard(
+              key: const ValueKey('settings-about'),
+              leading: const Icon(AppIcons.about),
+              title: l10n.screenAbout,
+              onTap: () => context.push(AppRoutes.about),
             ),
-            SectionHeader(title: l10n.settingsAppearance),
-            _ThemeChoices(settings: settings),
-            // "Information": the first link is already called "About".
-            SectionHeader(title: l10n.settingsInfo),
-            const _AboutLinks(),
+            if (!kReleaseMode) ...[
+              const ListGap(),
+              AppListCard(
+                key: const ValueKey('design-system-link'),
+                leading: const Icon(Icons.palette_outlined),
+                title: l10n.designSystemTitle,
+                onTap: () => context.push(AppRoutes.designSystem),
+              ),
+            ],
           ],
         );
       },
@@ -47,91 +67,391 @@ class SettingsScreen extends StatelessWidget {
   }
 }
 
-class _ThemeChoices extends StatelessWidget {
-  const _ThemeChoices({required this.settings});
+/// Small grey label above a card ("Luqadda", "Muuqaalka").
+class _GroupLabel extends StatelessWidget {
+  const _GroupLabel(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(
+        start: AppSpacing.xxs,
+        top: AppSpacing.lg,
+        bottom: AppSpacing.xs,
+      ),
+      child: Semantics(
+        header: true,
+        child: Text(
+          text,
+          style: Theme.of(
+            context,
+          ).textTheme.labelLarge!.copyWith(color: context.palette.textSecondary),
+        ),
+      ),
+    );
+  }
+}
+
+/// White rounded card that holds a group.
+class _Card extends StatelessWidget {
+  const _Card({required this.child, this.padding = EdgeInsets.zero});
+
+  final Widget child;
+  final EdgeInsetsGeometry padding;
+
+  @override
+  Widget build(BuildContext context) {
+    return AppSurface(padding: padding, radius: AppRadius.xlAll, child: child);
+  }
+}
+
+class _LanguageCard extends StatelessWidget {
+  const _LanguageCard({required this.settings});
+
+  final SettingsController settings;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    const List<String> codes = ['so', 'ar', 'en'];
+    final String current = settings.locale.languageCode;
+    return _Card(
+      child: Column(
+        children: [
+          for (int i = 0; i < codes.length; i++) ...[
+            if (i > 0)
+              Divider(
+                height: 1,
+                indent: AppSpacing.md,
+                endIndent: AppSpacing.md,
+                color: p.border,
+              ),
+            _RadioRow(
+              key: ValueKey('locale-${codes[i]}'),
+              label: AppLocales.nativeNames[codes[i]]!,
+              locale: Locale(codes[i]),
+              style: t.titleMedium!.copyWith(
+                color: codes[i] == current ? p.primaryText : p.textPrimary,
+              ),
+              selected: codes[i] == current,
+              onTap: () => settings.setLocale(codes[i]),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _RadioRow extends StatelessWidget {
+  const _RadioRow({
+    super.key,
+    required this.label,
+    required this.selected,
+    required this.onTap,
+    required this.style,
+    required this.locale,
+  });
+
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+  final TextStyle style;
+  final Locale locale;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    return Semantics(
+      selected: selected,
+      inMutuallyExclusiveGroup: true,
+      button: true,
+      label: label,
+      excludeSemantics: true,
+      child: InkWell(
+        onTap: onTap,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(
+            minHeight: AppSizes.listItemMinHeight,
+          ),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.md,
+              vertical: AppSpacing.sm,
+            ),
+            child: Row(
+              children: [
+                Expanded(
+                  // Each name in its own script, all aligned to the start.
+                  child: Text(label, locale: locale, style: style),
+                ),
+                const SizedBox(width: AppSpacing.sm),
+                Icon(
+                  selected
+                      ? Icons.radio_button_checked
+                      : Icons.radio_button_unchecked,
+                  color: selected ? p.primary : p.textSecondary,
+                  size: AppSizes.iconLg,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _AppearanceCard extends StatelessWidget {
+  const _AppearanceCard({required this.settings});
 
   final SettingsController settings;
 
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
-    final Map<ThemeMode, (String, IconData)> options = {
-      ThemeMode.light: (l10n.themeLight, Icons.light_mode_outlined),
-      ThemeMode.dark: (l10n.themeDark, AppIcons.theme),
-      ThemeMode.system: (l10n.themeSystem, AppIcons.phone),
-    };
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        for (final MapEntry<ThemeMode, (String, IconData)> o
-            in options.entries) ...[
-          AppListCard(
-            key: ValueKey('theme-${o.key.name}'),
-            leading: Icon(o.value.$2),
-            title: o.value.$1,
-            selected: settings.themeMode == o.key,
-            isSingleChoice: true,
-            showChevron: false,
-            onTap: () => settings.setThemeMode(o.key),
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    final List<(ThemeMode, String, IconData)> options = [
+      (ThemeMode.light, l10n.themeLight, Icons.light_mode),
+      (ThemeMode.dark, l10n.themeDark, Icons.dark_mode),
+      (ThemeMode.system, l10n.themeSystem, AppIcons.phone),
+    ];
+    return _Card(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(l10n.settingsScreenColor, style: t.titleSmall),
+          const SizedBox(height: AppSpacing.sm),
+          // Three joined buttons; the labels wrap instead of overflowing
+          // at large text.
+          DecoratedBox(
+            decoration: BoxDecoration(
+              borderRadius: AppRadius.mdAll,
+              border: Border.all(color: p.borderStrong),
+            ),
+            child: ClipRRect(
+              borderRadius: AppRadius.mdAll,
+              child: IntrinsicHeight(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (int i = 0; i < options.length; i++) ...[
+                      if (i > 0)
+                        VerticalDivider(
+                          width: 1,
+                          thickness: 1,
+                          color: p.borderStrong,
+                        ),
+                      Expanded(
+                        child: _Segment(
+                          key: ValueKey('theme-${options[i].$1.name}'),
+                          label: options[i].$2,
+                          icon: options[i].$3,
+                          selected: settings.themeMode == options[i].$1,
+                          onTap: () => settings.setThemeMode(options[i].$1),
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+            ),
           ),
-          const ListGap(),
         ],
-      ],
+      ),
     );
   }
 }
 
-class _AboutLinks extends StatelessWidget {
-  const _AboutLinks();
+class _Segment extends StatelessWidget {
+  const _Segment({
+    super.key,
+    required this.label,
+    required this.icon,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final IconData icon;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final Color fg = selected ? p.onPrimaryContainer : p.textPrimary;
+    return Semantics(
+      selected: selected,
+      inMutuallyExclusiveGroup: true,
+      button: true,
+      label: label,
+      excludeSemantics: true,
+      child: Material(
+        color: selected ? p.primaryContainer : Colors.transparent,
+        child: InkWell(
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(
+              minHeight: AppSizes.minTouchTarget + AppSpacing.xs,
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.xxs,
+                vertical: AppSpacing.xs,
+              ),
+              child: Wrap(
+                alignment: WrapAlignment.center,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                runAlignment: WrapAlignment.center,
+                spacing: AppSpacing.xxs,
+                children: [
+                  Icon(icon, size: AppSizes.iconSm, color: fg),
+                  Text(
+                    label,
+                    textAlign: TextAlign.center,
+                    style: Theme.of(context).textTheme.labelLarge!.copyWith(
+                      color: fg,
+                      fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// "Contact": WhatsApp and email of the app's owner. A tap copies the
+/// value, so it works offline and needs no extra package.
+class _ContactCard extends StatelessWidget {
+  const _ContactCard();
 
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
-    final List<(String, IconData, String, VoidCallback)> links = [
-      (
-        'settings-about',
-        AppIcons.about,
-        l10n.screenAbout,
-        () => context.push(AppRoutes.about),
+    final AppPalette p = context.palette;
+    return _Card(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Semantics(
+            header: true,
+            child: Text(
+              l10n.settingsContact,
+              style: Theme.of(context).textTheme.titleLarge,
+            ),
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          _ContactRow(
+            key: const ValueKey('contact-whatsapp'),
+            icon: Icons.chat,
+            iconColor: p.success,
+            badge: p.successContainer,
+            label: l10n.contactWhatsApp,
+            value: AppInfo.contactWhatsApp,
+          ),
+          const SizedBox(height: AppSpacing.xs),
+          _ContactRow(
+            key: const ValueKey('contact-email'),
+            icon: Icons.mail_outline,
+            iconColor: p.primary,
+            badge: p.primaryContainer,
+            label: l10n.contactEmail,
+            value: AppInfo.contactEmail,
+          ),
+        ],
       ),
-      (
-        'settings-privacy',
-        AppIcons.privacy,
-        l10n.screenPrivacy,
-        () => context.push(AppRoutes.privacy),
-      ),
-      (
-        'settings-licenses',
-        AppIcons.licenses,
-        l10n.aboutLicenses,
-        () => showLicensePage(
-          context: context,
-          applicationName: l10n.appTitle,
-          applicationVersion: AppInfo.version,
+    );
+  }
+}
+
+class _ContactRow extends StatelessWidget {
+  const _ContactRow({
+    super.key,
+    required this.icon,
+    required this.iconColor,
+    required this.badge,
+    required this.label,
+    required this.value,
+  });
+
+  final IconData icon;
+  final Color iconColor;
+  final Color badge;
+  final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    final AppLocalizations l10n = context.l10n;
+    return Semantics(
+      button: true,
+      label: label,
+      value: value,
+      hint: l10n.contactCopyHint,
+      excludeSemantics: true,
+      child: InkWell(
+        borderRadius: AppRadius.lgAll,
+        onTap: () async {
+          await Clipboard.setData(ClipboardData(text: value));
+          if (!context.mounted) return;
+          ScaffoldMessenger.of(context)
+            ..hideCurrentSnackBar()
+            ..showSnackBar(SnackBar(content: Text(l10n.contactCopied)));
+        },
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: AppSpacing.xs),
+          child: Row(
+            children: [
+              Container(
+                width: 56,
+                height: 56,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: badge,
+                  borderRadius: AppRadius.lgAll,
+                ),
+                child: Icon(icon, color: iconColor, size: AppSizes.iconMd),
+              ),
+              const SizedBox(width: AppSpacing.md),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      label,
+                      style: t.bodyMedium!.copyWith(color: p.textSecondary),
+                    ),
+                    // Numbers and addresses always read left to right.
+                    // One line: shrinks a little on narrow phones.
+                    FittedBox(
+                      fit: BoxFit.scaleDown,
+                      alignment: AlignmentDirectional.centerStart,
+                      child: Text(
+                        value,
+                        textDirection: TextDirection.ltr,
+                        style: t.titleMedium,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
         ),
       ),
-    ];
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        for (final (String key, IconData icon, String title, VoidCallback tap)
-            in links) ...[
-          AppListCard(
-            key: ValueKey(key),
-            leading: Icon(icon),
-            title: title,
-            onTap: tap,
-          ),
-          const ListGap(),
-        ],
-        if (!kReleaseMode)
-          AppListCard(
-            key: const ValueKey('design-system-link'),
-            leading: const Icon(Icons.palette_outlined),
-            title: l10n.designSystemTitle,
-            onTap: () => context.push(AppRoutes.designSystem),
-          ),
-      ],
     );
   }
 }

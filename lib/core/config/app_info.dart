@@ -4,4 +4,8 @@
 abstract final class AppInfo {
   static const String version = '0.1.0';
   static const String build = '1';
+
+  /// Owner's contact, shown in Settings → Contact.
+  static const String contactWhatsApp = '0612341376';
+  static const String contactEmail = 'ahmedgureey2018@gmail.com';
 }

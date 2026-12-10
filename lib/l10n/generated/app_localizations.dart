@@ -103,7 +103,7 @@ abstract class AppLocalizations {
   /// Full app name.
   ///
   /// In so, this message translates to:
-  /// **'Hagaha Xajka iyo Cumrada'**
+  /// **'HAGAHA XAJKA'**
   String get appTitle;
 
   /// Settings screen title.
@@ -2679,6 +2679,42 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Waqti kasta'**
   String get duaGroupAnyTime;
+
+  /// Settings: label above the light/dark/phone switch.
+  ///
+  /// In so, this message translates to:
+  /// **'Midabka shaashadda'**
+  String get settingsScreenColor;
+
+  /// Settings: contact card title.
+  ///
+  /// In so, this message translates to:
+  /// **'Xiriirka'**
+  String get settingsContact;
+
+  /// Contact row label.
+  ///
+  /// In so, this message translates to:
+  /// **'WhatsApp'**
+  String get contactWhatsApp;
+
+  /// Contact row label.
+  ///
+  /// In so, this message translates to:
+  /// **'Email'**
+  String get contactEmail;
+
+  /// Snack bar after copying a contact value.
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la koobiyay'**
+  String get contactCopied;
+
+  /// Screen-reader hint on a contact row.
+  ///
+  /// In so, this message translates to:
+  /// **'Riix si aad u koobiyeyso'**
+  String get contactCopyHint;
 }
 
 class _AppLocalizationsDelegate

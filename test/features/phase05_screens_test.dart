@@ -266,8 +266,7 @@ void main() {
     });
 
     testWidgets('privacy screen opens', (tester) async {
-      await pumpApp(tester, initialLocation: AppRoutes.settings);
-      await _tapKey(tester, 'settings-privacy');
+      await pumpApp(tester, initialLocation: AppRoutes.privacy);
       expect(_screen('S30d'), findsOneWidget);
       expect(find.text('Raadraac ma jiro'), findsOneWidget);
     });

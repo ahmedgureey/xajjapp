@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Hajj and Umrah Guide';
+  String get appTitle => 'HAGAHA XAJKA';
 
   @override
   String get settingsTitle => 'Settings';
@@ -1749,4 +1749,22 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get duaGroupAnyTime => 'Any time';
+
+  @override
+  String get settingsScreenColor => 'Screen colour';
+
+  @override
+  String get settingsContact => 'Contact';
+
+  @override
+  String get contactWhatsApp => 'WhatsApp';
+
+  @override
+  String get contactEmail => 'Email';
+
+  @override
+  String get contactCopied => 'Copied';
+
+  @override
+  String get contactCopyHint => 'Tap to copy';
 }

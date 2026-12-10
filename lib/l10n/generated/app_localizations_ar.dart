@@ -10,7 +10,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appTitle => 'دليل الحج والعمرة';
+  String get appTitle => 'HAGAHA XAJKA';
 
   @override
   String get settingsTitle => 'الإعدادات';
@@ -1758,4 +1758,22 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get duaGroupAnyTime => 'في كل وقت';
+
+  @override
+  String get settingsScreenColor => 'لون الشاشة';
+
+  @override
+  String get settingsContact => 'التواصل';
+
+  @override
+  String get contactWhatsApp => 'واتساب';
+
+  @override
+  String get contactEmail => 'البريد الإلكتروني';
+
+  @override
+  String get contactCopied => 'تم النسخ';
+
+  @override
+  String get contactCopyHint => 'انقر للنسخ';
 }

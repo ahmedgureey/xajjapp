@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/constants/storage_keys.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
@@ -59,14 +60,21 @@ void main() {
         'theme-dark',
         'theme-system',
         'settings-about',
-        'settings-privacy',
-        'settings-licenses',
+        'contact-whatsapp',
+        'contact-email',
       ]) {
         await _reveal(tester, _key(k));
         expect(_key(k), findsOneWidget, reason: k);
       }
-      for (final String title in ['Luqadda', 'Muuqaalka', 'Macluumaad']) {
-        final Finder h = find.widgetWithText(SectionHeader, title);
+      for (final String title in [
+        'Luqadda',
+        'Muuqaalka',
+        'Midabka shaashadda',
+        'Xiriirka',
+        '0612341376',
+        'ahmedgureey2018@gmail.com',
+      ]) {
+        final Finder h = find.text(title);
         await _reveal(tester, h);
         expect(h, findsOneWidget, reason: title);
       }
@@ -83,6 +91,9 @@ void main() {
         'data-ritual',
         'data-preferences',
         'settings-sources',
+        // Privacy and open-source licences (owner's request).
+        'settings-privacy',
+        'settings-licenses',
         'settings-verification',
         'settings-acknowledgments',
         // Text size, audio and counter feedback (owner's request).
@@ -106,6 +117,31 @@ void main() {
         ),
         findsNothing,
       );
+    });
+
+    testWidgets('a contact row copies its value', (tester) async {
+      String? copied;
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+        SystemChannels.platform,
+        (call) async {
+          if (call.method == 'Clipboard.setData') {
+            copied = (call.arguments as Map)['text'] as String?;
+          }
+          return null;
+        },
+      );
+      addTearDown(
+        () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+          SystemChannels.platform,
+          null,
+        ),
+      );
+      await pumpApp(tester, initialLocation: AppRoutes.settings);
+      await _tap(tester, 'contact-whatsapp');
+      expect(copied, '0612341376');
+      expect(find.text('Waa la koobiyay'), findsOneWidget);
+      await _tap(tester, 'contact-email');
+      expect(copied, 'ahmedgureey2018@gmail.com');
     });
 
     testWidgets('language switches at once, persists, keeps the guide', (
@@ -231,13 +267,17 @@ void main() {
   });
 
   group('about pages', () {
-    testWidgets('About shows name, version and the real review state', (
-      tester,
-    ) async {
+    testWidgets('About shows icon, name and version only', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.about);
       expect(_screen('S30'), findsOneWidget);
+      expect(find.text('HAGAHA XAJKA'), findsWidgets);
       expect(find.text('Nooca app-ka: 0.1.0+1'), findsOneWidget);
-      expect(find.textContaining('weli waa qabyo'), findsOneWidget);
+      expect(find.byType(Image), findsOneWidget);
+      // Removed at the owner's request; their screens stay.
+      expect(_key('about-content-version'), findsNothing);
+      expect(_key('about-verification'), findsNothing);
+      expect(find.text('Asturnaanta'), findsNothing);
+      expect(find.text('Codadka, sawirrada iyo farta'), findsNothing);
     });
 
     testWidgets('verification counts come from the data', (tester) async {
@@ -274,11 +314,10 @@ void main() {
       expect(find.textContaining('SIL Open Font License 1.1'), findsOneWidget);
     });
 
-    testWidgets('privacy policy lists the facts; licences page opens', (
+    testWidgets('privacy policy lists the facts', (
       tester,
     ) async {
-      await pumpApp(tester, initialLocation: AppRoutes.settings);
-      await _tap(tester, 'settings-privacy');
+      await pumpApp(tester, initialLocation: AppRoutes.privacy);
       for (final String k in [
         'offline',
         'account',
@@ -292,10 +331,6 @@ void main() {
         await _reveal(tester, _key('privacy-$k'));
         expect(_key('privacy-$k'), findsOneWidget, reason: k);
       }
-      Navigator.of(tester.element(_screen('S30d'))).pop();
-      await tester.pumpAndSettle();
-      await _tap(tester, 'settings-licenses');
-      expect(find.byType(LicensePage), findsOneWidget);
     });
   });
 

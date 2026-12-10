@@ -1,6 +1,6 @@
 {
   "@@locale": "ar",
-  "appTitle": "دليل الحج والعمرة",
+  "appTitle": "HAGAHA XAJKA",
   "settingsTitle": "الإعدادات",
   "settingsLanguage": "اللغة",
   "themeSystem": "حسب الهاتف",
@@ -429,5 +429,11 @@
   "duaSearchEmpty": "لا يوجد دعاء مطابق",
   "duaGroupStages": "مراحل العمرة والحج",
   "duaGroupTravel": "السفر والعودة",
-  "duaGroupAnyTime": "في كل وقت"
+  "duaGroupAnyTime": "في كل وقت",
+  "settingsScreenColor": "لون الشاشة",
+  "settingsContact": "التواصل",
+  "contactWhatsApp": "واتساب",
+  "contactEmail": "البريد الإلكتروني",
+  "contactCopied": "تم النسخ",
+  "contactCopyHint": "انقر للنسخ"
 }

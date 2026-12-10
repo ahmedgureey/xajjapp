@@ -1,7 +1,7 @@
 {
   "@@locale": "so",
   "@@x-note": "Somali is the template and default language. All Somali strings are placeholders until checked by the Somali language reviewer.",
-  "appTitle": "Hagaha Xajka iyo Cumrada",
+  "appTitle": "HAGAHA XAJKA",
   "@appTitle": {
     "description": "Full app name."
   },
@@ -2246,5 +2246,29 @@
   "duaGroupAnyTime": "Waqti kasta",
   "@duaGroupAnyTime": {
     "description": "duaGroupAnyTime"
+  },
+  "settingsScreenColor": "Midabka shaashadda",
+  "@settingsScreenColor": {
+    "description": "Settings: label above the light/dark/phone switch."
+  },
+  "settingsContact": "Xiriirka",
+  "@settingsContact": {
+    "description": "Settings: contact card title."
+  },
+  "contactWhatsApp": "WhatsApp",
+  "@contactWhatsApp": {
+    "description": "Contact row label."
+  },
+  "contactEmail": "Email",
+  "@contactEmail": {
+    "description": "Contact row label."
+  },
+  "contactCopied": "Waa la koobiyay",
+  "@contactCopied": {
+    "description": "Snack bar after copying a contact value."
+  },
+  "contactCopyHint": "Riix si aad u koobiyeyso",
+  "@contactCopyHint": {
+    "description": "Screen-reader hint on a contact row."
   }
 }

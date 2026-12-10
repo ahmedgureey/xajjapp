@@ -71,7 +71,9 @@ void main() {
   testWidgets('language selector shows native and translated names', (
     tester,
   ) async {
-    await pumpApp(tester, initialLocation: AppRoutes.settings);
+    // Onboarding keeps the selector with translated names; Settings shows
+    // the native names only (owner's design).
+    await pumpApp(tester, initialLocation: AppRoutes.onboardingLanguage);
 
     // Somali UI: "Soomaali" needs no subtitle; others show the Somali name.
     expect(find.text('Soomaali'), findsOneWidget);

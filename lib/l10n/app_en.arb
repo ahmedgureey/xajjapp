@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "Hajj and Umrah Guide",
+  "appTitle": "HAGAHA XAJKA",
   "settingsTitle": "Settings",
   "settingsLanguage": "Language",
   "themeSystem": "Same as phone",
@@ -429,5 +429,11 @@
   "duaSearchEmpty": "No matching dua",
   "duaGroupStages": "Stages of Umrah and Hajj",
   "duaGroupTravel": "Travel and return",
-  "duaGroupAnyTime": "Any time"
+  "duaGroupAnyTime": "Any time",
+  "settingsScreenColor": "Screen colour",
+  "settingsContact": "Contact",
+  "contactWhatsApp": "WhatsApp",
+  "contactEmail": "Email",
+  "contactCopied": "Copied",
+  "contactCopyHint": "Tap to copy"
 }

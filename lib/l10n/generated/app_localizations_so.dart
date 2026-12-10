@@ -10,7 +10,7 @@ class AppLocalizationsSo extends AppLocalizations {
   AppLocalizationsSo([String locale = 'so']) : super(locale);
 
   @override
-  String get appTitle => 'Hagaha Xajka iyo Cumrada';
+  String get appTitle => 'HAGAHA XAJKA';
 
   @override
   String get settingsTitle => 'Dejinta';
@@ -1749,4 +1749,22 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get duaGroupAnyTime => 'Waqti kasta';
+
+  @override
+  String get settingsScreenColor => 'Midabka shaashadda';
+
+  @override
+  String get settingsContact => 'Xiriirka';
+
+  @override
+  String get contactWhatsApp => 'WhatsApp';
+
+  @override
+  String get contactEmail => 'Email';
+
+  @override
+  String get contactCopied => 'Waa la koobiyay';
+
+  @override
+  String get contactCopyHint => 'Riix si aad u koobiyeyso';
 }
