@@ -658,6 +658,12 @@ abstract class AppLocalizations {
   /// **'Gelitaan degdeg ah'**
   String get homeQuickTitle;
 
+  /// Home section heading over Guided mode, Learning mode, Duas and Places (Home refinement). Short.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagayaasha'**
+  String get homeSectionGuides;
+
   /// Hajj screen title.
   ///
   /// In so, this message translates to:

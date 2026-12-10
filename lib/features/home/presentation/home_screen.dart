@@ -8,10 +8,19 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S04 Home: search, the big Xaj / Cumro cards and the quick-access grid
-/// (the two modes, duas, counters, checklist, progress, tools). The verse
-/// header, "Continue" and "Choose a mode" sections were removed at the
-/// owner's request (after Phase 20). Every entry opens a real route.
+/// S04 Home (Home refinement, after Phase 06):
+///
+/// 1. the app name and the search entry;
+/// 2. the big Xaj / Cumro cards (the two guides);
+/// 3. "Tools": checklist (first, at the owner's request), the Tawaf and
+///    Sa'i counters and progress;
+/// 4. "Guides": guided mode, learning mode, duas and places.
+///
+/// The old single "Quick access" grid of nine equal tiles mixed tools,
+/// modes and resources, and its "Tools" tile only repeated four entries
+/// already on Home; it is gone (the Tools hub is still reachable from
+/// Search). The verse header, "Continue" and "Choose a mode" stay removed
+/// (owner's request after Phase 20). Every entry opens a real route.
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -19,36 +28,12 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
 
-    final List<FeatureItem> quick = [
+    final List<FeatureItem> tools = [
       FeatureItem(
         key: const ValueKey('home-checklist'),
         label: l10n.screenChecklist,
         iconWidget: const AssetSvgIcon('checklist'),
         onTap: () => context.push(AppRoutes.checklist),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-mode-learning'),
-        label: l10n.modeLearning,
-        iconWidget: const AssetSvgIcon('guide'),
-        onTap: () => context.push(AppRoutes.guides),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-mode-guided'),
-        label: l10n.modeGuided,
-        iconWidget: const AssetSvgIcon('miqat'),
-        onTap: () => context.push(AppRoutes.guidedMode),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-places'),
-        label: l10n.placesTitle,
-        iconWidget: const AssetSvgIcon('places'),
-        onTap: () => context.push(AppRoutes.places),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-duas'),
-        label: l10n.screenDuas,
-        iconWidget: const AssetSvgIcon('duas'),
-        onTap: () => context.push(AppRoutes.duas),
       ),
       FeatureItem(
         key: const ValueKey('home-tawaf'),
@@ -68,12 +53,36 @@ class HomeScreen extends StatelessWidget {
         iconWidget: const AssetSvgIcon('progress'),
         onTap: () => context.push(AppRoutes.progress),
       ),
+    ];
+    final List<FeatureItem> guides = [
       FeatureItem(
-        key: const ValueKey('home-tools'),
-        label: l10n.screenTools,
-        iconWidget: const AssetSvgIcon('tools'),
-        onTap: () => context.push(AppRoutes.tools),
+        key: const ValueKey('home-mode-guided'),
+        label: l10n.modeGuided,
+        iconWidget: const AssetSvgIcon('miqat'),
+        onTap: () => context.push(AppRoutes.guidedMode),
       ),
+      FeatureItem(
+        key: const ValueKey('home-mode-learning'),
+        label: l10n.modeLearning,
+        iconWidget: const AssetSvgIcon('guide'),
+        onTap: () => context.push(AppRoutes.guides),
+      ),
+      FeatureItem(
+        key: const ValueKey('home-duas'),
+        label: l10n.screenDuas,
+        iconWidget: const AssetSvgIcon('duas'),
+        onTap: () => context.push(AppRoutes.duas),
+      ),
+      FeatureItem(
+        key: const ValueKey('home-places'),
+        label: l10n.placesTitle,
+        iconWidget: const AssetSvgIcon('places'),
+        onTap: () => context.push(AppRoutes.places),
+      ),
+    ];
+    // Both sections share one label size.
+    final List<String> labels = [
+      for (final FeatureItem i in [...tools, ...guides]) i.label,
     ];
 
     return Scaffold(
@@ -94,6 +103,8 @@ class HomeScreen extends StatelessWidget {
                 AppSpacing.xl,
               ),
               children: [
+                const _HomeHeader(),
+                const SizedBox(height: AppSpacing.sm),
                 const _HomeSearchEntry(),
                 const SizedBox(height: AppSpacing.md),
                 IntrinsicHeight(
@@ -124,8 +135,16 @@ class HomeScreen extends StatelessWidget {
                     ],
                   ),
                 ),
-                SectionHeader(title: l10n.homeQuickTitle),
-                FeatureGrid(items: quick),
+                SectionHeader(
+                  key: const ValueKey('home-section-tools'),
+                  title: l10n.screenTools,
+                ),
+                FeatureGrid(items: tools, compact: true, fitLabels: labels),
+                SectionHeader(
+                  key: const ValueKey('home-section-guides'),
+                  title: l10n.homeSectionGuides,
+                ),
+                FeatureGrid(items: guides, compact: true, fitLabels: labels),
               ],
             ),
           ),
@@ -273,6 +292,28 @@ class _HomeSearchEntry extends StatelessWidget {
               ),
             ),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// App name at the top of Home (Home refinement): tells the pilgrim where
+/// they are without a banner. No icon: the Xaj / Cumro artwork right below
+/// already carries the imagery.
+class _HomeHeader extends StatelessWidget {
+  const _HomeHeader();
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(top: AppSpacing.xs),
+      child: Semantics(
+        header: true,
+        child: Text(
+          context.l10n.appTitle,
+          key: const ValueKey('home-title'),
+          style: Theme.of(context).textTheme.titleLarge,
         ),
       ),
     );

@@ -364,6 +364,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeQuickTitle => 'Quick access';
 
   @override
+  String get homeSectionGuides => 'Guides';
+
+  @override
   String get hajjGuideTitle => 'Hajj guide';
 
   @override

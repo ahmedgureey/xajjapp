@@ -22,10 +22,13 @@ class FeatureItem {
   final Key? key;
 }
 
-/// White card with a round icon and a label under it (Home grid).
+/// One Home entry: a white card with a round icon and a label.
 ///
-/// When the grid falls back to one column (very large text), the tile
-/// switches to a row: icon at the start, label beside it.
+/// Two shapes:
+/// * vertical (icon above the label), used by a grid of 3+ columns;
+/// * row (icon at the start, label beside it), used by the compact Home
+///   sections (Home refinement) and whenever the grid falls back to one
+///   column at very large text.
 class FeatureTile extends StatelessWidget {
   const FeatureTile({
     super.key,
@@ -42,7 +45,7 @@ class FeatureTile extends StatelessWidget {
   /// long labels each on its own, so label sizes differed between tiles).
   final double? labelScale;
 
-  /// Label style of a vertical tile.
+  /// Label style of every tile.
   static TextStyle labelStyle(BuildContext context) =>
       Theme.of(context).textTheme.labelMedium!
           .copyWith(color: context.palette.textPrimary, height: 1.25);
@@ -52,13 +55,24 @@ class FeatureTile extends StatelessWidget {
 
   static const double iconCircle = 56;
 
+  /// Smaller icon circle of a row tile.
+  static const double rowIconCircle = 40;
+
+  /// Horizontal padding of a row tile.
+  static const double rowPadding = AppSpacing.xs;
+
+  /// Space the label of a row tile gets inside a tile of [width].
+  static double rowLabelWidth(double width) =>
+      width - 2 * rowPadding - rowIconCircle - AppSpacing.xs;
+
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
+    final double circle = horizontal ? rowIconCircle : iconCircle;
     final Widget icon = ExcludeSemantics(
       child: Container(
-        width: iconCircle,
-        height: iconCircle,
+        width: circle,
+        height: circle,
         alignment: Alignment.center,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
@@ -70,16 +84,41 @@ class FeatureTile extends StatelessWidget {
       ),
     );
     final TextStyle style = labelStyle(context);
-    final Widget label = horizontal
-        ? Text(item.label, textAlign: TextAlign.start, style: style)
-        : WordSafeText(
-            item.label,
-            style: style,
-            textAlign: TextAlign.center,
-            maxWidth: width == null ? null : width! - 2 * AppSpacing.xs,
-            factor: labelScale,
-          );
+    final Widget label = WordSafeText(
+      item.label,
+      style: style,
+      textAlign: horizontal ? TextAlign.start : TextAlign.center,
+      maxWidth: width == null
+          ? null
+          : horizontal
+          ? rowLabelWidth(width!)
+          : width! - 2 * AppSpacing.xs,
+      factor: labelScale,
+    );
 
+    if (horizontal) {
+      return AppSurface(
+        onTap: item.onTap,
+        semanticLabel: item.label,
+        radius: AppRadius.lgAll,
+        padding: const EdgeInsets.symmetric(
+          horizontal: rowPadding,
+          vertical: AppSpacing.sm,
+        ),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(
+            minHeight: AppSizes.listItemMinHeight - 2 * AppSpacing.sm,
+          ),
+          child: Row(
+            children: [
+              icon,
+              const SizedBox(width: AppSpacing.xs),
+              Expanded(child: ExcludeSemantics(child: label)),
+            ],
+          ),
+        ),
+      );
+    }
     return AppSurface(
       onTap: item.onTap,
       semanticLabel: item.label,
@@ -88,36 +127,47 @@ class FeatureTile extends StatelessWidget {
         horizontal: AppSpacing.xs,
         vertical: AppSpacing.sm,
       ),
-      child: horizontal
-          ? Row(
-              children: [
-                icon,
-                const SizedBox(width: AppSpacing.md),
-                Expanded(child: ExcludeSemantics(child: label)),
-              ],
-            )
-          : Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                icon,
-                const SizedBox(height: AppSpacing.xs),
-                ExcludeSemantics(child: label),
-              ],
-            ),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          icon,
+          const SizedBox(height: AppSpacing.xs),
+          ExcludeSemantics(child: label),
+        ],
+      ),
     );
   }
 }
 
-/// Grid of [FeatureTile]s. Three columns on a normal phone, two on a small
-/// phone, one at very large text; more on tablets. Rows size to their
-/// tallest tile, so long or translated labels never clip.
+/// Grid of [FeatureTile]s whose rows size to their tallest tile, so long
+/// or translated labels never clip.
+///
+/// * Default: vertical tiles, three columns on a normal phone, two on a
+///   small phone, one at very large text, more on tablets.
+/// * [compact]: row tiles, two columns on a phone, one at large text or on
+///   a very narrow screen. The column count always divides the number of
+///   items (4 items: 4, 2 or 1 columns), so a section never ends with a
+///   lone tile.
+///
+/// [fitLabels] lets several grids share one label size: the scale is
+/// computed from these labels instead of only this grid's.
 class FeatureGrid extends StatelessWidget {
-  const FeatureGrid({super.key, required this.items});
+  const FeatureGrid({
+    super.key,
+    required this.items,
+    this.compact = false,
+    this.fitLabels,
+  });
 
   final List<FeatureItem> items;
+  final bool compact;
+  final List<String>? fitLabels;
 
   /// Narrowest tile, at 100% text, that keeps a word like "Ducooyinka" whole.
   static const double minTileWidth = 104;
+
+  /// Narrowest row tile at 100% text.
+  static const double minRowTileWidth = 148;
   static const double gap = AppSpacing.sm;
 
   @override
@@ -126,20 +176,29 @@ class FeatureGrid extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, constraints) {
         final double width = constraints.maxWidth;
-        final int columns = ((width + gap) / (minTileWidth * scale + gap))
-            .floor()
-            .clamp(1, 4);
+        final double min = compact ? minRowTileWidth : minTileWidth;
+        int columns = ((width + gap) / (min * scale + gap)).floor().clamp(1, 4);
+        if (compact) {
+          while (columns > 1 && items.length % columns != 0) {
+            columns--;
+          }
+        }
+        final bool rowTiles = compact || columns == 1;
         final double tileWidth = (width - gap * (columns - 1)) / columns;
         // The smallest scale any label needs, used by every tile.
         final TextStyle style = FeatureTile.labelStyle(context);
+        final double labelWidth = rowTiles
+            ? FeatureTile.rowLabelWidth(tileWidth)
+            : tileWidth - 2 * AppSpacing.xs;
         double labelScale = 1;
         if (columns > 1) {
-          for (final FeatureItem item in items) {
+          for (final String label
+              in fitLabels ?? [for (final FeatureItem i in items) i.label]) {
             final double f = WordSafeText.fitFactor(
               context,
-              item.label,
+              label,
               style,
-              tileWidth - 2 * AppSpacing.xs,
+              labelWidth,
             );
             if (f < labelScale) labelScale = f;
           }
@@ -165,7 +224,7 @@ class FeatureGrid extends StatelessWidget {
                             ? FeatureTile(
                                 key: row[j].key,
                                 item: row[j],
-                                horizontal: columns == 1,
+                                horizontal: rowTiles,
                                 width: tileWidth,
                                 labelScale: labelScale,
                               )

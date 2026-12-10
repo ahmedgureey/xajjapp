@@ -492,6 +492,10 @@
   "@homeQuickTitle": {
     "description": "Home section with shortcuts."
   },
+  "homeSectionGuides": "Hagayaasha",
+  "@homeSectionGuides": {
+    "description": "Home section heading over Guided mode, Learning mode, Duas and Places (Home refinement). Short."
+  },
   "hajjGuideTitle": "Hagaha Xajka",
   "@hajjGuideTitle": {
     "description": "Hajj screen title."

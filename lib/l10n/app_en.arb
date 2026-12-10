@@ -93,6 +93,7 @@
   "modeGuided": "Guided mode",
   "modeGuidedHint": "Step-by-step guidance while you perform the rites",
   "homeQuickTitle": "Quick access",
+  "homeSectionGuides": "Guides",
   "hajjGuideTitle": "Hajj guide",
   "umrahGuideTitle": "Umrah guide",
   "hajjTypeArabic": "{type, select, tamattu{التمتّع} qiran{القِران} ifrad{الإفراد} other{الحج}}",

@@ -235,7 +235,9 @@ void main() {
       tester,
     ) async {
       await pumpApp(tester);
-      await tester.tap(find.byKey(const ValueKey('home-places')));
+      final Finder entry = find.byKey(const ValueKey('home-places'));
+      await tester.scrollUntilVisible(entry, 200);
+      await tester.tap(entry);
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('screen-P01')), findsOneWidget);
       await tester.tap(find.byKey(const ValueKey('places-city-madinah')));

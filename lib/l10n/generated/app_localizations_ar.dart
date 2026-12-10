@@ -371,6 +371,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get homeQuickTitle => 'وصول سريع';
 
   @override
+  String get homeSectionGuides => 'الإرشاد';
+
+  @override
   String get hajjGuideTitle => 'دليل الحج';
 
   @override

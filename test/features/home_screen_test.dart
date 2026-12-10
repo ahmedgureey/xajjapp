@@ -21,7 +21,6 @@ const Map<String, String> _entries = {
   'home-sai': 'screen-S20c',
   'home-checklist': 'screen-S21',
   'home-progress': 'screen-S22',
-  'home-tools': 'screen-S18',
 };
 
 void main() {
@@ -75,29 +74,75 @@ void main() {
     expect(find.text('Xajka Qiraan'), findsNothing);
   });
 
-  testWidgets('quick access grid uses 3 columns on a phone', (tester) async {
+  // Home refinement: app name, search, the two guide cards, then "Tools"
+  // (checklist first, owner's request) and "Guides", each a 2 x 2 block of
+  // row tiles on a phone. The duplicate "Tools" tile is gone.
+  testWidgets('Home sections: Tools then Guides, 2 x 2 on a phone', (
+    tester,
+  ) async {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await pumpApp(tester);
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('home-tools')),
-      200,
-    );
+
+    expect(find.text('Hagaha Xajka iyo Cumrada'), findsOneWidget);
+    expect(find.byKey(const ValueKey('home-tools')), findsNothing);
+    expect(find.text('Gelitaan degdeg ah'), findsNothing);
 
     double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
-    // The checklist comes first (owner's request).
-    expect(y('home-mode-learning'), y('home-checklist'));
-    expect(y('home-mode-guided'), y('home-checklist'));
-    expect(y('home-places'), greaterThan(y('home-checklist')));
-    expect(y('home-duas'), y('home-places'));
-    expect(y('home-tawaf'), y('home-places'));
-    expect(
-      tester.getTopLeft(find.byKey(const ValueKey('home-checklist'))).dx,
-      lessThan(
-        tester.getTopLeft(find.byKey(const ValueKey('home-mode-learning'))).dx,
-      ),
-    );
+    double x(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dx;
+    // Order: title < search < cards < Tools < Guides.
+    expect(y('home-title'), lessThan(y('home-search')));
+    expect(y('home-search'), lessThan(y('home-hajj')));
+    expect(y('home-hajj'), lessThan(y('home-section-tools')));
+    expect(y('home-section-tools'), lessThan(y('home-checklist')));
+    expect(y('home-progress'), lessThan(y('home-section-guides')));
+    expect(y('home-section-guides'), lessThan(y('home-mode-guided')));
+
+    // Tools: checklist first, two per row.
+    expect(y('home-tawaf'), y('home-checklist'));
+    expect(x('home-checklist'), lessThan(x('home-tawaf')));
+    expect(y('home-sai'), greaterThan(y('home-checklist')));
+    expect(y('home-progress'), y('home-sai'));
+    // Guides: two per row.
+    expect(y('home-mode-learning'), y('home-mode-guided'));
+    expect(y('home-places'), y('home-duas'));
+    expect(y('home-duas'), greaterThan(y('home-mode-guided')));
+  });
+
+  testWidgets('Home tiles keep a 48 dp touch target and one label size', (
+    tester,
+  ) async {
+    await pumpApp(tester);
+    for (final String k in _entries.keys) {
+      final Finder f = find.byKey(ValueKey(k));
+      await tester.scrollUntilVisible(f, 200);
+      final Size s = tester.getSize(f);
+      expect(s.height, greaterThanOrEqualTo(48), reason: k);
+      expect(s.width, greaterThanOrEqualTo(48), reason: k);
+    }
+    final Set<double?> sizes = {
+      for (final Text t in tester.widgetList<Text>(
+        find.descendant(
+          of: find.byType(FeatureGrid),
+          matching: find.byType(Text),
+        ),
+      ))
+        t.style?.fontSize,
+    };
+    expect(sizes, hasLength(1), reason: '$sizes');
+  });
+
+  testWidgets('the Tools hub is still reachable from Search', (tester) async {
+    await pumpApp(tester);
+    await tester.tap(find.byKey(const ValueKey('home-search')));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField).first, 'Qalabka');
+    await tester.pumpAndSettle();
+    final Finder hit = find.byKey(const ValueKey('search-result-page:/tools'));
+    await tester.tap(hit);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('screen-S18')), findsOneWidget);
   });
 
   testWidgets('Home mirrors in Arabic and labels are translated', (
@@ -116,7 +161,7 @@ void main() {
         .dx;
     expect(hajj, greaterThan(umrah));
     await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('home-tools')),
+      find.byKey(const ValueKey('home-places')),
       200,
     );
     expect(find.byType(FeatureTile), findsWidgets);
