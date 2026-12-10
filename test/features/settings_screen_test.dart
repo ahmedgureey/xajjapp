@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/constants/storage_keys.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
-import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/core/theme/app_colors.dart';
 import 'package:xajjapp/core/theme/app_palette.dart';
@@ -16,8 +15,6 @@ import '../helpers/test_app.dart';
 
 Finder _key(String k) => find.byKey(ValueKey(k));
 Finder _screen(String id) => find.byKey(ValueKey('screen-$id'));
-
-const String _arabicSample = 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
 
 Future<void> _reveal(WidgetTester tester, Finder f) async {
   final Finder list = find.byType(Scrollable).first;
@@ -43,14 +40,6 @@ Future<void> _tap(WidgetTester tester, String key) async {
   await tester.pumpAndSettle();
 }
 
-Future<void> _tapSwitch(WidgetTester tester, String key) async {
-  await _reveal(tester, _key(key));
-  await tester.tap(
-    find.descendant(of: _key(key), matching: find.byType(Switch)),
-  );
-  await tester.pumpAndSettle();
-}
-
 Map<String, Object?> _stored(InMemoryPreferencesStore s, String key) =>
     jsonDecode(s.rawValue(key)!) as Map<String, Object?>;
 
@@ -69,16 +58,6 @@ void main() {
         'theme-light',
         'theme-dark',
         'theme-system',
-        'text-size-small',
-        'text-size-normal',
-        'text-size-large',
-        'text-size-extraLarge',
-        'text-size-preview',
-        'audio-speed',
-        'audio-repeat',
-        'audio-volume',
-        'counter-sound-setting',
-        'counter-vibrate-setting',
         'settings-about',
         'settings-privacy',
         'settings-licenses',
@@ -86,12 +65,7 @@ void main() {
         await _reveal(tester, _key(k));
         expect(_key(k), findsOneWidget, reason: k);
       }
-      for (final String title in [
-        'Luqadda',
-        'Muuqaalka',
-        'Codka',
-        'Ku saabsan',
-      ]) {
+      for (final String title in ['Luqadda', 'Muuqaalka', 'Ku saabsan']) {
         final Finder h = find.widgetWithText(SectionHeader, title);
         await _reveal(tester, h);
         expect(h, findsOneWidget, reason: title);
@@ -111,10 +85,19 @@ void main() {
         'settings-sources',
         'settings-verification',
         'settings-acknowledgments',
+        // Text size, audio and counter feedback (owner's request).
+        'text-size-small',
+        'text-size-extraLarge',
+        'text-size-preview',
+        'audio-speed',
+        'audio-repeat',
+        'audio-volume',
+        'counter-sound-setting',
+        'counter-vibrate-setting',
       ]) {
         expect(_key(k), findsNothing, reason: k);
       }
-      for (final String title in ['Gaarsiinta', 'Maaraynta xogta']) {
+      for (final String title in ['Gaarsiinta', 'Maaraynta xogta', 'Codka']) {
         expect(find.widgetWithText(SectionHeader, title), findsNothing);
       }
       expect(
@@ -170,32 +153,16 @@ void main() {
       expect(_palette(tester).isDark, isFalse);
     });
 
-    testWidgets('text size multiplies the phone setting, with a preview', (
-      tester,
-    ) async {
-      final InMemoryPreferencesStore store = InMemoryPreferencesStore();
-      await pumpApp(tester, store: store, initialLocation: AppRoutes.settings);
+    testWidgets('text follows the phone setting, capped at 2x', (tester) async {
+      await pumpApp(tester, initialLocation: AppRoutes.settings);
       expect(_scale(tester), 1.0);
-
-      await _tap(tester, 'text-size-extraLarge');
-      expect(_scale(tester), closeTo(1.3, 1e-9));
-      expect(_stored(store, StorageKeys.settings)['textSize'], 'extraLarge');
-      await _reveal(tester, _key('text-size-preview'));
-      // The Arabic sample keeps its diacritics.
-      expect(find.text(_arabicSample), findsOneWidget);
-
-      await _tap(tester, 'text-size-small');
-      expect(_scale(tester), closeTo(0.9, 1e-9));
-
       tester.platformDispatcher.textScaleFactorTestValue = 1.5;
       addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
       await tester.pumpAndSettle();
-      expect(_scale(tester), closeTo(1.35, 1e-9));
-      await _tap(tester, 'text-size-extraLarge');
-      expect(_scale(tester), closeTo(1.95, 1e-9));
-      tester.platformDispatcher.textScaleFactorTestValue = 1.8;
+      expect(_scale(tester), closeTo(1.5, 1e-9));
+      tester.platformDispatcher.textScaleFactorTestValue = 2.6;
       await tester.pumpAndSettle();
-      expect(_scale(tester), 2.0); // capped
+      expect(_scale(tester), 2.0);
     });
 
     testWidgets('stored accessibility settings apply and persist', (
@@ -212,11 +179,6 @@ void main() {
 
       // The switches were removed from Settings (after Phase 20); a value
       // that is already stored still applies.
-      await app.settings.setTextSize(TextSizeOption.large);
-      await tester.pumpAndSettle();
-      expect(app.settings.textSize, TextSizeOption.large);
-      expect(_scale(tester), closeTo(1.15, 1e-9));
-
       await app.settings.setHighContrast(true);
       await tester.pumpAndSettle();
       expect(_palette(tester).textSecondary, AppColors.hcInk700);
@@ -230,7 +192,6 @@ void main() {
       await app.settings.setReadable(true);
       await tester.pumpAndSettle();
       final Map<String, Object?> json = _stored(store, StorageKeys.settings);
-      expect(json['textSize'], 'large');
       expect(json['highContrast'], true);
       expect(json['reduceMotion'], true);
       expect(json['readable'], true);
@@ -258,46 +219,6 @@ void main() {
       expect(MediaQuery.of(c).disableAnimations, isTrue);
       expect(Theme.of(c).pageTransitionsTheme, AppTheme.instantTransitions);
       expect(app.settings.highContrast, isFalse); // the setting is untouched
-    });
-
-    testWidgets('audio defaults reach the player; counter feedback', (
-      tester,
-    ) async {
-      final InMemoryPreferencesStore store = InMemoryPreferencesStore();
-      final AppServices app = await pumpApp(
-        tester,
-        store: store,
-        initialLocation: AppRoutes.settings,
-      );
-      expect(app.counters.sound, isFalse); // off by default
-
-      await _reveal(tester, _key('audio-speed'));
-      await tester.tap(
-        find.descendant(of: _key('audio-speed'), matching: find.text('1.25×')),
-      );
-      await tester.pumpAndSettle();
-      expect(app.settings.settings.audioSpeed, 1.25);
-      expect(app.audio.speed, 1.25);
-
-      await _tapSwitch(tester, 'audio-repeat');
-      expect(app.audio.repeat, isTrue);
-
-      await _reveal(tester, _key('audio-volume'));
-      await tester.tap(find.byKey(const ValueKey('audio-volume')));
-      await tester.pumpAndSettle();
-      expect(app.settings.settings.audioVolume, closeTo(0.5, 0.11));
-      expect(app.audio.volume, app.settings.settings.audioVolume);
-      expect(app.audio.isPlaying, isFalse); // never autoplays
-
-      await _tapSwitch(tester, 'counter-sound-setting');
-      await _tapSwitch(tester, 'counter-vibrate-setting');
-      expect(app.counters.sound, isTrue);
-      expect(app.counters.vibrate, isFalse);
-      final Map<String, Object?> fb =
-          _stored(store, StorageKeys.counters)['feedback']!
-              as Map<String, Object?>;
-      expect(fb, {'vibrate': false, 'sound': true});
-      expect(_stored(store, StorageKeys.settings)['audioRepeat'], true);
     });
   });
 
@@ -345,13 +266,11 @@ void main() {
       );
     });
 
-    testWidgets('acknowledgments read the data; no audio is claimed', (
-      tester,
-    ) async {
+    testWidgets('acknowledgments read the data; no audio card', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.licences);
       expect(_screen('S30c'), findsOneWidget);
       expect(find.text('41 sawir'), findsOneWidget);
-      expect(find.textContaining('Weli cod duco ah kuma jiro'), findsOneWidget);
+      expect(find.byKey(const ValueKey('ack-audio')), findsNothing);
       expect(find.textContaining('SIL Open Font License 1.1'), findsOneWidget);
     });
 
@@ -413,7 +332,7 @@ void main() {
       tester.view.physicalSize = const Size(320, 568);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
-      tester.platformDispatcher.textScaleFactorTestValue = 1.6;
+      tester.platformDispatcher.textScaleFactorTestValue = 2.4;
       addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
       final InMemoryPreferencesStore store = InMemoryPreferencesStore({
         StorageKeys.settings: jsonEncode({
@@ -440,7 +359,7 @@ void main() {
         expect(
           MediaQuery.of(tester.element(find.byType(Scaffold).first)).textScaler
               .scale(100),
-          200, // 1.6 × 1.3 capped at 2.0
+          200, // the phone setting, capped at 2.0
         );
       }
     });

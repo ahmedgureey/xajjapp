@@ -15,8 +15,6 @@ import 'package:xajjapp/core/state/search_history_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
-import '../helpers/fake_audio_engine.dart';
-
 /// Regression tests for the Phase 19 bug register (docs/BUG_REGISTER.md).
 /// Stored values below are test fixtures of app state, not content.
 
@@ -215,7 +213,6 @@ void main() {
         channel: PublicationChannel.prod,
       ),
       bookmarks: base.bookmarks,
-      audio: base.audio,
       guide: base.guide,
       counters: base.counters,
       checklist: base.checklist,
@@ -246,17 +243,5 @@ void main() {
     final String saved = h.recent.first;
     final int last = saved.codeUnitAt(saved.length - 1);
     expect(last >= 0xD800 && last <= 0xDBFF, isFalse);
-  });
-
-  test('BUG-014 a theme change keeps the speed chosen in the player', () async {
-    final AppServices s = await bootstrap(
-      store: InMemoryPreferencesStore(),
-      audioEngine: FakeAudioEngine.new,
-    );
-    await s.audio.cycleSpeed();
-    final double chosen = s.audio.speed;
-    expect(chosen, isNot(1.0));
-    await s.settings.setThemeMode(ThemeMode.dark);
-    expect(s.audio.speed, chosen);
   });
 }

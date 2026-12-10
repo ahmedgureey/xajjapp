@@ -11,7 +11,7 @@
       "ar": "العمرة"
     },
     "intro": {
-      "so": "Cumradu waa booqashada Baytka Alle: ixraam laga galo miiqaatka, dawaafka Kacbada, saciga u dhexeeya Safa iyo Marwa, kadibna xiirasho ama gaabin.",
+      "so": "Cumradu waa booqashada Baytka Alle: ixraam laga galo miiqaatka, dawaafka Kacbada, sacyiga u dhexeeya Safa iyo Marwa, kadibna xiirasho ama gaabin timaha.",
       "en": "Umrah is the visit to the House of Allah: ihram from the miqat, tawaf around the Kaaba, sa’i between Safa and Marwah, then shaving or shortening.",
       "ar": "العمرة زيارة البيت الحرام: إحرام من الميقات، وطواف بالكعبة، وسعي بين الصفا والمروة، ثم حلق أو تقصير."
     },
@@ -90,7 +90,7 @@
           },
           {
             "text": {
-              "so": "Ka hor ixraamka: qubays, ciddiyaha jar, oo timaha aan loo baahnayn ka saar.",
+              "so": "Ka hor ixraamka: qubeyso, ciddiyaha jar, oo timaha aan loo baahnayn ka saar.",
               "en": "Before ihram: bathe, trim your nails and remove unwanted hair.",
               "ar": "قبل الإحرام: اغتسل وقصّ أظفارك وأزل الشعر الذي يُستحب إزالته."
             }
@@ -113,18 +113,18 @@
           },
           {
             "text": {
-              "so": "Ragga: jirka ku cadar ka hor ixraamka, ee ha marin dharka ixraamka.",
+              "so": "Ragga: ka hor ixraamka jirka cadar mari, laakiin ha marin dharka ixraamka.",
               "en": "Men: perfume your body before ihram, not the ihram garments.",
-              "ar": "الرجال: تطيّبوا في البدن قبل الإحرام لا في ثياب الإحرام."
+              "ar": "الرجال: تطيّبوا في أبدانكم قبل الإحرام، لا في ثياب الإحرام."
             }
           }
         ],
         "warnings": [
           {
             "text": {
-              "so": "Haweeneyda caadada qabta way ixraami kartaa, laakiin dawaafka way sugaysaa ilaa ay ka daahirto. Xaaladdaada culimo weydii.",
+              "so": "Haweeneyda caadada qabta way ixraami kartaa, laakiin dawaafka way dib u dhigaysaa ilaa ay ka daahirto. Xaaladdaada culimo weydii.",
               "en": "A woman in menses may enter ihram but waits to perform tawaf until she is pure. Ask a scholar about your case.",
-              "ar": "للحائض أن تحرم، لكنها تؤخر الطواف حتى تطهر، واسألي أهل العلم عن حالتك."
+              "ar": "للحائض أن تحرم، لكنها تؤخر الطواف حتى تطهر. واسألي أهل العلم عن حالتك."
             }
           },
           {
@@ -137,7 +137,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -145,6 +145,18 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -167,7 +179,7 @@
         "orderNote": {
           "so": "Dhaatu-Cirq waxaa la sheegay in Cumar ibn al-Khaddaab u qeexay dadka Ciraaq; daliilkeeda waa la hubinayaa.",
           "en": "Dhat Irq is reported to have been set by Umar ibn al-Khattab for the people of Iraq; its evidence is being checked.",
-          "ar": "ذات عرق يُروى أن عمر بن الخطاب وقّتها لأهل العراق، ودليلها قيد التحقق."
+          "ar": "ذات عرق: يُروى أن عمر بن الخطاب وقّتها لأهل العراق، ودليلها قيد التحقق."
         },
         "rulingId": "rul_umrah_miqat",
         "evidenceIds": [
@@ -201,9 +213,9 @@
         "actions": [
           {
             "text": {
-              "so": "Diyaaradda: dharka xiro ka hor duulimaadka; niyadda gal ka hor ama marka diyaaradda la sheego inay miiqaatka la siman tahay.",
+              "so": "Diyaaradda: dharka xiro ka hor duulimaadka; niyadda gal ka hor, ama marka la sheego in diyaaraddu la siman tahay miiqaatka.",
               "en": "By air: put on the clothing before the flight; make the intention before or when the plane is announced to be level with the miqat.",
-              "ar": "بالطائرة: البس الإحرام قبل الرحلة، وانوِ قبل محاذاة الميقات أو عندها."
+              "ar": "بالطائرة: البس ثياب الإحرام قبل الرحلة، وانوِ قبل محاذاة الميقات أو عندها."
             }
           },
           {
@@ -232,7 +244,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -240,6 +252,18 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -288,14 +312,14 @@
         "actions": [
           {
             "text": {
-              "so": "Ragga: izaar iyo ridaa’; madaxa ha qarin, dhar tolan oo jirka qaabeeya ha xiran.",
+              "so": "Ragga: izaar iyo ridaa’; madaxa ha qarin, dhar tolan oo jirka qaabeeya ha xirin.",
               "en": "Men: izar and rida’; do not cover the head or wear sewn, body-shaped clothing.",
-              "ar": "الرجال: إزار ورداء، ولا يغطي رأسه ولا يلبس المخيط."
+              "ar": "الرجال: إزار ورداء، ولا يغطّون رؤوسهم ولا يلبسون المخيط."
             }
           },
           {
             "text": {
-              "so": "Haweenka: dharkooda caadiga ah; ha xiran niqaab iyo galoofis.",
+              "so": "Haweenka: dharkooda caadiga ah; ha xirin niqaab ama gacmo-gashi.",
               "en": "Women: their normal clothing; no niqab or gloves.",
               "ar": "النساء: ثيابهن المعتادة، دون نقاب ولا قفازين."
             }
@@ -319,7 +343,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -327,6 +351,18 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -347,9 +383,9 @@
           "ar": "من الميقات"
         },
         "orderNote": {
-          "so": "Waqtiga la joojiyo: inta badan culimadu — marka dawaafka la bilaabo; Maalikiyadu — marka la galo Xaramka ama guryaha Makka la arko.",
+          "so": "Waqtiga talbiyada la joojiyo: inta badan culimada — marka dawaafka la bilaabo; Maalikiyada — marka la galo Xaramka ama guryaha Makka la arko.",
           "en": "When to stop: most scholars — when tawaf begins; Malikis — on entering the Haram or seeing the houses of Makkah.",
-          "ar": "متى تُقطع: عند الجمهور عند البدء بالطواف، وعند المالكية عند دخول الحرم أو رؤية بيوت مكة."
+          "ar": "وقت قطعها عند الجمهور: البدء بالطواف، وعند المالكية: دخول الحرم أو رؤية بيوت مكة."
         },
         "rulingId": "rul_umrah_talbiyah",
         "evidenceIds": [
@@ -371,7 +407,7 @@
             "text": {
               "so": "Ragga codka ha kor u qaadaan; haweenku cod hoose ha ku dhahaan.",
               "en": "Men raise their voices; women say it quietly.",
-              "ar": "يرفع الرجال أصواتهم، وتخفض المرأة صوتها."
+              "ar": "يرفع الرجال أصواتهم، وتخفض النساء أصواتهن."
             }
           }
         ],
@@ -387,7 +423,7 @@
         "warnings": [],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -395,6 +431,18 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -432,7 +480,7 @@
           },
           {
             "text": {
-              "so": "Ku gal lugta midig, Nabiga ﷺ salaan, oo dheh ducada gelitaanka masjidka.",
+              "so": "Ku gal lugta midig, Nabiga ﷺ salaan u dir, oo dheh ducada gelitaanka masjidka.",
               "en": "Enter with the right foot, send greetings on the Prophet ﷺ, and say the supplication for entering the mosque.",
               "ar": "ادخل برجلك اليمنى، وسلّم على النبي ﷺ، وقل دعاء دخول المسجد."
             }
@@ -441,7 +489,7 @@
         "actions": [
           {
             "text": {
-              "so": "Wudu qaado oo isu diyaari dawaafka.",
+              "so": "Weyso qaado oo isu diyaari dawaafka.",
               "en": "Make wudu and get ready for the tawaf.",
               "ar": "توضأ واستعد للطواف."
             }
@@ -452,13 +500,13 @@
             "text": {
               "so": "Ha raacin ducooyin ama camal aan daliil lahayn oo laga helo buugaag aan la hubin.",
               "en": "Do not follow supplications or practices without evidence from unverified booklets.",
-              "ar": "لا تتبع أدعية أو أعمالًا بلا دليل من كتيبات غير موثقة."
+              "ar": "لا تتّبع ما في الكتيبات غير الموثقة من أدعية أو أعمال لا دليل عليها."
             }
           }
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -466,6 +514,18 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -524,7 +584,7 @@
           },
           {
             "text": {
-              "so": "Ragga: dawaafkan idtibaac ku samee (garabka midig qaawi), saddexda wareeg ee horena ramal (socod degdeg ah).",
+              "so": "Ragga: dawaafkan idtibaac ku samee (garabka midig qaawi), saddexda wareeg ee horena ramal ku soco (socod degdeg ah).",
               "en": "Men: in this tawaf uncover the right shoulder (idtiba’) and walk briskly (ramal) in the first three rounds.",
               "ar": "الرجال: اضطبعوا في هذا الطواف، وارملوا في الأشواط الثلاثة الأولى."
             }
@@ -533,7 +593,7 @@
         "actions": [
           {
             "text": {
-              "so": "Kadib dawaafka, laba rakcadood ku tuko gadaasha Maqaamka Ibraahim haddii ay suurtagal tahay, ama meel kasta oo masjidka ah.",
+              "so": "Dawaafka kadib, laba rakcadood ku tuko gadaasha Maqaamka Ibraahim haddii ay suurtagal tahay, ama meel kasta oo masjidka ka mid ah.",
               "en": "After the tawaf, pray two rak’ahs behind the Station of Ibrahim if possible, or anywhere in the mosque.",
               "ar": "بعد الطواف صلِّ ركعتين خلف مقام إبراهيم إن تيسر، أو في أي مكان من المسجد."
             }
@@ -571,7 +631,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -579,6 +639,12 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -589,7 +655,7 @@
         "sectionId": "makkah",
         "icon": "sai_counter",
         "title": {
-          "so": "Saciga",
+          "so": "Sacyiga",
           "en": "Sa’i",
           "ar": "السعي"
         },
@@ -640,9 +706,9 @@
         "actions": [
           {
             "text": {
-              "so": "Tiri socod kasta: 1 Safa→Marwa, 2 Marwa→Safa … 7 ku dhammee Marwa. Tiriyaha saciga ayaa ku caawin kara.",
+              "so": "Tiri socod kasta: 1 Safa→Marwa, 2 Marwa→Safa … 7 ku dhammee Marwa. Tiriyaha sacyiga ayaa ku caawin kara.",
               "en": "Count each passage: 1 Safa→Marwah, 2 Marwah→Safa … 7 ending at Marwah. The sa’i counter can help.",
-              "ar": "عدّ كل شوط: ١ من الصفا إلى المروة، ٢ من المروة إلى الصفا… والسابع ينتهي بالمروة."
+              "ar": "عدّ كل شوط: ١ من الصفا إلى المروة، ٢ من المروة إلى الصفا… والسابع ينتهي بالمروة. ويمكنك الاستعانة بعدّاد السعي."
             }
           }
         ],
@@ -664,7 +730,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -672,6 +738,18 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -687,14 +765,14 @@
           "ar": "الحلق أو التقصير"
         },
         "location": {
-          "so": "Saciga kadib",
+          "so": "Sacyiga kadib",
           "en": "After the sa’i",
           "ar": "بعد السعي"
         },
         "orderNote": {
           "so": "Culimadu waxay ku kala duwan yihiin inta ugu yar ee la gaabiyo: Xanbali iyo Maaliki — madaxa oo dhan; Shaafici — saddex timood; Xanafi — rubuc madaxa.",
           "en": "Scholars differ on the minimum to shorten: Hanbalis and Malikis — the whole head; Shafi’is — three hairs; Hanafis — a quarter of the head.",
-          "ar": "اختلفوا في القدر المجزئ: الحنابلة والمالكية جميع الرأس، والشافعية ثلاث شعرات، والحنفية ربع الرأس."
+          "ar": "اختلف العلماء في القدر المجزئ من التقصير: الحنابلة والمالكية جميع الرأس، والشافعية ثلاث شعرات، والحنفية ربع الرأس."
         },
         "rulingId": "rul_umrah_hair",
         "evidenceIds": [
@@ -747,7 +825,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -755,6 +833,18 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Draft practical text written for board review (Phase 08). Not reviewed."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -762,7 +852,7 @@
     ],
     "review": {
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": [],
       "history": [
         {
@@ -770,6 +860,12 @@
           "date": "2026-12-08",
           "by": "editor:ai-draft",
           "change": "Umrah guide drafted for board review (Phase 08). Not reviewed."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-10",
+          "by": "editor:ai-draft",
+          "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
         }
       ]
     }

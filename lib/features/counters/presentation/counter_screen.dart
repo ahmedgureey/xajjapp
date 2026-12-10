@@ -162,7 +162,6 @@ class _CounterPageState extends State<CounterPage> {
     if (r == IncrementResult.counted) {
       _acted();
       if (c.vibrate) unawaited(HapticFeedback.mediumImpact());
-      if (c.sound) unawaited(SystemSound.play(SystemSoundType.click));
     } else if (r == IncrementResult.ignoredTooSoon) {
       setState(() => _ignored = true);
     }

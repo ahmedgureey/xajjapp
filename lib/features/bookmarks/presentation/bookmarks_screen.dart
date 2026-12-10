@@ -14,22 +14,18 @@ import '../../search/search_preview.dart';
 /// S27b Saved items (Phase 15): steps, rulings, duas, evidence, guidance
 /// topics and common mistakes, by stable content ID.
 ///
-/// Count, category filters, search within saved items, sort by recently
-/// saved or title, remove, clear all (after confirmation). A saved item
+/// Count, search within saved items (most recently saved first), remove,
+/// clear all (after confirmation). A saved item
 /// whose content this build cannot show (removed, changed, or not
 /// approved) is hidden, counted, and can be removed safely.
 class BookmarksScreen extends StatefulWidget {
   const BookmarksScreen({super.key});
-
-  static const List<String> filters = SearchCategory.filters;
 
   @override
   State<BookmarksScreen> createState() => _BookmarksScreenState();
 }
 
 class _BookmarksScreenState extends State<BookmarksScreen> {
-  String _filter = SearchCategory.all;
-  String _sort = 'recent';
   String _query = '';
 
   @override
@@ -52,12 +48,7 @@ class _BookmarksScreenState extends State<BookmarksScreen> {
               saved.add(d);
             }
           }
-          final List<SearchDoc> inFilter = [
-            for (final SearchDoc d in saved)
-              if (_filter == SearchCategory.all ||
-                  d.categories.contains(_filter))
-                d,
-          ];
+          final List<SearchDoc> inFilter = saved;
           final String q = _query.trim();
           final Map<String, Set<String>> terms = {};
           List<SearchDoc> shown = inFilter;
@@ -68,11 +59,6 @@ class _BookmarksScreenState extends State<BookmarksScreen> {
               for (final SearchDoc d in inFilter)
                 if (terms.containsKey(d.key)) d,
             ];
-          }
-          if (_sort == 'title') {
-            String title(SearchDoc d) =>
-                (d.title.pick(locale) ?? d.id).toLowerCase();
-            shown = [...shown]..sort((a, b) => title(a).compareTo(title(b)));
           }
 
           return AppScrollPage(
@@ -139,33 +125,6 @@ class _BookmarksScreenState extends State<BookmarksScreen> {
                   hint: l10n.bookmarksSearchHint,
                   onChanged: (v) => setState(() => _query = v),
                 ),
-                const SizedBox(height: AppSpacing.sm),
-                FilterChips(
-                  keyPrefix: 'bookmark-filter',
-                  ids: BookmarksScreen.filters,
-                  selected: _filter,
-                  labelOf: l10n.searchFilter,
-                  onSelected: (id) => setState(() => _filter = id),
-                ),
-                const SizedBox(height: AppSpacing.xs),
-                Wrap(
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  spacing: AppSpacing.xs,
-                  runSpacing: AppSpacing.xxs,
-                  children: [
-                    Text(
-                      l10n.bookmarksSortLabel,
-                      style: Theme.of(context).textTheme.bodyMedium,
-                    ),
-                    for (final String s in const ['recent', 'title'])
-                      ChoiceChip(
-                        key: ValueKey('bookmarks-sort-$s'),
-                        label: Text(l10n.bookmarksSort(s)),
-                        selected: _sort == s,
-                        onSelected: (_) => setState(() => _sort = s),
-                      ),
-                  ],
-                ),
               ],
               const SizedBox(height: AppSpacing.md),
               if (saved.isEmpty)
@@ -180,9 +139,7 @@ class _BookmarksScreenState extends State<BookmarksScreen> {
                   key: const ValueKey('bookmarks-empty'),
                   icon: AppIcons.bookmark,
                   title: l10n.bookmarksEmptyTitle,
-                  message: q.isEmpty
-                      ? l10n.bookmarksFilterEmpty
-                      : l10n.bookmarksNoMatch,
+                  message: l10n.bookmarksNoMatch,
                 )
               else
                 for (final SearchDoc d in shown) ...[

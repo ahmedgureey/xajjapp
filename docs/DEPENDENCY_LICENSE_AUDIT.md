@@ -13,7 +13,6 @@ inferred from `flutter pub outdated` only.
 | flutter, flutter_localizations | SDK 3.47.7 | BSD-3 | Framework, Material localisations | Yes | Yes / Yes | Yes |
 | go_router | 18.2.0 | BSD-3 | Routes, tab stacks | Yes | Yes / Yes | Yes |
 | shared_preferences | 2.5.6 | BSD-3 | Local storage | Yes | Yes / Yes | Yes |
-| just_audio | 0.10.6 | Apache-2.0 | Bundled audio playback | Yes (assets only) | Yes / Yes | Yes, once recordings exist; kept so the player works when they are added |
 | flutter_svg | 2.5.1 | MIT | SVG illustrations and icons | Yes | Yes / Yes | Yes |
 | intl | 0.20.3 | BSD-3 | gen-l10n, plurals | Yes | Yes / Yes | Yes |
 | flutter_lints, flutter_test, integration_test (dev) | — | BSD-3 | Lints and tests; not shipped | — | — | Yes |
@@ -22,18 +21,21 @@ inferred from `flutter pub outdated` only.
 resolvable versions. 12 transitive packages have newer versions locked
 by the SDK or by direct dependencies (code_assets, hooks,
 material_color_utilities, meta, objective_c, petitparser, record_use,
-shared_preferences_foundation, synchronized, uuid, vector_math, xml).
+shared_preferences_foundation, uuid, vector_math, xml).
 None needs action now.
 
-No dependency was removed: every direct dependency is imported by app
-code (code audit, Phase 20).
+Every direct dependency is imported by app code (code audit, Phase 20).
+`just_audio` was removed on 2026-12-10, when audio was taken out of the
+app at the owner's request; its transitive packages (audio_session,
+just_audio_platform_interface, just_audio_web, rxdart, synchronized) went
+with it.
 
-## 2. Transitive dependencies (88 entries in pubspec.lock)
+## 2. Transitive dependencies (see pubspec.lock)
 
 | Licence | Packages |
 |---|---|
-| MIT | audio_session, just_audio_platform_interface, just_audio_web, path_parsing, petitparser, synchronized, uuid, xml, yaml |
-| Apache-2.0 | clock, fake_async, material_color_utilities, rxdart, webdriver |
+| MIT | path_parsing, petitparser, uuid, xml, yaml |
+| Apache-2.0 | clock, fake_async, material_color_utilities, webdriver |
 | BSD-3 | all others (args, async, characters, collection, crypto, ffi, http, jni, meta, objective_c, path, path_provider family, platform, plugin_platform_interface, shared_preferences family, source_span, vector_graphics family, vector_math, web, xdg_directories, test and tooling packages, SDK packages) |
 
 **No GPL, LGPL, MPL or Creative Commons code licence was found.** All are
@@ -59,7 +61,7 @@ Licences page** (RB-17).
 | Hadith Arabic text (`src_hadith_api`, 47 records) | fawazahmed0/hadith-api via jsDelivr | Declared "Unlicense" | **Unresolved** (RB-05): licence not checked at source; printed-edition rights unknown |
 | Hadith references, fiqh works | Bibliographic citations only | Not applicable (no text quoted) | OK |
 | Translations and meanings (`src_draft_translation`) | Drafted by the development assistant (AI) | Project-owned draft | No third-party rights; unreviewed (RB-11) |
-| Audio recordings | None bundled | — | Not applicable yet. Every future recording needs a reciter release / licence (AUDIO_RECORDING_GUIDELINES.md) |
+| Audio recordings | None; audio was removed from the app (2026-12-10) | — | Not applicable |
 | Photographs | None in the app | — | Not applicable |
 | Data JSON files | Project-authored, plus the imports above | As above | As above |
 

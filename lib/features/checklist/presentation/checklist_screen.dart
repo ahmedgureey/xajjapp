@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 
 import '../../../core/state/app_scope.dart';
 import '../../../core/state/checklist_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
-import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
 /// S21 Travel checklist, "Liiska Diyaargarowga Safarka" (Phase 14).
@@ -22,9 +20,6 @@ class ChecklistScreen extends StatefulWidget {
 
 class _ChecklistScreenState extends State<ChecklistScreen> {
   Future<ChecklistCatalog>? _catalog;
-
-  /// Category filter; null shows all.
-  String? _filter;
 
   @override
   void didChangeDependencies() {
@@ -68,7 +63,6 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
     final AppLocalizations l10n = context.l10n;
     final TextTheme t = Theme.of(context).textTheme;
     final String locale = Localizations.localeOf(context).languageCode;
-    final ({int done, int total}) n = c.countIn(catalog);
     final List<Widget> sections = [];
     // A custom item whose category is no longer in the catalog (content
     // update or damaged data) is shown in the first category, so it can
@@ -79,10 +73,9 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
     String categoryOf(CustomChecklistItem i) =>
         known.contains(i.category) ? i.category : (firstCategory ?? i.category);
     for (final ChecklistCategory cat in catalog.categories) {
-      if (_filter != null && _filter != cat.id) continue;
       final List<Widget> rows = [
         for (final ChecklistItem i in catalog.items)
-          if (i.category == cat.id && !(c.hideCompleted && c.isChecked(i.id)))
+          if (i.category == cat.id)
             _ItemRow(
               id: i.id,
               title: i.title.pick(locale) ?? i.id,
@@ -92,7 +85,7 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
               onToggle: () => c.toggle(i.id),
             ),
         for (final CustomChecklistItem i in c.custom)
-          if (categoryOf(i) == cat.id && !(c.hideCompleted && i.checked))
+          if (categoryOf(i) == cat.id)
             _ItemRow(
               id: i.id,
               title: i.text,
@@ -120,120 +113,7 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
     return AppScrollPage(
       screenId: 'S21',
       title: l10n.screenChecklist,
-      children: [
-        AppSurface(
-          key: const ValueKey('checklist-summary'),
-          padding: const EdgeInsets.all(AppSpacing.md),
-          child: Row(
-            children: [
-              ProgressRing(
-                key: const ValueKey('checklist-ring'),
-                label: l10n.checklistRingLabel,
-                done: n.done,
-                total: n.total,
-                tone: ProgressTone.gold,
-                size: 104,
-              ),
-              const SizedBox(width: AppSpacing.md),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      l10n.checklistDoneLine(n.done, n.total),
-                      key: const ValueKey('checklist-counts'),
-                      style: t.titleMedium,
-                    ),
-                    Text(
-                      l10n.checklistRemaining(n.total - n.done),
-                      key: const ValueKey('checklist-remaining'),
-                      style: t.bodyMedium,
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        InfoNote(
-          key: const ValueKey('checklist-official-note'),
-          text: l10n.checklistOfficialNote,
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        InfoNote(
-          key: const ValueKey('checklist-practical-note'),
-          text: l10n.checklistPracticalNote,
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        AppListCard(
-          key: const ValueKey('checklist-ihram-link'),
-          leading: const SvgIconBadge('prohibitions'),
-          title: l10n.checklistIhramLink,
-          onTap: () => context.push(AppRoutes.prohibitions),
-        ),
-        const SizedBox(height: AppSpacing.md),
-        // Filter by category.
-        // One row that scrolls sideways, so long category names are never
-        // cut off.
-        SingleChildScrollView(
-          key: const ValueKey('checklist-filters'),
-          scrollDirection: Axis.horizontal,
-          child: Row(
-            children: [
-              ChoiceChip(
-                key: const ValueKey('checklist-filter-all'),
-                label: Text(l10n.checklistFilterAll),
-                selected: _filter == null,
-                onSelected: (_) => setState(() => _filter = null),
-              ),
-              for (final ChecklistCategory cat in catalog.categories) ...[
-                const SizedBox(width: AppSpacing.xs),
-                ChoiceChip(
-                  key: ValueKey('checklist-filter-${cat.id}'),
-                  label: Text(cat.title.pick(locale) ?? cat.id),
-                  selected: _filter == cat.id,
-                  onSelected: (_) => setState(
-                    () => _filter = _filter == cat.id ? null : cat.id,
-                  ),
-                ),
-              ],
-            ],
-          ),
-        ),
-        SwitchListTile(
-          key: const ValueKey('checklist-hide-done'),
-          contentPadding: EdgeInsets.zero,
-          title: Text(l10n.checklistHideDone),
-          value: c.hideCompleted,
-          onChanged: c.setHideCompleted,
-        ),
-        ...sections,
-        const SizedBox(height: AppSpacing.lg),
-        AppButton(
-          key: const ValueKey('checklist-add'),
-          label: l10n.checklistAdd,
-          icon: AppIcons.plus,
-          onPressed: () => _editCustom(context, catalog, c, null),
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        AppButton.neutral(
-          key: const ValueKey('checklist-reset'),
-          label: l10n.checklistReset,
-          icon: AppIcons.reset,
-          onPressed: n.done == 0
-              ? null
-              : () async {
-                  final bool ok = await showAppConfirmDialog(
-                    context,
-                    title: l10n.checklistResetTitle,
-                    message: l10n.checklistResetBody,
-                    confirmLabel: l10n.checklistResetConfirm,
-                  );
-                  if (ok) await c.reset();
-                },
-        ),
-      ],
+      children: [...sections],
     );
   }
 
@@ -265,8 +145,7 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
           builder: (_) => _CustomItemDialog(
             catalog: catalog,
             initialText: item?.text ?? '',
-            initialCategory:
-                item?.category ?? _filter ?? catalog.categories.first.id,
+            initialCategory: item?.category ?? catalog.categories.first.id,
             editing: item != null,
           ),
         );

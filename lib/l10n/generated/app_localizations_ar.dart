@@ -85,23 +85,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get draftNotReviewed => 'مسودة — لم تُراجع';
 
   @override
-  String get audioPlay => 'تشغيل';
-
-  @override
-  String get audioPause => 'إيقاف مؤقت';
-
-  @override
-  String get audioPrevious => 'السابق';
-
-  @override
-  String get audioNext => 'التالي';
-
-  @override
-  String audioSpeed(String speed) {
-    return 'السرعة $speed';
-  }
-
-  @override
   String get counterIncrease => 'أضف شوطًا';
 
   @override
@@ -258,7 +241,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get languageArabic => 'العربية';
 
   @override
-  String get languageSelectorHint => 'اختر لغتك. يتغيّر التطبيق فورًا.';
+  String get languageSelectorHint => 'اختر لغتك. تتغيّر لغة التطبيق فورًا.';
 
   @override
   String percentValue(int percent) {
@@ -503,7 +486,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'morning_evening': 'أذكار الصباح والمساء',
       'return_travel': 'الرجوع من السفر',
       'other': 'أدعية',
-      'other': 'أدعية',
     });
     return '$_temp0';
   }
@@ -532,9 +514,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get referencePending => 'المرجع بانتظار التحقق.';
 
   @override
-  String get audioPendingNote => 'سيُضاف الصوت في تحديث لاحق.';
-
-  @override
   String get bookmarkComingSoon => 'الحفظ متاح قريبًا';
 
   @override
@@ -553,18 +532,11 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get searchStartTitle => 'عمّ تبحث؟';
-
-  @override
-  String get searchStartBody =>
-      'ابحث في الخطوات والأدعية والأدلة والأحكام والحالات الخاصة. يمكنك الكتابة بالصومالية أو الإنجليزية أو العربية.';
-
-  @override
   String get searchNoResultsTitle => 'لا توجد نتائج';
 
   @override
   String searchNoResultsBody(String query) {
-    return 'لا توجد نتائج لـ “$query”. جرّب كلمة أو تهجئة أو تصفية أخرى.';
+    return 'لا توجد نتائج لـ «$query». جرّب كلمة أو تهجئة أو تصفية أخرى.';
   }
 
   @override
@@ -581,9 +553,6 @@ class AppLocalizationsAr extends AppLocalizations {
     );
     return '$_temp0';
   }
-
-  @override
-  String get searchSuggestions => 'كلمات مقترحة';
 
   @override
   String bookmarkFilter(String filter) {
@@ -606,12 +575,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get bookmarksEmptyBody =>
       'ستظهر هنا الخطوات والأدعية والأدلة والأحكام التي تحفظها. اضغط زر الحفظ في الصفحة لحفظها.';
-
-  @override
-  String get settingsTextSize => 'حجم الخط';
-
-  @override
-  String get settingsAudio => 'الصوت';
 
   @override
   String get settingsInfo => 'معلومات';
@@ -799,7 +762,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get draftContentNotice =>
-      'هذه التعليمات مسودة لم يراجعها العلماء بعد. تحقّق من أهل العلم قبل الاعتماد عليها.';
+      'هذه التعليمات مسودة لم يراجعها العلماء بعد. راجع أهل العلم قبل الاعتماد عليها.';
 
   @override
   String stepDayLocation(String day, String location) {
@@ -865,7 +828,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get askScholarNote =>
-      'هذا إرشاد عام، فاسأل في حالتك الخاصة عالمًا متخصصًا بالمناسك.';
+      'هذا إرشاد عام، فاسأل في حالتك الخاصة عالمًا متخصصًا في المناسك.';
 
   @override
   String get tagAskScholar => 'اسأل عالمًا';
@@ -913,7 +876,7 @@ class AppLocalizationsAr extends AppLocalizations {
     String _temp0 = intl.Intl.selectLogic(rite, {
       'umrah': 'العمرة',
       'tamattu': 'التمتع',
-      'qiran': 'القران',
+      'qiran': 'القِران',
       'ifrad': 'الإفراد',
       'other': 'الحج',
     });
@@ -988,40 +951,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get bookmarkSavedNote => 'تم الحفظ';
 
   @override
-  String get bookmarkRemovedNote => 'أزيل من المحفوظات';
-
-  @override
-  String get duaRelatedSteps => 'خطوات الحج والعمرة المرتبطة';
+  String get bookmarkRemovedNote => 'أُزيل من المحفوظات';
 
   @override
   String get duaPrevious => 'الدعاء السابق';
 
   @override
   String get duaNext => 'الدعاء التالي';
-
-  @override
-  String get audioNotAvailable =>
-      'لا يوجد تسجيل بعد. لا يضاف تسجيل إلا بعد مطابقة صوت قارئ مرخّص لهذا النص.';
-
-  @override
-  String get audioError => 'تعذّر تشغيل هذا التسجيل.';
-
-  @override
-  String get audioRestart => 'من البداية';
-
-  @override
-  String get audioRepeat => 'تكرار';
-
-  @override
-  String audioReciter(String name) {
-    return 'القارئ: $name';
-  }
-
-  @override
-  String get audioLoading => 'جارٍ تحميل التسجيل…';
-
-  @override
-  String get bookmarksFilterEmpty => 'لا محفوظات في هذا التصنيف بعد.';
 
   @override
   String get guidedActiveTitle => 'دليلك';
@@ -1040,7 +976,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String guidedProgress(int done, int total) {
-    return 'حُدِّدت $done من $total خطوات كمكتملة';
+    return 'الخطوات المحدّدة كمكتملة: $done من $total';
   }
 
   @override
@@ -1165,7 +1101,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String guidedTypeSummary(String summary, int count) {
-    return '$summary · $count خطوة';
+    return '$summary · الخطوات: $count';
   }
 
   @override
@@ -1321,12 +1257,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get counterVibrate => 'اهتزاز';
 
   @override
-  String get counterSound => 'صوت';
-
-  @override
-  String get counterSoundHint => 'مغلق افتراضيًا.';
-
-  @override
   String get counterOpen => 'افتح العدّاد';
 
   @override
@@ -1356,7 +1286,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String progressStepsLine(int done, int total) {
-    return 'حُدِّدت $done من $total خطوة';
+    return 'الخطوات المحدّدة: $done من $total';
   }
 
   @override
@@ -1389,7 +1319,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get progressNoValidity =>
-      'يعرض التقدّم ما حدّدته في هذا التطبيق فقط. حتى 100٪ لا تُثبت صحة حجّك أو عمرتك أو قبولهما.';
+      'يعرض التقدّم ما حدّدته في هذا التطبيق فقط. وحتى بلوغ 100٪ لا يُثبت صحة حجّك أو عمرتك أو قبولهما.';
 
   @override
   String get progressOtherOpen => 'أدلة مفتوحة أخرى';
@@ -1399,7 +1329,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get progressCountersNote =>
-      'كل عدّ مستقل. 7/7 لا تحدّد الخطوة كمكتملة.';
+      'كل عدّ مستقل. وبلوغ 7/7 لا يحدّد الخطوة كمكتملة.';
 
   @override
   String get progressLearningTitle => 'التعلّم';
@@ -1497,43 +1427,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'تعذّر فتح القائمة. يُرجى إعادة تشغيل التطبيق.';
 
   @override
-  String checklistDoneLine(int done, int total) {
-    return '$done من $total جاهزة';
-  }
-
-  @override
-  String checklistRemaining(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'بقي $count عنصر',
-      many: 'بقي $count عنصرًا',
-      few: 'بقيت $count عناصر',
-      two: 'بقي عنصران',
-      one: 'بقي عنصر واحد',
-      zero: 'لم يبقَ شيء',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get checklistOfficialNote =>
-      'تتغيّر متطلبات السفر والتأشيرة والتطعيم. تحقّق من المتطلبات الرسمية الحالية قبل السفر. هذه القائمة ليست قواعد دائمة.';
-
-  @override
-  String get checklistPracticalNote =>
-      'هذه القائمة نصائح عملية وليست واجبات شرعية. لأحكام الإحرام والمناسك راجع الدليل.';
-
-  @override
-  String get checklistIhramLink => 'محظورات الإحرام';
-
-  @override
-  String get checklistFilterAll => 'الكل';
-
-  @override
-  String get checklistHideDone => 'إخفاء المكتمل';
-
-  @override
   String get checklistCategoryDone => 'لا شيء لعرضه في هذه الفئة.';
 
   @override
@@ -1581,27 +1474,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get checklistSave => 'حفظ';
 
   @override
-  String get checklistReset => 'إعادة ضبط القائمة';
-
-  @override
-  String get checklistResetTitle => 'إعادة ضبط القائمة؟';
-
-  @override
-  String get checklistResetBody =>
-      'ستُزال كل العلامات. تبقى العناصر التي أضفتها.';
-
-  @override
-  String get checklistResetConfirm => 'إعادة الضبط';
-
-  @override
   String get progressRingLabel => 'التقدّم';
-
-  @override
-  String get checklistRingLabel => 'جاهز';
-
-  @override
-  String get searchSuggestionTerms =>
-      'طواف, سعي, إحرام, عرفة, تلبية, حيض, ميقات, طواف الوداع';
 
   @override
   String get searchRecent => 'عمليات البحث الأخيرة';
@@ -1621,7 +1494,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String searchRemoveRecent(String query) {
-    return 'إزالة “$query”';
+    return 'إزالة «$query»';
   }
 
   @override
@@ -1666,19 +1539,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get bookmarksSearchHint => 'ابحث في المحفوظات…';
 
   @override
-  String bookmarksSort(String sort) {
-    String _temp0 = intl.Intl.selectLogic(sort, {
-      'recent': 'الأحدث',
-      'title': 'العنوان',
-      'other': 'الأحدث',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get bookmarksSortLabel => 'الترتيب حسب';
-
-  @override
   String get bookmarksClearAll => 'حذف الكل';
 
   @override
@@ -1686,7 +1546,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String bookmarksClearBody(int count) {
-    return 'ستتم إزالة $count من المحفوظات. لا يتأثر المحتوى نفسه.';
+    return 'ستُزال $count من العناصر المحفوظة. لا يتأثر المحتوى نفسه.';
   }
 
   @override
@@ -1695,11 +1555,10 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count من العناصر المحفوظة غير متاحة: تم تغييرها أو غير معتمدة في هذا الإصدار.',
-      few:
-          '$count عناصر محفوظة غير متاحة: تم تغييرها أو غير معتمدة في هذا الإصدار.',
-      two: 'عنصران محفوظان غير متاحين: تم تغييرهما أو غير معتمدين في هذا الإصدار.',
-      one: 'عنصر محفوظ واحد غير متاح: تم تغييره أو غير معتمد في هذا الإصدار.',
+          '$count من العناصر المحفوظة غير متاحة: تغيّرت أو لم تُعتمد في هذا الإصدار.',
+      few: '$count عناصر محفوظة غير متاحة: تغيّرت أو لم تُعتمد في هذا الإصدار.',
+      two: 'عنصران محفوظان غير متاحين: تغيّرا أو لم يُعتمدا في هذا الإصدار.',
+      one: 'عنصر محفوظ واحد غير متاح: تغيّر أو لم يُعتمد في هذا الإصدار.',
     );
     return '$_temp0';
   }
@@ -1715,7 +1574,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get contentUnavailableBody =>
-      'ربما تم تغييره أو أنه غير معتمد في هذا الإصدار. إن كنت حفظته فيمكنك إزالته من المحفوظات.';
+      'ربما تغيّر أو لم يُعتمد في هذا الإصدار. إن كنت حفظته فيمكنك إزالته من المحفوظات.';
 
   @override
   String get mistakeDetailTitle => 'خطأ شائع';
@@ -1734,73 +1593,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get settingsThemeTitle => 'السمة';
-
-  @override
-  String textSizeOption(String size) {
-    String _temp0 = intl.Intl.selectLogic(size, {
-      'small': 'صغير',
-      'normal': 'افتراضي',
-      'large': 'كبير',
-      'extraLarge': 'كبير جدًا',
-      'other': 'افتراضي',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get textSizeHint =>
-      'يُحافظ على حجم خط الهاتف ويُضاف إليه هذا الاختيار.';
-
-  @override
-  String get textSizePreviewTitle => 'معاينة';
-
-  @override
-  String get textSizePreviewBody => 'يعرض هذا النص الحجم الذي اخترته.';
-
-  @override
-  String get textSizePreviewArabic => 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
-
-  @override
-  String get audioDefaultSpeed => 'سرعة التشغيل';
-
-  @override
-  String audioSpeedValue(String speed) {
-    return '$speed×';
-  }
-
-  @override
-  String get audioRepeatSetting => 'تكرار التشغيل';
-
-  @override
-  String get audioRepeatHint => 'يتكرر الدعاء حتى توقفه.';
-
-  @override
-  String get audioVolumeSetting => 'مستوى الصوت';
-
-  @override
-  String get audioVolumeHint => 'نسبةً إلى مستوى صوت الهاتف.';
-
-  @override
-  String audioVolumeValue(int percent) {
-    return '$percent٪';
-  }
-
-  @override
-  String get audioNeverAutoplay =>
-      'لا يبدأ الصوت تلقائيًا أبدًا. اضغط تشغيل للاستماع.';
-
-  @override
-  String get counterSoundSetting => 'صوت العدّاد';
-
-  @override
-  String get counterSoundSettingHint =>
-      'نقرة قصيرة عند كل عدّ. مُطفأ افتراضيًا.';
-
-  @override
-  String get counterVibrateSetting => 'اهتزاز العدّاد';
-
-  @override
-  String get counterVibrateSettingHint => 'اهتزاز قصير عند كل عدّ.';
 
   @override
   String get settingsAccessibility => 'إمكانية الوصول';
@@ -1846,9 +1638,9 @@ class AppLocalizationsAr extends AppLocalizations {
     String _temp0 = intl.Intl.selectLogic(action, {
       'search': 'مسح سجل البحث',
       'bookmarks': 'مسح المحفوظات',
-      'checklist': 'إعادة تعيين قائمة السفر',
-      'learning': 'إعادة تعيين تقدم التعلم',
-      'ritual': 'إعادة تعيين تقدم المناسك',
+      'checklist': 'إعادة ضبط قائمة السفر',
+      'learning': 'إعادة ضبط تقدّم التعلّم',
+      'ritual': 'إعادة ضبط تقدّم المناسك',
       'preferences': 'استعادة الإعدادات الافتراضية',
       'other': '',
     });
@@ -1947,19 +1739,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String ackIllustrationsCount(int count) {
-    return '$count رسمًا';
-  }
-
-  @override
-  String get ackAudioTitle => 'تسجيلات الأدعية';
-
-  @override
-  String get ackAudioNone =>
-      'لا توجد تسجيلات أدعية بعد. عند إضافتها سيُذكر القارئ والترخيص هنا.';
-
-  @override
-  String ackAudioCount(int count) {
-    return '$count تسجيلًا';
+    return 'عدد الرسوم: $count';
   }
 
   @override
@@ -2005,7 +1785,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get privacyChangesBody =>
-      'إذا بدأ التطبيق باستخدام الإنترنت أو بيانات جديدة، فستُحدّث هذه السياسة أولًا.';
+      'إذا بدأ التطبيق في استخدام الإنترنت أو بيانات جديدة، فستُحدّث هذه السياسة أولًا.';
 
   @override
   String get settingsOn => 'مفعّل';
@@ -2024,7 +1804,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String placesCityCount(String count) {
-    return '$count موقعًا';
+    return 'عدد المواقع: $count';
   }
 
   @override
@@ -2132,7 +1912,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get locationTitle => 'الموقع وGPS';
 
   @override
-  String get locationStatusOff => 'خدمة الموقع (GPS) في الهاتف مغلقة.';
+  String get locationStatusOff => 'خدمة الموقع (GPS) في الهاتف متوقفة.';
 
   @override
   String get locationStatusDenied => 'لم يُمنح إذن الموقع.';
@@ -2217,4 +1997,19 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get placesCityFilterMadinah => 'أماكن المدينة';
+
+  @override
+  String get duaSearchHint => 'ابحث عن دعاء';
+
+  @override
+  String get duaSearchEmpty => 'لا يوجد دعاء مطابق';
+
+  @override
+  String get duaGroupStages => 'مراحل العمرة والحج';
+
+  @override
+  String get duaGroupTravel => 'السفر والعودة';
+
+  @override
+  String get duaGroupAnyTime => 'في كل وقت';
 }

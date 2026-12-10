@@ -161,10 +161,6 @@ void main() {
 
       // Nothing to save on a sample page (Phase 15).
       expect(_key('dua-bookmark'), findsNothing);
-
-      // Phase 11: no recording, so a notice and no player controls.
-      await _reveal(tester, _key('dua-audio-missing'));
-      expect(find.byType(AudioPlayerControls), findsNothing);
     });
   });
 
@@ -191,18 +187,19 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    testWidgets('start state offers suggestions that search', (tester) async {
+    testWidgets('start state is just the field; a result opens', (
+      tester,
+    ) async {
       await pumpApp(tester, initialLocation: AppRoutes.search);
-      expect(_key('search-start'), findsOneWidget);
-      await _tapKey(tester, 'search-suggestion-0'); // Dawaaf
+      expect(_key('search-start'), findsNothing);
+      expect(_key('search-suggestion-0'), findsNothing);
+      await type(tester, 'dawaaf');
       expect(_key('search-count'), findsOneWidget);
       await _tapKey(tester, 'search-result-step:umrah_tawaf');
       expect(_screen('S10'), findsOneWidget);
     });
 
-    testWidgets('typing finds content and pages; filters narrow them', (
-      tester,
-    ) async {
+    testWidgets('typing finds content and pages', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.search);
       await type(tester, 'dawaaf');
       expect(_key('search-count'), findsOneWidget);
@@ -210,18 +207,6 @@ void main() {
       await _reveal(
         tester,
         _key('search-result-page:${AppRoutes.tawafCounter}'),
-      );
-
-      await tester.scrollUntilVisible(
-        _key('search-filter-umrah'),
-        -300,
-        scrollable: find.byType(Scrollable).first,
-      );
-      await _tapKey(tester, 'search-filter-umrah');
-      expect(_key('search-result-step:umrah_tawaf'), findsOneWidget);
-      expect(
-        _key('search-result-page:${AppRoutes.tawafCounter}'),
-        findsNothing,
       );
     });
 
@@ -270,13 +255,12 @@ void main() {
       }
     });
 
-    testWidgets('text size and audio are no longer coming soon', (
+    testWidgets('no text size or audio settings, nothing coming soon', (
       tester,
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.settings);
       for (final String k in ['text-size-large', 'audio-speed']) {
-        await _reveal(tester, _key(k));
-        expect(_key(k), findsOneWidget, reason: k);
+        expect(_key(k), findsNothing, reason: k);
       }
       expect(find.byType(ComingSoonBadge), findsNothing);
     });

@@ -282,59 +282,52 @@ void main() {
   });
 
   group('travel checklist', () {
-    testWidgets('check items, see the percentage, saved', (tester) async {
+    testWidgets('only the categories and items; checks are saved', (
+      tester,
+    ) async {
       final AppServices s = await pumpApp(
         tester,
         initialLocation: AppRoutes.checklist,
       );
       expect(_screen('S21'), findsOneWidget);
-      expect(_key('checklist-official-note'), findsOneWidget);
-      expect(_key('checklist-practical-note'), findsOneWidget);
-      expect(find.text('0 ka mid ah 28 ayaa diyaar ah'), findsOneWidget);
+      // Removed at the owner's request.
+      for (final String k in [
+        'checklist-summary',
+        'checklist-ring',
+        'checklist-official-note',
+        'checklist-practical-note',
+        'checklist-ihram-link',
+        'checklist-filters',
+        'checklist-hide-done',
+        'checklist-add',
+        'checklist-reset',
+      ]) {
+        expect(_key(k), findsNothing, reason: k);
+      }
       await _tap(tester, 'checklist-item-chk_passport');
       expect(s.checklist.isChecked('chk_passport'), isTrue);
       expect((s.store.readJson('checklist.v1')!['checked']! as List), [
         'chk_passport',
       ]);
-      await _reveal(tester, _key('checklist-counts'));
-      expect(find.text('1 ka mid ah 28 ayaa diyaar ah'), findsOneWidget);
-      expect(find.text('27 shay ayaa haray'), findsOneWidget);
-    });
-
-    testWidgets('filter by category and hide completed', (tester) async {
-      final AppServices s = await pumpApp(
-        tester,
-        initialLocation: AppRoutes.checklist,
-      );
-      await s.checklist.toggle('chk_phone');
-      await tester.pumpAndSettle();
-      await _tap(tester, 'checklist-filter-devices');
-      expect(_key('checklist-item-chk_passport'), findsNothing);
       await _reveal(tester, _key('checklist-item-chk_charger'));
-      await _tap(tester, 'checklist-hide-done');
-      expect(_key('checklist-item-chk_phone'), findsNothing);
       expect(_key('checklist-item-chk_charger'), findsOneWidget);
-      expect(s.checklist.hideCompleted, isTrue);
+      // Shortened list: less important items are gone.
+      expect(_key('checklist-item-chk_adapter'), findsNothing);
     });
 
-    testWidgets('add, edit and delete a custom item', (tester) async {
+    testWidgets('a saved custom item can still be edited and deleted', (
+      tester,
+    ) async {
       final AppServices s = await pumpApp(
         tester,
+        store: InMemoryPreferencesStore({
+          'checklist.v1':
+              '{"v":1,"checked":[],"custom":[{"id":"custom_a",'
+              '"category":"devices","text":"Headphones","checked":false}]}',
+        }),
         initialLocation: AppRoutes.checklist,
       );
-      await _tap(tester, 'checklist-filter-devices');
-      await _tap(tester, 'checklist-add');
-      expect(
-        tester.widget<FilledButton>(_key('checklist-save')).onPressed,
-        isNull,
-        reason: 'empty text cannot be saved',
-      );
-      await tester.enterText(_key('checklist-text-field'), 'Headphones');
-      await tester.pumpAndSettle();
-      await tester.tap(_key('checklist-save'));
-      await tester.pumpAndSettle();
-      final String id = s.checklist.custom.single.id;
-      expect(s.checklist.custom.single.category, 'devices');
+      const String id = 'custom_a';
       await _reveal(tester, _key('checklist-item-$id'));
       expect(find.text('Headphones'), findsOneWidget);
       await tester.tap(_key('checklist-menu-$id'));
@@ -352,24 +345,6 @@ void main() {
       await tester.tap(find.text('Tirtir').last);
       await tester.pumpAndSettle();
       expect(s.checklist.custom, isEmpty);
-    });
-
-    testWidgets('reset asks first', (tester) async {
-      final AppServices s = await pumpApp(
-        tester,
-        store: InMemoryPreferencesStore({
-          'checklist.v1': '{"v":1,"checked":["chk_passport","chk_phone"]}',
-        }),
-        initialLocation: AppRoutes.checklist,
-      );
-      await _tap(tester, 'checklist-reset');
-      await tester.tap(find.text('Ka noqo'));
-      await tester.pumpAndSettle();
-      expect(s.checklist.checked.length, 2);
-      await _tap(tester, 'checklist-reset');
-      await tester.tap(find.text('Dib u bilow').last);
-      await tester.pumpAndSettle();
-      expect(s.checklist.checked, isEmpty);
     });
   });
 
@@ -390,7 +365,7 @@ void main() {
         initialLocation: AppRoutes.checklist,
       );
       expect(
-        directionOf(tester, _key('checklist-summary')),
+        directionOf(tester, _key('checklist-item-chk_passport')),
         locale == 'ar' ? TextDirection.rtl : TextDirection.ltr,
       );
       expect(tester.takeException(), isNull);

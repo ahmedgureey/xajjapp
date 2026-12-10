@@ -158,13 +158,9 @@ class CounterController extends ChangeNotifier {
   final Map<String, CounterSession> _practice = {};
   final Map<String, DateTime> _lastCounted = {};
   bool _vibrate = true;
-  bool _sound = false;
 
   /// Haptic feedback on each counted tap (on by default).
   bool get vibrate => _vibrate;
-
-  /// A short click on each counted tap (off by default).
-  bool get sound => _sound;
 
   /// Saved sessions, most recently changed first.
   List<CounterSession> get sessions => _sessions.values.toList()
@@ -193,7 +189,6 @@ class CounterController extends ChangeNotifier {
     final Object? fb = json?['feedback'];
     if (fb is Map) {
       _vibrate = fb['vibrate'] is bool ? fb['vibrate'] as bool : true;
-      _sound = fb['sound'] is bool ? fb['sound'] as bool : false;
     }
     notifyListeners();
   }
@@ -256,20 +251,14 @@ class CounterController extends ChangeNotifier {
     await _save();
   }
 
-  /// Settings → restore defaults: vibration on, sound off.
+  /// Settings → restore defaults: vibration on.
   Future<void> restoreFeedbackDefaults() async {
     _vibrate = true;
-    _sound = false;
     await _save();
   }
 
   Future<void> setVibrate(bool on) async {
     _vibrate = on;
-    await _save();
-  }
-
-  Future<void> setSound(bool on) async {
-    _sound = on;
     await _save();
   }
 
@@ -329,7 +318,7 @@ class CounterController extends ChangeNotifier {
     notifyListeners();
     await safeWrite(_store, StorageKeys.counters, {
       'v': version,
-      'feedback': {'vibrate': _vibrate, 'sound': _sound},
+      'feedback': {'vibrate': _vibrate},
       'sessions': {
         for (final CounterSession s in _sessions.values) s.ref.id: s.toJson(),
       },

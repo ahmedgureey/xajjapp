@@ -208,7 +208,7 @@ void main() {
         find.descendant(
           of: _key('compare-hady-ifrad'),
           matching: find.text(
-            'Laguma waajibo; haddii uu qalo waa iskaa wax u qabso.',
+            'Waajib kuma aha; haddii uu gowraco, waa tabarruc.',
           ),
         ),
         findsOneWidget,

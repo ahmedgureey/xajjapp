@@ -21,7 +21,6 @@ abstract final class ContentFiles {
   static const String hajjIfrad = 'hajj_ifrad.json';
   static const String duas = 'duas.json';
   static const String adhkar = 'adhkar.json';
-  static const String audioManifest = 'audio_manifest.json';
   static const String rulings = 'rulings.json';
   static const String mistakes = 'common_mistakes.json';
   static const String circumstances = 'special_circumstances.json';
@@ -69,7 +68,6 @@ abstract final class ContentFiles {
     prohibitions,
     fidya,
     adhkar,
-    audioManifest,
   ];
 
   static String path(String name) => '$dir/$name';
@@ -90,7 +88,6 @@ class ContentBundle {
     required this.guides,
     required this.duaCategories,
     required this.duas,
-    required this.audio,
     required this.classifications,
     required this.schools,
     required this.rulings,
@@ -242,21 +239,6 @@ class ContentBundle {
       }
     }
 
-    // Audio manifest (Phase 11)
-    final Map<String, AudioRecord> audio = {};
-    final Map<String, Object?>? au = root(ContentFiles.audioManifest);
-    if (au != null) {
-      final JsonReader r = JsonReader(ContentFiles.audioManifest, issues);
-      for (final Map<String, Object?> m in r.objects(
-        au['records'],
-        'records',
-      )) {
-        final AudioRecord x = AudioRecord.read(r, m);
-        audio[x.id] = x;
-        seen(x.id, r.file);
-      }
-    }
-
     // Rulings
     final List<LabelledItem> classifications = [];
     final List<LabelledItem> schools = [];
@@ -353,7 +335,6 @@ class ContentBundle {
       guides: guides,
       duaCategories: duaCategories,
       duas: duas,
-      audio: audio,
       classifications: classifications,
       schools: schools,
       rulings: rulings,
@@ -377,8 +358,6 @@ class ContentBundle {
   final List<LabelledItem> duaCategories;
   final Map<String, Dua> duas;
 
-  /// Bundled recordings by id (Phase 11).
-  final Map<String, AudioRecord> audio;
   final List<LabelledItem> classifications;
   final List<LabelledItem> schools;
   final Map<String, StepRuling> rulings;

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/app.dart';
-import 'package:xajjapp/core/audio/audio_controller.dart';
 import 'package:xajjapp/core/content/content_repository.dart';
 import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
@@ -14,7 +13,6 @@ import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 import 'package:xajjapp/shared/widgets/widgets.dart';
 
-import '../helpers/fake_audio_engine.dart';
 import '../helpers/test_app.dart';
 
 // Phase 10 screens: men, women, prohibitions, special circumstances,
@@ -57,7 +55,6 @@ Future<void> _pumpProd(WidgetTester tester, String location) async {
     store: store,
     content: ContentRepository(loader, channel: PublicationChannel.prod),
     bookmarks: BookmarksController(store)..load(),
-    audio: AudioController(FakeAudioEngine.new),
     guide: GuideSessionController(store)..load(),
     counters: CounterController(store)..load(),
   );

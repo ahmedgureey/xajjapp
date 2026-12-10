@@ -9,7 +9,7 @@ import 'search_text.dart';
 abstract final class SearchTerms {
   static const List<List<String>> groups = [
     ['tawaf', 'dawaf', 'circumambulation', 'طواف'],
-    ['sai', 'saci', 'saaci', 'سعي'],
+    ['sai', 'saci', 'saaci', 'sacyi', 'سعي'],
     ['ihram', 'ixram', 'إحرام'],
     ['umrah', 'umra', 'cumro', 'cumrad', 'cumrada', 'عمرة'],
     ['hajj', 'haj', 'xaj', 'xajka', 'pilgrimage', 'حج'],
@@ -24,7 +24,7 @@ abstract final class SearchTerms {
     ['hady', 'hadi', 'hadyi', 'sacrifice', 'qalasho', 'هدي', 'ذبح'],
     ['miqat', 'miqaat', 'miqaad', 'ميقات'],
     ['talbiyah', 'talbiya', 'talbiyo', 'تلبية'],
-    ['zamzam', 'زمزم'],
+    ['zamzam', 'samsam', 'زمزم'],
     ['dua', 'duca', 'duco', 'ducada', 'ducooyin', 'supplication', 'دعاء'],
     ['dhikr', 'adhkar', 'zikr', 'dikri', 'adkaar', 'ذكر', 'أذكار'],
     ['fidya', 'fidyah', 'fidyo', 'فدية'],

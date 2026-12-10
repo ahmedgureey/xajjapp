@@ -12,18 +12,18 @@
       "ar": "حج الإفراد"
     },
     "intro": {
-      "so": "Ifraad waa in qofku ixraam ugu niyaysto Xaj oo keliya, kana sii jiro ixraamka ilaa Maalinta Nahrka.",
+      "so": "Ifraad waa in qofku Xaj oo keliya u ixraamo, ixraamkana ku sii jiro ilaa Maalinta Nahrka.",
       "en": "Ifrad means entering ihram with the intention of Hajj alone, and remaining in it until Yawm an-Nahr.",
       "ar": "الإفراد أن يُحرم بالحج وحده ويبقى على إحرامه حتى يوم النحر."
     },
     "intention": {
-      "so": "Hal niyad oo Xaj keliya ah, miiqaatka.",
+      "so": "Hal niyad oo Xaj keliya ah, oo miiqaatka laga galo.",
       "en": "One intention for Hajj alone, at the miqat.",
       "ar": "نية واحدة للحج وحده عند الميقات."
     },
     "comparison": {
       "intention": {
-        "so": "Hal niyad oo Xaj keliya ah, miiqaatka.",
+        "so": "Hal niyad oo Xaj keliya ah, oo miiqaatka laga galo.",
         "en": "One intention for Hajj alone, at the miqat.",
         "ar": "نية واحدة للحج وحده عند الميقات."
       },
@@ -38,24 +38,24 @@
         "ar": "لا عمرة معه."
       },
       "sequence": {
-        "so": "Ixraam → Dawaafka Imaatinka → maalmaha Xajka, ixraamkuna wuu socdaa.",
+        "so": "Ixraam → Dawaafka Imaatinka → maalmaha Xajka, adigoo weli ixraamsan.",
         "en": "Ihram → Tawaf of Arrival → days of Hajj, staying in ihram.",
         "ar": "إحرام ← طواف القدوم ← أيام الحج مع البقاء على الإحرام."
       },
       "tawaf": {
-        "so": "Dawaafka Qudumka, Dawaafka Ifaadada (rukun) iyo Macsalaamaynta.",
+        "so": "Dawaafka Imaatinka (Qudum), Dawaafka Ifaadada (rukun) iyo Dawaafka Macsalaamaynta.",
         "en": "Tawaf of Arrival, Tawaf al-Ifadah (pillar) and the Farewell Tawaf.",
         "ar": "طواف القدوم، وطواف الإفاضة (ركن)، وطواف الوداع."
       },
       "sai": {
-        "so": "Hal saci, kadib Qudumka ama kadib Ifaadada.",
+        "so": "Hal sacyi: Dawaafka Imaatinka kadib ama Dawaafka Ifaadada kadib.",
         "en": "One sa’i, after the Tawaf of Arrival or after Ifadah.",
         "ar": "سعي واحد بعد طواف القدوم أو بعد الإفاضة."
       },
       "hady": {
-        "so": "Laguma waajibo; haddii uu qalo waa iskaa wax u qabso.",
+        "so": "Waajib kuma aha; haddii uu gowraco, waa tabarruc.",
         "en": "Not required; if he slaughters, it is voluntary.",
-        "ar": "لا يجب، فإن ذبح فتطوع."
+        "ar": "لا يجب، فإن ذبح فهو تطوع."
       }
     },
     "sections": [
@@ -88,7 +88,7 @@
       {
         "id": "makkah",
         "title": {
-          "so": "Imaatinka Makkah",
+          "so": "Imaatinka Makka",
           "en": "Arrival in Makkah",
           "ar": "الوصول إلى مكة"
         },
@@ -108,7 +108,7 @@
         "day": {
           "so": "8da Dul-Xijjah",
           "en": "8 Dhul Hijjah",
-          "ar": "٨ ذو الحجة"
+          "ar": "٨ ذي الحجة"
         }
       },
       {
@@ -121,13 +121,13 @@
         "day": {
           "so": "9ka Dul-Xijjah",
           "en": "9 Dhul Hijjah",
-          "ar": "٩ ذو الحجة"
+          "ar": "٩ ذي الحجة"
         }
       },
       {
         "id": "muzdalifah",
         "title": {
-          "so": "Muzdalifah",
+          "so": "Muzdalifa",
           "en": "Muzdalifah",
           "ar": "مزدلفة"
         },
@@ -147,7 +147,7 @@
         "day": {
           "so": "10ka Dul-Xijjah",
           "en": "10 Dhul Hijjah",
-          "ar": "١٠ ذو الحجة"
+          "ar": "١٠ ذي الحجة"
         }
       },
       {
@@ -160,7 +160,7 @@
         "day": {
           "so": "11ka Dul-Xijjah",
           "en": "11 Dhul Hijjah",
-          "ar": "١١ ذو الحجة"
+          "ar": "١١ ذي الحجة"
         }
       },
       {
@@ -173,7 +173,7 @@
         "day": {
           "so": "12ka Dul-Xijjah",
           "en": "12 Dhul Hijjah",
-          "ar": "١٢ ذو الحجة"
+          "ar": "١٢ ذي الحجة"
         }
       },
       {
@@ -186,7 +186,7 @@
         "day": {
           "so": "13ka Dul-Xijjah (haddii aad sii joogto)",
           "en": "13 Dhul Hijjah (if staying)",
-          "ar": "١٣ ذو الحجة (لمن تأخر)"
+          "ar": "١٣ ذي الحجة (لمن تأخر)"
         }
       },
       {
@@ -197,7 +197,7 @@
           "ar": "طواف الوداع"
         },
         "day": {
-          "so": "Ka hor intaadan Makkah ka bixin",
+          "so": "Ka hor intaadan Makka ka bixin",
           "en": "Before leaving Makkah",
           "ar": "قبل مغادرة مكة"
         }
@@ -231,7 +231,7 @@
         "actions": [
           {
             "text": {
-              "so": "Diyaari dukumentiyada safarka iyo fiisaha Xajka.",
+              "so": "Diyaari waraaqaha safarka iyo fiisaha Xajka.",
               "en": "Prepare your travel documents and Hajj visa.",
               "ar": "جهّز وثائق السفر وتأشيرة الحج."
             }
@@ -260,7 +260,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -268,6 +268,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -299,7 +305,7 @@
         "actions": [
           {
             "text": {
-              "so": "Gashii dharka ixraamka ka hor intaadan dhaafin miiqaatka.",
+              "so": "Xiro dharka ixraamka ka hor intaadan dhaafin miiqaatka.",
               "en": "Put on your ihram clothing before passing the miqat.",
               "ar": "البس ملابس الإحرام قبل مجاوزة الميقات."
             }
@@ -315,7 +321,7 @@
         "warnings": [
           {
             "text": {
-              "so": "Ha dhaafin miiqaatka adigoon ixraam ku jirin.",
+              "so": "Ha dhaafin miiqaatka adigoon ixraamin.",
               "en": "Do not pass the miqat without ihram.",
               "ar": "لا تتجاوز الميقات دون إحرام."
             }
@@ -334,7 +340,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -342,6 +348,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -364,7 +376,7 @@
         "instructions": [
           {
             "text": {
-              "so": "Markaad gaarto Makkah, waxaad samaynaysaa Dawaafka Imaatinka adigoo ixraamka ku jira.",
+              "so": "Markaad gaarto Makka, waxaad samaynaysaa Dawaafka Imaatinka adigoo weli ixraamsan.",
               "en": "On reaching Makkah you perform the Tawaf of Arrival while still in ihram.",
               "ar": "عند وصولك مكة تطوف طواف القدوم وأنت محرم."
             }
@@ -373,7 +385,7 @@
         "actions": [
           {
             "text": {
-              "so": "Ka bilow wareeg kasta geeska Xajarul Aswad.",
+              "so": "Wareeg kasta ka bilow geeska Dhagaxa Madow (Xajarul Aswad).",
               "en": "Start each round at the corner of the Black Stone.",
               "ar": "ابدأ كل شوط من ركن الحجر الأسود."
             }
@@ -405,7 +417,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -413,6 +425,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -474,7 +492,7 @@
         "orderNote": {
           "so": "Sacyiga Xajka waxaa la samayn karaa Dawaafka Imaatinka kadib, ama waxaa dib loogu dhigi karaa Dawaafka Ifaadada kadib. Dib-u-eegis ayaa sugaysa.",
           "en": "The Sa’i of Hajj may be done after the Tawaf of Arrival or delayed until after Tawaf al-Ifadah. Awaiting review.",
-          "ar": "يجوز أن يكون سعي الحج بعد طواف القدوم أو بعد طواف الإفاضة. بانتظار المراجعة."
+          "ar": "يجوز أن يكون سعي الحج بعد طواف القدوم أو بعد طواف الإفاضة، وهذا بانتظار المراجعة."
         },
         "rulingId": "rul_ifrad_sai_early",
         "evidenceIds": [
@@ -487,7 +505,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -495,6 +513,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -510,7 +534,7 @@
           "ar": "البقاء على الإحرام"
         },
         "location": {
-          "so": "Makkah",
+          "so": "Makka",
           "en": "Makkah",
           "ar": "مكة"
         },
@@ -573,7 +597,7 @@
         "instructions": [
           {
             "text": {
-              "so": "8da Dul-Xijjah xujaajtu waxay u ambabaxaan Minaa, halkaas ayayna ku sugaan ilaa subaxa 9aad.",
+              "so": "8da Dul-Xijjah xujaajtu waxay u ambabaxaan Minaa, halkaasna way ku joogaan ilaa subaxa 9aad.",
               "en": "On 8 Dhul Hijjah pilgrims go to Mina and stay there until the morning of the 9th.",
               "ar": "في اليوم الثامن يتوجه الحجاج إلى منى ويبقون فيها إلى صباح التاسع."
             }
@@ -613,7 +637,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -621,6 +645,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -636,16 +666,16 @@
           "ar": "الوقوف بعرفة"
         },
         "location": {
-          "so": "Carafo",
+          "so": "Carafaad",
           "en": "Arafah",
-          "ar": "عرفة"
+          "ar": "عرفات"
         },
         "instructions": [
           {
             "text": {
-              "so": "9ka Dul-Xijjah waxaad u socotaa Carafo, waxaadna joogaysaa ilaa qorrax-dhaca.",
+              "so": "9ka Dul-Xijjah waxaad u socotaa Carafaad, waxaadna halkaas joogaysaa ilaa qorrax-dhaca.",
               "en": "On 9 Dhul Hijjah you go to Arafah and remain there until sunset.",
-              "ar": "في التاسع تتوجه إلى عرفة وتبقى فيها حتى غروب الشمس."
+              "ar": "في التاسع تتوجه إلى عرفات وتبقى فيها حتى غروب الشمس."
             }
           }
         ],
@@ -659,9 +689,9 @@
           },
           {
             "text": {
-              "so": "Hubi inaad ku jirto xuduudda Carafo.",
+              "so": "Hubi inaad ku jirto xuduudda Carafaad.",
               "en": "Make sure you are within the boundaries of Arafah.",
-              "ar": "تأكد أنك داخل حدود عرفة."
+              "ar": "تأكد أنك داخل حدود عرفات."
             }
           }
         ],
@@ -695,7 +725,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -703,6 +733,18 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -713,35 +755,35 @@
         "sectionId": "muzdalifah",
         "icon": "muzdalifah",
         "title": {
-          "so": "Habeen-joogga Muzdalifah",
+          "so": "Habeen-joogga Muzdalifa",
           "en": "Night at Muzdalifah",
           "ar": "المبيت بمزدلفة"
         },
         "location": {
-          "so": "Muzdalifah",
+          "so": "Muzdalifa",
           "en": "Muzdalifah",
           "ar": "مزدلفة"
         },
         "instructions": [
           {
             "text": {
-              "so": "Qorrax-dhaca kadib waxaad ka dhaqaaqaysaa Carafo, waxaadna u socotaa Muzdalifah.",
+              "so": "Qorrax-dhaca kadib waxaad ka dhaqaaqaysaa Carafaad, waxaadna u socotaa Muzdalifa.",
               "en": "After sunset you leave Arafah for Muzdalifah.",
-              "ar": "بعد الغروب تنصرف من عرفة إلى مزدلفة."
+              "ar": "بعد الغروب تنصرف من عرفات إلى مزدلفة."
             }
           }
         ],
         "actions": [
           {
             "text": {
-              "so": "Maqribka iyo Cishaha ku tuko Muzdalifah.",
+              "so": "Maqribka iyo Cishaha ku tuko Muzdalifa.",
               "en": "Pray Maghrib and Isha at Muzdalifah.",
               "ar": "صلِّ المغرب والعشاء بمزدلفة."
             }
           },
           {
             "text": {
-              "so": "Halkaas ku nasso; waxaad ka soo qaadan kartaa quruuro yaryar.",
+              "so": "Halkaas ku nas; waxaad ka soo qaadan kartaa quruuro yaryar.",
               "en": "Rest there; you may collect small pebbles.",
               "ar": "استرح فيها، ويمكنك التقاط حصيات صغيرة."
             }
@@ -757,7 +799,7 @@
           }
         ],
         "orderNote": {
-          "so": "Waqtiga laga dhaqaaqo Muzdalifah, gaar ahaan dadka tabarta yar, waa arrin culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
+          "so": "Waqtiga laga dhaqaaqo Muzdalifa, gaar ahaan dadka tabarta yar, waa arrin culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
           "en": "When one may leave Muzdalifah, especially the weak, is discussed by scholars; awaiting review.",
           "ar": "وقت الدفع من مزدلفة، لا سيما للضعفة، مما بحثه العلماء، وهو بانتظار المراجعة."
         },
@@ -773,7 +815,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -781,6 +823,18 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -791,7 +845,7 @@
         "sectionId": "day10",
         "icon": "jamarat",
         "title": {
-          "so": "Tuurista Jamrada Caqabah",
+          "so": "Tuurista Jamrada Caqaba",
           "en": "Stoning Jamrat al-Aqabah",
           "ar": "رمي جمرة العقبة"
         },
@@ -803,7 +857,7 @@
         "instructions": [
           {
             "text": {
-              "so": "Maalinta 10aad waxaad ku noqonaysaa Minaa, waxaadna tuuraysaa Jamrada Caqabah oo keliya.",
+              "so": "Maalinta 10aad waxaad ku noqonaysaa Minaa, waxaadna tuuraysaa Jamrada Caqaba oo keliya.",
               "en": "On the 10th you return to Mina and stone Jamrat al-Aqabah only.",
               "ar": "يوم العاشر ترجع إلى منى وترمي جمرة العقبة وحدها."
             }
@@ -849,7 +903,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -857,6 +911,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -872,14 +932,14 @@
           "ar": "الذبح"
         },
         "location": {
-          "so": "Goobaha gowracidda (Minaa ama Makkah)",
+          "so": "Goobaha gowracidda (Minaa ama Makka)",
           "en": "Slaughter places (Mina or Makkah)",
           "ar": "أماكن الذبح (منى أو مكة)"
         },
         "instructions": [
           {
             "text": {
-              "so": "Xukunka gowracidda ee Xajka Ifraadka waxaa lagu sharxi doonaa kaddib dib-u-eegista culimada.",
+              "so": "Xukunka gowracidda ee Xajka Ifraadka waxaa la sharxi doonaa dib-u-eegista culimada kadib.",
               "en": "The ruling on sacrifice for Hajj Ifrad will be explained after scholarly review.",
               "ar": "سيُبيَّن حكم الذبح في حج الإفراد بعد مراجعة العلماء."
             }
@@ -899,7 +959,7 @@
         "duaIds": [],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -907,6 +967,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -938,7 +1004,7 @@
         "actions": [
           {
             "text": {
-              "so": "Rag: xiir ama gaabi timaha. Dumar: ka gooya cad yar dhammaadka timaha.",
+              "so": "Ragga: xiir ama gaabi timaha. Haweenka: cad yar ka gooy dhammaadka timaha.",
               "en": "Men shave or shorten the hair. Women cut a small amount from the ends.",
               "ar": "يحلق الرجل أو يقصّر، وتقصّ المرأة قدرًا يسيرًا من أطراف شعرها."
             }
@@ -961,7 +1027,7 @@
         "duaIds": [],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -969,6 +1035,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -991,7 +1063,7 @@
         "instructions": [
           {
             "text": {
-              "so": "Waxaad u socotaa Makkah si aad u samayso Dawaafka Ifaadada.",
+              "so": "Waxaad u socotaa Makka si aad u samayso Dawaafka Ifaadada.",
               "en": "You go to Makkah to perform Tawaf al-Ifadah.",
               "ar": "تذهب إلى مكة لطواف الإفاضة."
             }
@@ -1000,7 +1072,7 @@
         "actions": [
           {
             "text": {
-              "so": "Ka bilow wareeg kasta geeska Xajarul Aswad.",
+              "so": "Wareeg kasta ka bilow geeska Dhagaxa Madow (Xajarul Aswad).",
               "en": "Start each round at the corner of the Black Stone.",
               "ar": "ابدأ كل شوط من ركن الحجر الأسود."
             }
@@ -1045,7 +1117,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -1053,6 +1125,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -1114,7 +1192,7 @@
         "orderNote": {
           "so": "Sacyiga Xajka waxaa la samayn karaa Dawaafka Imaatinka kadib, ama waxaa dib loogu dhigi karaa Dawaafka Ifaadada kadib. Dib-u-eegis ayaa sugaysa.",
           "en": "The Sa’i of Hajj may be done after the Tawaf of Arrival or delayed until after Tawaf al-Ifadah. Awaiting review.",
-          "ar": "يجوز أن يكون سعي الحج بعد طواف القدوم أو بعد طواف الإفاضة. بانتظار المراجعة."
+          "ar": "يجوز أن يكون سعي الحج بعد طواف القدوم أو بعد طواف الإفاضة، وهذا بانتظار المراجعة."
         },
         "rulingId": "rul_ifrad_sai_late",
         "evidenceIds": [
@@ -1127,7 +1205,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -1135,6 +1213,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -1145,7 +1229,7 @@
         "sectionId": "day11",
         "icon": "jamarat",
         "title": {
-          "so": "Minaa iyo tuurista saddexda Jamrado",
+          "so": "Minaa iyo tuurista Jamaraadka saddexda ah",
           "en": "Mina and stoning the three Jamarat",
           "ar": "المبيت بمنى ورمي الجمرات الثلاث"
         },
@@ -1157,7 +1241,7 @@
         "instructions": [
           {
             "text": {
-              "so": "Maalmaha Tashriiqa habeenada waxaad ku hoyanaysaa Minaa, maalin kastana duhurka kadib waxaad tuuraysaa saddexda Jamrado.",
+              "so": "Maalmaha Tashriiqa, habeenada waxaad ku hoyanaysaa Minaa; maalin kastana, duhurka kadib, waxaad tuuraysaa Jamaraadka saddexda ah.",
               "en": "During the Days of Tashreeq you spend the nights in Mina, and each day after midday you stone the three Jamarat.",
               "ar": "في أيام التشريق تبيت بمنى، وترمي الجمرات الثلاث كل يوم بعد الزوال."
             }
@@ -1166,7 +1250,7 @@
         "actions": [
           {
             "text": {
-              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqabah.",
+              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqaba.",
               "en": "Start with the small Jamrah, then the middle one, then Jamrat al-Aqabah.",
               "ar": "ابدأ بالجمرة الصغرى ثم الوسطى ثم جمرة العقبة."
             }
@@ -1212,7 +1296,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -1220,6 +1304,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -1251,7 +1341,7 @@
         "actions": [
           {
             "text": {
-              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqabah.",
+              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqaba.",
               "en": "Start with the small Jamrah, then the middle one, then Jamrat al-Aqabah.",
               "ar": "ابدأ بالجمرة الصغرى ثم الوسطى ثم جمرة العقبة."
             }
@@ -1290,7 +1380,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -1298,6 +1388,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -1318,14 +1414,14 @@
           "ar": "منى – الجمرات"
         },
         "condition": {
-          "so": "Haddii aadan Minaa ka bixin 12ka ka hor qorrax-dhaca.",
+          "so": "Haddii aadan 12ka Minaa ka bixin qorrax-dhaca ka hor.",
           "en": "If you did not leave Mina before sunset on the 12th.",
           "ar": "إن لم تخرج من منى قبل غروب الثاني عشر."
         },
         "instructions": [
           {
             "text": {
-              "so": "Haddii aad Minaa ku sii joogto, maalinta 13aad mar kale ayaad tuuraysaa saddexda Jamrado.",
+              "so": "Haddii aad Minaa ku sii joogto, maalinta 13aad mar kale ayaad tuuraysaa Jamaraadka saddexda ah.",
               "en": "If you stay on in Mina, you stone the three Jamarat again on the 13th.",
               "ar": "إن تأخرت في منى رميت الجمرات الثلاث يوم الثالث عشر."
             }
@@ -1334,7 +1430,7 @@
         "actions": [
           {
             "text": {
-              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqabah.",
+              "so": "Ka bilow Jamrada yar, kadib tan dhexe, kadibna Jamrada Caqaba.",
               "en": "Start with the small Jamrah, then the middle one, then Jamrat al-Aqabah.",
               "ar": "ابدأ بالجمرة الصغرى ثم الوسطى ثم جمرة العقبة."
             }
@@ -1371,7 +1467,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -1379,6 +1475,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -1401,7 +1503,7 @@
         "instructions": [
           {
             "text": {
-              "so": "Ka hor intaadan Makkah ka bixin, samee Dawaafka Macsalaamaynta si uu u noqdo waxa ugu dambeeya ee aad samayso.",
+              "so": "Ka hor intaadan Makka ka bixin, samee Dawaafka Macsalaamaynta si uu u noqdo waxa ugu dambeeya ee aad samayso.",
               "en": "Before leaving Makkah, perform the Farewell Tawaf as your last act there.",
               "ar": "قبل مغادرة مكة طف طواف الوداع ليكون آخر عهدك بالبيت."
             }
@@ -1410,7 +1512,7 @@
         "actions": [
           {
             "text": {
-              "so": "Ka bilow wareeg kasta geeska Xajarul Aswad.",
+              "so": "Wareeg kasta ka bilow geeska Dhagaxa Madow (Xajarul Aswad).",
               "en": "Start each round at the corner of the Black Stone.",
               "ar": "ابدأ كل شوط من ركن الحجر الأسود."
             }
@@ -1443,7 +1545,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -1451,6 +1553,12 @@
               "date": "2026-12-08",
               "by": "editor:phase07-draft",
               "change": "Draft practical text written for board review (Phase 07). Not reviewed. Ruling, evidence and duas not written."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -1458,7 +1566,7 @@
     ],
     "review": {
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": [],
       "history": [
         {
@@ -1466,6 +1574,18 @@
           "date": "2026-12-08",
           "by": "editor:phase07-draft",
           "change": "Guide overview, comparison rows and step sequence drafted (Phase 07). Tawaf, Sa’i and Hady rows are rulings and stay pending."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-10",
+          "by": "editor:ai-draft",
+          "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+        },
+        {
+          "revision": 3,
+          "date": "2026-12-10",
+          "by": "editor:ai-draft",
+          "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
         }
       ]
     }

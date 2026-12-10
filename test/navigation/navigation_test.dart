@@ -24,7 +24,7 @@ void main() {
 
     final Map<String, String> tabToScreen = {
       'Raadi': 'S26',
-      'Kaydi': 'S27b',
+      'Kaydka': 'S27b',
       'Dejin': 'S28',
       'Hoyga': 'S04',
     };

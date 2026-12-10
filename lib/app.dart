@@ -89,11 +89,10 @@ class AppMediaSettings extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final MediaQueryData mq = MediaQuery.of(context);
-    final double scale =
-        (mq.textScaler.scale(100) / 100 * settings.textSize.factor).clamp(
-          0.8,
-          AppSizes.maxTextScale,
-        );
+    final double scale = (mq.textScaler.scale(100) / 100).clamp(
+      0.8,
+      AppSizes.maxTextScale,
+    );
     final bool reduce = settings.reduceMotion || mq.disableAnimations;
     Widget result = child;
     if (reduce && !settings.reduceMotion) {

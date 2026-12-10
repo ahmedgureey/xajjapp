@@ -167,7 +167,7 @@ void main() {
     await tap(umrahSai);
     final Map<String, Object?> json = store.readJson('counters.v1')!;
     expect(json['v'], 1);
-    expect(json['feedback'], {'vibrate': true, 'sound': false});
+    expect(json['feedback'], {'vibrate': true});
     expect((json['sessions']! as Map<String, Object?>)['sai:umrah_sai'], {
       'id': 'sai:umrah_sai',
       'type': 'sai',
@@ -180,13 +180,10 @@ void main() {
     });
   });
 
-  test('feedback: vibration on and sound off by default; saved', () async {
+  test('feedback: vibration on by default; saved', () async {
     expect(c.vibrate, isTrue);
-    expect(c.sound, isFalse);
-    await c.setSound(true);
     await c.setVibrate(false);
     final CounterController r = reload();
-    expect(r.sound, isTrue);
     expect(r.vibrate, isFalse);
   });
 

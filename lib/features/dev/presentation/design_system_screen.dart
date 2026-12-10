@@ -123,9 +123,6 @@ class _Gallery extends StatefulWidget {
 class _GalleryState extends State<_Gallery> {
   int _count = 4;
   int _counterTab = 0;
-  bool _playing = false;
-  Duration _position = const Duration(seconds: 20);
-  double _speed = 1.0;
   final List<bool> _checked = [true, true, false];
 
   static const String _sampleArabic = 'نص عربي تجريبي لعرض الخط فقط';
@@ -358,22 +355,6 @@ class _GalleryState extends State<_Gallery> {
             semanticLabel: 'Placeholder',
             approved: false,
             aspectRatio: 16 / 9,
-          ),
-        ),
-
-        const SectionHeader(title: 'Audio player'),
-        AppSurface(
-          child: AudioPlayerControls(
-            position: _position,
-            duration: const Duration(minutes: 2, seconds: 46),
-            isPlaying: _playing,
-            speed: _speed,
-            onPlayPause: () => setState(() => _playing = !_playing),
-            onSeek: (d) => setState(() => _position = d),
-            onSpeedTap: () =>
-                setState(() => _speed = _speed == 1.0 ? 0.75 : 1.0),
-            onPrevious: () {},
-            onNext: () {},
           ),
         ),
 

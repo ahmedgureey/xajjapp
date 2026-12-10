@@ -95,7 +95,6 @@ class ContentValidator {
     _illustrations();
     _guidance();
     _duas();
-    _audio();
     _reviewers();
     for (final ReviewedItem i in items) {
       _review(i);
@@ -274,16 +273,6 @@ class ContentValidator {
       for (final String st in d.relatedStepIds) {
         _ref(d.file, d.id, 'relatedStepIds', st, isStep);
       }
-      _ref(d.file, d.id, 'audioId', d.audioId, bundle.audio.containsKey);
-    }
-    for (final AudioRecord a in bundle.audio.values) {
-      _ref(
-        ContentFiles.audioManifest,
-        a.id,
-        'duaId',
-        a.duaId,
-        bundle.duas.containsKey,
-      );
     }
     bool isIllustration(String s) => bundle.illustrations.containsKey(s);
     for (final Mistake m in bundle.mistakes.values) {
@@ -592,88 +581,6 @@ class ContentValidator {
             error: false,
           );
         }
-      }
-    }
-  }
-
-  void _audio() {
-    const String file = ContentFiles.audioManifest;
-    final Map<String, String> paths = {};
-    final Map<String, String> byDua = {};
-    for (final AudioRecord a in bundle.audio.values) {
-      final bool strict = _strict(a.review);
-      final String path = a.path ?? '';
-      if (!AudioManifest.folders.any(path.startsWith) ||
-          !AudioManifest.extensions.any(path.toLowerCase().endsWith)) {
-        _add(
-          IssueCode.invalidValue,
-          file,
-          a.id,
-          'path must be an .mp3 or .m4a file under ${AudioManifest.folders}',
-        );
-      }
-      final String? other = paths[path];
-      if (other != null) {
-        _add(IssueCode.duplicateId, file, a.id, 'same path as "$other"');
-      }
-      paths[path] = a.id;
-      final String? twin = a.duaId == null ? null : byDua[a.duaId!];
-      if (twin != null) {
-        _add(
-          IssueCode.duplicateId,
-          file,
-          a.id,
-          'dua "${a.duaId}" already has recording "$twin"',
-        );
-      }
-      if (a.duaId != null) byDua[a.duaId!] = a.id;
-      final Dua? d = a.duaId == null ? null : bundle.duas[a.duaId!];
-      if (d != null && d.audioId != a.id) {
-        _add(
-          IssueCode.brokenReference,
-          file,
-          a.id,
-          'dua "${d.id}" must name this recording in audioId',
-        );
-      }
-      if (!a.license.isComplete) {
-        _add(
-          IssueCode.approvalIncomplete,
-          file,
-          a.id,
-          'licence type, holder and permission reference are required',
-          error: strict,
-        );
-      }
-      if (a.durationMs == null || a.durationMs! <= 0) {
-        _add(
-          IssueCode.invalidValue,
-          file,
-          a.id,
-          'durationMs must be a positive number',
-          error: strict,
-        );
-      }
-      final int textLength = d?.arabic?.length ?? 0;
-      int lastEnd = 0;
-      for (final AudioSegment g in a.segments) {
-        final bool ok =
-            g.startMs >= lastEnd &&
-            g.endMs > g.startMs &&
-            (a.durationMs == null || g.endMs <= a.durationMs!) &&
-            g.start >= 0 &&
-            g.end > g.start &&
-            g.end <= textLength;
-        if (!ok) {
-          _add(
-            IssueCode.invalidValue,
-            file,
-            a.id,
-            'segment ${g.startMs}-${g.endMs} ms / ${g.start}-${g.end} is out '
-            'of order or outside the recording or the Arabic text',
-          );
-        }
-        lastEnd = g.endMs;
       }
     }
   }
@@ -1086,9 +993,6 @@ List<ReviewedItem> reviewedItems(ContentBundle b) {
   for (final Dua d in b.duas.values) {
     add(d.file, d.id, 'dua', d.review);
     translations(d.file, d.id, d.translations);
-  }
-  for (final AudioRecord a in b.audio.values) {
-    add(ContentFiles.audioManifest, a.id, 'audio', a.review);
   }
   for (final StepRuling r in b.rulings.values) {
     add(ContentFiles.rulings, r.id, 'ruling', r.review);

@@ -2,7 +2,6 @@ import 'package:flutter/widgets.dart';
 
 import '../../features/places/location_service.dart';
 import '../../features/places/places_repository.dart';
-import '../audio/audio_controller.dart';
 import '../content/content_repository.dart';
 import '../data/asset_json_loader.dart';
 import '../storage/preferences_store.dart';
@@ -22,7 +21,6 @@ class AppServices {
     required this.store,
     required this.content,
     required this.bookmarks,
-    required this.audio,
     required this.guide,
     required this.counters,
     ChecklistController? checklist,
@@ -46,9 +44,6 @@ class AppServices {
 
   /// Saved duas, topics … (Phase 11).
   final BookmarksController bookmarks;
-
-  /// The single player for bundled recordings (Phase 11).
-  final AudioController audio;
 
   /// Learning / Guided Mode session (Phase 12).
   final GuideSessionController guide;

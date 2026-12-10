@@ -116,8 +116,8 @@ class VerificationScreen extends StatelessWidget {
   }
 }
 
-/// S30c Audio, illustrations and fonts: credits read from the data
-/// (`illustrations.json`, `audio_manifest.json`) and the bundled font
+/// S30c Illustrations and fonts: credits read from the data
+/// (`illustrations.json`) and the bundled font
 /// licences. Nothing here is typed by hand except the font names.
 class AcknowledgmentsScreen extends StatelessWidget {
   const AcknowledgmentsScreen({super.key});
@@ -143,15 +143,6 @@ class AcknowledgmentsScreen extends StatelessWidget {
                   i.source.rightsHolder,
                 ].whereType<String>().join(' — '),
             };
-            final List<AudioRecord> audio = content.bundle.audio.values
-                .toList();
-            final Set<String> audioCredits = {
-              for (final AudioRecord a in audio)
-                [
-                  a.license.type,
-                  a.license.holder,
-                ].whereType<String>().join(' — '),
-            };
             return Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -161,19 +152,6 @@ class AcknowledgmentsScreen extends StatelessWidget {
                   title: l10n.ackIllustrationsTitle,
                   subtitle: l10n.ackIllustrationsCount(pictures.length),
                   description: licences.join('\n'),
-                  showChevron: false,
-                ),
-                const ListGap(),
-                AppListCard(
-                  key: const ValueKey('ack-audio'),
-                  leading: const Icon(AppIcons.audio),
-                  title: l10n.ackAudioTitle,
-                  subtitle: audio.isEmpty
-                      ? null
-                      : l10n.ackAudioCount(audio.length),
-                  description: audio.isEmpty
-                      ? l10n.ackAudioNone
-                      : audioCredits.join('\n'),
                   showChevron: false,
                 ),
                 const ListGap(),

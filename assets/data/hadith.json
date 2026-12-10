@@ -452,7 +452,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Dharka uusan xiran karin qofka ixraaman.",
+          "so": "Dharka uusan xiran karin qofka ixraamsan.",
           "en": "The clothing a person in ihram may not wear.",
           "ar": "ما لا يلبس المحرم من الثياب."
         },
@@ -461,7 +461,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -469,6 +469,12 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -511,7 +517,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Dharka uusan xiran karin qofka ixraaman.",
+          "so": "Dharka uusan xiran karin qofka ixraamsan.",
           "en": "The clothing a person in ihram may not wear.",
           "ar": "ما لا يلبس المحرم من الثياب."
         },
@@ -520,7 +526,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -528,6 +534,12 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -553,7 +565,7 @@
       "number": "1218",
       "numberingScheme": "fuad_abdulbaqi",
       "narrator": {
-        "so": "Jaabir ibn Cabdillaahi",
+        "so": "Jaabir ibn Cabdillaah",
         "en": "Jabir ibn Abdillah",
         "ar": "جابر بن عبد الله"
       },
@@ -570,7 +582,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Xadiiska dheer ee Jaabir oo sifaynaya Xajkii Nabiga ﷺ laga bilaabo Madiina ilaa dawaafka Ifaadada.",
+          "so": "Xadiiska dheer ee Jaabir oo sifaynaya Xajkii Nabiga ﷺ laga bilaabo Madiina ilaa Dawaafka Ifaadada.",
           "en": "Jabir’s long narration describing the Prophet’s ﷺ Hajj from Madinah to Tawaf al-Ifadah.",
           "ar": "حديث جابر الطويل في صفة حجة النبي ﷺ من المدينة إلى طواف الإفاضة."
         },
@@ -579,7 +591,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -587,13 +599,19 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -601,6 +619,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Reference only (no wording). AI-drafted from memory: number, edition and narrator must be checked in the book before any text is imported."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -629,7 +653,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Nabigu ﷺ wuxuu Xajkii Macsalaamaynta ku bilaabay Cumro oo hady wuu la socday.",
+          "so": "Nabigu ﷺ wuxuu Xajkii Macsalaamaynta ku bilaabay Cumro, hadyina wuu watay.",
           "en": "In the Farewell Pilgrimage the Prophet ﷺ began with Umrah and brought a hady.",
           "ar": "تمتع النبي ﷺ في حجة الوداع بالعمرة إلى الحج وأهدى."
         },
@@ -638,7 +662,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -646,6 +670,12 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -688,7 +718,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Nabigu ﷺ wuxuu Xajkii Macsalaamaynta ku bilaabay Cumro oo hady wuu la socday.",
+          "so": "Nabigu ﷺ wuxuu Xajkii Macsalaamaynta ku bilaabay Cumro, hadyina wuu watay.",
           "en": "In the Farewell Pilgrimage the Prophet ﷺ began with Umrah and brought a hady.",
           "ar": "تمتع النبي ﷺ في حجة الوداع بالعمرة إلى الحج وأهدى."
         },
@@ -697,7 +727,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -705,6 +735,12 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -856,7 +892,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Qofkii Muzdalifa salaadda nala tukaday, horena Carafo u joogay habeen ama maalin, Xajkiisu waa dhammaaday.",
+          "so": "Qofkii Muzdalifa salaadda nala tukaday, horena Carafo ku joogay habeen ama maalin, Xajkiisu waa dhammaaday.",
           "en": "Whoever prays with us at Muzdalifah, having stood at Arafah by night or day, has completed his Hajj.",
           "ar": "من شهد صلاتنا هذه بمزدلفة وقد وقف بعرفة ليلًا أو نهارًا فقد تم حجه."
         },
@@ -865,7 +901,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -873,6 +909,12 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -1426,7 +1468,7 @@
       "number": "3585",
       "numberingScheme": "ahmad_shakir",
       "narrator": {
-        "so": "Camr ibn Shucayb, aabbihii, awowgii",
+        "so": "Camr ibn Shucayb, ka sheegay aabbihii, ka sheegay awowgii",
         "en": "Amr ibn Shu’ayb, from his father, from his grandfather",
         "ar": "عمرو بن شعيب عن أبيه عن جده"
       },
@@ -1440,7 +1482,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Ducada ugu fiican waa ducada maalinta Carafo. At-Tirmidi wuxuu yiri: “xasan ghariib”, wuxuuna sheegay in wariye ka mid ah uusan xoog badnayn. Axmad Shaakir iyo Al-Albaani: xasan; Zubayr Cali Zaa’i: daciif. Darajadu waa la kala qaaday.",
+          "so": "Ducada ugu fiican waa ducada maalinta Carafo. At-Tirmidi wuxuu yiri: “xasan ghariib”, wuxuuna sheegay in wariye ka mid ah uusan xoog badnayn. Axmad Shaakir iyo Al-Albaani: xasan; Zubayr Cali Zaa’i: daciif. Darajadiisa waa la isku khilaafay.",
           "en": "The best supplication is that of the Day of Arafah. Al-Tirmidhi called it “hasan gharib” and noted that one narrator is not strong. Ahmad Shakir and al-Albani: hasan; Zubair Ali Za’i: da’if. The grading is disputed.",
           "ar": "خير الدعاء دعاء يوم عرفة. قال الترمذي: حسن غريب، وذكر أن أحد رواته ليس بالقوي. حسّنه أحمد شاكر والألباني، وضعّفه زبير علي زئي. والحكم عليه مختلف فيه."
         },
@@ -1449,7 +1491,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -1457,13 +1499,19 @@
               "date": "2026-12-08",
               "by": "editor:ai-draft",
               "change": "Short description of the topic of the narration, not its wording. AI-drafted."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
       },
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1477,6 +1525,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic wording imported by script from hadith-api ara-tirmidhi 3585; gradings as listed by that dataset (disputed). Needs comparison with a printed edition and a board decision on the grading."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -2236,14 +2290,14 @@
         "text": {
           "so": "Dharka uusan xiran karin qofka ixraamsan: shaati, surwaal, cimaamad iyo burnus; kabo la’aan khuf la gooyay; wax sacfaraan ama wars taabtay; haweenka ixraamsanna ma xirtaan niqaab iyo galoofis.",
           "en": "What the muhrim may not wear: shirts, trousers, turbans, hooded cloaks; cut-down leather socks only if he has no sandals; nothing touched by saffron or wars; and the woman in ihram does not wear a face veil or gloves.",
-          "ar": "ما لا يلبسه المحرم: القميص والسراويلات والعمائم والبرانس، والخفان المقطوعان لمن لم يجد نعلين، ولا ما مسّه زعفران أو ورس، ولا تنتقب المرأة المحرمة ولا تلبس القفازين."
+          "ar": "ما لا يلبسه المحرم: القميص والسراويلات والعمائم والبرانس والخفاف، إلا من لم يجد نعلين فيلبس خفين مقطوعين، ولا ما مسّه زعفران أو ورس، ولا تنتقب المرأة المحرمة ولا تلبس القفازين."
         },
         "sourceIds": [
           "src_bukhari"
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -2251,6 +2305,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -2298,7 +2358,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Kacb oo injir madaxa ka dhibaysay: Nabigu ﷺ wuxuu u oggolaaday inuu madaxa xiirto, kadibna saddex maalmood soonto, ama lix masaakiin quudiso, ama ido gowraco.",
+          "so": "Kacb oo injir madaxa ka dhibaysay: Nabigu ﷺ wuxuu u oggolaaday inuu madaxa xiiro, kadibna saddex maalmood soomo, ama lix masaakiin quudiyo, ama ido gowraco.",
           "en": "Ka’b, troubled by lice in his head: the Prophet ﷺ allowed him to shave and then fast three days, feed six poor people, or sacrifice a sheep.",
           "ar": "كعب وقد آذته هوام رأسه: أذن له النبي ﷺ أن يحلق ويصوم ثلاثة أيام أو يطعم ستة مساكين أو ينسك شاة."
         },
@@ -2307,7 +2367,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -2315,6 +2375,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -2618,7 +2684,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Maalintii Nafaha, kuwii aan ogeyn ee hore u xiiray ama hore u gowracay: “Samee, dhib ma leh.”",
+          "so": "Maalintii Nahrka, kuwii aan ogeyn ee hore u xiiray ama hore u gowracay: “Samee, dhib ma leh.”",
           "en": "On the Day of Sacrifice, to those who unknowingly shaved or slaughtered out of order: “Do it, there is no harm.”",
           "ar": "يوم النحر لمن قدّم أو أخّر جاهلًا: افعل ولا حرج."
         },
@@ -2627,7 +2693,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -2635,6 +2701,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -2682,7 +2754,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Haweeney reer Khathcam ah oo aabbeheed oday ah uusan rarka ku fadhiisan karin: Nabigu ﷺ wuxuu u oggolaaday inay xajka uga dhigto.",
+          "so": "Haweeney reer Khathcam ah oo aabbeheed oday ah uusan rarka ku fadhiisan karin: Nabigu ﷺ wuxuu u oggolaaday inay Xajka u gudato isaga beddelkiisa.",
           "en": "A woman of Khath’am whose aged father could not sit on a mount: the Prophet ﷺ allowed her to perform Hajj on his behalf.",
           "ar": "امرأة من خثعم أدركت أباها شيخًا كبيرًا لا يثبت على الراحلة: أذن لها النبي ﷺ أن تحج عنه."
         },
@@ -2691,7 +2763,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -2699,6 +2771,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -2748,14 +2826,14 @@
         "text": {
           "so": "Umm Salama oo bukaan ahayd: Nabigu ﷺ wuxuu u sheegay inay dawaafto iyadoo raacsan, dadka gadaashooda.",
           "en": "Umm Salamah, who was ill: the Prophet ﷺ told her to perform tawaf riding, behind the people.",
-          "ar": "أم سلمة وهي شاكية: قال لها النبي ﷺ طوفي من وراء الناس وأنت راكبة."
+          "ar": "أم سلمة وهي شاكية: قال لها النبي ﷺ: طوفي من وراء الناس وأنت راكبة."
         },
         "sourceIds": [
           "src_bukhari"
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -2763,6 +2841,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -2810,16 +2894,16 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Dubaaca bint az-Zubayr oo bukaan ahayd: Nabigu ﷺ wuxuu u sheegay inay xajjto oo shardi ku xirto ixraamkeeda.",
+          "so": "Dubaaca bint az-Zubayr oo bukaan ahayd: Nabigu ﷺ wuxuu u sheegay inay Xajka gudato oo shardi ku xirto ixraamkeeda.",
           "en": "Duba’ah bint al-Zubayr, who was unwell: the Prophet ﷺ told her to perform Hajj and make a condition in her ihram.",
-          "ar": "ضباعة بنت الزبير وهي وجعة: قال لها النبي ﷺ حجّي واشترطي."
+          "ar": "ضباعة بنت الزبير وهي وجعة: قال لها النبي ﷺ: حجّي واشترطي."
         },
         "sourceIds": [
           "src_bukhari"
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -2827,6 +2911,18 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -2874,16 +2970,16 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Haweeneydu ha safrin maxram la’aan; nin xaaskiisu xajka u baxayso wuxuu la faray inuu la raaco.",
+          "so": "Haweeneydu ha safrin maxram la’aan; nin xaaskiisu Xajka u baxayso wuxuu la faray inuu la raaco.",
           "en": "A woman should not travel without a mahram; a man whose wife was going for Hajj was told to go with her.",
-          "ar": "لا تسافر المرأة إلا مع ذي محرم، وأُمر رجل امرأته تريد الحج أن يخرج معها."
+          "ar": "لا تسافر المرأة إلا مع ذي محرم، وأُمر رجل كانت امرأته تريد الحج أن يخرج معها."
         },
         "sourceIds": [
           "src_bukhari"
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -2891,6 +2987,18 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -3002,7 +3110,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Nin Cumro u ixraamay isagoo cadar ku jiro oo jubbad xiran: waxaa la faray inuu cadarka maydho oo jubbadda iska bixiyo.",
+          "so": "Nin Cumro u ixraamay isagoo cadar marsan oo jubbad xiran: waxaa la faray inuu cadarka maydho oo jubbadda iska bixiyo.",
           "en": "A man who entered ihram for Umrah perfumed and wearing a cloak: he was told to wash off the perfume and remove the cloak.",
           "ar": "رجل أحرم بعمرة وهو متضمّخ بطيب وعليه جبة: أُمر أن يغسل الطيب وينزع الجبة."
         },
@@ -3011,7 +3119,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -3019,6 +3127,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -3066,16 +3180,16 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Abuu Qataada oo aan ixraamsanayn ayaa ugaarsaday dameer duurjoog ah; asxaabtii ixraamsanayd ma caawin.",
+          "so": "Abuu Qataada oo aan ixraamsanayn ayaa ugaarsaday dameer duurjoog ah; asxaabtiisii ixraamsanaydna ma caawin.",
           "en": "Abu Qatadah, who was not in ihram, hunted a wild donkey; his Companions who were in ihram did not help him.",
-          "ar": "صاد أبو قتادة وهو غير محرم حمار وحش ولم يُعِنه أصحابه المحرمون."
+          "ar": "صاد أبو قتادة حمار وحش وهو غير محرم، ولم يُعِنه أصحابه المحرمون."
         },
         "sourceIds": [
           "src_bukhari"
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -3083,6 +3197,18 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -3130,7 +3256,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Ilowga salaadda: Nabigu ﷺ wuxuu sheegay inuu isagu bini’aadam yahay oo illoobo, wuxuuna sujuud labadii sahwi sameeyay.",
+          "so": "Illowga salaadda: Nabigu ﷺ wuxuu sheegay inuu isagu bini’aadam yahay oo illoobo, wuxuuna sameeyay labada sujuud ee sahwiga.",
           "en": "Forgetfulness in prayer: the Prophet ﷺ said he is human and forgets, and he made the two prostrations of forgetfulness.",
           "ar": "السهو في الصلاة: قال النبي ﷺ إنما أنا بشر أنسى، وسجد سجدتين."
         },
@@ -3139,7 +3265,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -3147,6 +3273,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -3194,16 +3326,16 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Jidka Carafo ilaa Muzdalifa: markii salaadda la xusuusiyay, Nabigu ﷺ wuxuu yiri: “Salaaddu horteeda ayay ku jirtaa.”",
+          "so": "Jidka Carafo ilaa Muzdalifa: markii salaadda la xusuusiyay, Nabigu ﷺ wuxuu yiri: “Salaaddu hortaada ayay ku jirtaa.”",
           "en": "On the way from Arafah to Muzdalifah, when reminded of the prayer, the Prophet ﷺ said: “The prayer is ahead of you.”",
-          "ar": "في الطريق من عرفات إلى المزدلفة: قال النبي ﷺ الصلاة أمامك."
+          "ar": "في الطريق من عرفات إلى المزدلفة: قال النبي ﷺ: الصلاة أمامك."
         },
         "sourceIds": [
           "src_bukhari"
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 3,
           "approvals": [],
           "history": [
             {
@@ -3211,6 +3343,18 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            },
+            {
+              "revision": 3,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
             }
           ]
         }
@@ -3322,7 +3466,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Ibn Mascuud wuxuu Jamrada Cuqba ku tuuray toddoba quruurux, takbiir buu la jiray mid kasta.",
+          "so": "Ibn Mascuud wuxuu Jamrada Caqaba ku tuuray toddoba quruurux, mid kastana wuu la takbiiray.",
           "en": "Ibn Mas’ud stoned Jamrat al-Aqabah with seven pebbles, saying takbir with each.",
           "ar": "رمى ابن مسعود جمرة العقبة بسبع حصيات يكبّر مع كل حصاة."
         },
@@ -3331,7 +3475,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -3339,6 +3483,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -3388,7 +3538,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Asmaa’ bint Cumays oo ku dhashay ash-Shajara (Dul-Xulayfa): waxaa la faray inay qubaysato oo ixraamto.",
+          "so": "Asmaa’ bint Cumays oo ku umushay ash-Shajara (Dul-Xulayfa): waxaa la faray inay qubaysato oo ixraamto.",
           "en": "Asma’ bint Umays gave birth at al-Shajarah (Dhul-Hulayfah): she was told to bathe and enter ihram.",
           "ar": "نفست أسماء بنت عميس بالشجرة فأُمرت أن تغتسل وتُهلّ."
         },
@@ -3397,7 +3547,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -3405,6 +3555,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -3652,7 +3808,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Alle wuxuu ummaddan ka cafiyay qaladka, ilowga iyo wixii lagu qasbo.",
+          "so": "Alle wuxuu ummaddan ka cafiyay qaladka, illowga iyo wixii lagu qasbo.",
           "en": "Allah has pardoned this nation for mistakes, forgetfulness and what they are forced into.",
           "ar": "إن الله وضع عن أمتي الخطأ والنسيان وما استُكرهوا عليه."
         },
@@ -3661,7 +3817,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -3669,6 +3825,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -3711,7 +3873,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Qofka ixraamsan ma guursado, lama guursiiyo, mana doonto.",
+          "so": "Qofka ixraamsan ma guursado, lama guursiiyo, mana doono.",
           "en": "The muhrim does not marry, is not married off, and does not propose.",
           "ar": "لا يَنكح المحرم ولا يُنكح ولا يخطب."
         },
@@ -3720,7 +3882,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -3728,6 +3890,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 10)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -3777,7 +3945,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Markuu safar u ambabaxo Nabigu ﷺ wuxuu saddex jeer takbiiri jiray, akhriyi jiray Az-Zukhruf 43:13–14, kadibna ducada safarka; markuu soo noqdana wuu ku dari jiray “aayibuuna taa’ibuuna…”.",
+          "so": "Markuu safar u ambabaxo Nabigu ﷺ wuxuu saddex jeer takbiiri jiray, wuxuuna akhriyi jiray Az-Zukhruf 43:13–14, kadibna ducada safarka; markuu soo noqdana wuu ku dari jiray “aayibuuna taa’ibuuna…”.",
           "en": "Setting out on a journey, the Prophet ﷺ said takbir three times, recited Az-Zukhruf 43:13–14, then the supplication of travel; on returning he added “returning, repenting…”.",
           "ar": "كان النبي ﷺ إذا استوى على بعيره خارجًا إلى سفر كبّر ثلاثًا وقرأ آيتي الزخرف ثم دعا دعاء السفر، وإذا رجع زاد: آيبون تائبون…"
         },
@@ -3786,7 +3954,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -3794,6 +3962,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }
@@ -4367,7 +4541,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Sayyidul-istighfaar (ugu sarreysa dambi-dhaaf weydiisashada), maalin iyo habeen.",
+          "so": "Sayyidul-istighfaar (dambi-dhaaf weydiisashada ugu sarreysa), maalin iyo habeen.",
           "en": "The chief supplication for forgiveness (sayyid al-istighfar), by day and by night.",
           "ar": "سيد الاستغفار نهارًا وليلًا."
         },
@@ -4376,7 +4550,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -4384,6 +4558,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-10",
+              "by": "editor:ai-draft",
+              "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
             }
           ]
         }

@@ -224,12 +224,6 @@ class ContentSnapshot {
   LabelledItem? duaCategory(String id) =>
       bundle.duaCategories.where((c) => c.id == id).firstOrNull;
 
-  /// The recording of [d], if one is bundled and may be shown.
-  AudioRecord? audioFor(Dua d) {
-    final AudioRecord? a = d.audioId == null ? null : bundle.audio[d.audioId];
-    return a != null && a.duaId == d.id && isVisible(a.id, a.review) ? a : null;
-  }
-
   /// The guide [stepId] belongs to.
   Guide? guideOfStep(String stepId) => bundle.guides.values
       .where((g) => g.steps.any((s) => s.id == stepId))

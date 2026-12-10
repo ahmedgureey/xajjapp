@@ -35,9 +35,9 @@
         "ifrad_ifadah"
       ],
       "description": {
-        "so": "Jaantus dawaafka oo xagga sare laga eegay: Kacbada, Dhagaxa Madow, Xijir Ismaaciil, Rukunka Yamaaniga iyo Maqaamka Ibraahim. Fallaadhuhu waxay muujinayaan dawaafka oo ka soo horjeeda saacadda, Kacbaduna bidixda ka xigto, ka baxsan Xijirka.",
+        "so": "Jaantuska dawaafka oo xagga sare laga eegay: Kacbada, Dhagaxa Madow, Xijir Ismaaciil, Rukunka Yamaaniga iyo Maqaamka Ibraahim. Fallaadhuhu waxay muujinayaan dawaafka oo ka soo horjeeda saacadda, Kacbaduna bidixda ka xigto, ka baxsan Xijirka.",
         "en": "Top view of tawaf: the Kaaba, the Black Stone, Hijr Ismail, the Yemeni Corner and Maqam Ibrahim. The arrows show tawaf counter-clockwise with the Kaaba on the left, outside the Hijr.",
-        "ar": "مخطط الطواف من أعلى: الكعبة والحجر الأسود وحِجر إسماعيل والركن اليماني ومقام إبراهيم. تُظهر الأسهم الطواف عكس عقارب الساعة والكعبة عن يسار الطائف ومن خارج الحِجر."
+        "ar": "مخطط الطواف من أعلى: الكعبة والحجر الأسود وحِجر إسماعيل والركن اليماني ومقام إبراهيم. تُظهر الأسهم أن الطواف يكون عكس عقارب الساعة، والكعبة عن يسار الطائف، ومن خارج الحِجر."
       },
       "legend": [
         {
@@ -51,7 +51,7 @@
         {
           "marker": "2",
           "text": {
-            "so": "Xijir Ismaaciil: dawaafku waa ka baxsan yahay",
+            "so": "Xijir Ismaaciil: dawaafku wuu ka baxsan yahay",
             "en": "Hijr Ismail: the tawaf goes outside it",
             "ar": "حِجر إسماعيل: يكون الطواف من خارجه"
           }
@@ -94,7 +94,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -102,6 +102,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -110,7 +122,7 @@
       "id": "ill_sai_passages",
       "category": "diagram",
       "title": {
-        "so": "Toddobada socod ee saciga",
+        "so": "Toddobada socod ee sacyiga",
         "en": "The seven passages of sa'i",
         "ar": "أشواط السعي السبعة"
       },
@@ -135,7 +147,7 @@
         "ifrad_sai_late"
       ],
       "description": {
-        "so": "Jaantus saciga: Safa ilaa Marwa waa socod 1, ka soo noqoshada Marwa ilaa Safa waa socod 2. Toddobada socod waxay ku dhammaanayaan Marwa. Xariiqda cagaaran waa inta u dhexeysa calaamadaha cagaaran.",
+        "so": "Jaantuska Sacyiga: Safa ilaa Marwa waa socod 1, ka soo noqoshada Marwa ilaa Safa waa socod 2. Toddobada socod waxay ku dhammaanayaan Marwa. Xariiqda cagaaran waa inta u dhexeysa calaamadaha cagaaran.",
         "en": "Sa'i diagram: Safa to Marwah is passage 1, Marwah back to Safa is passage 2. The seven passages end at Marwah. The green band is the section between the green markers.",
         "ar": "مخطط السعي: من الصفا إلى المروة شوط واحد، والرجوع من المروة إلى الصفا شوط ثانٍ، وتنتهي الأشواط السبعة عند المروة. الشريط الأخضر هو ما بين العلمين الأخضرين."
       },
@@ -181,7 +193,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -189,6 +201,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -214,7 +232,7 @@
         "ifrad_aqabah"
       ],
       "description": {
-        "so": "Maalinta Nafaha (10ka): Jamaraadka Cuqba oo kaliya ayaa la tuuraa, toddoba quruurux.",
+        "so": "Maalinta Nahrka (10ka): Jamrada Caqaba oo keliya ayaa la tuuraa, toddoba quruurux.",
         "en": "Day of Sacrifice (10th): only Jamrat al-Aqabah is stoned, with seven pebbles.",
         "ar": "يوم النحر (العاشر): تُرمى جمرة العقبة وحدها بسبع حصيات."
       },
@@ -238,7 +256,7 @@
         {
           "marker": "3",
           "text": {
-            "so": "Jamrada Cuqba: 7 quruurux",
+            "so": "Jamrada Caqaba: 7 quruurux",
             "en": "Jamrat al-Aqabah: 7 pebbles",
             "ar": "جمرة العقبة: سبع حصيات"
           }
@@ -257,7 +275,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -265,6 +283,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -302,7 +326,7 @@
         "ifrad_day13"
       ],
       "description": {
-        "so": "Maalmaha Tashriiqa: saddexda jamaraad ayaa la tuuraa sidan u kala horreeya: yar, dhexe, Cuqba; mid kasta toddoba quruurux.",
+        "so": "Maalmaha Tashriiqa: saddexda Jamaraad waxaa loo tuuraa kala horreyntan: yar, dhexe, Caqaba; mid kasta toddoba quruurux.",
         "en": "Days of Tashreeq: the three jamarat are stoned in this order: small, middle, Aqabah; seven pebbles each.",
         "ar": "أيام التشريق: تُرمى الجمرات الثلاث بهذا الترتيب: الصغرى ثم الوسطى ثم العقبة، بسبع حصيات لكل جمرة."
       },
@@ -326,7 +350,7 @@
         {
           "marker": "3",
           "text": {
-            "so": "Jamrada Cuqba (ugu dambeysa)",
+            "so": "Jamrada Caqaba (ugu dambeysa)",
             "en": "Jamrat al-Aqabah (last)",
             "ar": "جمرة العقبة (آخرًا)"
           }
@@ -345,7 +369,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -353,6 +377,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -377,9 +407,9 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Kala horreynta meelaha Xajka (jaantus, ma aha khariidad): Makka, Minaa, Carafo, Muzdalifa, dib ugu noqoshada Minaa, kadibna Makka.",
+        "so": "Kala horreynta meelaha Xajka (jaantus, ma aha khariidad): Makka, Minaa, Carafaad, Muzdalifa, dib ugu noqoshada Minaa, kadibna Makka.",
         "en": "Order of places in Hajj (schematic, not a map): Makkah, Mina, Arafah, Muzdalifah, back to Mina, then Makkah.",
-        "ar": "ترتيب أماكن الحج (مخطط وليس خريطة): مكة، ثم منى، ثم عرفة، ثم مزدلفة، ثم العودة إلى منى، ثم مكة."
+        "ar": "ترتيب أماكن الحج (مخطط وليس خريطة): مكة، ثم منى، ثم عرفات، ثم مزدلفة، ثم العودة إلى منى، ثم مكة."
       },
       "legend": [
         {
@@ -401,9 +431,9 @@
         {
           "marker": "3",
           "text": {
-            "so": "Carafo",
+            "so": "Carafaad",
             "en": "Arafah",
-            "ar": "عرفة"
+            "ar": "عرفات"
           }
         },
         {
@@ -428,7 +458,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -436,6 +466,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -474,7 +516,7 @@
         {
           "marker": "2",
           "text": {
-            "so": "Al-Juxfa (Shaam, Masar, Maghrib)",
+            "so": "Al-Juxfa (Shaam, Masar, Magrib)",
             "en": "Al-Juhfah (Syria, Egypt, Maghreb)",
             "ar": "الجحفة (الشام ومصر والمغرب)"
           }
@@ -517,7 +559,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -525,6 +567,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -546,7 +594,7 @@
         "umrah_prep"
       ],
       "description": {
-        "so": "Diyaargarowga Cumrada: boorso safar, labada maro ee ixraamka (ragga), kabo cagta furan ka tagaya, iyo liis waxbarasho.",
+        "so": "Diyaargarowga Cumrada: boorso safar, labada maro ee ixraamka (ragga), kabo aan cagta qarin, iyo liis waxbarasho.",
         "en": "Preparing for Umrah: travel bag, the two ihram cloths (men), sandals that leave the foot uncovered, and a learning checklist.",
         "ar": "الاستعداد للعمرة: حقيبة السفر، وقطعتا الإحرام (للرجال)، ونعلان يكشفان القدم، وقائمة للتعلّم."
       },
@@ -598,7 +646,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -606,6 +654,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -630,7 +684,7 @@
         "umrah_miqat"
       ],
       "description": {
-        "so": "Diyaarad, baabuur ama markab: waa inaad ixraam ku jirtaa marka aad gaarto xariiqda miiqaatka.",
+        "so": "Diyaarad, baabuur ama markab: waa inaad ixraamsan tahay marka aad gaarto xariiqda miiqaatka.",
         "en": "By air, road or sea: be in ihram when you reach the miqat line.",
         "ar": "بالطائرة أو السيارة أو السفينة: كن محرمًا عند بلوغ خط الميقات."
       },
@@ -659,7 +713,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -667,6 +721,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -692,7 +752,7 @@
         "umrah_ihram"
       ],
       "description": {
-        "so": "Nin ixraam ku jira: izaar iyo ridaa’, madaxa oo furan, iyo kabo.",
+        "so": "Nin ixraamsan: izaar iyo ridaa’, madaxa oo furan, iyo kabo.",
         "en": "A man in ihram: izar and rida, head uncovered, sandals.",
         "ar": "رجل محرم: إزار ورداء، ورأس مكشوف، ونعلان."
       },
@@ -700,7 +760,7 @@
         {
           "marker": "1",
           "text": {
-            "so": "Ridaa’: garbaha ayuu dabolaa",
+            "so": "Ridaa’: garbaha ayuu daboolaa",
             "en": "Rida: covers the shoulders",
             "ar": "الرداء: يغطي الكتفين"
           }
@@ -724,7 +784,7 @@
         {
           "marker": "4",
           "text": {
-            "so": "Madax aan la dabolin",
+            "so": "Madax aan la daboolin",
             "en": "Head uncovered",
             "ar": "رأس مكشوف"
           }
@@ -743,7 +803,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -751,6 +811,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -774,7 +840,7 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Haweeney ixraam ku jirta: dharkeeda caadiga ah ee asturan oo dabacsan iyo madax-xidhkeeda; wejiga iyo gacmaha way furan yihiin.",
+        "so": "Haweeney ixraamsan: dharkeeda caadiga ah ee asturan oo dabacsan iyo madax-xidhkeeda; wejiga iyo gacmaha way furan yihiin.",
         "en": "A woman in ihram: her normal modest, loose clothing and head covering; face and hands uncovered.",
         "ar": "امرأة محرمة: ثيابها المعتادة الساترة الواسعة وغطاء رأسها، مع كشف الوجه والكفين."
       },
@@ -817,7 +883,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -825,6 +891,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -1539,7 +1611,7 @@
         "ifrad_hair10"
       ],
       "description": {
-        "so": "Ragga: madaxa xiir (waa ka fiican yahay) ama timaha madaxa oo dhan ka gaabi.",
+        "so": "Ragga: madaxa xiir (taas ayaa ka fiican) ama timaha madaxa oo dhan ka gaabi.",
         "en": "Men: shave the head (better) or shorten the hair of the whole head.",
         "ar": "الرجال: حلق الرأس (وهو أفضل) أو تقصير شعر الرأس كله."
       },
@@ -1547,7 +1619,7 @@
         {
           "marker": "1",
           "text": {
-            "so": "Xiirid (ka fiican)",
+            "so": "Xiirasho (ka fiican)",
             "en": "Shaving (better)",
             "ar": "الحلق (أفضل)"
           }
@@ -1575,7 +1647,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1583,6 +1655,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -1606,7 +1684,7 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Haweenka: timahooda waxay ka gooyaan qiyaas faraha caarad; ma xiiraan.",
+        "so": "Haweenka: timahooda waxay ka gooyaan qiyaas caarada farta; ma xiiraan.",
         "en": "Women: cut about a fingertip's length from their hair; they do not shave.",
         "ar": "النساء: يقصّرن من شعرهن قدر أنملة، ولا يحلقن."
       },
@@ -1614,7 +1692,7 @@
         {
           "marker": "1",
           "text": {
-            "so": "Qiyaas faraha caarad",
+            "so": "Qiyaas caarada farta",
             "en": "About a fingertip's length",
             "ar": "قدر أنملة"
           }
@@ -1633,7 +1711,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1641,6 +1719,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -1709,7 +1793,7 @@
         "ifrad_prep"
       ],
       "description": {
-        "so": "Diyaargarowga Xajka: boorsada safarka iyo lixda maalmood ee Xajka (8–13 Dul-Xijja); 9ka (Carafo) waa dahab.",
+        "so": "Diyaargarowga Xajka: boorsada safarka iyo lixda maalmood ee Xajka (8–13 Dul-Xijja); 9ka (Carafo) waa midab dahab.",
         "en": "Preparing for Hajj: travel bag and the six days of Hajj (8th–13th Dhul-Hijjah); the 9th (Arafah) is gold.",
         "ar": "الاستعداد للحج: حقيبة السفر وأيام الحج الستة (من الثامن إلى الثالث عشر من ذي الحجة)، ويوم عرفة (التاسع) بالذهبي."
       },
@@ -1725,7 +1809,7 @@
         {
           "marker": "2",
           "text": {
-            "so": "Maalmaha Xajka; Carafo waa dahab",
+            "so": "Maalmaha Xajka; Carafo: midab dahab",
             "en": "Days of Hajj; Arafah in gold",
             "ar": "أيام الحج، وعرفة بالذهبي"
           }
@@ -1742,7 +1826,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1750,6 +1834,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -1773,7 +1863,7 @@
         "tamattu_ihram_hajj"
       ],
       "description": {
-        "so": "Tamattuc: ixraam Cumro, ka bixid ixraamka ilaa 8da, ixraam cusub oo Xaj; hadyi waa waajib.",
+        "so": "Tamattuc: ixraamka Cumrada, ka bixidda ixraamka ilaa 8da, kadib ixraam cusub oo Xaj; hadyi waa waajib.",
         "en": "Tamattu': ihram for Umrah, out of ihram until the 8th, then a new ihram for Hajj; hady is required.",
         "ar": "التمتع: إحرام بالعمرة، ثم التحلل إلى اليوم الثامن، ثم إحرام جديد بالحج، ويجب الهدي."
       },
@@ -1824,7 +1914,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1832,6 +1922,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -2275,7 +2371,7 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Quruuruxda: toddoba jamrad kasta mar kasta, yaryar sida xabbad digir ah, faraha la qabto.",
+        "so": "Quruuruxda: jamrad kasta toddoba mar kasta; yaryar sida xabbad digir ah, faraha lagu qabto.",
         "en": "Pebbles: seven for each jamrah each time, small like a chickpea, held between the fingers.",
         "ar": "الحصى: سبع لكل جمرة في كل مرة، صغيرة كحبة الحمّص، تُمسك بين الأصابع."
       },
@@ -2308,7 +2404,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -2316,6 +2412,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -2341,7 +2443,7 @@
         "ifrad_sacrifice"
       ],
       "description": {
-        "so": "Hadyi: xoolo la gowraco Maalinta Nafaha ama maalmaha Tashriiqa.",
+        "so": "Hadyi: xoolo la gowraco Maalinta Nahrka ama maalmaha Tashriiqa.",
         "en": "Hady: an animal slaughtered on the Day of Sacrifice or the days of Tashreeq.",
         "ar": "الهدي: ذبيحة تُذبح يوم النحر أو أيام التشريق."
       },
@@ -2377,7 +2479,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -2385,6 +2487,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -2410,7 +2518,7 @@
         "ifrad_farewell"
       ],
       "description": {
-        "so": "Dawaafka Macsalaamaynta: waa shaqada ugu dambeysa ka hor intaadan Makka ka bixin.",
+        "so": "Dawaafka Macsalaamaynta: waa camalka ugu dambeeya ka hor intaadan Makka ka bixin.",
         "en": "Farewell tawaf: the last act before leaving Makkah.",
         "ar": "طواف الوداع: آخر ما يفعله الحاج قبل مغادرة مكة."
       },
@@ -2435,7 +2543,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -2443,6 +2551,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -2534,7 +2648,7 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Dawaaf ka soo horjeeda saacadda oo Kacbadu bidix tahay (sax) iyo dawaaf la socda saacadda (khalad).",
+        "so": "Dawaaf ka soo horjeeda saacadda oo Kacbadu bidixda kaa xigto (sax) iyo dawaaf la socda saacadda (khalad).",
         "en": "Tawaf counter-clockwise with the Kaaba on the left (correct) and clockwise (incorrect).",
         "ar": "الطواف عكس عقارب الساعة والكعبة عن اليسار (صحيح)، ومع عقارب الساعة (خطأ)."
       },
@@ -2569,7 +2683,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -2577,6 +2691,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -2602,7 +2722,7 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Ka wareegid Xijir Ismaaciil dibeddiisa (sax) iyo marid u dhexeysa Xijirka iyo Kacbada (khalad).",
+        "so": "Ka wareegid Xijir Ismaaciil dibaddiisa (sax) iyo marid u dhexeysa Xijirka iyo Kacbada (khalad).",
         "en": "Going round outside Hijr Ismail (correct) and passing between the Hijr and the Kaaba (incorrect).",
         "ar": "الطواف من وراء حِجر إسماعيل (صحيح)، والمرور بين الحِجر والكعبة (خطأ)."
       },
@@ -2610,7 +2730,7 @@
         {
           "kind": "correct",
           "text": {
-            "so": "Xijirka dibeddiisa",
+            "so": "Xijirka dibaddiisa",
             "en": "Outside the Hijr",
             "ar": "من وراء الحِجر"
           }
@@ -2637,7 +2757,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -2645,6 +2765,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -2721,7 +2847,7 @@
       "id": "ill_cm_sai_count",
       "category": "common_mistake",
       "title": {
-        "so": "Tirinta saciga: sax iyo khalad",
+        "so": "Tirinta sacyiga: sax iyo khalad",
         "en": "Counting sa'i: correct and incorrect",
         "ar": "عدّ السعي: صحيح وخطأ"
       },
@@ -2738,7 +2864,7 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Safa ilaa Marwa waa hal socod, ka soo noqoshaduna waa mid kale (sax); tegid iyo soo noqosho in hal la tiriyo (khalad).",
+        "so": "Safa ilaa Marwa waa hal socod, ka soo noqoshaduna waa mid kale (sax); tegidda iyo soo noqoshada oo hal loo tiriyo (khalad).",
         "en": "Safa to Marwah is one passage and the return is another (correct); counting the round trip as one (incorrect).",
         "ar": "من الصفا إلى المروة شوط والرجوع شوط آخر (صحيح)، وعدّ الذهاب والإياب شوطًا واحدًا (خطأ)."
       },
@@ -2775,7 +2901,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -2783,6 +2909,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -2813,9 +2945,9 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Toddoba tuur oo kala gooni ah (sax); toddobada mar wada tuurid, taas oo hal tuur lagu tiriyo (khalad).",
+        "so": "Toddoba tuur oo kala gooni ah (sax); toddobada oo mar keliya la wada tuuro, taas oo loo tiriyo hal tuur (khalad).",
         "en": "Seven separate throws (correct); throwing all seven at once, which counts as one throw (incorrect).",
-        "ar": "سبع رميات متفرقة (صحيح)، ورمي السبع دفعة واحدة وتُحسب رمية واحدة (خطأ)."
+        "ar": "سبع رميات متفرقة (صحيح)، ورمي السبع دفعة واحدة فتُحسب رمية واحدة (خطأ)."
       },
       "legend": [
         {
@@ -2829,7 +2961,7 @@
         {
           "kind": "incorrect",
           "text": {
-            "so": "Mar keliya oo dhammaan",
+            "so": "Dhammaan mar keliya",
             "en": "All at once",
             "ar": "دفعة واحدة"
           }
@@ -2846,7 +2978,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -2854,6 +2986,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -2877,9 +3021,9 @@
       ],
       "primaryFor": [],
       "description": {
-        "so": "Haweenku timaha way gaabiyaan (sax); haweenku madaxa ma xiiraan (khalad).",
+        "so": "Haweenku timaha way gaabiyaan (sax); madaxa oo la xiiro (khalad).",
         "en": "Women shorten their hair (correct); women do not shave the head (incorrect).",
-        "ar": "تقصّر المرأة شعرها (صحيح)، ولا تحلق المرأة رأسها (خطأ)."
+        "ar": "تقصّر المرأة شعرها (صحيح)، وحلق المرأة رأسها (خطأ)."
       },
       "legend": [
         {
@@ -2893,7 +3037,7 @@
         {
           "kind": "incorrect",
           "text": {
-            "so": "Xiirid",
+            "so": "Xiirasho",
             "en": "Shaving",
             "ar": "الحلق"
           }
@@ -2912,7 +3056,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -2920,6 +3064,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Original vector illustration drafted for review (Phase 09). Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }

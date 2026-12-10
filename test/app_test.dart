@@ -12,7 +12,7 @@ void main() {
     await pumpApp(tester);
 
     expect(find.byType(NavigationBar), findsOneWidget);
-    for (final String label in ['Hoyga', 'Raadi', 'Kaydi', 'Dejin']) {
+    for (final String label in ['Hoyga', 'Raadi', 'Kaydka', 'Dejin']) {
       expect(find.text(label), findsWidgets);
     }
     expect(find.byKey(const ValueKey('home-screen')), findsOneWidget);

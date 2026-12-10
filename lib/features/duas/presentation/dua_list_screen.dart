@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/content/content_models.dart';
+import '../../../core/content/content_repository.dart';
 import '../../../core/content/content_types.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
@@ -11,8 +12,7 @@ import '../../../shared/widgets/widgets.dart';
 /// S16 Duas of one category. Duas from the content files are listed with
 /// their review label. A category with none yet shows sample cards (dev
 /// channel only; never in production) that are labelled "SAMPLE — NOT APPROVED CONTENT" on every card. Phase 11
-/// adds the category note, each dua's kind and, only when a recording is
-/// bundled, an audio mark.
+/// adds the category note and each dua's kind.
 class DuaListScreen extends StatelessWidget {
   const DuaListScreen({super.key, required this.category});
 
@@ -46,21 +46,7 @@ class DuaListScreen extends StatelessWidget {
             ],
             const SizedBox(height: AppSpacing.md),
             for (final Dua d in duas) ...[
-              AppListCard(
-                key: ValueKey('dua-${d.id}'),
-                leading: const SvgIconBadge('duas'),
-                title: d.title.pick(locale) ?? d.id,
-                subtitle: l10n.duaKind(d.kind ?? ''),
-                // The audio mark appears only when a recording is bundled.
-                trailing: content.audioFor(d) == null
-                    ? null
-                    : Icon(
-                        AppIcons.audio,
-                        key: ValueKey('dua-has-audio-${d.id}'),
-                        color: context.palette.textSecondary,
-                      ),
-                onTap: () => context.push(AppRoutes.dua(d.id)),
-              ),
+              DuaCard(dua: d, content: content),
               const ListGap(),
             ],
             // Phase 20: sample cards are layout-only and never appear in a
@@ -81,6 +67,69 @@ class DuaListScreen extends StatelessWidget {
           ],
         );
       },
+    );
+  }
+}
+
+/// A dua in a list: title, kind, the opening of the Arabic text (two
+/// lines, right-to-left).
+class DuaCard extends StatelessWidget {
+  const DuaCard({super.key, required this.dua, required this.content});
+
+  final Dua dua;
+  final ContentSnapshot content;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = context.l10n;
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    final String locale = Localizations.localeOf(context).languageCode;
+    final String? arabic = dua.arabic;
+    return AppSurface(
+      key: ValueKey('dua-${dua.id}'),
+      onTap: () => context.push(AppRoutes.dua(dua.id)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              const SvgIconBadge('duas', size: 40),
+              const SizedBox(width: AppSpacing.sm),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      dua.title.pick(locale) ?? dua.id,
+                      style: t.titleMedium,
+                    ),
+                    Text(
+                      l10n.duaKind(dua.kind ?? ''),
+                      style: t.bodySmall!.copyWith(color: p.textSecondary),
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.chevron_right),
+            ],
+          ),
+          if (arabic != null && arabic.isNotEmpty) ...[
+            const SizedBox(height: AppSpacing.sm),
+            Directionality(
+              textDirection: TextDirection.rtl,
+              child: Text(
+                arabic,
+                key: ValueKey('dua-preview-${dua.id}'),
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                locale: const Locale('ar'),
+                style: AppTypography.arabic(size: 20, color: p.primaryText),
+              ),
+            ),
+          ],
+        ],
+      ),
     );
   }
 }

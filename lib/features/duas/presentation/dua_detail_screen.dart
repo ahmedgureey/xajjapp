@@ -13,13 +13,11 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../../guides/presentation/mistake_card.dart' show EvidenceExpansion;
-import 'dua_audio_section.dart';
 
 /// S17 Dua detail (Phase 11): category, large Arabic text (copied by
 /// tooling from the linked source, never typed), translation, when it is
-/// said, expandable evidence, the recording (or a notice that there is
-/// none), bookmark and copy actions, and the Hajj and Umrah steps that use
-/// it. Previous / next move through the category.
+/// said, expandable evidence, bookmark and copy actions. Previous / next
+/// move through the category.
 class DuaDetailScreen extends StatelessWidget {
   const DuaDetailScreen({super.key, required this.duaId});
 
@@ -38,12 +36,7 @@ class DuaDetailScreen extends StatelessWidget {
         final RegExpMatch? sample = prod ? null : _sample.firstMatch(duaId);
         final Dua? dua = sample != null ? null : content.dua(duaId);
         if (dua == null) return _pending(context, sample, prod: prod);
-        return DuaAudioBinding(
-          key: ValueKey(dua.id),
-          duaId: dua.id,
-          record: content.audioFor(dua),
-          child: _DuaPage(dua: dua, content: content),
-        );
+        return _DuaPage(key: ValueKey(dua.id), dua: dua, content: content);
       },
     );
   }
@@ -62,20 +55,13 @@ class DuaDetailScreen extends StatelessWidget {
           : prod
           ? l10n.screenDuas
           : l10n.screenDua(duaId),
-      children: [
-        const PendingNotice.content(),
-        SectionHeader(title: l10n.settingsAudio),
-        InfoNote(
-          key: const ValueKey('dua-audio-missing'),
-          text: l10n.audioNotAvailable,
-        ),
-      ],
+      children: const [PendingNotice.content()],
     );
   }
 }
 
 class _DuaPage extends StatelessWidget {
-  const _DuaPage({required this.dua, required this.content});
+  const _DuaPage({super.key, required this.dua, required this.content});
 
   final Dua dua;
   final ContentSnapshot content;
@@ -93,8 +79,6 @@ class _DuaPage extends StatelessWidget {
     final List<Evidence> evidence = [
       for (final String id in dua.evidenceIds) ?content.evidence(id),
     ];
-    final AudioRecord? record = content.audioFor(dua);
-    final List<GuideStep> steps = content.stepsOfDua(dua);
 
     // Neighbours in the category, for previous / next.
     final List<Dua> siblings = dua.categoryId == null
@@ -180,7 +164,7 @@ class _DuaPage extends StatelessWidget {
           AppSurface(
             key: const ValueKey('dua-arabic'),
             padding: const EdgeInsets.all(AppSpacing.lg),
-            child: DuaArabicText(dua: dua, record: record),
+            child: ArabicText(dua.arabic!, size: 30),
           ),
         ],
         // Arabic UI: the original wording is shown alone (decision D-14).
@@ -220,28 +204,6 @@ class _DuaPage extends StatelessWidget {
             evidence: evidence,
             content: content,
           ),
-        ],
-        SectionHeader(title: l10n.settingsAudio),
-        DuaAudioSection(
-          dua: dua,
-          record: record,
-          onPrevious: go(previous),
-          onNext: go(next),
-        ),
-        if (steps.isNotEmpty) ...[
-          SectionHeader(title: l10n.duaRelatedSteps),
-          for (final GuideStep s in steps) ...[
-            AppListCard(
-              key: ValueKey('dua-step-${s.id}'),
-              leading: s.icon == null
-                  ? const Icon(AppIcons.guided)
-                  : SvgIconBadge(s.icon!),
-              title: s.title.pick(locale) ?? s.id,
-              subtitle: content.guideOfStep(s.id)?.title.pick(locale),
-              onTap: () => context.push(AppRoutes.step(s.id)),
-            ),
-            const ListGap(),
-          ],
         ],
         const SizedBox(height: AppSpacing.md),
         Row(

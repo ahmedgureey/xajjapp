@@ -55,7 +55,7 @@ void main() {
     quranRecord(f)['review'] = draft();
     await _pump(tester, snapshot(f), 'q:2:1');
     expect(find.byType(ReviewStatusLabel), findsOneWidget);
-    expect(find.text('Qur’aan'), findsOneWidget);
+    expect(find.text("Qur'aan"), findsOneWidget);
   });
 
   testWidgets('English falls back to Somali with a notice', (tester) async {

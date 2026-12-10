@@ -86,10 +86,18 @@ void main() {
     );
 
     double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
-    expect(y('home-mode-guided'), y('home-mode-learning'));
-    expect(y('home-places'), y('home-mode-learning'));
-    expect(y('home-duas'), greaterThan(y('home-places')));
-    expect(y('home-tawaf'), y('home-duas'));
+    // The checklist comes first (owner's request).
+    expect(y('home-mode-learning'), y('home-checklist'));
+    expect(y('home-mode-guided'), y('home-checklist'));
+    expect(y('home-places'), greaterThan(y('home-checklist')));
+    expect(y('home-duas'), y('home-places'));
+    expect(y('home-tawaf'), y('home-places'));
+    expect(
+      tester.getTopLeft(find.byKey(const ValueKey('home-checklist'))).dx,
+      lessThan(
+        tester.getTopLeft(find.byKey(const ValueKey('home-mode-learning'))).dx,
+      ),
+    );
   });
 
   testWidgets('Home mirrors in Arabic and labels are translated', (

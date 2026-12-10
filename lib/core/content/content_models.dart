@@ -770,7 +770,6 @@ class Dua {
     required this.context,
     required this.evidenceIds,
     required this.relatedStepIds,
-    required this.audioId,
     required this.review,
   });
 
@@ -790,7 +789,6 @@ class Dua {
       context: r.text(m, 'context', id: id),
       evidenceIds: r.strings(m, 'evidenceIds', id: id),
       relatedStepIds: r.strings(m, 'relatedStepIds', id: id),
-      audioId: r.string(m, 'audioId', id: id),
       review: Review.read(r, m['review'], id),
     );
   }
@@ -817,120 +815,12 @@ class Dua {
   final List<String> evidenceIds;
   final List<String> relatedStepIds;
 
-  /// Its recording in `audio_manifest.json`, if one is bundled.
-  final String? audioId;
   final Review review;
 
   bool get isRitual => kind == DuaKind.ritual;
 
   /// Stable key for saving the dua as a bookmark.
   String get bookmarkKey => 'dua:$id';
-}
-
-/// A sentence of a recording, with manually verified timestamps, used to
-/// highlight [start]..[end] (UTF-16 offsets) of the dua's Arabic text.
-class AudioSegment {
-  const AudioSegment({
-    required this.startMs,
-    required this.endMs,
-    required this.start,
-    required this.end,
-  });
-
-  factory AudioSegment.read(JsonReader r, Map<String, Object?> m, String id) =>
-      AudioSegment(
-        startMs: r.integer(m, 'startMs', id: id) ?? -1,
-        endMs: r.integer(m, 'endMs', id: id) ?? -1,
-        start: r.integer(m, 'start', id: id) ?? -1,
-        end: r.integer(m, 'end', id: id) ?? -1,
-      );
-
-  final int startMs;
-  final int endMs;
-  final int start;
-  final int end;
-}
-
-/// A bundled human recitation (`audio_manifest.json`).
-class AudioRecord {
-  const AudioRecord({
-    required this.id,
-    required this.duaId,
-    required this.path,
-    required this.reciter,
-    required this.durationMs,
-    required this.license,
-    required this.segments,
-    required this.review,
-  });
-
-  factory AudioRecord.read(JsonReader r, Map<String, Object?> m) {
-    final String id = r.string(m, 'id', required: true) ?? '?';
-    final Map<String, Object?> license =
-        r.map(m['license'], 'license', id: id) ?? const {};
-    return AudioRecord(
-      id: id,
-      duaId: r.string(m, 'duaId', id: id, required: true),
-      path: r.string(m, 'path', id: id, required: true),
-      reciter: r.text(m, 'reciter', id: id),
-      durationMs: r.integer(m, 'durationMs', id: id),
-      license: AudioLicense(
-        type: r.string(license, 'type', id: id),
-        holder: r.string(license, 'holder', id: id),
-        permission: r.string(license, 'permission', id: id),
-      ),
-      segments: [
-        for (final Map<String, Object?> x in r.objects(
-          m['segments'],
-          'segments',
-          id: id,
-        ))
-          AudioSegment.read(r, x, id),
-      ],
-      review: Review.read(r, m['review'], id),
-    );
-  }
-
-  final String id;
-  final String? duaId;
-
-  /// Asset path under one of [AudioManifest.folders].
-  final String? path;
-  final LocalizedText reciter;
-  final int? durationMs;
-  final AudioLicense license;
-  final List<AudioSegment> segments;
-
-  /// Covers the match with the Arabic text, the audio quality and the
-  /// licence; reviewers are listed in its approvals.
-  final Review review;
-
-  Duration? get duration =>
-      durationMs == null ? null : Duration(milliseconds: durationMs!);
-}
-
-class AudioLicense {
-  const AudioLicense({this.type, this.holder, this.permission});
-
-  final String? type;
-  final String? holder;
-
-  /// Where the written permission is kept (document reference).
-  final String? permission;
-
-  bool get isComplete => type != null && holder != null && permission != null;
-}
-
-/// Allowed folders and extensions for recordings.
-abstract final class AudioManifest {
-  static const List<String> folders = [
-    'assets/audio/duas/',
-    'assets/audio/adhkar/',
-    'assets/audio/talbiyah/',
-    'assets/audio/hajj/',
-    'assets/audio/umrah/',
-  ];
-  static const List<String> extensions = ['.mp3', '.m4a'];
 }
 
 // ----------------------------------------------------------------- rulings

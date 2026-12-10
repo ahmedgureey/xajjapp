@@ -111,6 +111,21 @@ void main() {
       expect(hits.first.score, greaterThan(hits.last.score));
     });
 
+    test('the reviewed Somali spellings and the old ones both match', () {
+      for (final String q in ['Sacyiga', 'Saciga', 'sai']) {
+        expect(
+          index.search(q).map((h) => h.doc.key),
+          contains('step:umrah_sai'),
+          reason: q,
+        );
+      }
+      expect(index.search('Samsam'), isNotEmpty);
+      expect(
+        index.search('Samsam').map((h) => h.doc.key).toSet(),
+        index.search('zamzam').map((h) => h.doc.key).toSet(),
+      );
+    });
+
     test('category filters keep only their records', () {
       for (final String f in SearchCategory.filters.skip(1)) {
         for (final SearchHit h in index.search('dawaaf', filter: f)) {

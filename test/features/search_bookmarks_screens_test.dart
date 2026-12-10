@@ -108,14 +108,16 @@ void main() {
       expect(styles.single?.fontWeight, FontWeight.w700);
     });
 
-    testWidgets('filters narrow the results', (tester) async {
+    testWidgets('no filter chips, start text or suggested words', (
+      tester,
+    ) async {
       await pumpApp(tester, initialLocation: AppRoutes.search);
+      expect(_key('search-filter-all'), findsNothing);
+      expect(_key('search-start'), findsNothing);
+      expect(_key('search-suggestion-0'), findsNothing);
+      expect(find.text('Maxaad raadinaysaa?'), findsNothing);
       await _type(tester, 'talbiyah');
-      await _tap(tester, 'search-filter-duas');
       expect(_key('search-result-dua:dua_talbiyah'), findsOneWidget);
-      expect(_key('search-result-step:umrah_ihram'), findsNothing);
-      await _tap(tester, 'search-filter-special');
-      expect(_key('search-result-dua:dua_talbiyah'), findsNothing);
     });
 
     testWidgets('open a result; back keeps the query, results and place', (
@@ -215,9 +217,12 @@ void main() {
     });
 
     testWidgets('matches inside a verse are named, not cut', (tester) async {
+      // A tall screen, so every result is built without scrolling.
+      tester.view.physicalSize = const Size(800, 40000);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       await pumpApp(tester, initialLocation: AppRoutes.search);
       await _type(tester, 'الصفا');
-      await _tap(tester, 'search-filter-evidence');
       expect(
         find.text('Waxaa laga helay qoraalka aayadda, xadiiska ama ducada'),
         findsWidgets,
@@ -301,7 +306,7 @@ void main() {
       expect(s.bookmarks.items, isEmpty);
     });
 
-    testWidgets('filter, search within, sort, open, remove', (tester) async {
+    testWidgets('search within, newest first, open, remove', (tester) async {
       final AppServices s = await pumpApp(
         tester,
         store: InMemoryPreferencesStore({
@@ -314,10 +319,9 @@ void main() {
         initialLocation: AppRoutes.bookmarks,
       );
       expect(find.text('3 shay oo la kaydiyay'), findsOneWidget);
-      await _tap(tester, 'bookmark-filter-duas');
-      expect(_key('bookmark-dua:dua_talbiyah'), findsOneWidget);
-      expect(_key('bookmark-step:umrah_tawaf'), findsNothing);
-      await _tap(tester, 'bookmark-filter-all');
+      // Filters and sorting were removed at the owner's request.
+      expect(_key('bookmark-filter-all'), findsNothing);
+      expect(_key('bookmarks-sort-title'), findsNothing);
 
       await _reveal(tester, _key('bookmarks-search'));
       await _type(tester, 'dawaaf', field: find.byType(TextField).first);
@@ -346,10 +350,8 @@ void main() {
                 .evaluate())
           (e.widget.key! as ValueKey<String>).value,
       ];
-      // Newest first: Xayd; by title: Dawaafka first.
+      // Newest first: Xayd.
       expect(order().first, 'bookmark-topic:women_menstruation');
-      await _tap(tester, 'bookmarks-sort-title');
-      expect(order().first, 'bookmark-step:umrah_tawaf');
 
       await _tap(tester, 'bookmark-topic:women_menstruation');
       expect(_screen('S24b'), findsOneWidget);

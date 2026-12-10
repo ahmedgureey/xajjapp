@@ -53,14 +53,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 125",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 125",
         "en": "Quran, Surat Al-Baqarah (2), verse 125",
         "ar": "البقرة: ١٢٥"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -68,6 +68,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -86,14 +92,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 158",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 158",
         "en": "Quran, Surat Al-Baqarah (2), verse 158",
         "ar": "البقرة: ١٥٨"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -101,6 +107,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -119,14 +131,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 196",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 196",
         "en": "Quran, Surat Al-Baqarah (2), verse 196",
         "ar": "البقرة: ١٩٦"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -134,6 +146,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -152,14 +170,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 197",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 197",
         "en": "Quran, Surat Al-Baqarah (2), verse 197",
         "ar": "البقرة: ١٩٧"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -167,6 +185,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -185,14 +209,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 198",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 198",
         "en": "Quran, Surat Al-Baqarah (2), verse 198",
         "ar": "البقرة: ١٩٨"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -200,6 +224,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -218,14 +248,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 199",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 199",
         "en": "Quran, Surat Al-Baqarah (2), verse 199",
         "ar": "البقرة: ١٩٩"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -233,6 +263,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -251,14 +287,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 201",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 201",
         "en": "Quran, Surat Al-Baqarah (2), verse 201",
         "ar": "البقرة: ٢٠١"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -266,6 +302,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -284,14 +326,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 203",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 203",
         "en": "Quran, Surat Al-Baqarah (2), verse 203",
         "ar": "البقرة: ٢٠٣"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -299,6 +341,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -317,14 +365,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Xajj (22), aayadda 28",
+        "so": "Qur'aanka, Suuradda Al-Xajj (22), aayadda 28",
         "en": "Quran, Surat Al-Hajj (22), verse 28",
         "ar": "الحج: ٢٨"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -332,6 +380,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -350,14 +404,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Xajj (22), aayadda 29",
+        "so": "Qur'aanka, Suuradda Al-Xajj (22), aayadda 29",
         "en": "Quran, Surat Al-Hajj (22), verse 29",
         "ar": "الحج: ٢٩"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -365,6 +419,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -383,14 +443,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Fatx (48), aayadda 27",
+        "so": "Qur'aanka, Suuradda Al-Fatx (48), aayadda 27",
         "en": "Quran, Surat Al-Fath (48), verse 27",
         "ar": "الفتح: ٢٧"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -398,6 +458,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani. Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -416,14 +482,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Maa’ida (5), aayadda 95",
+        "so": "Qur'aanka, Suuradda Al-Maa’ida (5), aayadda 95",
         "en": "Quran, Surat Al-Ma’idah (5), verse 95",
         "ar": "المائدة: ٩٥"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -431,6 +497,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -449,14 +521,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Maa’ida (5), aayadda 96",
+        "so": "Qur'aanka, Suuradda Al-Maa’ida (5), aayadda 96",
         "en": "Quran, Surat Al-Ma’idah (5), verse 96",
         "ar": "المائدة: ٩٦"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -464,6 +536,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -482,14 +560,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 286",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 286",
         "en": "Quran, Surat Al-Baqarah (2), verse 286",
         "ar": "البقرة: ٢٨٦"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -497,6 +575,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -515,14 +599,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda At-Taghaabun (64), aayadda 16",
+        "so": "Qur'aanka, Suuradda At-Taghaabun (64), aayadda 16",
         "en": "Quran, Surat At-Taghabun (64), verse 16",
         "ar": "التغابن: ١٦"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -530,6 +614,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 10). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -548,14 +638,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Baqarah (2), aayadda 127",
+        "so": "Qur'aanka, Suuradda Al-Baqarah (2), aayadda 127",
         "en": "Quran, Surat Al-Baqarah (2), verse 127",
         "ar": "البقرة: ١٢٧"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -563,6 +653,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 11). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -581,14 +677,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Aal Cimraan (3), aayadda 8",
+        "so": "Qur'aanka, Suuradda Aal Cimraan (3), aayadda 8",
         "en": "Quran, Surat Al Imran (3), verse 8",
         "ar": "آل عمران: ٨"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -596,6 +692,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 11). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -614,14 +716,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Al-Acraaf (7), aayadda 23",
+        "so": "Qur'aanka, Suuradda Al-Acraaf (7), aayadda 23",
         "en": "Quran, Surat Al-A’raf (7), verse 23",
         "ar": "الأعراف: ٢٣"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -629,6 +731,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 11). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -647,14 +755,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Az-Zukhruf (43), aayadda 13",
+        "so": "Qur'aanka, Suuradda Az-Zukhruf (43), aayadda 13",
         "en": "Quran, Surat Az-Zukhruf (43), verse 13",
         "ar": "الزخرف: ١٣"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -662,6 +770,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 11). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -680,14 +794,14 @@
       "translations": {},
       "sourceId": "src_quran",
       "reference": {
-        "so": "Qur’aanka, Suuradda Az-Zukhruf (43), aayadda 14",
+        "so": "Qur'aanka, Suuradda Az-Zukhruf (43), aayadda 14",
         "en": "Quran, Surat Az-Zukhruf (43), verse 14",
         "ar": "الزخرف: ١٤"
       },
       "relatedStepIds": [],
       "review": {
         "status": "pending_review",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -695,6 +809,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic copied unchanged from Tanzil quran-uthmani (Phase 11). Needs: mushaf check, Somali and English translations of meaning from licensed sources."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }

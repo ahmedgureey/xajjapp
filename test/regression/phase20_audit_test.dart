@@ -29,7 +29,6 @@ Future<void> _pumpProd(WidgetTester tester, String location) async {
       channel: PublicationChannel.prod,
     ),
     bookmarks: base.bookmarks,
-    audio: base.audio,
     guide: base.guide,
     counters: base.counters,
     checklist: base.checklist,

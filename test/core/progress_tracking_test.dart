@@ -1,7 +1,6 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:xajjapp/core/audio/audio_controller.dart';
 import 'package:xajjapp/core/content/content_repository.dart';
 import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
@@ -13,8 +12,6 @@ import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/features/progress/guide_actions.dart';
 import 'package:xajjapp/features/progress/ritual_progress.dart';
-
-import '../helpers/fake_audio_engine.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -403,7 +400,6 @@ void main() {
         store: store,
         content: ContentRepository(loader),
         bookmarks: BookmarksController(store)..load(),
-        audio: AudioController(FakeAudioEngine.new),
         guide: c,
         counters: CounterController(
           store,

@@ -19,12 +19,10 @@ import 'search_result_card.dart';
 ///
 /// The search runs on the device over [SearchIndex]; nothing is sent
 /// anywhere and no answer is generated. Input is debounced. The screen is
-/// a tab of the shell, so the query, filter and scroll position are kept
+/// a tab of the shell, so the query and scroll position are kept
 /// while a result is open.
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
-
-  static const List<String> filters = SearchCategory.filters;
 
   /// Time to wait after the last key press before searching.
   static const Duration debounce = Duration(milliseconds: 250);
@@ -37,7 +35,6 @@ class _SearchScreenState extends State<SearchScreen> {
   final TextEditingController _controller = TextEditingController();
   Timer? _timer;
   String _query = '';
-  String _filter = SearchCategory.all;
 
   @override
   void dispose() {
@@ -119,8 +116,11 @@ class _SearchScreenState extends State<SearchScreen> {
         final String q = _query.trim();
         final List<SearchHit> hits = q.isEmpty
             ? const []
-            : SearchIndex.of(content)
-                  .search(q, filter: _filter, extra: _pages(l10n, locale));
+            : SearchIndex.of(content).search(
+                q,
+                filter: SearchCategory.all,
+                extra: _pages(l10n, locale),
+              );
         return AppScrollPage(
           screenId: 'S26',
           title: l10n.screenSearch,
@@ -131,14 +131,6 @@ class _SearchScreenState extends State<SearchScreen> {
               hint: l10n.searchHint,
               onChanged: _onChanged,
               onSubmitted: _searchNow,
-            ),
-            const SizedBox(height: AppSpacing.sm),
-            FilterChips(
-              keyPrefix: 'search-filter',
-              ids: SearchScreen.filters,
-              selected: _filter,
-              labelOf: l10n.searchFilter,
-              onSelected: (id) => setState(() => _filter = id),
             ),
             const SizedBox(height: AppSpacing.md),
             if (q.isEmpty)
@@ -186,21 +178,8 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
   List<Widget> _start(BuildContext context, AppLocalizations l10n) {
-    final TextTheme t = Theme.of(context).textTheme;
     final SearchHistoryController history = AppScope.of(context).searchHistory;
-    final List<String> suggestions = l10n.searchSuggestionTerms
-        .split(',')
-        .map((s) => s.trim())
-        .where((s) => s.isNotEmpty)
-        .toList();
     return [
-      Text(l10n.searchStartTitle, style: t.titleMedium),
-      const SizedBox(height: AppSpacing.xxs),
-      Text(
-        l10n.searchStartBody,
-        key: const ValueKey('search-start'),
-        style: t.bodyMedium!.copyWith(color: context.palette.textSecondary),
-      ),
       ListenableBuilder(
         listenable: history,
         builder: (context, _) {
@@ -239,19 +218,6 @@ class _SearchScreenState extends State<SearchScreen> {
             ],
           );
         },
-      ),
-      SectionHeader(title: l10n.searchSuggestions),
-      Wrap(
-        spacing: AppSpacing.xs,
-        runSpacing: AppSpacing.xs,
-        children: [
-          for (int i = 0; i < suggestions.length; i++)
-            ActionChip(
-              key: ValueKey('search-suggestion-$i'),
-              label: Text(suggestions[i]),
-              onPressed: () => _searchNow(suggestions[i]),
-            ),
-        ],
       ),
     ];
   }

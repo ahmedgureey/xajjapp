@@ -19,7 +19,7 @@
         "ar": "الميقات والإحرام"
       },
       "note": {
-        "so": "Ixraamku duco gaar ah uma laha talbiyada mooyee.",
+        "so": "Ixraamku duco gaar ah ma leh, talbiyada mooyee.",
         "en": "Ihram has no special supplication besides the talbiyah.",
         "ar": "ليس للإحرام دعاء خاص غير التلبية."
       }
@@ -48,7 +48,7 @@
         "ar": "الطواف"
       },
       "note": {
-        "so": "Wareeg kasta duco gaar ah looma qorin. Xusid iyo duco kasta oo aad doorato waa banaan.",
+        "so": "Wareeg kasta duco gaar ah looma qorin. Dikri iyo duco kasta oo aad doorato waa bannaan.",
         "en": "No supplication is fixed for each round. Any remembrance or supplication you choose is allowed.",
         "ar": "لا دعاء مخصوص لكل شوط، ويجوز كل ذكر ودعاء."
       }
@@ -137,11 +137,11 @@
       },
       "translations": {
         "so": {
-          "text": "Waa ii jooga, Allow, waa ii jooga. Waa ii jooga, shariig ma lihid, waa ii jooga. Mahadda, nicmadda iyo xukunkaba adigaa leh; shariig ma lihid.",
+          "text": "Waan kuu joogaa, Allow, waan kuu joogaa. Waan kuu joogaa, shariig ma lihid, waan kuu joogaa. Mahadda, nicmada iyo xukunkaba adigaa leh; shariig ma lihid.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -149,6 +149,12 @@
                 "date": "2026-12-08",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -174,7 +180,7 @@
       "context": {
         "so": "Ixraamka kadib, si joogto ah ayaa loo celceliyaa; goorta ay dhammaato eeg tallaabada talbiyada. Raggu codkooda kor bay u qaadaan, dumarkuna hoos.",
         "en": "After entering ihram, repeated often; see the talbiyah step for when it ends. Men raise their voices; women keep theirs low.",
-        "ar": "بعد الإحرام ويكثر منها، وانظر خطوة التلبية لوقت قطعها، يرفع الرجال أصواتهم وتخفض النساء."
+        "ar": "تُقال بعد الإحرام ويُكثَر منها، وانظر خطوة التلبية لمعرفة وقت قطعها. يرفع الرجال أصواتهم بها، وتخفض النساء أصواتهن."
       },
       "evidenceIds": [
         "h:bukhari:1549",
@@ -190,10 +196,9 @@
         "ifrad_ihram",
         "ifrad_mina8"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -213,6 +218,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 11: category talbiyah, kind, recitation context and related steps added. Still draft; not reviewed."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -268,7 +279,7 @@
         }
       },
       "context": {
-        "so": "Inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow (Abuu Daawuud 1892). Wareeg kasta duco gaar ah looma qorin; inta kale xusid iyo duco kasta.",
+        "so": "Inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow (Abuu Daawuud 1892). Wareeg kasta duco gaar ah looma qorin; inta kale dikri iyo duco kasta.",
         "en": "Between the Yemeni Corner and the Black Stone (Abu Dawud 1892). No supplication is fixed for each round; otherwise any remembrance or supplication.",
         "ar": "بين الركن اليماني والحجر الأسود (أبو داود ١٨٩٢)، ولا دعاء مخصوص لكل شوط، وفيما عدا ذلك يذكر ويدعو بما شاء."
       },
@@ -288,10 +299,9 @@
         "ifrad_ifadah",
         "ifrad_farewell"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -305,6 +315,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 11: category tawaf, kind, recitation context, Somali and English drafts and related steps added. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -360,7 +376,7 @@
         }
       },
       "context": {
-        "so": "Markuu dawaafka dhammeeyay Nabigu ﷺ wuxuu u socday Maqaamka isagoo akhrinaya aayaddan (Muslim 1218 — tixraac).",
+        "so": "Nabigu ﷺ markuu dawaafka dhammeeyay, wuxuu u socday Maqaamka isagoo akhrinaya aayaddan (Muslim 1218 — tixraac).",
         "en": "After tawaf the Prophet ﷺ went to the Station reciting this verse (Muslim 1218 — reference).",
         "ar": "بعد الطواف تقدّم النبي ﷺ إلى المقام وقرأ هذه الآية (مسلم ١٢١٨ — مرجع)."
       },
@@ -377,10 +393,9 @@
         "ifrad_qudum",
         "ifrad_ifadah"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -394,6 +409,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 11: category tawaf, kind, recitation context, Somali and English drafts and related steps added. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -449,7 +470,7 @@
         }
       },
       "context": {
-        "so": "Marka Safa loo dhowaado bilowga saciga (Abuu Daawuud 1905).",
+        "so": "Marka Safa loo dhowaado bilowga sacyiga (Abuu Daawuud 1905).",
         "en": "When approaching Safa at the start of sa’i (Abu Dawud 1905).",
         "ar": "عند الدنو من الصفا أول السعي (أبو داود ١٩٠٥)."
       },
@@ -467,10 +488,9 @@
         "ifrad_sai_early",
         "ifrad_sai_late"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -484,6 +504,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 11: category safa_marwah, kind, recitation context, Somali and English drafts, evidence h:abu_dawud:1905 and related steps added. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       }
@@ -539,9 +565,9 @@
         }
       },
       "context": {
-        "so": "“Ducada ugu fiican waa ducada maalinta Carafo” (at-Tirmidi 3585). At-Tirmidi wuxuu ku tilmaamay xasan ghariib, mid ka mid ah werinta-yaashana ma xoog badna.",
+        "so": "“Ducada ugu fiican waa ducada maalinta Carafo” (at-Tirmidi 3585). At-Tirmidi wuxuu ku tilmaamay xasan ghariib, wuxuuna sheegay in wariye ka mid ah uusan xoog badnayn.",
         "en": "“The best supplication is that of the Day of Arafah” (al-Tirmidhi 3585). Al-Tirmidhi grades it hasan gharib and notes a narrator who is not strong.",
-        "ar": "«خير الدعاء دعاء يوم عرفة» (الترمذي ٣٥٨٥)، وقال الترمذي حسن غريب وفي إسناده من ليس بالقوي."
+        "ar": "«خير الدعاء دعاء يوم عرفة» (الترمذي ٣٥٨٥)، وقال الترمذي: حسن غريب، وفي إسناده من ليس بالقوي."
       },
       "evidenceIds": [
         "h:tirmidhi:3585"
@@ -551,10 +577,9 @@
         "qiran_arafah",
         "ifrad_arafah"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -574,6 +599,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 11: category arafah, kind, recitation context, Somali and English drafts and related steps added. Still draft; not reviewed."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -639,7 +676,6 @@
       "relatedStepIds": [
         "umrah_arrival"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 2,
@@ -712,9 +748,9 @@
         }
       },
       "context": {
-        "so": "Marka safar loo ambabaxo: Nabigu ﷺ saddex jeer ayuu takbiiri jiray, akhriyi jiray Az-Zukhruf 43:13–14, kadibna ducadan (Abuu Daawuud 2599).",
+        "so": "Marka safar loo ambabaxo: Nabigu ﷺ saddex jeer ayuu takbiiri jiray, wuxuuna akhriyi jiray Az-Zukhruf 43:13–14, kadibna ducadan (Abuu Daawuud 2599).",
         "en": "When setting out on a journey: the Prophet ﷺ said takbir three times, recited Az-Zukhruf 43:13–14, then this supplication (Abu Dawud 2599).",
-        "ar": "عند الخروج إلى السفر: كبّر النبي ﷺ ثلاثًا، وقرأ آيتي الزخرف ١٣–١٤، ثم دعا بهذا (أبو داود ٢٥٩٩)."
+        "ar": "عند الخروج إلى السفر: كبّر النبي ﷺ ثلاثًا، وقرأ الآيتين ١٣–١٤ من سورة الزخرف، ثم دعا بهذا (أبو داود ٢٥٩٩)."
       },
       "evidenceIds": [
         "h:abu_dawud:2599",
@@ -727,10 +763,9 @@
         "qiran_prep",
         "ifrad_prep"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -738,6 +773,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -802,7 +849,6 @@
         "h:abu_dawud:2600"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -869,9 +915,9 @@
         }
       },
       "context": {
-        "so": "Qofka ka cabsi qaba inuu dhammaystiri waayo (cudur iwm.) ayaa dhaha marka uu ixraamayo. Shaaficiyada iyo Xanbaliyada saameyn bay u yeelaan; Xanafiyada iyo Maalikiyada ma u yeelaan. Ixraamka laftiisa duco gaar ah uma laha talbiyada mooyee.",
+        "so": "Qofka ka cabsi qaba inuu dhammaystiri waayo (cudur iwm.) ayaa dhaha marka uu ixraamayo. Shaaficiyada iyo Xanbaliyada saameyn bay u yeelaan; Xanafiyada iyo Maalikiyada uma yeelaan. Ixraamka laftiisu duco gaar ah ma leh, talbiyada mooyee.",
         "en": "Said on entering ihram by one who fears being unable to complete (illness, etc.). Shafi’is and Hanbalis give it effect; Hanafis and Malikis do not. Ihram itself has no special supplication besides the talbiyah.",
-        "ar": "يقوله عند الإحرام من خاف ألا يتم لمرض ونحوه، وله أثر عند الشافعية والحنابلة دون الحنفية والمالكية. وليس للإحرام دعاء خاص غير التلبية."
+        "ar": "يقوله عند الإحرام من خاف ألّا يُتمّ نسكه لمرض ونحوه، وله أثر عند الشافعية والحنابلة دون الحنفية والمالكية. وليس للإحرام دعاء خاص غير التلبية."
       },
       "evidenceIds": [
         "h:bukhari:5089"
@@ -882,10 +928,9 @@
         "qiran_ihram",
         "ifrad_ihram"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -893,6 +938,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -957,7 +1014,6 @@
         "h:abu_dawud:465"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -989,11 +1045,11 @@
       },
       "translations": {
         "so": {
-          "text": "Waxaan magan u galayaa Alle weyn, Wejigiisa sharafta leh iyo awooddiisa weligeed jirtay, shaydaanka la fogeeyay.",
+          "text": "Waxaan Alle weyn, Wejigiisa sharafta leh iyo awooddiisa weligeed jirtay ka magan galayaa shaydaanka la fogeeyay.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -1001,6 +1057,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -1034,7 +1096,6 @@
       "relatedStepIds": [
         "umrah_arrival"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -1117,7 +1178,6 @@
         "ifrad_sai_early",
         "ifrad_sai_late"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -1186,7 +1246,7 @@
       "context": {
         "so": "Aayaddu waxay amraysaa xusidda Alle; erey go’an lama soo werin. Fajarka kadib Nabigu ﷺ qiblada ayuu u jeestay, Alle ayuu ammaanay, takbiiray oo tahliilay, wuuna sii joogay ilaa ay aad u iftiintay (Abuu Daawuud 1905).",
         "en": "The verse commands remembrance; no fixed wording is reported. After Fajr the Prophet ﷺ faced the qiblah, praised Allah, said takbir and tahlil, and remained standing until it was very bright (Abu Dawud 1905).",
-        "ar": "الآية تأمر بالذكر ولم يرد لفظ محدد، وبعد الفجر استقبل النبي ﷺ القبلة فحمد الله وكبّره وهلّله ولم يزل واقفًا حتى أسفر جدًا (أبو داود ١٩٠٥)."
+        "ar": "الآية تأمر بالذكر، ولم يرد فيه لفظ محدد. وبعد الفجر استقبل النبي ﷺ القبلة فحمد الله وكبّره وهلّله، ولم يزل واقفًا حتى أسفر جدًا (أبو داود ١٩٠٥)."
       },
       "evidenceIds": [
         "q:2:198",
@@ -1197,10 +1257,9 @@
         "qiran_muzdalifah",
         "ifrad_muzdalifah"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1208,6 +1267,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -1266,7 +1331,7 @@
       "context": {
         "so": "Quruurux kasta takbiir (al-Bukhaari 1750). Jamrada koowaad iyo tan dhexe kadib, qiblada u jeeso oo duco dheer samee (al-Bukhaari 1751); ducadaas erey go’an lama soo werin.",
         "en": "Takbir with every pebble (al-Bukhari 1750). After the first and middle jamrah, face the qiblah and supplicate at length (al-Bukhari 1751); no fixed wording is reported for that supplication.",
-        "ar": "يكبّر مع كل حصاة (البخاري ١٧٥٠)، ويقف بعد الجمرة الأولى والوسطى مستقبل القبلة يدعو طويلًا (البخاري ١٧٥١) ولم يرد لذلك الدعاء لفظ محدد."
+        "ar": "يكبّر مع كل حصاة (البخاري ١٧٥٠)، ويقف بعد الجمرة الأولى والوسطى مستقبل القبلة يدعو طويلًا (البخاري ١٧٥١)، ولم يرد لذلك الدعاء لفظ محدد."
       },
       "evidenceIds": [
         "q:2:203",
@@ -1287,10 +1352,9 @@
         "ifrad_day12",
         "ifrad_day13"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1298,6 +1362,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -1356,16 +1426,15 @@
       "context": {
         "so": "Ducadii Ibraahim iyo Ismaaciil markay dhisayeen aasaaska Kacbada. Waqti kasta waa la dhihi karaa; cibaado gaar ah kuma xirna.",
         "en": "The supplication of Ibrahim and Ismail as they raised the foundations of the House. It may be said at any time and is not tied to a rite.",
-        "ar": "دعاء إبراهيم وإسماعيل عند رفع القواعد من البيت، يقال في كل وقت ولا يختص بنسك."
+        "ar": "دعاء إبراهيم وإسماعيل عند رفع القواعد من البيت، ويقال في كل وقت ولا يختص بنسك."
       },
       "evidenceIds": [
         "q:2:127"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1373,6 +1442,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       }
@@ -1394,11 +1469,11 @@
       },
       "translations": {
         "so": {
-          "text": "Rabbiyow, ha na qabanin haddaan illowno ama qaldanno. Rabbiyow, culays ha nagu saarin sidii aad u saartay kuwii naga horreeyay. Rabbiyow, ha na saarin wax aanaan awood u lahayn. Naga cafi, noo dhaaf, noona naxariiso. Adigaa ah Mawlaheenna, ee noogu gargaar qoomka gaalada ah.",
+          "text": "Rabbiyow, ha na qabanin haddaan illowno ama qaldanno. Rabbiyow, culays ha nagu saarin sidii aad u saartay kuwii naga horreeyay. Rabbiyow, ha nagu saarin wax aanaan awood u lahayn. Naga cafi, noo dhaaf, noona naxariiso. Adigaa ah Mawlaheenna, ee noogu gargaar qoomka gaalada ah.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -1406,6 +1481,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -1437,7 +1518,6 @@
         "q:2:286"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -1469,11 +1549,11 @@
       },
       "translations": {
         "so": {
-          "text": "Rabbiyow, quluubteenna ha leexin intaad na hanuunisay kadib, naxariis xaggaaga ah na sii; adigaa ah Bixiyaha badan.",
+          "text": "Rabbiyow, quluubteenna ha leexin kadib markaad na hanuunisay, naxariis xaggaaga ah na sii; adigaa ah Bixiyaha badan.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -1481,6 +1561,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -1512,7 +1598,6 @@
         "q:3:8"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -1587,7 +1672,6 @@
         "q:7:23"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -1619,11 +1703,11 @@
       },
       "translations": {
         "so": {
-          "text": "Allow, i caawi inaan ku xuso, inaan kugu mahadiyo iyo inaan si wanaagsan kuu caabudo.",
+          "text": "Allow, i caawi inaan ku xuso, inaan kuu mahadceliyo iyo inaan si wanaagsan kuu caabudo.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -1631,6 +1715,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -1662,7 +1752,6 @@
         "h:abu_dawud:1522"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -1737,7 +1826,6 @@
         "h:tirmidhi:3513"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -1816,7 +1904,6 @@
         "qiran_farewell",
         "ifrad_farewell"
       ],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,

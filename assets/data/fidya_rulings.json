@@ -19,9 +19,9 @@
       "audience": "all",
       "points": [
         {
-          "so": "Saddex doorasho: saddex maalmood oo soon, lix masaakiin oo la quudiyo (masakiin kasta nus saac), ama ido la gowraco.",
+          "so": "Saddex doorasho: saddex maalmood oo soon, lix masaakiin oo la quudiyo (miskiin kasta nus saac), ama ido la gowraco.",
           "en": "Three choices: fast three days, feed six poor people (half a sa’ each), or sacrifice a sheep.",
-          "ar": "ثلاثة خيارات: صيام ثلاثة أيام أو إطعام ستة مساكين لكل مسكين نصف صاع أو ذبح شاة."
+          "ar": "ثلاثة خيارات: صيام ثلاثة أيام، أو إطعام ستة مساكين لكل مسكين نصف صاع، أو ذبح شاة."
         }
       ],
       "details": [
@@ -78,7 +78,7 @@
       ],
       "warnings": [
         {
-          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
           "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
         }
@@ -99,7 +99,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -107,6 +107,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -132,7 +144,7 @@
           "ar": "يُذبح في الحرم ويُعطى لفقرائه."
         },
         {
-          "so": "Qofka gowracan qaadan karin wuxuu soomaa toban maalmood (inta badan, qiyaas ahaan).",
+          "so": "Qofka aan awoodin inuu gowraco wuxuu soomaa toban maalmood (inta badan, qiyaas ahaan).",
           "en": "One who cannot afford it fasts ten days (majority, by analogy).",
           "ar": "من لم يجد صام عشرة أيام عند الجمهور قياسًا."
         }
@@ -141,17 +153,17 @@
         {
           "kind": "conditions",
           "text": {
-            "so": "Sababta: ka tagidda waajib (sida miiqaatka, Muzdalifa, tuurista, habeennada Minaa) sida madhabku u xisaabiyo.",
+            "so": "Sababta: ka tagidda waajib (sida miiqaatka, Muzdalifa, tuurista, habeennada Minaa) sida madhab kastaa u tiriyo.",
             "en": "Cause: leaving an obligation (such as the miqat, Muzdalifah, stoning, the nights of Mina) as each school counts them.",
-            "ar": "السبب: ترك واجب كالإحرام من الميقات والمبيت بمزدلفة ومنى والرمي، على حسب عدّ كل مذهب."
+            "ar": "السبب: ترك واجب كالإحرام من الميقات والمبيت بمزدلفة ومنى والرمي، بحسب عدّ كل مذهب لها."
           }
         },
         {
           "kind": "differences",
           "text": {
-            "so": "Liiska waajibaadka madhab kasta wuu ka duwan yahay; sidaas darteed dam-ku qofba qof ayuu ka duwanaan karaa.",
+            "so": "Madhab kastaa waajibaadka si ka duwan ayuu u tiriyaa; sidaas darteed in dam waajib yahay iyo in kale way kala duwanaan kartaa.",
             "en": "Each school lists the obligations differently, so whether a dam is due can differ.",
-            "ar": "تختلف المذاهب في عدّ الواجبات فيختلف لزوم الدم."
+            "ar": "تختلف المذاهب في عدّ الواجبات، ولذلك يختلف لزوم الدم."
           }
         }
       ],
@@ -187,7 +199,7 @@
             "src_badai"
           ],
           "note": {
-            "so": "Xanafiyada: ka tagidda waajib cudurdaar la’aan dam; cudurdaar jira wax ma laha marmar.",
+            "so": "Xanafiyada: ka tagidda waajib cudurdaar la’aan waxay keentaa dam; haddii cudurdaar jiro, marmar waxba kuma waajibaan.",
             "en": "Hanafis: leaving an obligation without excuse requires a dam; with an excuse sometimes nothing is due.",
             "ar": "الحنفية: ترك الواجب بلا عذر فيه دم، ومع العذر قد يسقط."
           }
@@ -195,12 +207,12 @@
       ],
       "warnings": [
         {
-          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
           "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
         },
         {
-          "so": "Dam ha u qorin naftaada adigoon culimo waydiin.",
+          "so": "Ha isku xukumin dam adigoon culimada weydiin.",
           "en": "Do not assign yourself a dam without asking a scholar.",
           "ar": "لا تُلزم نفسك بدم دون سؤال عالم."
         }
@@ -214,7 +226,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -222,6 +234,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -230,19 +254,19 @@
     {
       "id": "fid_hady",
       "title": {
-        "so": "Hady — الهدي",
+        "so": "Hadyi — الهدي",
         "en": "Hady — الهدي",
         "ar": "الهدي"
       },
       "summary": {
-        "so": "Hadyiga Tamattuca iyo Qiraanka waa xayawaan la gowraco shukri ahaan; Ifraadka waa ikhtiyaari.",
+        "so": "Hadyiga Tamattuca iyo Qiraanka waa xayawaan la gowraco shukri ahaan; Ifraadkana waa ikhtiyaari.",
         "en": "The hady of Tamattu’ and Qiran is an animal sacrificed in gratitude; in Ifrad it is voluntary.",
         "ar": "هدي التمتع والقران نسيكة شكر واجبة، وفي الإفراد تطوع."
       },
       "audience": "all",
       "points": [
         {
-          "so": "Qofka aan helin: saddex maalmood Xajka dhexdiisa iyo toddoba markuu ku noqdo.",
+          "so": "Qofka aan helin wuxuu soomaa saddex maalmood Xajka dhexdiisa iyo toddoba markuu laabto.",
           "en": "One who cannot find it fasts three days during Hajj and seven on returning.",
           "ar": "من لم يجد صام ثلاثة أيام في الحج وسبعة إذا رجع."
         },
@@ -264,9 +288,9 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyada: waa dam shukri, wuu ka cuni karaa. Kuwa kale: waa dam waajib; ka cunistu waa banaan inta badan.",
+            "so": "Xanafiyada: waa dam shukri, wuu ka cuni karaa. Kuwa kale: waa dam waajib; ka cunistu waa bannaan inta badan.",
             "en": "Hanafis: it is a sacrifice of gratitude and he may eat from it. Others: an obligatory sacrifice; eating from it is allowed for most.",
-            "ar": "الحنفية: دم شكر يأكل منه، وغيرهم: دم واجب ويجوز الأكل منه عند الأكثر."
+            "ar": "الحنفية: دم شكر يأكل منه؛ وغيرهم: دم واجب ويجوز الأكل منه عند الأكثر."
           }
         }
       ],
@@ -298,7 +322,7 @@
       ],
       "warnings": [
         {
-          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
           "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
         }
@@ -322,7 +346,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -330,6 +354,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -343,7 +379,7 @@
         "ar": "جزاء الصيد"
       },
       "summary": {
-        "so": "Ugaarsiga ixraamka dhexdiisa waxaa lagu bixiyaa wax la mid ah, ama qiimihiisa cunto, ama soon.",
+        "so": "Ugaarsiga ixraamka dhexdiisa waxaa lagu magdhabaa xayawaan la mid ah, ama qiimihiisa oo cunto ah, ama soon.",
         "en": "Hunting during ihram is compensated by a like animal, its value in food, or fasting.",
         "ar": "جزاء الصيد مثله من النعم أو قيمته طعامًا أو عدله صيامًا."
       },
@@ -383,7 +419,7 @@
       ],
       "warnings": [
         {
-          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
           "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
         }
@@ -403,7 +439,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -411,6 +447,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -424,7 +466,7 @@
         "ar": "كفارة الجماع"
       },
       "summary": {
-        "so": "Galmada ixraamka dhexdiisa xukun gaar ah ayay leedahay (badana ama ido), sida waqtiga ay dhacday.",
+        "so": "Galmada ixraamka dhexdiisa xukun gaar ah ayay leedahay (badana ama ido), iyadoo ku xiran waqtiga ay dhacday.",
         "en": "Intercourse during ihram has its own ruling (a badanah or a sheep), depending on when it happened.",
         "ar": "للجماع في الإحرام حكم خاص (بدنة أو شاة) بحسب وقته."
       },
@@ -464,7 +506,7 @@
       ],
       "warnings": [
         {
-          "so": "Fidyo, dam iyo hady isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
+          "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
           "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
         }
@@ -484,7 +526,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -492,6 +534,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },

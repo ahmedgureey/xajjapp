@@ -31,7 +31,7 @@
     {
       "id": "devices",
       "title": {
-        "so": "Qalabka elektaroonigga",
+        "so": "Qalabka korontada",
         "en": "Electronic devices",
         "ar": "الأجهزة الإلكترونية"
       }
@@ -56,7 +56,7 @@
         "ar": "جواز سفر ساري المفعول"
       },
       "note": {
-        "so": "Hubi muddada uu ansaxa yahay sida ay shuruudaha rasmiga ahi hadda dhigayaan.",
+        "so": "Hubi muddada uu ansax yahay sida ay shuruudaha rasmiga ahi hadda dhigayaan.",
         "en": "Check its validity against the current official requirements.",
         "ar": "تحقّق من صلاحيته وفق المتطلبات الرسمية الحالية."
       }
@@ -94,26 +94,6 @@
         "so": "Macluumaadka hoyga",
         "en": "Accommodation information",
         "ar": "معلومات السكن"
-      },
-      "note": {
-        "so": "Cinwaanka iyo lambarka taleefanka hoyga, oo qoran.",
-        "en": "The address and phone number of where you stay, written down.",
-        "ar": "عنوان السكن ورقم هاتفه مكتوبين."
-      }
-    },
-    {
-      "id": "chk_id_docs",
-      "category": "documents",
-      "kind": "practical",
-      "title": {
-        "so": "Dukumentiyada aqoonsiga",
-        "en": "Identification documents",
-        "ar": "وثائق الهوية"
-      },
-      "note": {
-        "so": "Nuqullo ka samee, kana dhig meel ka duwan asalka.",
-        "en": "Keep copies apart from the originals.",
-        "ar": "احتفظ بنسخ منفصلة عن الأصول."
       }
     },
     {
@@ -124,11 +104,6 @@
         "so": "Macluumaadka xiriirka degdegga",
         "en": "Emergency contact information",
         "ar": "معلومات الاتصال في الطوارئ"
-      },
-      "note": {
-        "so": "Qoyska, kooxdaada iyo safaaradda, oo warqad ku qoran.",
-        "en": "Family, your group and your embassy, also on paper.",
-        "ar": "الأهل ومجموعتك وسفارتك، مكتوبة على ورق أيضًا."
       }
     },
     {
@@ -136,14 +111,9 @@
       "category": "clothing",
       "kind": "ihram",
       "title": {
-        "so": "Dharka Ixraamka ee ragga",
+        "so": "Dharka ixraamka ee ragga",
         "en": "Ihram clothing for men",
         "ar": "ملابس الإحرام للرجال"
-      },
-      "note": {
-        "so": "Waxa ragga Ixraamka ku jira loo diiday waxaad ka eegtaa hagaha.",
-        "en": "See the guide for what men may not wear in Ihram.",
-        "ar": "راجع الدليل لمعرفة ما يُمنع على الرجال لبسه في الإحرام."
       }
     },
     {
@@ -154,11 +124,6 @@
         "so": "Dhar ku habboon haweenka",
         "en": "Appropriate clothing for women",
         "ar": "ملابس مناسبة للنساء"
-      },
-      "note": {
-        "so": "Hagitaanka haweenka ee Ixraamka waxaad ka eegtaa hagaha.",
-        "en": "See the guide for guidance on women in Ihram.",
-        "ar": "راجع الدليل لإرشادات المرأة في الإحرام."
       }
     },
     {
@@ -172,26 +137,6 @@
       }
     },
     {
-      "id": "chk_extra_clothing",
-      "category": "clothing",
-      "kind": "practical",
-      "title": {
-        "so": "Dhar dheeraad ah",
-        "en": "Extra clothing",
-        "ar": "ملابس إضافية"
-      }
-    },
-    {
-      "id": "chk_clothing_bag",
-      "category": "clothing",
-      "kind": "practical",
-      "title": {
-        "so": "Bac lagu kaydiyo dharka",
-        "en": "Clothing storage bag",
-        "ar": "كيس لحفظ الملابس"
-      }
-    },
-    {
       "id": "chk_medication",
       "category": "health",
       "kind": "practical",
@@ -199,11 +144,6 @@
         "so": "Daawooyinkaaga gaarka ah",
         "en": "Personal medication",
         "ar": "أدويتك الشخصية"
-      },
-      "note": {
-        "so": "Ku filan muddada safarka iyo wax yar oo dheeraad ah.",
-        "en": "Enough for the trip, with a little extra.",
-        "ar": "ما يكفي مدة السفر مع قدر إضافي."
       }
     },
     {
@@ -242,46 +182,6 @@
       }
     },
     {
-      "id": "chk_masks",
-      "category": "health",
-      "kind": "official",
-      "title": {
-        "so": "Maaskarado, marka ay habboon tahay",
-        "en": "Face masks, where appropriate",
-        "ar": "كمامات عند الحاجة"
-      },
-      "note": {
-        "so": "Raac tilmaamaha caafimaadka ee rasmiga ah ee waqtigaas.",
-        "en": "Follow the official health advice at the time.",
-        "ar": "اتبع الإرشادات الصحية الرسمية في حينه."
-      }
-    },
-    {
-      "id": "chk_first_aid",
-      "category": "health",
-      "kind": "practical",
-      "title": {
-        "so": "Agabka gargaarka degdegga ah",
-        "en": "Basic first-aid supplies",
-        "ar": "مستلزمات الإسعافات الأولية"
-      }
-    },
-    {
-      "id": "chk_unscented",
-      "category": "health",
-      "kind": "ihram",
-      "title": {
-        "so": "Alaab aan carfi lahayn oo Ixraamka loogu talagalay",
-        "en": "Fragrance-free products for use in Ihram",
-        "ar": "منتجات خالية من العطر لفترة الإحرام"
-      },
-      "note": {
-        "so": "Waxa Ixraamka ku jira laga fogaado waxaad ka eegtaa hagaha.",
-        "en": "See the guide for what to avoid in Ihram.",
-        "ar": "راجع الدليل لمعرفة ما يُجتنب في الإحرام."
-      }
-    },
-    {
       "id": "chk_phone",
       "category": "devices",
       "kind": "practical",
@@ -312,41 +212,6 @@
       }
     },
     {
-      "id": "chk_adapter",
-      "category": "devices",
-      "kind": "practical",
-      "title": {
-        "so": "Isku-xire korontada safarka",
-        "en": "Travel adapter",
-        "ar": "محوّل كهربائي للسفر"
-      }
-    },
-    {
-      "id": "chk_dua_collection",
-      "category": "essentials",
-      "kind": "practical",
-      "title": {
-        "so": "Ururintaada ducooyinka",
-        "en": "Personal dua collection",
-        "ar": "مجموعتك من الأدعية"
-      }
-    },
-    {
-      "id": "chk_offline_guide",
-      "category": "essentials",
-      "kind": "practical",
-      "title": {
-        "so": "Hagaha Xajka iyo Cumrada oo internet la'aan shaqeeya",
-        "en": "Offline Hajj and Umrah guide",
-        "ar": "دليل الحج والعمرة دون اتصال"
-      },
-      "note": {
-        "so": "App-kan wuxuu shaqeeyaa internet la'aan.",
-        "en": "This app works without internet.",
-        "ar": "هذا التطبيق يعمل دون إنترنت."
-      }
-    },
-    {
       "id": "chk_water_bottle",
       "category": "essentials",
       "kind": "practical",
@@ -354,16 +219,6 @@
         "so": "Dhalo biyo",
         "en": "Water bottle",
         "ar": "قارورة ماء"
-      }
-    },
-    {
-      "id": "chk_small_bag",
-      "category": "essentials",
-      "kind": "practical",
-      "title": {
-        "so": "Boorso yar oo safar",
-        "en": "Small travel bag",
-        "ar": "حقيبة سفر صغيرة"
       }
     },
     {

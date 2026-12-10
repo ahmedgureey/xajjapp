@@ -44,7 +44,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Dawaafku waa la sugaa ilaa daahirnimo.",
+            "so": "Dawaafka waa la sugaa ilaa daahirnimo.",
             "en": "Tawaf waits until purity.",
             "ar": "يؤخَّر الطواف إلى الطهر."
           }
@@ -52,7 +52,7 @@
       ],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -78,7 +78,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -86,6 +86,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -99,7 +105,7 @@
         "ar": "النفاس"
       },
       "summary": {
-        "so": "Xukunkeedu waa xukunka xaydka.",
+        "so": "Xukunkiisu waa xukunka xaydka.",
         "en": "Its ruling is that of menstruation.",
         "ar": "حكمه حكم الحيض."
       },
@@ -133,7 +139,7 @@
       ],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -156,7 +162,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -164,6 +170,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -177,24 +189,24 @@
         "ar": "المرض والضعف البدني"
       },
       "summary": {
-        "so": "Diintu waa fudeyd; cibaado kasta inta aad kartid gud.",
+        "so": "Diintu waa fudud; cibaado kasta inta aad kartid gud.",
         "en": "The religion is ease; perform each rite as far as you are able.",
         "ar": "الدين يسر، فأدِّ كل منسك بقدر استطاعتك."
       },
       "audience": "all",
       "points": [
         {
-          "so": "Dawaafka iyo saciga waxaad ku gudan kartaa kursi ama gaari.",
+          "so": "Dawaafka iyo sacyiga waxaad ku gudan kartaa kursi ama gaari.",
           "en": "Tawaf and sa’i may be performed in a wheelchair or cart.",
-          "ar": "يجوز الطواف والسعي على كرسي أو عربة."
+          "ar": "يجوز الطواف والسعي على كرسي متحرك أو عربة."
         },
         {
           "so": "Haddii aad ka cabsato inaad dhammaystiri weydo, ixraamka shardi ku xidh.",
           "en": "If you fear you cannot complete, make a condition in your ihram.",
-          "ar": "إن خشيت ألا تتم فاشترط في إحرامك."
+          "ar": "إن خشيت ألا تُتمّ نسكك فاشترط عند إحرامك."
         },
         {
-          "so": "Daawada lagama maarmaanka ah qaado; daruurada mamnuucaadka fidyo ayay leedahay.",
+          "so": "Daawada lagama maarmaanka ah qaado; mamnuuc daruuro awgeed la jebiyo fidyo ayuu leeyahay.",
           "en": "Take necessary medicine; a prohibition breached by necessity carries a fidya.",
           "ar": "خذ الدواء اللازم، وما فُعل من المحظورات للضرورة ففيه الفدية."
         }
@@ -224,7 +236,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Shardiga ixraamka waa la sharciyeeyay qofka cabsi qaba.",
+            "so": "Shardiga ixraamka waa la sharciyeeyay qofka ka cabsi qaba caqabad.",
             "en": "Making a condition in ihram is legislated for one who fears an obstacle.",
             "ar": "الاشتراط مشروع لمن خاف عائقًا."
           }
@@ -232,7 +244,7 @@
       ],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -268,7 +280,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -276,6 +288,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -296,7 +320,7 @@
       "audience": "all",
       "points": [
         {
-          "so": "Qofka aan gebi ahaanba Xajka gudan karin, qof kale ayaa uga dhigi kara.",
+          "so": "Qofka aan gebi ahaanba Xajka gudan karin, qof kale ayaa u gudan kara.",
           "en": "One permanently unable to perform Hajj may have someone perform it on his behalf.",
           "ar": "من عجز عن الحج عجزًا دائمًا جاز أن يُحج عنه."
         }
@@ -336,7 +360,7 @@
       ],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -359,7 +383,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -367,6 +391,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -387,7 +417,7 @@
       "audience": "all",
       "points": [
         {
-          "so": "Caawimaad (gacan-qabad, kursi, qof ku hoggaamiya) waa banaan.",
+          "so": "Caawimaad (gacan-qabad, kursi, qof ku hoggaamiya) waa bannaan.",
           "en": "Assistance (a helper, wheelchair, a guide) is allowed.",
           "ar": "الاستعانة بمرافق أو كرسي أو دليل جائزة."
         }
@@ -396,7 +426,7 @@
       "positions": [],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -426,7 +456,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -434,6 +464,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -442,28 +478,28 @@
     {
       "id": "sc_wheelchair",
       "title": {
-        "so": "Isticmaalayaasha kursiga curyaannimada",
+        "so": "Dadka kursiga curyaanka isticmaala",
         "en": "Wheelchair users",
         "ar": "مستخدمو الكراسي المتحركة"
       },
       "summary": {
-        "so": "Dawaafka iyo saciga kursi lagu sameeyo waa ansax.",
+        "so": "Dawaafka iyo sacyiga kursi lagu sameeyo waa ansax.",
         "en": "Tawaf and sa’i performed in a wheelchair are valid.",
         "ar": "الطواف والسعي على الكرسي صحيحان."
       },
       "audience": "all",
       "points": [
         {
-          "so": "Isticmaal waddooyinka kursiyada loogu talagalay; tirinta wareegyada sidii caadiga ahayd u samee.",
+          "so": "Isticmaal waddooyinka kursiyada loogu talagalay; wareegyada sidii caadiga ahayd u tiri.",
           "en": "Use the wheelchair routes; count the rounds as usual.",
-          "ar": "استعمل مسارات الكراسي، وعدّ الأشواط كالمعتاد."
+          "ar": "استعمل مسارات الكراسي المتحركة، وعُدّ الأشواط كالمعتاد."
         }
       ],
       "details": [
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyada iyo Maalikiyada: socodku waa waajib qofka kara; kursi daruuro la’aan dam. Qofka cudurdaar qaba dam ma leh.",
+            "so": "Xanafiyada iyo Maalikiyada: socodku waa waajib qofka kara; kursi daruuro la’aan: dam. Qofka cudurdaar qaba dam ma leh.",
             "en": "Hanafis and Malikis: walking is obligatory for one who can; a wheelchair without need requires a dam. One with an excuse owes nothing.",
             "ar": "الحنفية والمالكية: المشي واجب على القادر، والركوب بلا عذر فيه دم، ولا شيء على المعذور."
           }
@@ -488,7 +524,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Raacidda cudurdaar awgeed waa banaan, dawaafkuna waa ansax.",
+            "so": "Raacidda cudurdaar awgeed waa bannaan, dawaafkuna waa ansax.",
             "en": "Riding with an excuse is allowed and the tawaf is valid.",
             "ar": "الركوب لعذر جائز والطواف صحيح."
           }
@@ -519,7 +555,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -527,6 +563,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -535,7 +583,7 @@
     {
       "id": "sc_forgot_ritual",
       "title": {
-        "so": "Illowga cibaado",
+        "so": "Cibaado la illoobay",
         "en": "Forgetting a ritual",
         "ar": "نسيان منسك"
       },
@@ -557,7 +605,7 @@
           "ar": "الواجب المنسي الذي فات وقته: فيه دم عند الجمهور."
         },
         {
-          "so": "Kala horreynta cibaadooyinka maalinta 10aad oo aan la ogeyn: “dhib ma leh”.",
+          "so": "Kala horreynta cibaadooyinka maalinta 10aad oo la beddelo iyadoo aan la ogeyn: “dhib ma leh”.",
           "en": "The order of the 10th-day rites, changed unknowingly: “no harm”.",
           "ar": "تقديم أعمال يوم النحر أو تأخيرها جهلًا: لا حرج."
         }
@@ -566,7 +614,7 @@
       "positions": [],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -593,7 +641,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -601,6 +649,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -621,17 +675,17 @@
       "audience": "all",
       "points": [
         {
-          "so": "Rukun: cibaadadu kuma dhammaystirna ilaa la sameeyo.",
+          "so": "Rukun: cibaadadu ma dhammaystirmayso ilaa la sameeyo.",
           "en": "A pillar: the rite is not complete until it is performed.",
           "ar": "الركن: لا يتم النسك إلا به."
         },
         {
-          "so": "Waajib: dam ayaa lagu bixiyaa (inta badan).",
+          "so": "Waajib: dam ayaa loo bixiyaa (inta badan).",
           "en": "An obligation: made up with a dam (majority).",
           "ar": "الواجب: يُجبر بدم عند الجمهور."
         },
         {
-          "so": "Sunno: wax ma laha, laakiin ajarka ayaa dhaafay.",
+          "so": "Sunno: waxba lagama rabo, laakiin ajarkeeda ayaa ku dhaafay.",
           "en": "A sunnah: nothing is due, though its reward is missed.",
           "ar": "السنة: لا شيء فيها وإن فات أجرها."
         }
@@ -640,7 +694,7 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Liiska rukunada iyo waajibaadka madhab kasta wuu ka duwan yahay; eeg xukunka tallaabo kasta.",
+            "so": "Madhab kastaa liiska rukunnada iyo waajibaadka si ka duwan ayuu u dhigaa; eeg xukunka tallaabo kasta.",
             "en": "Each school lists the pillars and obligations differently; see the ruling of each step.",
             "ar": "تختلف المذاهب في عدّ الأركان والواجبات، فانظر حكم كل خطوة."
           }
@@ -649,7 +703,7 @@
       "positions": [],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -663,7 +717,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -671,6 +725,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -750,7 +810,7 @@
     {
       "id": "sc_doubt_sai",
       "title": {
-        "so": "Shakiga tirada socodka saciga",
+        "so": "Shakiga tirada socodka sacyiga",
         "en": "Doubting the number of sa’i passages",
         "ar": "الشك في عدد أشواط السعي"
       },
@@ -762,7 +822,7 @@
       "audience": "all",
       "points": [
         {
-          "so": "Haddii aad Safa joogto oo tirada ka shakido, xasuuso: tirada kisiga ahi Marwa ayay ku dhammaadaan.",
+          "so": "Haddii aad Safa joogto oo tirada ka shakido, xasuuso: socodyada tirada kisiga ah Marwa ayay ku dhammaadaan.",
           "en": "If you are at Safa and unsure, remember: odd passages end at Marwah.",
           "ar": "إن كنت عند الصفا وشككت فتذكّر أن الأشواط الفردية تنتهي بالمروة."
         }
@@ -793,7 +853,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -801,6 +861,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -835,9 +901,9 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyada: dam-ku wuu dhacaa haddii uu ku noqdo ka hor intuusan cibaado bilaabin. Maalikiyada: dam-ku ma dhaco haddii uu ixraamay kadib ku noqdo.",
+            "so": "Xanafiyada: haddii uu ku noqdo ka hor intuusan cibaado bilaabin, dam-ku waa ka dhacayaa. Maalikiyada: haddii uu ixraamay kadib ku noqdo, dam-ku kama dhacayo.",
             "en": "Hanafis: the dam lapses if he returns before starting a rite. Malikis: it does not lapse if he returns after entering ihram.",
-            "ar": "الحنفية: يسقط الدم إن عاد قبل الشروع في نسك، والمالكية: لا يسقط إن عاد بعد الإحرام."
+            "ar": "الحنفية: يسقط الدم إن عاد قبل الشروع في نسك؛ والمالكية: لا يسقط إن عاد بعد الإحرام."
           }
         }
       ],
@@ -868,7 +934,7 @@
       ],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -892,7 +958,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -900,6 +966,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -908,19 +986,19 @@
     {
       "id": "sc_interrupted",
       "title": {
-        "so": "Dawaaf ama saci la jaray",
+        "so": "Dawaaf ama sacyi la kala gooyay",
         "en": "Interrupted tawaf or sa’i",
         "ar": "قطع الطواف أو السعي"
       },
       "summary": {
-        "so": "Salaad fard ah ama nasasho gaaban kadib, meeshii aad joogtay ka sii wad (inta badan).",
+        "so": "Salaad fard ah ama nasasho gaaban kadib, meeshii aad ka joogsatay ka sii wad (inta badan).",
         "en": "After an obligatory prayer or a short rest, continue from where you stopped (majority).",
-        "ar": "بعد الصلاة المكتوبة أو استراحة قصيرة أكمل من حيث توقفت عند الجمهور."
+        "ar": "بعد الصلاة المكتوبة أو استراحة قصيرة، أكمل من حيث توقفت (عند الجمهور)."
       },
       "audience": "all",
       "points": [
         {
-          "so": "Haddii wuduu’gu ka jabo dawaafka, wuduu’ qaado.",
+          "so": "Haddii wuduu’gu kaa jabo inta aad dawaafka ku jirto, wuduu’ qaado.",
           "en": "If your wudu breaks during tawaf, renew it.",
           "ar": "إن انتقض وضوؤك في الطواف فتوضأ."
         }
@@ -931,14 +1009,14 @@
           "text": {
             "so": "Is-xigxiga dawaafka: Maalikiyada iyo Xanbaliyada waa shardi (kala go’ dheer: dib u bilow); Xanafiyada iyo Shaaficiyada waa sunno. Wuduu’ jabay: Shaaficiyada way sii wadaan; Xanbaliyada dib bay u bilaabaan.",
             "en": "Continuity of tawaf: a condition for Malikis and Hanbalis (a long break means starting again); a sunnah for Hanafis and Shafi’is. Broken wudu: Shafi’is continue; Hanbalis start again.",
-            "ar": "الموالاة في الطواف شرط عند المالكية والحنابلة فيستأنف إن طال الفصل، وسنة عند الحنفية والشافعية. وعند انتقاض الوضوء يبني الشافعية ويستأنف الحنابلة."
+            "ar": "الموالاة في الطواف شرط عند المالكية والحنابلة، فيستأنف إن طال الفصل، وسنة عند الحنفية والشافعية. وعند انتقاض الوضوء يبني الشافعية، ويستأنف الحنابلة."
           }
         }
       ],
       "positions": [],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -967,7 +1045,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -975,6 +1053,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -988,14 +1078,14 @@
         "ar": "فوات الوقوف بعرفة"
       },
       "summary": {
-        "so": "Qofka aan Carafo gaarin ka hor waaberiga 10aad, Xajkii wuu ka dhaafay.",
+        "so": "Qofka aan Carafaad gaarin ka hor waaberiga 10aad, Xajkii wuu ka dhaafay.",
         "en": "One who does not reach Arafah before dawn on the 10th has missed the Hajj.",
         "ar": "من لم يدرك عرفة قبل فجر يوم النحر فاته الحج."
       },
       "audience": "all",
       "points": [
         {
-          "so": "Inta badan: Cumro ayuu ixraamka kaga baxaa, sannad kale ayuu Xajka soo gutaa, hady ayuu bixiyaa.",
+          "so": "Inta badan: Cumro ayuu ixraamka kaga baxaa, sannad kale ayuu Xajka soo gutaa, hadyi ayuu bixiyaa.",
           "en": "The majority: he leaves ihram by an Umrah, makes up the Hajj in a later year and offers a hady.",
           "ar": "الجمهور: يتحلل بعمرة ويقضي الحج من قابل ويهدي."
         }
@@ -1029,7 +1119,7 @@
       ],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -1048,7 +1138,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1056,6 +1146,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -1079,9 +1175,9 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Joogitaanka Muzdalifa: Shaaficiyada iyo Xanbaliyada waa waajib ilaa habeen bar kadib; Maalikiyada degitaan qadar gaaban; Xanafiyada waa waajib joogitaanka waaberiga kadib. Qofka xoogga leh ee cudurdaar la’aan ka taga: dam.",
+            "so": "Joogitaanka Muzdalifa: Shaaficiyada iyo Xanbaliyada waa waajib ilaa habeen bar kadib; Maalikiyada degitaan qadar gaaban; Xanafiyada waajibku waa joogitaanka waaberiga kadib. Qofka xoogga leh ee cudurdaar la’aan ka taga: dam.",
             "en": "Staying at Muzdalifah: obligatory until after midnight for Shafi’is and Hanbalis; a brief halt for Malikis; for Hanafis the obligation is standing after dawn. A strong person leaving without excuse: a dam.",
-            "ar": "المبيت بمزدلفة واجب إلى ما بعد نصف الليل عند الشافعية والحنابلة، ويكفي النزول قدر حط الرحال عند المالكية، والواجب عند الحنفية الوقوف بعد الفجر، ومن دفع بلا عذر من الأقوياء فعليه دم."
+            "ar": "المبيت بمزدلفة واجب إلى ما بعد نصف الليل عند الشافعية والحنابلة؛ ويكفي النزول قدر حط الرحال عند المالكية؛ والواجب عند الحنفية الوقوف بعد الفجر. ومن دفع بلا عذر من الأقوياء فعليه دم."
           }
         }
       ],
@@ -1105,7 +1201,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Daciifka iyo kuwa la socda waa u banaan tahay ka-dhaqaaqidda hore.",
+            "so": "Ka-dhaqaaqidda hore waa u bannaan tahay daciifka iyo kuwa la socda.",
             "en": "Early departure is allowed for the weak and those with them.",
             "ar": "يجوز الدفع المبكر للضعفة ومن معهم."
           }
@@ -1128,7 +1224,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1136,6 +1232,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -1149,14 +1257,14 @@
         "ar": "العجز عن الرمي بنفسه"
       },
       "summary": {
-        "so": "Qofka aan tuurista iskiis u samayn karin (cudur, waayeel, caruur) qof kale ayaa u tuuri kara.",
+        "so": "Qofka aan tuurista iskiis u samayn karin (cudur, waayeel, carruur) qof kale ayaa u tuuri kara.",
         "en": "One unable to stone personally (illness, old age, children) may have someone stone on his behalf.",
         "ar": "من عجز عن الرمي بنفسه لمرض أو كبر أو صغر جاز أن يُرمى عنه."
       },
       "audience": "all",
       "points": [
         {
-          "so": "Ku-xigeenku jamrad kasta marka hore isagaa iskiis u tuura, kadib qofka kale.",
+          "so": "Ku-xigeenku jamrad kasta marka hore isagaa iskiis u tuura, kadibna qofka kale ayuu u tuuraa.",
           "en": "At each jamrah the deputy first stones for himself, then for the other person.",
           "ar": "يرمي النائب عن نفسه أولًا عند كل جمرة ثم عن غيره."
         },
@@ -1179,7 +1287,7 @@
       "positions": [],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -1209,7 +1317,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1217,6 +1325,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -1230,7 +1344,7 @@
         "ar": "العجز عن إتمام الحج أو العمرة"
       },
       "summary": {
-        "so": "Qofka laga celiyo (ixsaar) wuxuu gowracaa hady, madaxa xiiraa, ixraamkana ka baxaa.",
+        "so": "Qofka laga celiyo (ixsaar) wuxuu gowracaa hadyi, madaxa xiiraa, ixraamkana ka baxaa.",
         "en": "One who is prevented (ihsar) slaughters a hady, shaves and leaves ihram.",
         "ar": "المحصر يذبح هديًا ويحلق ويتحلل."
       },
@@ -1239,19 +1353,19 @@
         {
           "so": "Xajka waajibka ah ee aan horey loo gudan waa la soo gutaa.",
           "en": "An obligatory Hajj not yet performed is made up later.",
-          "ar": "يُقضى الحج الواجب إن لم يكن أُدي."
+          "ar": "يُقضى الحج الواجب لاحقًا إن لم يكن قد أُدّي."
         },
         {
           "so": "Qofkii shardi ku xiray ixraamkiisa wuu ka bixi karaa (Shaaficiyada iyo Xanbaliyada).",
           "en": "One who made a condition may leave ihram (Shafi’is and Hanbalis).",
-          "ar": "من اشترط تحلل (عند الشافعية والحنابلة)."
+          "ar": "من اشترط في إحرامه جاز له التحلل (عند الشافعية والحنابلة)."
         }
       ],
       "details": [
         {
           "kind": "differences",
           "text": {
-            "so": "Ixsaarka: Xanafiyada cadow iyo cudurba; Maalikiyada iyo Shaaficiyada cadow (cudur shardi la’aan maaha); Xanbaliyada riwaayad cudurka ku darta.",
+            "so": "Ixsaarka: Xanafiyada cadow iyo cudurba; Maalikiyada iyo Shaaficiyada cadow (cudur ma aha, haddii shardi la xiray mooyee); Xanbaliyada riwaayad cudurka ku darta.",
             "en": "Ihsar: for Hanafis enemy or illness; for Malikis and Shafi’is an enemy (illness only with a condition); a Hanbali narration includes illness.",
             "ar": "الإحصار: بالعدو والمرض عند الحنفية، وبالعدو عند المالكية والشافعية ولا يكون بالمرض إلا مع الاشتراط، وفي رواية عن أحمد يكون بالمرض."
           }
@@ -1277,7 +1391,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Laga celiyo: hady ayaa waajib ah si looga baxo ixraamka.",
+            "so": "Qofka laga celiyo: hadyi ayaa ku waajib ah si uu uga baxo ixraamka.",
             "en": "The prevented pilgrim must offer a hady to leave ihram.",
             "ar": "يجب على المحصر الهدي للتحلل."
           }
@@ -1285,7 +1399,7 @@
       ],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -1301,7 +1415,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1309,6 +1423,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -1329,7 +1455,7 @@
       "audience": "all",
       "points": [
         {
-          "so": "Daaweynta lagama maarmaanka ah waa banaan xitaa haddii ay mamnuuc ixraam jebiso; fidyo ayaa waajib ah.",
+          "so": "Daaweynta lagama maarmaanka ah waa bannaan xitaa haddii ay mamnuuc ixraam jebiso; fidyo ayaa waajib ah.",
           "en": "Necessary treatment is allowed even if it breaches an ihram prohibition; a fidya is due.",
           "ar": "العلاج الضروري جائز ولو ارتُكب فيه محظور، وتجب الفدية."
         },
@@ -1343,7 +1469,7 @@
       "positions": [],
       "warnings": [
         {
-          "so": "Xaaladdan waxay ku xiran tahay faahfaahinta qofka; culimo khaas ah oo Xajka yaqaan waydii.",
+          "so": "Arrintani waxay ku xiran tahay faahfaahinta xaaladdaada; culimo Xajka aqoon u leh weydii.",
           "en": "This depends on the details of your case; ask a qualified scholar of Hajj.",
           "ar": "هذه المسألة تتوقف على تفاصيل حالك، فاسأل عالمًا متخصصًا بالمناسك."
         }
@@ -1359,7 +1485,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1367,6 +1493,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },

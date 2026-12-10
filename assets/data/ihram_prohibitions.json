@@ -12,16 +12,16 @@
         "ar": "إزالة الشعر"
       },
       "summary": {
-        "so": "Qofka ixraamsan timaha madaxa iyo jirka ma jaro, ma xiiro, kamana siiyo.",
+        "so": "Qofka ixraamsan timaha madaxa iyo jirka ma jaro, ma xiiro, kamana saaro.",
         "en": "The muhrim does not cut, shave or remove hair from the head or body.",
         "ar": "لا يأخذ المحرم من شعر رأسه ولا بدنه."
       },
       "audience": "all",
       "points": [
         {
-          "so": "Timo si lama filaan ah u dhaca (sida marka la maydho) wax kuma laha.",
+          "so": "Timo si aan ula kac ahayn u dhaca (sida marka la maydhanayo) waxba kuma laha.",
           "en": "Hair that falls without intent (as when washing) carries nothing.",
-          "ar": "ما سقط من الشعر بلا قصد كعند الغسل لا شيء فيه."
+          "ar": "ما سقط من الشعر بلا قصد، كالذي يسقط عند الغسل، فلا شيء فيه."
         }
       ],
       "details": [
@@ -52,7 +52,7 @@
         {
           "kind": "deliberate",
           "text": {
-            "so": "Ula kac la’aan daruuro: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
+            "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
             "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
           }
@@ -76,9 +76,9 @@
         {
           "kind": "necessity",
           "text": {
-            "so": "Daruuro (cudur, kulayl ama qabow daran): waa banaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
+            "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم وتجب فدية التخيير."
+            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
           }
         },
         {
@@ -110,7 +110,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Jaridda timaha ixraamka dhexdiisa waa xaaraan.",
+            "so": "Ka saaridda timaha ixraamka dhexdiisa waa xaaraan.",
             "en": "Removing hair during ihram is prohibited.",
             "ar": "إزالة الشعر في الإحرام حرام."
           }
@@ -133,7 +133,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -141,6 +141,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -186,7 +198,7 @@
         {
           "kind": "consequence",
           "text": {
-            "so": "Culimadu waxay ku qiyaaseen timaha; fidyada doorashada.",
+            "so": "Culimadu waxay ku qiyaaseen timaha: fidyada doorashada.",
             "en": "Scholars treat it by analogy with hair: the fidya of choice.",
             "ar": "قاسه العلماء على الشعر ففيه فدية التخيير."
           }
@@ -194,7 +206,7 @@
         {
           "kind": "deliberate",
           "text": {
-            "so": "Ula kac la’aan daruuro: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
+            "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
             "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
           }
@@ -218,9 +230,9 @@
         {
           "kind": "necessity",
           "text": {
-            "so": "Daruuro (cudur, kulayl ama qabow daran): waa banaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
+            "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم وتجب فدية التخيير."
+            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
           }
         },
         {
@@ -228,7 +240,7 @@
           "text": {
             "so": "Xanafiyada: ciddiyaha gacan ama cag oo dhan dam; wixii ka yar sadaqo. Kuwa kale: saddex cidi ama ka badan fidyo.",
             "en": "Hanafis: all the nails of one hand or foot require a dam, fewer a charity. Others: three nails or more require the fidya.",
-            "ar": "الحنفية: أظفار يد أو رجل كاملة فيها دم وما دونها صدقة، وغيرهم: ثلاثة أظفار فأكثر فيها الفدية."
+            "ar": "الحنفية: أظفار يد أو رجل كاملة فيها دم، وما دونها صدقة؛ وغيرهم: ثلاثة أظفار فأكثر فيها الفدية."
           }
         }
       ],
@@ -273,7 +285,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -281,6 +293,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -334,7 +358,7 @@
         {
           "kind": "deliberate",
           "text": {
-            "so": "Ula kac la’aan daruuro: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
+            "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
             "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
           }
@@ -342,25 +366,25 @@
         {
           "kind": "forgetful",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "ignorance",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "necessity",
           "text": {
-            "so": "Daruuro (cudur, kulayl ama qabow daran): waa banaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
+            "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم وتجب فدية التخيير."
+            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
           }
         },
         {
@@ -368,7 +392,7 @@
           "text": {
             "so": "Xanafiyada: xubin dhan oo la mariyay dam, wixii ka yar sadaqo.",
             "en": "Hanafis: perfuming a whole limb requires a dam, less a charity.",
-            "ar": "الحنفية: تطييب عضو كامل فيه دم وما دونه صدقة."
+            "ar": "الحنفية: تطييب عضو كامل فيه دم، وما دونه صدقة."
           }
         }
       ],
@@ -416,7 +440,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -424,6 +448,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -455,7 +491,7 @@
         {
           "kind": "exceptions",
           "text": {
-            "so": "Qofka aan izaar helin surwaal; qofka aan kabo helin khuf.",
+            "so": "Qofka aan izaar helin wuxuu xiran karaa surwaal; qofka aan kabo helin, khuf.",
             "en": "Trousers for one with no izar; leather socks for one with no sandals.",
             "ar": "السراويل لمن لم يجد إزارًا، والخفان لمن لم يجد نعلين."
           }
@@ -471,7 +507,7 @@
         {
           "kind": "deliberate",
           "text": {
-            "so": "Ula kac la’aan daruuro: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
+            "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
             "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
           }
@@ -479,33 +515,33 @@
         {
           "kind": "forgetful",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "ignorance",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "necessity",
           "text": {
-            "so": "Daruuro (cudur, kulayl ama qabow daran): waa banaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
+            "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم وتجب فدية التخيير."
+            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
           }
         },
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyada: maalin dhan ama habeen dhan dam, wixii ka yar sadaqo. Maalikiyada: marka laga faa’iideysto ama muddo dheer.",
+            "so": "Xanafiyada: maalin dhan ama habeen dhan dam, wixii ka yar sadaqo. Maalikiyada: marka laga faa’iideysto ama muddo dheer la xirto.",
             "en": "Hanafis: a full day or night requires a dam, less a charity. Malikis: when benefit is gained or it lasts long.",
-            "ar": "الحنفية: يوم كامل أو ليلة فيه دم وما دونه صدقة، والمالكية: إذا انتفع به أو طال."
+            "ar": "الحنفية: يوم كامل أو ليلة فيه دم، وما دونه صدقة؛ والمالكية: إذا انتفع به أو طال."
           }
         }
       ],
@@ -555,7 +591,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -563,6 +599,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -610,7 +658,7 @@
         {
           "kind": "deliberate",
           "text": {
-            "so": "Ula kac la’aan daruuro: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
+            "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
             "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
           }
@@ -618,25 +666,25 @@
         {
           "kind": "forgetful",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "ignorance",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "necessity",
           "text": {
-            "so": "Daruuro (cudur, kulayl ama qabow daran): waa banaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
+            "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم وتجب فدية التخيير."
+            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
           }
         },
         {
@@ -691,7 +739,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -699,6 +747,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -712,7 +772,7 @@
         "ar": "النقاب والقفازان للمرأة"
       },
       "summary": {
-        "so": "Haweeneyda ixraamsan ma xirato niqaab iyo galoofis.",
+        "so": "Haweeneyda ixraamsan ma xirato niqaab ama galoofis.",
         "en": "A woman in ihram does not wear a niqab or gloves.",
         "ar": "لا تنتقب المحرمة ولا تلبس القفازين."
       },
@@ -732,7 +792,7 @@
           "text": {
             "so": "Maro madaxa ka soo dhacda oo wejiga daboosha marka rag shisheeye joogaan.",
             "en": "A cloth let down from the head over the face in front of unrelated men.",
-            "ar": "السدل من فوق الرأس على الوجه عند الأجانب."
+            "ar": "سدل الثوب من فوق الرأس على الوجه بحضرة الرجال الأجانب."
           }
         },
         {
@@ -746,7 +806,7 @@
         {
           "kind": "deliberate",
           "text": {
-            "so": "Ula kac la’aan daruuro: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
+            "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
             "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
           }
@@ -754,31 +814,31 @@
         {
           "kind": "forgetful",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "ignorance",
           "text": {
-            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa illow.",
+            "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل ويجب النزع فورًا، وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
           }
         },
         {
           "kind": "necessity",
           "text": {
-            "so": "Daruuro (cudur, kulayl ama qabow daran): waa banaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
+            "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم وتجب فدية التخيير."
+            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
           }
         },
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyada: galoofisyadu waa banaan. Xanafiyada: wejiga oo maalin dhan la daboolo dam.",
+            "so": "Xanafiyada: galoofisyadu waa bannaan. Xanafiyada: wejiga oo maalin dhan la daboolo waxay keentaa dam.",
             "en": "Hanafis: gloves are permitted. Hanafis: covering the face a full day requires a dam.",
             "ar": "الحنفية: يجوز القفازان، وتغطية الوجه يومًا كاملًا فيها دم."
           }
@@ -839,7 +899,7 @@
             "src_badai"
           ],
           "note": {
-            "so": "Galoofisyadu waa banaan.",
+            "so": "Galoofisyadu waa bannaan.",
             "en": "Gloves are permitted.",
             "ar": "القفازان جائزان."
           }
@@ -864,7 +924,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -872,6 +932,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -943,7 +1015,7 @@
         {
           "kind": "necessity",
           "text": {
-            "so": "Xayawaan weeraray oo la dilay is-difaac: jazaa’ ma leh (inta badan). Gaajo daran awgeed ugaar la cunay: waa banaan, laakiin jazaa’ ayaa waajib ah.",
+            "so": "Xayawaan weeraray oo la dilay is-difaac: jazaa’ ma leh (inta badan). Gaajo daran awgeed ugaar la cunay: waa bannaan, laakiin jazaa’ ayaa waajib ah.",
             "en": "An animal killed in self-defence when it attacks: no compensation (majority). Game eaten out of severe hunger: allowed, but compensation is due.",
             "ar": "ما قتله دفعًا لصياله فلا جزاء فيه عند الجمهور، وما أكله لمخمصة جاز وعليه الجزاء."
           }
@@ -951,9 +1023,9 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Inta badan: jazaa’gu waa waajib xitaa qalad. Riwaayad Xanbali ah iyo culimo qaar: ula kac oo kaliya, sida aayadda ku xusan.",
+            "so": "Inta badan: jazaa’gu waa waajib xitaa haddii ay qalad tahay. Riwaayad Xanbali ah iyo culimo qaar: ula kac oo kaliya, sida aayadda ku xusan.",
             "en": "The majority: compensation is due even by mistake. One Hanbali narration and some scholars: only when deliberate, as the verse states.",
-            "ar": "الجمهور: يجب الجزاء ولو خطأ، وفي رواية عن أحمد وقول لبعض العلماء: لا يجب إلا في العمد كما في الآية."
+            "ar": "الجمهور: يجب الجزاء ولو خطأً؛ وفي رواية عن أحمد وقول لبعض العلماء: لا يجب إلا في العمد كما في الآية."
           }
         }
       ],
@@ -1001,7 +1073,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1009,6 +1081,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -1017,7 +1101,7 @@
     {
       "id": "proh_marriage",
       "title": {
-        "so": "Aqoonka guurka",
+        "so": "Caqdiga guurka",
         "en": "Marriage contracts",
         "ar": "عقد النكاح"
       },
@@ -1040,7 +1124,7 @@
         {
           "kind": "exceptions",
           "text": {
-            "so": "Celinta xaaska furriin la noqon karo (rajcada): inta badan waa banaan.",
+            "so": "Celinta xaaska furriin la noqon karo (rajcada): inta badan culimada waa bannaan.",
             "en": "Taking back a wife after a revocable divorce (raj’ah): permitted by the majority.",
             "ar": "الرجعة جائزة عند الجمهور."
           }
@@ -1048,7 +1132,7 @@
         {
           "kind": "deliberate",
           "text": {
-            "so": "Ula kac: waa dembi; aqoonku inta badan ma ansaxo; fidyo ma leh.",
+            "so": "Ula kac: waa dembi; inta badan culimada caqdigu ma ansaxo; fidyo ma leh.",
             "en": "Deliberately: a sin; for the majority the contract is void; no fidya.",
             "ar": "عمدًا: إثم، والعقد باطل عند الجمهور، ولا فدية."
           }
@@ -1056,7 +1140,7 @@
         {
           "kind": "forgetful",
           "text": {
-            "so": "Illow: dembi ma leh, laakiin aqoonku inta badan weli ma ansaxo.",
+            "so": "Illow: dembi ma leh, laakiin inta badan culimada caqdigu weli ma ansaxo.",
             "en": "Forgetfully: no sin, but for the majority the contract is still void.",
             "ar": "نسيانًا: لا إثم، والعقد باطل عند الجمهور."
           }
@@ -1064,7 +1148,7 @@
         {
           "kind": "ignorance",
           "text": {
-            "so": "Jahli: dembi ma leh, laakiin aqoonku inta badan weli ma ansaxo.",
+            "so": "Jahli: dembi ma leh, laakiin inta badan culimada caqdigu weli ma ansaxo.",
             "en": "Out of ignorance: no sin, but for the majority the contract is still void.",
             "ar": "جهلًا: لا إثم، والعقد باطل عند الجمهور."
           }
@@ -1072,7 +1156,7 @@
         {
           "kind": "necessity",
           "text": {
-            "so": "Culimadu daruuro u banneysa ma sheegin; aqoonka waa la dib u dhigi karaa ilaa ixraamka laga baxo.",
+            "so": "Culimadu daruuro u banneysa ma sheegin; caqdiga waa la dib u dhigi karaa ilaa ixraamka laga baxo.",
             "en": "Scholars mention no necessity that permits it; the contract can wait until ihram ends.",
             "ar": "لم يذكر العلماء ضرورة تبيحه، ويمكن تأخير العقد إلى ما بعد التحلل."
           }
@@ -1080,7 +1164,7 @@
         {
           "kind": "consequence",
           "text": {
-            "so": "Fidyo ma leh; inta badan aqoonku ma ansaxo.",
+            "so": "Fidyo ma leh; inta badan culimada caqdigu ma ansaxo.",
             "en": "No fidya; for the majority the contract is void.",
             "ar": "لا فدية فيه، والعقد باطل عند الجمهور."
           }
@@ -1088,7 +1172,7 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyada: aqoonku waa ansax, waxayna daliishadaan riwaayadda Ibn Cabbaas ee guurka Maymuuna.",
+            "so": "Xanafiyada: caqdigu waa ansax, waxayna daliishadaan riwaayadda Ibn Cabbaas ee guurka Maymuuna.",
             "en": "Hanafis: the contract is valid, citing the report of Ibn Abbas on the marriage of Maymunah.",
             "ar": "الحنفية: يصح العقد، واستدلوا برواية ابن عباس في زواج ميمونة."
           }
@@ -1111,7 +1195,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Aqoonka guurka ixraamka dhexdiisa waa xaaraan, mana ansaxo.",
+            "so": "Caqdiga guurka ixraamka dhexdiisa waa xaaraan, mana ansaxo.",
             "en": "A marriage contract during ihram is prohibited and void.",
             "ar": "عقد النكاح في الإحرام حرام وباطل."
           }
@@ -1126,7 +1210,7 @@
             "src_badai"
           ],
           "note": {
-            "so": "Aqoonku waa ansax.",
+            "so": "Caqdigu waa ansax.",
             "en": "The contract is valid.",
             "ar": "العقد صحيح."
           }
@@ -1148,7 +1232,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1156,6 +1240,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -1187,9 +1277,9 @@
         {
           "kind": "exceptions",
           "text": {
-            "so": "Ka-reebitaan ma jiro. Tahallulka koowaad kadib wax walba waa banaan galmada mooyee, ilaa dawaafka ifaadada.",
+            "so": "Ka-reebitaan ma jiro. Tahallulka koowaad kadib wax walba waa bannaan galmada mooyee, ilaa Dawaafka Ifaadada.",
             "en": "There is no exception. After the first release everything becomes permitted except intimacy, until the tawaf al-ifadah.",
-            "ar": "لا استثناء، وبعد التحلل الأول يحل كل شيء إلا النساء حتى طواف الإفاضة."
+            "ar": "لا استثناء؛ وبعد التحلل الأول يحل كل شيء إلا النساء حتى طواف الإفاضة."
           }
         },
         {
@@ -1197,7 +1287,7 @@
           "text": {
             "so": "Galmo ka hor tahallulka koowaad: Xajku wuu fasaxmaa, waa la dhammaystiraa, sannad kale ayaa la soo gutaa, badana ayaana waajib ah (inta badan). Tahallulka koowaad kadib: Xajku waa ansax, kafaaro ayaa waajib ah.",
             "en": "Intercourse before the first release: the Hajj is spoiled, it is completed, made up the following year, and a badanah is due (majority). After the first release: the Hajj is valid and compensation is due.",
-            "ar": "الجماع قبل التحلل الأول يفسد الحج ويجب إتمامه وقضاؤه وبدنة عند الجمهور، وبعده يصح الحج ويجب الجزاء."
+            "ar": "الجماع قبل التحلل الأول يفسد الحج، ويجب إتمامه وقضاؤه وبدنة عند الجمهور؛ وبعده يصح الحج ويجب الجزاء."
           }
         },
         {
@@ -1213,7 +1303,7 @@
           "text": {
             "so": "Xanafiyada, Maalikiyada iyo Xanbaliyada: illowgu wuu la mid yahay ula kac. Shaaficiyada (qawlka cusub): illow ama jahli Xajka ma fasaxo.",
             "en": "Hanafis, Malikis and Hanbalis: forgetting is like deliberate. Shafi’is (new view): forgetting or ignorance does not spoil the Hajj.",
-            "ar": "الحنفية والمالكية والحنابلة: الناسي كالعامد، والشافعية في الجديد: لا يفسد بالنسيان أو الجهل."
+            "ar": "الحنفية والمالكية والحنابلة: الناسي كالعامد؛ والشافعية في الجديد: لا يفسد بالنسيان أو الجهل."
           }
         },
         {
@@ -1221,7 +1311,7 @@
           "text": {
             "so": "Xanafiyada, Maalikiyada iyo Xanbaliyada: jahligu wuu la mid yahay ula kac. Shaaficiyada (qawlka cusub): jahli Xajka ma fasaxo.",
             "en": "Hanafis, Malikis and Hanbalis: ignorance is like deliberate. Shafi’is (new view): ignorance does not spoil the Hajj.",
-            "ar": "الحنفية والمالكية والحنابلة: الجاهل كالعامد، والشافعية في الجديد: لا يفسد بالجهل."
+            "ar": "الحنفية والمالكية والحنابلة: الجاهل كالعامد؛ والشافعية في الجديد: لا يفسد بالجهل."
           }
         },
         {
@@ -1235,9 +1325,9 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyada: galmo Carafo ka hor Xajka way fasaxdaa oo ido; Carafo kadib ma fasaxdo laakiin badana. Cumrada: galmo ka hor dhammaystirkeeda way fasaxdaa.",
+            "so": "Xanafiyada: galmo Carafo ka hor Xajka way fasaxdaa, ido ayaana waajib ah; Carafo kadib ma fasaxdo, laakiin badana ayaa waajib ah. Cumrada: galmo ka hor dhammaystirkeeda way fasaxdaa.",
             "en": "Hanafis: intercourse before Arafah spoils the Hajj with a sheep; after Arafah it does not spoil it but a badanah is due. Umrah: intercourse before completing it spoils it.",
-            "ar": "الحنفية: الجماع قبل عرفة يفسد الحج وفيه شاة، وبعدها لا يفسد وفيه بدنة. والعمرة: الجماع قبل إتمامها يفسدها."
+            "ar": "الحنفية: الجماع قبل الوقوف بعرفة يفسد الحج وفيه شاة، وبعده لا يفسده وفيه بدنة. وفي العمرة: الجماع قبل إتمامها يفسدها."
           }
         }
       ],
@@ -1282,7 +1372,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1290,6 +1380,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },

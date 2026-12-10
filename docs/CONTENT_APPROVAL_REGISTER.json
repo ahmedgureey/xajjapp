@@ -533,7 +533,7 @@
       "id": "adh_afiyah/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -551,7 +551,7 @@
       "id": "adh_bismillah/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -605,7 +605,7 @@
       "id": "adh_sayyid_istighfar/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -613,7 +613,7 @@
       "kind": "mistake",
       "id": "mis_arafah_leave_early",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -621,7 +621,7 @@
       "kind": "mistake",
       "id": "mis_arafah_mount",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -629,7 +629,7 @@
       "kind": "mistake",
       "id": "mis_hair_women_shave",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -637,7 +637,7 @@
       "kind": "mistake",
       "id": "mis_ihram_men_head",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -645,7 +645,7 @@
       "kind": "mistake",
       "id": "mis_jamarat_all_at_once",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -653,7 +653,7 @@
       "kind": "mistake",
       "id": "mis_jamarat_large_stones",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -661,7 +661,7 @@
       "kind": "mistake",
       "id": "mis_mina_skip_nights",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -669,7 +669,7 @@
       "kind": "mistake",
       "id": "mis_miqat_pass_without_ihram",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -677,7 +677,7 @@
       "kind": "mistake",
       "id": "mis_muzdalifah_pray_on_way",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -685,7 +685,7 @@
       "kind": "mistake",
       "id": "mis_talbiyah_once",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -693,7 +693,7 @@
       "kind": "mistake",
       "id": "mis_talbiyah_women_loud",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -701,7 +701,7 @@
       "kind": "mistake",
       "id": "mis_tawaf_direction",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -709,7 +709,7 @@
       "kind": "mistake",
       "id": "mis_tawaf_inside_hijr",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -717,7 +717,7 @@
       "kind": "mistake",
       "id": "mis_umrah_clothes_only",
       "status": "draft",
-      "revision": 2,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -725,7 +725,7 @@
       "kind": "mistake",
       "id": "mis_umrah_crowd_stone",
       "status": "draft",
-      "revision": 2,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -733,7 +733,7 @@
       "kind": "mistake",
       "id": "mis_umrah_few_hairs",
       "status": "draft",
-      "revision": 2,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -741,7 +741,7 @@
       "kind": "mistake",
       "id": "mis_umrah_idtiba_always",
       "status": "draft",
-      "revision": 2,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -749,7 +749,7 @@
       "kind": "mistake",
       "id": "mis_umrah_leave_before_hair",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -757,7 +757,7 @@
       "kind": "mistake",
       "id": "mis_umrah_plane_miqat",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -765,7 +765,7 @@
       "kind": "mistake",
       "id": "mis_umrah_round_duas",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -781,7 +781,7 @@
       "kind": "mistake",
       "id": "mis_umrah_tawaf_count",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -789,7 +789,7 @@
       "kind": "mistake",
       "id": "mis_umrah_women_clothing",
       "status": "draft",
-      "revision": 2,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -797,7 +797,7 @@
       "kind": "mistake",
       "id": "mis_umrah_women_run",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -813,7 +813,7 @@
       "kind": "dua",
       "id": "dua_arafah",
       "status": "draft",
-      "revision": 3,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -821,7 +821,7 @@
       "kind": "dua",
       "id": "dua_between_corners",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -845,7 +845,7 @@
       "kind": "dua",
       "id": "dua_ihram_condition",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -869,7 +869,7 @@
       "kind": "dua",
       "id": "dua_maqam",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -877,7 +877,7 @@
       "kind": "dua",
       "id": "dua_mashar",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -917,7 +917,7 @@
       "kind": "dua",
       "id": "dua_safa",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -933,7 +933,7 @@
       "kind": "dua",
       "id": "dua_talbiyah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -941,7 +941,7 @@
       "kind": "dua",
       "id": "dua_taqabbal",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -949,7 +949,7 @@
       "kind": "dua",
       "id": "dua_tashreeq",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -957,7 +957,7 @@
       "kind": "dua",
       "id": "dua_travel",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -1037,7 +1037,7 @@
       "id": "dua_dhikr_shukr/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1091,7 +1091,7 @@
       "id": "dua_la_tuakhidhna/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "dua_la_tuzigh/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1199,7 +1199,7 @@
       "id": "dua_masjid_protection/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1271,7 +1271,7 @@
       "id": "dua_talbiyah/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1351,7 +1351,7 @@
       "kind": "guidance",
       "id": "fid_dam",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -1359,7 +1359,7 @@
       "kind": "guidance",
       "id": "fid_fidya",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -1367,7 +1367,7 @@
       "kind": "guidance",
       "id": "fid_hady",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -1375,7 +1375,7 @@
       "kind": "guidance",
       "id": "fid_hunting",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1383,7 +1383,7 @@
       "kind": "guidance",
       "id": "fid_intimacy",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1847,7 +1847,7 @@
       "kind": "evidence",
       "id": "h:muslim:1218",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1927,7 +1927,7 @@
       "kind": "evidence",
       "id": "h:tirmidhi:3585",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -1967,7 +1967,7 @@
       "kind": "explanation",
       "id": "h:abu_dawud:1743/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2031,7 +2031,7 @@
       "kind": "explanation",
       "id": "h:abu_dawud:1950/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2047,7 +2047,7 @@
       "kind": "explanation",
       "id": "h:abu_dawud:2599/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2119,7 +2119,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1513/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2135,7 +2135,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1536/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2151,7 +2151,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1542/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2207,7 +2207,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1619/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2231,7 +2231,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1669/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2255,7 +2255,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1691/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2271,7 +2271,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1736/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2279,7 +2279,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1750/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2319,7 +2319,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1814/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2327,7 +2327,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1821/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2335,7 +2335,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1838/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2343,7 +2343,7 @@
       "kind": "explanation",
       "id": "h:bukhari:1862/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2351,7 +2351,7 @@
       "kind": "explanation",
       "id": "h:bukhari:401/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2359,7 +2359,7 @@
       "kind": "explanation",
       "id": "h:bukhari:5089/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2367,7 +2367,7 @@
       "kind": "explanation",
       "id": "h:bukhari:6306/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2375,7 +2375,7 @@
       "kind": "explanation",
       "id": "h:ibn_majah:2045/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2383,7 +2383,7 @@
       "kind": "explanation",
       "id": "h:muslim:1177/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2415,7 +2415,7 @@
       "kind": "explanation",
       "id": "h:muslim:1218/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2423,7 +2423,7 @@
       "kind": "explanation",
       "id": "h:muslim:1227/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2471,7 +2471,7 @@
       "kind": "explanation",
       "id": "h:muslim:1409/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2495,7 +2495,7 @@
       "kind": "explanation",
       "id": "h:tirmidhi:3585/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2527,7 +2527,7 @@
       "kind": "guide",
       "id": "guide_hajj_ifrad",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2535,7 +2535,7 @@
       "kind": "step",
       "id": "ifrad_aqabah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2543,7 +2543,7 @@
       "kind": "step",
       "id": "ifrad_arafah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2551,7 +2551,7 @@
       "kind": "step",
       "id": "ifrad_day12",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2559,7 +2559,7 @@
       "kind": "step",
       "id": "ifrad_day13",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2567,7 +2567,7 @@
       "kind": "step",
       "id": "ifrad_farewell",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2575,7 +2575,7 @@
       "kind": "step",
       "id": "ifrad_hair10",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2583,7 +2583,7 @@
       "kind": "step",
       "id": "ifrad_ifadah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2591,7 +2591,7 @@
       "kind": "step",
       "id": "ifrad_ihram",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2599,7 +2599,7 @@
       "kind": "step",
       "id": "ifrad_mina11",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2607,7 +2607,7 @@
       "kind": "step",
       "id": "ifrad_mina8",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2615,7 +2615,7 @@
       "kind": "step",
       "id": "ifrad_muzdalifah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2623,7 +2623,7 @@
       "kind": "step",
       "id": "ifrad_prep",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2631,7 +2631,7 @@
       "kind": "step",
       "id": "ifrad_qudum",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2647,7 +2647,7 @@
       "kind": "step",
       "id": "ifrad_sacrifice",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2655,7 +2655,7 @@
       "kind": "step",
       "id": "ifrad_sai_early",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2663,7 +2663,7 @@
       "kind": "step",
       "id": "ifrad_sai_late",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2671,7 +2671,7 @@
       "kind": "guide",
       "id": "guide_hajj_qiran",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2679,7 +2679,7 @@
       "kind": "step",
       "id": "qiran_aqabah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2687,7 +2687,7 @@
       "kind": "step",
       "id": "qiran_arafah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2695,7 +2695,7 @@
       "kind": "step",
       "id": "qiran_day12",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2703,7 +2703,7 @@
       "kind": "step",
       "id": "qiran_day13",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2711,7 +2711,7 @@
       "kind": "step",
       "id": "qiran_farewell",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2719,7 +2719,7 @@
       "kind": "step",
       "id": "qiran_hady",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2727,7 +2727,7 @@
       "kind": "step",
       "id": "qiran_hair10",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2735,7 +2735,7 @@
       "kind": "step",
       "id": "qiran_ifadah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2743,7 +2743,7 @@
       "kind": "step",
       "id": "qiran_ihram",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2751,7 +2751,7 @@
       "kind": "step",
       "id": "qiran_mina11",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2759,7 +2759,7 @@
       "kind": "step",
       "id": "qiran_mina8",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2767,7 +2767,7 @@
       "kind": "step",
       "id": "qiran_muzdalifah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2775,7 +2775,7 @@
       "kind": "step",
       "id": "qiran_prep",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2783,7 +2783,7 @@
       "kind": "step",
       "id": "qiran_qudum",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2815,7 +2815,7 @@
       "kind": "guide",
       "id": "guide_hajj_tamattu",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2823,7 +2823,7 @@
       "kind": "step",
       "id": "tamattu_aqabah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2831,7 +2831,7 @@
       "kind": "step",
       "id": "tamattu_arafah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2839,7 +2839,7 @@
       "kind": "step",
       "id": "tamattu_day12",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2847,7 +2847,7 @@
       "kind": "step",
       "id": "tamattu_day13",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2855,7 +2855,7 @@
       "kind": "step",
       "id": "tamattu_farewell",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2863,7 +2863,7 @@
       "kind": "step",
       "id": "tamattu_hady",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2871,7 +2871,7 @@
       "kind": "step",
       "id": "tamattu_hair10",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2879,7 +2879,7 @@
       "kind": "step",
       "id": "tamattu_ifadah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2887,7 +2887,7 @@
       "kind": "step",
       "id": "tamattu_ihram_hajj",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2895,7 +2895,7 @@
       "kind": "step",
       "id": "tamattu_ihram_umrah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2911,7 +2911,7 @@
       "kind": "step",
       "id": "tamattu_mina11",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2919,7 +2919,7 @@
       "kind": "step",
       "id": "tamattu_mina8",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2927,7 +2927,7 @@
       "kind": "step",
       "id": "tamattu_muzdalifah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2935,7 +2935,7 @@
       "kind": "step",
       "id": "tamattu_prep",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2943,7 +2943,7 @@
       "kind": "step",
       "id": "tamattu_sai_hajj",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2951,7 +2951,7 @@
       "kind": "step",
       "id": "tamattu_umrah_hair",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2967,7 +2967,7 @@
       "kind": "step",
       "id": "tamattu_umrah_tawaf",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2975,7 +2975,7 @@
       "kind": "guidance",
       "id": "proh_hair",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2983,7 +2983,7 @@
       "kind": "guidance",
       "id": "proh_hunting",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2991,7 +2991,7 @@
       "kind": "guidance",
       "id": "proh_intimacy",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2999,7 +2999,7 @@
       "kind": "guidance",
       "id": "proh_marriage",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3007,7 +3007,7 @@
       "kind": "guidance",
       "id": "proh_men_clothing",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3015,7 +3015,7 @@
       "kind": "guidance",
       "id": "proh_men_head",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3023,7 +3023,7 @@
       "kind": "guidance",
       "id": "proh_nails",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3031,7 +3031,7 @@
       "kind": "guidance",
       "id": "proh_perfume",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3039,7 +3039,7 @@
       "kind": "guidance",
       "id": "proh_women_niqab_gloves",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3063,7 +3063,7 @@
       "kind": "illustration",
       "id": "ill_cm_hair_women",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3079,7 +3079,7 @@
       "kind": "illustration",
       "id": "ill_cm_jamarat",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3087,7 +3087,7 @@
       "kind": "illustration",
       "id": "ill_cm_sai_count",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3103,7 +3103,7 @@
       "kind": "illustration",
       "id": "ill_cm_tawaf_direction",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3111,7 +3111,7 @@
       "kind": "illustration",
       "id": "ill_cm_tawaf_route",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3127,7 +3127,7 @@
       "kind": "illustration",
       "id": "ill_farewell_tawaf",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3143,7 +3143,7 @@
       "kind": "illustration",
       "id": "ill_hady",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3151,7 +3151,7 @@
       "kind": "illustration",
       "id": "ill_hair_men",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3159,7 +3159,7 @@
       "kind": "illustration",
       "id": "ill_hair_women",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3167,7 +3167,7 @@
       "kind": "illustration",
       "id": "ill_hajj_journey",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3175,7 +3175,7 @@
       "kind": "illustration",
       "id": "ill_hajj_preparation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3199,7 +3199,7 @@
       "kind": "illustration",
       "id": "ill_ihram_men",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3215,7 +3215,7 @@
       "kind": "illustration",
       "id": "ill_ihram_tamattu",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3223,7 +3223,7 @@
       "kind": "illustration",
       "id": "ill_ihram_women",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3231,7 +3231,7 @@
       "kind": "illustration",
       "id": "ill_jamarat_day10",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3239,7 +3239,7 @@
       "kind": "illustration",
       "id": "ill_jamarat_tashreeq",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3263,7 +3263,7 @@
       "kind": "illustration",
       "id": "ill_miqat_crossing",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3271,7 +3271,7 @@
       "kind": "illustration",
       "id": "ill_miqat_map",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3287,7 +3287,7 @@
       "kind": "illustration",
       "id": "ill_pebbles",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3311,7 +3311,7 @@
       "kind": "illustration",
       "id": "ill_sai_passages",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3343,7 +3343,7 @@
       "kind": "illustration",
       "id": "ill_tawaf_top_view",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3359,7 +3359,7 @@
       "kind": "illustration",
       "id": "ill_umrah_preparation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3375,7 +3375,7 @@
       "kind": "guidance",
       "id": "men_clothing_footwear",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3383,7 +3383,7 @@
       "kind": "guidance",
       "id": "men_entering_ihram",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3391,7 +3391,7 @@
       "kind": "guidance",
       "id": "men_green_markers",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3399,7 +3399,7 @@
       "kind": "guidance",
       "id": "men_hair",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3407,7 +3407,7 @@
       "kind": "guidance",
       "id": "men_head_covering",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3415,7 +3415,7 @@
       "kind": "guidance",
       "id": "men_idtiba_ramal",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3423,7 +3423,7 @@
       "kind": "guidance",
       "id": "men_ihram_clothing",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3447,7 +3447,7 @@
       "kind": "guidance",
       "id": "men_preparation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3455,7 +3455,7 @@
       "kind": "guidance",
       "id": "men_talbiyah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3463,7 +3463,7 @@
       "kind": "evidence",
       "id": "q:22:28",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3471,7 +3471,7 @@
       "kind": "evidence",
       "id": "q:22:29",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3479,7 +3479,7 @@
       "kind": "evidence",
       "id": "q:2:125",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3487,7 +3487,7 @@
       "kind": "evidence",
       "id": "q:2:127",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3495,7 +3495,7 @@
       "kind": "evidence",
       "id": "q:2:158",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3503,7 +3503,7 @@
       "kind": "evidence",
       "id": "q:2:196",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3511,7 +3511,7 @@
       "kind": "evidence",
       "id": "q:2:197",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3519,7 +3519,7 @@
       "kind": "evidence",
       "id": "q:2:198",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3527,7 +3527,7 @@
       "kind": "evidence",
       "id": "q:2:199",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3535,7 +3535,7 @@
       "kind": "evidence",
       "id": "q:2:201",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3543,7 +3543,7 @@
       "kind": "evidence",
       "id": "q:2:203",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3551,7 +3551,7 @@
       "kind": "evidence",
       "id": "q:2:286",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3559,7 +3559,7 @@
       "kind": "evidence",
       "id": "q:3:8",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3575,7 +3575,7 @@
       "kind": "evidence",
       "id": "q:43:13",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3583,7 +3583,7 @@
       "kind": "evidence",
       "id": "q:43:14",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3591,7 +3591,7 @@
       "kind": "evidence",
       "id": "q:48:27",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3599,7 +3599,7 @@
       "kind": "evidence",
       "id": "q:5:95",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3607,7 +3607,7 @@
       "kind": "evidence",
       "id": "q:5:96",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3615,7 +3615,7 @@
       "kind": "evidence",
       "id": "q:64:16",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3623,7 +3623,7 @@
       "kind": "evidence",
       "id": "q:7:23",
       "status": "pending_review",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3671,7 +3671,7 @@
       "kind": "source",
       "id": "src_ibn_majah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3719,7 +3719,7 @@
       "kind": "source",
       "id": "src_quran",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3735,7 +3735,7 @@
       "kind": "source",
       "id": "src_tanzil",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3751,7 +3751,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_aqabah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3759,7 +3759,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_arafah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3767,7 +3767,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_day12",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3791,7 +3791,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_hair10",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3815,7 +3815,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_mina11",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3823,7 +3823,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_mina8",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3831,7 +3831,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_muzdalifah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3839,7 +3839,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_qudum",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3855,7 +3855,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_sacrifice",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3863,7 +3863,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_sai_early",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3871,7 +3871,7 @@
       "kind": "ruling",
       "id": "rul_ifrad_sai_late",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3879,7 +3879,7 @@
       "kind": "ruling",
       "id": "rul_qiran_aqabah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3887,7 +3887,7 @@
       "kind": "ruling",
       "id": "rul_qiran_arafah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3895,7 +3895,7 @@
       "kind": "ruling",
       "id": "rul_qiran_day12",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3927,7 +3927,7 @@
       "kind": "ruling",
       "id": "rul_qiran_hair10",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3951,7 +3951,7 @@
       "kind": "ruling",
       "id": "rul_qiran_mina11",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3959,7 +3959,7 @@
       "kind": "ruling",
       "id": "rul_qiran_mina8",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3967,7 +3967,7 @@
       "kind": "ruling",
       "id": "rul_qiran_muzdalifah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3975,7 +3975,7 @@
       "kind": "ruling",
       "id": "rul_qiran_qudum",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -3991,7 +3991,7 @@
       "kind": "ruling",
       "id": "rul_qiran_sai_early",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -3999,7 +3999,7 @@
       "kind": "ruling",
       "id": "rul_qiran_sai_late",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4007,7 +4007,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_aqabah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4015,7 +4015,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_arafah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4023,7 +4023,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_day12",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4055,7 +4055,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_hair10",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4071,7 +4071,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_ihram_hajj",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4087,7 +4087,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_makkah_stay",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4095,7 +4095,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_mina11",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4103,7 +4103,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_mina8",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4111,7 +4111,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_muzdalifah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4119,7 +4119,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_sai_hajj",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4127,7 +4127,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_umrah_hair",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4135,7 +4135,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_umrah_sai",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4143,7 +4143,7 @@
       "kind": "ruling",
       "id": "rul_tamattu_umrah_tawaf",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4159,7 +4159,7 @@
       "kind": "ruling",
       "id": "rul_umrah_hair",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4183,7 +4183,7 @@
       "kind": "ruling",
       "id": "rul_umrah_prep",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4191,7 +4191,7 @@
       "kind": "ruling",
       "id": "rul_umrah_sai",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4207,7 +4207,7 @@
       "kind": "ruling",
       "id": "rul_umrah_tawaf",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4215,7 +4215,7 @@
       "kind": "guidance",
       "id": "sc_disability",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4223,7 +4223,7 @@
       "kind": "guidance",
       "id": "sc_doubt_sai",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4239,7 +4239,7 @@
       "kind": "guidance",
       "id": "sc_early_muzdalifah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4247,7 +4247,7 @@
       "kind": "guidance",
       "id": "sc_elderly",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4255,7 +4255,7 @@
       "kind": "guidance",
       "id": "sc_emergency",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4263,7 +4263,7 @@
       "kind": "guidance",
       "id": "sc_forgot_ritual",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4271,7 +4271,7 @@
       "kind": "guidance",
       "id": "sc_ihsar",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4279,7 +4279,7 @@
       "kind": "guidance",
       "id": "sc_illness",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4287,7 +4287,7 @@
       "kind": "guidance",
       "id": "sc_interrupted",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4295,7 +4295,7 @@
       "kind": "guidance",
       "id": "sc_menstruation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4303,7 +4303,7 @@
       "kind": "guidance",
       "id": "sc_miqat_without_ihram",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4311,7 +4311,7 @@
       "kind": "guidance",
       "id": "sc_missed_arafah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4319,7 +4319,7 @@
       "kind": "guidance",
       "id": "sc_missed_ritual",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4327,7 +4327,7 @@
       "kind": "guidance",
       "id": "sc_postpartum",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4335,7 +4335,7 @@
       "kind": "guidance",
       "id": "sc_stoning_proxy",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4343,7 +4343,7 @@
       "kind": "guidance",
       "id": "sc_wheelchair",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4351,7 +4351,7 @@
       "kind": "guide",
       "id": "guide_umrah",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4359,7 +4359,7 @@
       "kind": "step",
       "id": "umrah_arrival",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4367,7 +4367,7 @@
       "kind": "step",
       "id": "umrah_hair",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4375,7 +4375,7 @@
       "kind": "step",
       "id": "umrah_ihram",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4383,7 +4383,7 @@
       "kind": "step",
       "id": "umrah_miqat",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4391,7 +4391,7 @@
       "kind": "step",
       "id": "umrah_prep",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4399,7 +4399,7 @@
       "kind": "step",
       "id": "umrah_sai",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4407,7 +4407,7 @@
       "kind": "step",
       "id": "umrah_talbiyah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4415,7 +4415,7 @@
       "kind": "step",
       "id": "umrah_tawaf",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4423,7 +4423,7 @@
       "kind": "guidance",
       "id": "women_delayed_rituals",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4431,7 +4431,7 @@
       "kind": "guidance",
       "id": "women_entering_ihram",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4439,7 +4439,7 @@
       "kind": "guidance",
       "id": "women_face_gloves",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4447,7 +4447,7 @@
       "kind": "guidance",
       "id": "women_hair",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4455,7 +4455,7 @@
       "kind": "guidance",
       "id": "women_ihram_clothing",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4463,7 +4463,7 @@
       "kind": "guidance",
       "id": "women_mahram",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4471,7 +4471,7 @@
       "kind": "guidance",
       "id": "women_menstruation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4487,7 +4487,7 @@
       "kind": "guidance",
       "id": "women_postpartum",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4495,7 +4495,7 @@
       "kind": "guidance",
       "id": "women_purification",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -4503,7 +4503,7 @@
       "kind": "guidance",
       "id": "women_talbiyah",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4511,7 +4511,7 @@
       "kind": "guidance",
       "id": "women_tawaf_sai",
       "status": "draft",
-      "revision": 1,
+      "revision": 3,
       "approvals": []
     }
   ]

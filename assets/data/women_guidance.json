@@ -19,14 +19,14 @@
       "audience": "women",
       "points": [
         {
-          "so": "Dharku ha noqdo mid asturan, aan qurux bandhig ahayn, aan cadar lahayn.",
+          "so": "Dharku ha ahaado mid asturan, aan quruxda lagu bandhigin, aanna cadar lahayn.",
           "en": "Clothing should be covering, not for display, and unperfumed.",
           "ar": "ليكن اللباس ساترًا غير متبرَّج به ولا مطيَّب."
         },
         {
-          "so": "Sharabaadyada iyo kabaha xiran waa u banaan yihiin haweenka.",
+          "so": "Sharabaadyada iyo kabaha xiran waa u bannaan yihiin haweenka.",
           "en": "Socks and closed shoes are allowed for women.",
-          "ar": "يجوز للمرأة الجوارب والأحذية المغلقة."
+          "ar": "يجوز للمرأة لبس الجوارب والأحذية المغلقة."
         }
       ],
       "details": [],
@@ -51,7 +51,7 @@
           "note": {
             "so": "Haweenku dharka la tolay way xiran karaan; niqaabka iyo galoofisyada mooyee.",
             "en": "Women may wear sewn clothing, except the face veil (niqab) and gloves.",
-            "ar": "يجوز للمرأة المخيط إلا النقاب والقفازين."
+            "ar": "يجوز للمرأة لبس المخيط إلا النقاب والقفازين."
           }
         }
       ],
@@ -75,7 +75,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -83,6 +83,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -96,21 +108,21 @@
         "ar": "الدخول في الإحرام"
       },
       "summary": {
-        "so": "Haweenku sida raggoo kale ayay miiqaatka uga ixraamaan; xayd ama nifaas ixraamka kama celiyaan.",
+        "so": "Haweenku sida ragga oo kale ayay miiqaatka uga ixraamaan; xayd ama nifaas ixraamka kama celiyaan.",
         "en": "Women enter ihram at the miqat as men do; menstruation or postpartum bleeding does not prevent ihram.",
-        "ar": "تحرم المرأة من الميقات كالرجل، ولا يمنعها الحيض أو النفاس من الإحرام."
+        "ar": "تُحرِم المرأة من الميقات كالرجل، ولا يمنعها الحيض أو النفاس من الإحرام."
       },
       "audience": "women",
       "points": [
         {
-          "so": "Qubayso, xitaa haddii aad xayd qabto, kadibna niyadda gal oo talbiyee.",
+          "so": "Qubayso, xitaa haddii aad xayd qabto, kadibna niyadda gal oo talbiyada dheh.",
           "en": "Bathe, even if menstruating, then make the intention and say the talbiyah.",
           "ar": "اغتسلي ولو كنتِ حائضًا، ثم انوي ولبّي."
         },
         {
-          "so": "Haddii aad ka cabsato in caqabad ku hor timaado, culimo waydii ixraamka shardi ku xidhka.",
+          "so": "Haddii aad ka cabsato in caqabad ku hor timaado, culimo weydii in ixraamka shardi lagu xiro.",
           "en": "If you fear an obstacle, ask a scholar about making a condition in your ihram.",
-          "ar": "إن خشيتِ عائقًا فاسألي عن الاشتراط في الإحرام."
+          "ar": "إن خشيتِ عائقًا فاسألي أهل العلم عن الاشتراط في إحرامك."
         }
       ],
       "details": [],
@@ -159,7 +171,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -167,6 +179,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -180,7 +204,7 @@
         "ar": "تغطية الوجه والقفازان"
       },
       "summary": {
-        "so": "Haweeneyda ixraamsan ma xirato niqaab iyo galoofis; wejiga way ka dabooli kartaa ragga shisheeye maro korka ka soo dhacda.",
+        "so": "Haweeneyda ixraamsan ma xirato niqaab iyo galoofis; wejigeeda waxay kaga dabooli kartaa ragga shisheeye maro korka ka soo dhacda.",
         "en": "A woman in ihram does not wear a niqab or gloves; she may cover her face from unrelated men with a cloth let down from above.",
         "ar": "لا تنتقب المحرمة ولا تلبس القفازين، ولها أن تسدل على وجهها من فوق رأسها عند الرجال الأجانب."
       },
@@ -194,7 +218,7 @@
         {
           "so": "Gacmaha ku dabool goombo ama maro, ha xiran galoofis.",
           "en": "Cover the hands with the outer garment or a cloth, not gloves.",
-          "ar": "استري يديك بالجلباب أو ثوب لا بالقفازين."
+          "ar": "استري يديك بالجلباب أو بثوب، لا بالقفازين."
         }
       ],
       "details": [
@@ -262,7 +286,7 @@
             "src_badai"
           ],
           "note": {
-            "so": "Xanafiyadu: galoofisyadu waa banaan haweenka.",
+            "so": "Xanafiyadu: galoofisyadu waa bannaan haweenka.",
             "en": "Hanafis: gloves are permitted for women.",
             "ar": "عند الحنفية يجوز للمرأة لبس القفازين."
           }
@@ -285,7 +309,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Maro madaxa ka soo dhacda oo wejiga daboosha marka rag shisheeye joogaan waa banaan.",
+            "so": "Maro madaxa ka soo dhacda oo wejiga daboosha marka rag shisheeye joogaan waa bannaan.",
             "en": "Letting a cloth down from the head over the face in front of unrelated men is permitted.",
             "ar": "السدل على الوجه من فوق الرأس عند الأجانب جائز."
           }
@@ -310,7 +334,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -318,6 +342,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -331,9 +367,9 @@
         "ar": "تلبية المرأة"
       },
       "summary": {
-        "so": "Haweenku talbiyada iyagaa sheega, cod hoose oo ay iyagu iyo kuwa u dhow maqlaan.",
+        "so": "Haweenku talbiyada iyagaa sheega, iyagoo ku sheegaya cod hoose oo ay iyaga iyo kuwa u dhow maqlaan.",
         "en": "Women say the talbiyah themselves in a low voice heard by themselves and those near them.",
-        "ar": "تلبي المرأة بنفسها بصوت تُسمع به نفسها ومن قرب منها."
+        "ar": "تلبي المرأة بنفسها بصوت تُسمِع به نفسها ومن قرب منها."
       },
       "audience": "women",
       "points": [
@@ -372,7 +408,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Haweeneyda kor u qaadidda codka talbiyada waa karaahiyo.",
+            "so": "In haweeneydu codkeeda kor ugu qaado talbiyada waa karaahiyo.",
             "en": "Raising the voice in the talbiyah is disliked for women.",
             "ar": "يُكره للمرأة رفع الصوت بالتلبية."
           }
@@ -395,7 +431,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -403,6 +439,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -411,24 +459,24 @@
     {
       "id": "women_tawaf_sai",
       "title": {
-        "so": "Dawaafka iyo saciga",
+        "so": "Dawaafka iyo sacyiga",
         "en": "Tawaf and sa’i",
         "ar": "الطواف والسعي"
       },
       "summary": {
-        "so": "Haweenku sida raggoo kale ayay u dawaafaan oo u saciyaan, ramal, idtibaac iyo dhaqsasho la’aan.",
+        "so": "Haweenku dawaafka iyo sacyiga sida ragga oo kale ayay u sameeyaan, iyagoo aan samayn ramal, idtibaac iyo dhaqsasho.",
         "en": "Women perform tawaf and sa’i as men do, without ramal, idtiba’ or hastening.",
         "ar": "تطوف المرأة وتسعى كالرجل بلا رمل ولا اضطباع ولا سعي شديد."
       },
       "audience": "women",
       "points": [
         {
-          "so": "Dawaafka daahirnimo ayaa loo baahan yahay; saciga looma baahna.",
+          "so": "Dawaafka daahirnimo ayaa loo baahan yahay; sacyiga looma baahna.",
           "en": "Tawaf requires purity; sa’i does not.",
-          "ar": "يُشترط للطواف الطهارة ولا تُشترط للسعي."
+          "ar": "يُشترط للطواف الطهارة، ولا تُشترط للسعي."
         },
         {
-          "so": "Ka fogow ciriiriga ragga; dawaafku dadka gadaashooda waa ansax.",
+          "so": "Ka fogow ciriiriga ragga; dawaafka laga sameeyo dadka gadaashooda waa ansax.",
           "en": "Avoid crowding among men; tawaf behind the crowd is valid.",
           "ar": "تجنّبي مزاحمة الرجال، والطواف من وراء الناس صحيح."
         }
@@ -451,7 +499,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Daahirnimadu waa shardi ansaxnimada dawaafka.",
+            "so": "Daahirnimadu waa shardi u ah ansaxnimada dawaafka.",
             "en": "Purity is a condition for the validity of tawaf.",
             "ar": "الطهارة شرط لصحة الطواف."
           }
@@ -466,7 +514,7 @@
             "src_badai"
           ],
           "note": {
-            "so": "Xanafiyadu: daahirnimadu waa waajib, ma aha shardi; dawaafka la’aanteed waa ansax, dam ayaana waajib.",
+            "so": "Xanafiyadu: daahirnimadu waa waajib, ma aha shardi; dawaafka la’aanteed la sameeyo waa ansax, laakiin dam ayaa waajib ah.",
             "en": "Hanafis: purity is obligatory, not a condition; tawaf without it is valid but a dam is due.",
             "ar": "عند الحنفية الطهارة واجبة لا شرط، فيصح الطواف بدونها ويلزم دم."
           }
@@ -489,7 +537,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Daahirnimadu saciga waa sunno, ma aha shardi.",
+            "so": "Daahirnimadu sacyiga waa u sunno, ma aha shardi.",
             "en": "Purity for sa’i is a sunnah, not a condition.",
             "ar": "الطهارة للسعي سنة لا شرط."
           }
@@ -526,7 +574,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -534,6 +582,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -554,14 +614,14 @@
       "audience": "women",
       "points": [
         {
-          "so": "Darafyada timaha ka jar qiyaas fartii fiinteeda (qiyaastii 2 sm).",
+          "so": "Darafyada timaha ka jar qiyaas fiinta farta (qiyaastii 2 sm).",
           "en": "Cut from the ends of the hair about a fingertip’s length (about 2 cm).",
           "ar": "تأخذ من أطراف شعرها قدر أنملة."
         },
         {
-          "so": "Meel asturan ku samee, maxram ama haweeney ayaa kuu jari kara.",
+          "so": "Meel asturan ku samee; maxram ama haweeney kale ayaa kuu jari kara.",
           "en": "Do it in private; a mahram or another woman may cut it.",
-          "ar": "افعليه في مكان مستور، ويقصّ لك محرم أو امرأة."
+          "ar": "افعليه في مكان مستور، ويجوز أن يقصّه لكِ محرم أو امرأة."
         }
       ],
       "details": [],
@@ -645,7 +705,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -653,6 +713,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -678,7 +750,7 @@
           "ar": "يجوز لك الوقوف بعرفة والمبيت بمزدلفة ومنى والرمي."
         },
         {
-          "so": "Dawaafka Ifaada sug ilaa aad daahirto, kadib qubayso oo dawaaf.",
+          "so": "Dawaafka Ifaadada sug ilaa aad daahirto, kadib qubayso oo dawaaf.",
           "en": "Wait for purity for Tawaf al-Ifadah, then bathe and perform it.",
           "ar": "انتظري الطهر لطواف الإفاضة ثم اغتسلي وطوفي."
         },
@@ -692,7 +764,7 @@
         {
           "kind": "differences",
           "text": {
-            "so": "Xanafiyadu: dawaafka xayd la sameeyay waa ansax laakiin dembi iyo badana ayaa ku waajib ah. Culimo qaar (sida Ibn Taymiyya) waxay u oggolaadeen daruuro adag. Inta badan: ma ansaxo.",
+            "so": "Xanafiyadu: dawaafka iyadoo xayd qabta la sameeyay waa ansax, laakiin waa dembi, badanana waa waajib. Culimo qaar (sida Ibn Taymiyya) waxay u oggolaadeen marka ay daruuro adag jirto. Inta badan: ma ansaxo.",
             "en": "Hanafis: a tawaf performed while menstruating is valid but sinful and requires a badanah. Some scholars (such as Ibn Taymiyyah) allowed it in severe necessity. The majority: it is not valid.",
             "ar": "عند الحنفية يصح طواف الحائض مع الإثم ولزوم بدنة، وأجازه بعض العلماء كابن تيمية للضرورة الشديدة، والجمهور على عدم صحته."
           }
@@ -761,7 +833,7 @@
       ],
       "warnings": [
         {
-          "so": "Haddii aadan sugi karin (safarka oo dhaqso ah), culimo khaas ah waydii kahor intaadan go’aan qaadan.",
+          "so": "Haddii aadan sugi karin (safarka oo dhaqso ah), culimo aqoon leh weydii ka hor intaadan go’aan gaarin.",
           "en": "If you cannot wait (an early departure), ask a qualified scholar before deciding.",
           "ar": "إن لم تستطيعي الانتظار لسفر عاجل فاسألي عالمًا قبل أن تقرّري."
         }
@@ -788,7 +860,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -796,6 +868,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -809,9 +887,9 @@
         "ar": "النفاس"
       },
       "summary": {
-        "so": "Nifaasku xukunka xaydka ayuu leeyahay: ixraam iyo cibaadooyinka oo dhan, dawaafka mooyee.",
+        "so": "Nifaasku xukunka xaydka ayuu leeyahay: waa la ixraami karaa, cibaadooyinka oo dhanna waa la gudan karaa, dawaafka mooyee.",
         "en": "Postpartum bleeding has the ruling of menstruation: ihram and all rites except tawaf.",
-        "ar": "النفاس حكمه حكم الحيض: تحرم وتؤدي المناسك إلا الطواف."
+        "ar": "النفاس حكمه حكم الحيض: تُحرِم وتؤدي المناسك إلا الطواف."
       },
       "audience": "women",
       "points": [
@@ -869,7 +947,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -877,6 +955,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -897,12 +987,12 @@
       "audience": "women",
       "points": [
         {
-          "so": "Calaamadaha daahirnimada (joogsashada dhiigga) hubi kahor qubeyska.",
+          "so": "Calaamadaha daahirnimada (joogsashada dhiigga) hubi ka hor qubeyska.",
           "en": "Make sure of the signs of purity (the end of bleeding) before bathing.",
           "ar": "تحقّقي من علامات الطهر قبل الاغتسال."
         },
         {
-          "so": "Dawaarooyinka xaydka dib u dhiga: culimo iyo dhakhtar la tasho.",
+          "so": "Daawooyinka xaydka dib u dhiga: culimo iyo dhakhtar la tasho.",
           "en": "Medication that delays menstruation: consult a scholar and a doctor.",
           "ar": "أدوية تأخير الحيض: استشيري عالمًا وطبيبًا."
         }
@@ -952,7 +1042,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -960,6 +1050,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },
@@ -973,14 +1069,14 @@
         "ar": "المناسك المتأخرة أو الناقصة"
       },
       "summary": {
-        "so": "Haddii xaydku ka hor istaago dawaafka Cumrada ee Tamattuca ilaa Carafo, culimadu waxay sheegeen siyaabo kala duwan.",
+        "so": "Haddii xaydku ka hor istaago dawaafka Cumrada ee Tamattuca ka hor Carafo, culimadu waxay sheegeen siyaabo kala duwan.",
         "en": "If menstruation prevents the Umrah tawaf of Tamattu’ before Arafah, scholars give different ways forward.",
         "ar": "إن منع الحيض المتمتعة من طواف العمرة قبل عرفة فللعلماء في ذلك أقوال."
       },
       "audience": "women",
       "points": [
         {
-          "so": "Caa’isha waxay ku jirtay xaaladdan, Nabiguna ﷺ wuxuu u sheegay inay Xajka ku darto.",
+          "so": "Caa’isha waxay ku jirtay xaaladdan, Nabiguna ﷺ wuxuu u sheegay inay Xajka ku darto Cumradeeda.",
           "en": "Aishah was in this situation, and the Prophet ﷺ told her to join the Hajj to her Umrah.",
           "ar": "وقعت عائشة في هذا فأمرها النبي ﷺ أن تُدخل الحج على العمرة."
         }
@@ -991,7 +1087,7 @@
           "text": {
             "so": "Inta badan (Maalikiyada, Shaaficiyada, Xanbaliyada): Xajka ayay Cumrada ku daraysaa oo waxay noqonaysaa Qaarin. Xanafiyada: Cumrada way ka tagaysaa (rafd), dam ayay bixinaysaa, kadibna way soo gudanaysaa.",
             "en": "The majority (Malikis, Shafi’is, Hanbalis): she joins Hajj to her Umrah and becomes qarin. Hanafis: she abandons the Umrah (rafd), offers a dam and makes it up later.",
-            "ar": "الجمهور: تُدخل الحج على العمرة فتصير قارنة. والحنفية: ترفض العمرة وعليها دم وقضاؤها."
+            "ar": "الجمهور: تُدخل الحج على العمرة فتصير قارنة؛ والحنفية: ترفض العمرة وعليها دم وقضاؤها."
           }
         }
       ],
@@ -1049,7 +1145,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1057,6 +1153,18 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
           }
         ]
       },
@@ -1077,7 +1185,7 @@
       "audience": "women",
       "points": [
         {
-          "so": "Xaaladdaada culimo khaas ah waydii, adigoo ku xisaabtamaya madhabkaaga iyo amniga safarka.",
+          "so": "Xaaladdaada culimo aqoon leh weydii, adigoo ku xisaabtamaya madhabkaaga iyo amniga safarka.",
           "en": "Ask a qualified scholar about your case, considering your school and the safety of the journey.",
           "ar": "اسألي عالمًا عن حالك مراعيةً مذهبك وأمن السفر."
         }
@@ -1098,7 +1206,7 @@
             "src_mughni"
           ],
           "note": {
-            "so": "Maxram (ama nin) waa shardi waajibnimada ama gudashada Xajka haweeneyda.",
+            "so": "Maxram (ama ninkeeda) waa shardi u ah waajibnimada ama gudashada Xajka haweeneyda.",
             "en": "A mahram (or husband) is a condition for a woman’s Hajj to be obligatory or to be performed.",
             "ar": "المحرم أو الزوج شرط لوجوب الحج على المرأة أو لأدائه."
           }
@@ -1136,7 +1244,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1144,6 +1252,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
           }
         ]
       },

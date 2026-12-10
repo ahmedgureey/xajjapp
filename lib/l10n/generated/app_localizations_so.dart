@@ -45,7 +45,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get navSearch => 'Raadi';
 
   @override
-  String get navBookmarks => 'Kaydi';
+  String get navBookmarks => 'Kaydka';
 
   @override
   String get navSettings => 'Dejin';
@@ -83,23 +83,6 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get draftNotReviewed => 'QABYO — LAMA HUBIN';
-
-  @override
-  String get audioPlay => 'Daar';
-
-  @override
-  String get audioPause => 'Jooji';
-
-  @override
-  String get audioPrevious => 'Kii hore';
-
-  @override
-  String get audioNext => 'Kan xiga';
-
-  @override
-  String audioSpeed(String speed) {
-    return 'Xawaaraha $speed';
-  }
 
   @override
   String get counterIncrease => 'Ku dar hal wareeg';
@@ -180,7 +163,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get screenTawafCounter => 'Tiriyaha Dawaafka';
 
   @override
-  String get screenSaiCounter => 'Tiriyaha Saciga';
+  String get screenSaiCounter => 'Tiriyaha Sacyiga';
 
   @override
   String get screenChecklist => 'Liiska diyaargarowga';
@@ -192,7 +175,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get screenSearch => 'Raadi';
 
   @override
-  String get screenBookmarks => 'Waxa aan kaydiyey';
+  String get screenBookmarks => 'Waxaan kaydiyay';
 
   @override
   String get screenLanguage => 'Dooro luqadda';
@@ -437,11 +420,11 @@ class AppLocalizationsSo extends AppLocalizations {
     String _temp0 = intl.Intl.selectLogic(step, {
       'umrah_prep': 'Diyaargarowga Cumrada',
       'umrah_miqat': 'Miiqaatka',
-      'umrah_ihram': 'Ihraamka',
+      'umrah_ihram': 'Ixraamka',
       'umrah_talbiyah': 'Talbiyada',
       'umrah_arrival': 'Imaanshaha Masjidka Xaramka',
       'umrah_tawaf': 'Dawaafka',
-      'umrah_sai': 'Saciga',
+      'umrah_sai': 'Sacyiga',
       'umrah_hair': 'Xiirashada ama gaabinta timaha',
       'other': 'Tallaabo',
     });
@@ -497,7 +480,6 @@ class AppLocalizationsSo extends AppLocalizations {
       'morning_evening': 'Adkaarta subaxa iyo fiidka',
       'return_travel': 'Ka soo noqoshada safarka',
       'other': 'Ducooyin',
-      'other': 'Ducooyin',
     });
     return '$_temp0';
   }
@@ -527,10 +509,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get referencePending => 'Tixraaca waa la sugayaa.';
 
   @override
-  String get audioPendingNote =>
-      'Codka waxaa lagu dari doonaa cusboonaysiin dambe.';
-
-  @override
   String get bookmarkComingSoon => 'Kaydintu dhawaan ayay iman doontaa';
 
   @override
@@ -547,13 +525,6 @@ class AppLocalizationsSo extends AppLocalizations {
     });
     return '$_temp0';
   }
-
-  @override
-  String get searchStartTitle => 'Maxaad raadinaysaa?';
-
-  @override
-  String get searchStartBody =>
-      'Raadi tallaabooyinka, ducooyinka, daliilada, axkaamta iyo xaaladaha gaarka ah. Waxaad u qori kartaa Af-Soomaali, Ingiriisi ama Carabi.';
 
   @override
   String get searchNoResultsTitle => 'Natiijo lama helin';
@@ -576,9 +547,6 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get searchSuggestions => 'Erayo la soo jeediyay';
-
-  @override
   String bookmarkFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'Dhammaan',
@@ -599,12 +567,6 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get bookmarksEmptyBody =>
       'Tallaabooyinka, ducooyinka, daliilada iyo axkaamta aad kaydiso halkan ayay ka muuqan doonaan. Riix calaamadda kaydinta ee bogga si aad u kaydiso.';
-
-  @override
-  String get settingsTextSize => 'Cabbirka qoraalka';
-
-  @override
-  String get settingsAudio => 'Codka';
 
   @override
   String get settingsInfo => 'Macluumaad';
@@ -648,7 +610,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.';
 
   @override
-  String get evidenceTypeQuran => 'Qur’aan';
+  String get evidenceTypeQuran => 'Qur\'aan';
 
   @override
   String get evidenceTypeHadith => 'Xadiis';
@@ -666,7 +628,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String quranReference(String surah, String ayah) {
-    return 'Qur’aanka, suuradda $surah, aayadda $ayah';
+    return 'Qur\'aanka, suuradda $surah, aayadda $ayah';
   }
 
   @override
@@ -846,11 +808,11 @@ class AppLocalizationsSo extends AppLocalizations {
   String get ihramProhibitions => 'Mamnuucaadka ixraamka';
 
   @override
-  String get fidyaDamHady => 'Fidyo, dam iyo hady';
+  String get fidyaDamHady => 'Fidyo, dam iyo hadyi';
 
   @override
   String get guidanceIntro =>
-      'Tilmaamahan waa qabyo aan weli culimo dib u eegin. Meesha uu madhab ku kala duwan yahay, aragti kasta waa la muujiyay.';
+      'Tilmaamahan waa qabyo aan weli culimo dib u eegin. Meesha madhabyadu ku kala duwan yihiin, aragti kasta waa la muujiyay.';
 
   @override
   String get sectionPracticalGuidance => 'Tilmaam ficil ah';
@@ -860,10 +822,10 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get askScholarNote =>
-      'Kani waa tilmaam guud. Xaaladdaada gaarka ah culimo khibrad u leh Xajka waydii.';
+      'Kani waa tilmaam guud. Xaaladdaada gaarka ah culimo khibrad u leh Xajka weydii.';
 
   @override
-  String get tagAskScholar => 'Culimo waydii';
+  String get tagAskScholar => 'Culimo weydii';
 
   @override
   String get tagGeneralGuidance => 'Tilmaam guud';
@@ -892,7 +854,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'ihram': 'Ixraamka',
       'talbiyah': 'Talbiyada',
       'tawaf': 'Dawaafka',
-      'sai': 'Saciga',
+      'sai': 'Sacyiga',
       'arafah': 'Carafo',
       'muzdalifah': 'Muzdalifa',
       'mina': 'Minaa',
@@ -925,7 +887,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get mistakesIntro =>
-      'Aragti culimo la aqoonsan yahay khalad looma tirinayo sababtoo ah aragti kale ayaa ka duwan.';
+      'Aragti culimo oo la aqoonsan yahay khalad looma tiriyo kaliya sababtoo ah aragti kale ayaa ka duwan.';
 
   @override
   String get topicUnavailable => 'Mawduucan lama heli karo.';
@@ -983,39 +945,10 @@ class AppLocalizationsSo extends AppLocalizations {
   String get bookmarkRemovedNote => 'Kaydka waa laga saaray';
 
   @override
-  String get duaRelatedSteps =>
-      'Tallaabooyinka Xajka iyo Cumrada ee la xiriira';
-
-  @override
   String get duaPrevious => 'Ducadii hore';
 
   @override
   String get duaNext => 'Ducada xigta';
-
-  @override
-  String get audioNotAvailable =>
-      'Weli cod lama hayo. Cod waxaa lagu daraa oo keliya marka cod akhriye ruqsad leh laga hubiyo inuu u dhigmo qoraalkan.';
-
-  @override
-  String get audioError => 'Codkan lama shidi karo.';
-
-  @override
-  String get audioRestart => 'Ka bilow bilowga';
-
-  @override
-  String get audioRepeat => 'Ku celi';
-
-  @override
-  String audioReciter(String name) {
-    return 'Akhriyaha: $name';
-  }
-
-  @override
-  String get audioLoading => 'Codka waa la soo rarayaa…';
-
-  @override
-  String get bookmarksFilterEmpty =>
-      'Weli wax lagu kaydiyay qaybtan ma jiraan.';
 
   @override
   String get guidedActiveTitle => 'Hagahaaga';
@@ -1024,7 +957,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get guidedContinue => 'Sii wad hagaha';
 
   @override
-  String get guidedResume => 'Dib u bilow hagaha';
+  String get guidedResume => 'Ka sii wad hagaha';
 
   @override
   String get guidedPausedNote => 'Waa la hakiyay';
@@ -1075,7 +1008,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String guidedReviewIntro(String ritual) {
-    return 'Kuwani waa tallaabooyinka $ritual, sida ay isu xigaan. Waad furi kartaa tallaabo kasta, dib baad u noqon kartaa, adigaana calaamadeeya tallaabooyinka. Tallaabooyinka qaar waxaa la samayn karaa tartiib ama waqti kale; tallaabadu way sheegaysaa.';
+    return 'Kuwani waa tallaabooyinka $ritual, sida ay isu xigaan. Waad furi kartaa tallaabo kasta, dib baad u noqon kartaa, adigaana calaamadeeya tallaabooyinka. Tallaabooyinka qaar waxaa lagu samayn karaa kala horrayn kale ama waqti kale; tallaabadu way sheegaysaa.';
   }
 
   @override
@@ -1257,7 +1190,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'Socod kasta waa hal jiho: Safa → Marwa waa hal socod, Marwa → Safa waa socod kale.';
 
   @override
-  String get counterSaiStart => 'Saciga wuxuu ka bilaabmaa Safa.';
+  String get counterSaiStart => 'Sacyigu wuxuu ka bilaabmaa Safa.';
 
   @override
   String passagesLeft(int count) {
@@ -1282,7 +1215,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get counterSaiDone =>
-      'Toddobada socod waa la tiriyay. Waxaad ku dhammaatay Marwa.';
+      'Toddobada socod waa la tiriyay. Waxaad ku dhammaysay Marwa.';
 
   @override
   String get counterNoValidity =>
@@ -1313,16 +1246,10 @@ class AppLocalizationsSo extends AppLocalizations {
   String get counterVibrate => 'Gariir';
 
   @override
-  String get counterSound => 'Cod';
-
-  @override
-  String get counterSoundHint => 'Wuu damsan yahay marka hore.';
-
-  @override
   String get counterOpen => 'Fur tiriyaha';
 
   @override
-  String get screenSaiCounterShort => 'Saciga';
+  String get screenSaiCounterShort => 'Sacyiga';
 
   @override
   String get screenTawafCounterShort => 'Dawaafka';
@@ -1373,7 +1300,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String progressResetBody(String ritual) {
-    return 'Fadhigan $ritual iyo tallaabooyinkii aad calaamadeysay waa la tirtiri doonaa. Tirinta Dawaafka iyo Saciga iyo taariikhda kale waa la hayaa. Dib looma soo celin karo.';
+    return 'Fadhigan $ritual iyo tallaabooyinkii aad calaamadeysay waa la tirtiri doonaa. Tirinta Dawaafka iyo Sacyiga iyo taariikhda kale waa la hayaa. Dib looma soo celin karo.';
   }
 
   @override
@@ -1387,7 +1314,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get progressOtherOpen => 'Hagayaal kale oo furan';
 
   @override
-  String get progressCountersTitle => 'Tirinta Dawaafka iyo Saciga';
+  String get progressCountersTitle => 'Tirinta Dawaafka iyo Sacyiga';
 
   @override
   String get progressCountersNote =>
@@ -1487,40 +1414,6 @@ class AppLocalizationsSo extends AppLocalizations {
       'Liiska lama furi karo. Fadlan dib u fur app-ka.';
 
   @override
-  String checklistDoneLine(int done, int total) {
-    return '$done ka mid ah $total ayaa diyaar ah';
-  }
-
-  @override
-  String checklistRemaining(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count shay ayaa haray',
-      one: 'Hal shay ayaa haray',
-      zero: 'Wax ma harin',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get checklistOfficialNote =>
-      'Shuruudaha safarka, fiisaha iyo tallaalka way isbeddelaan. Ka hubi meelaha rasmiga ah ee hadda ka hor safarka. Liiskani ma aha shuruudo joogto ah.';
-
-  @override
-  String get checklistPracticalNote =>
-      'Liiskan waa talooyin wax ku ool ah, maaha waajibaad diimeed. Xukunnada Ixraamka iyo cibaadada waxaad ka eegtaa hagaha.';
-
-  @override
-  String get checklistIhramLink => 'Waxyaabaha Ixraamka laga reebay';
-
-  @override
-  String get checklistFilterAll => 'Dhammaan';
-
-  @override
-  String get checklistHideDone => 'Qari kuwa diyaarka ah';
-
-  @override
   String get checklistCategoryDone => 'Qaybtan wax la muujiyo ma leh.';
 
   @override
@@ -1568,27 +1461,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get checklistSave => 'Kaydi';
 
   @override
-  String get checklistReset => 'Dib u bilow liiska';
-
-  @override
-  String get checklistResetTitle => 'Liiska dib ma loo bilaabaa?';
-
-  @override
-  String get checklistResetBody =>
-      'Calaamad kasta waa laga saarayaa. Waxyaabaha aad ku dartay way sii jirayaan.';
-
-  @override
-  String get checklistResetConfirm => 'Dib u bilow';
-
-  @override
   String get progressRingLabel => 'Horumar';
-
-  @override
-  String get checklistRingLabel => 'Diyaar';
-
-  @override
-  String get searchSuggestionTerms =>
-      'Dawaaf, Saci, Ixraam, Carafo, Talbiyo, Xayd, Miiqaat, Dawaafka Macsalaamaynta';
 
   @override
   String get searchRecent => 'Raadintii u dambeysay';
@@ -1652,19 +1525,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get bookmarksSearchHint => 'Ka raadi waxa aad kaydisay…';
 
   @override
-  String bookmarksSort(String sort) {
-    String _temp0 = intl.Intl.selectLogic(sort, {
-      'recent': 'Kuwii u dambeeyay',
-      'title': 'Magaca',
-      'other': 'Kuwii u dambeeyay',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get bookmarksSortLabel => 'U kala horeysii';
-
-  @override
   String get bookmarksClearAll => 'Tirtir dhammaan';
 
   @override
@@ -1673,7 +1533,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String bookmarksClearBody(int count) {
-    return '$count shay ayaa laga saarayaa kaydka. Nuxurka laftiisa waxba kama dhacaan.';
+    return '$count shay ayaa laga saarayaa kaydka. Nuxurka laftiisa lama taabanayo.';
   }
 
   @override
@@ -1682,8 +1542,8 @@ class AppLocalizationsSo extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.',
-      one: '1 shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma oggola noocan.',
+          '$count shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma ansixin noocan.',
+      one: '1 shay oo la kaydiyay hadda lama heli karo: waa la beddelay ama looma ansixin noocan.',
     );
     return '$_temp0';
   }
@@ -1699,7 +1559,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get contentUnavailableBody =>
-      'Waxaa laga yaabaa in la beddelay ama aan loo oggolayn noocan. Haddii aad kaydisay, waxaad ka saari kartaa kaydka.';
+      'Waxaa laga yaabaa in la beddelay ama aan loo ansixin noocan. Haddii aad kaydisay, waxaad ka saari kartaa kaydka.';
 
   @override
   String get mistakeDetailTitle => 'Khalad caam ah';
@@ -1718,74 +1578,6 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get settingsThemeTitle => 'Midabka';
-
-  @override
-  String textSizeOption(String size) {
-    String _temp0 = intl.Intl.selectLogic(size, {
-      'small': 'Yar',
-      'normal': 'Caadi',
-      'large': 'Weyn',
-      'extraLarge': 'Aad u weyn',
-      'other': 'Caadi',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get textSizeHint =>
-      'Cabbirka taleefanka waa la ilaaliyaa; kan waa lagu darayaa.';
-
-  @override
-  String get textSizePreviewTitle => 'Tusaale';
-
-  @override
-  String get textSizePreviewBody =>
-      'Qoraalkan wuxuu muujinayaa cabbirka aad dooratay.';
-
-  @override
-  String get textSizePreviewArabic => 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
-
-  @override
-  String get audioDefaultSpeed => 'Xawaaraha codka';
-
-  @override
-  String audioSpeedValue(String speed) {
-    return '$speed×';
-  }
-
-  @override
-  String get audioRepeatSetting => 'Ku celi codka';
-
-  @override
-  String get audioRepeatHint => 'Ducadu way is-celinaysaa ilaa aad joojiso.';
-
-  @override
-  String get audioVolumeSetting => 'Heerka codka';
-
-  @override
-  String get audioVolumeHint => 'Waxay la socotaa heerka codka taleefanka.';
-
-  @override
-  String audioVolumeValue(int percent) {
-    return '$percent%';
-  }
-
-  @override
-  String get audioNeverAutoplay =>
-      'Cod marna si toos ah uma bilaabmo. Riix “Dhageyso” si aad u dhageysato.';
-
-  @override
-  String get counterSoundSetting => 'Codka tiriyaha';
-
-  @override
-  String get counterSoundSettingHint =>
-      'Cod gaaban marka la tiriyo. Wuu damsan yahay marka hore.';
-
-  @override
-  String get counterVibrateSetting => 'Gariirka tiriyaha';
-
-  @override
-  String get counterVibrateSettingHint => 'Gariir yar marka la tiriyo.';
 
   @override
   String get settingsAccessibility => 'Gaarsiinta';
@@ -1849,7 +1641,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'bookmarks': 'Dhammaan waxa aad kaydisay ayaa laga saarayaa liiska. Nuxurka laftiisa lama taabanayo.',
       'checklist': 'Calaamadaha liiska safarka ayaa laga qaadayaa. Shayada aad ku dartay way sii jiraan.',
       'learning': 'Tallaabooyinka aad akhriday ama baratay ee Habka Barashada ayaa la tirtirayaa.',
-      'ritual': 'Hagayaasha tallaabo-tallaabada ah (kuwa socda iyo kuwa dhammaaday) iyo tiriyeyaasha Dawaafka iyo Saciga ayaa la tirtirayaa.',
+      'ritual': 'Hagayaasha tallaabo-tallaabada ah (kuwa socda iyo kuwa dhammaaday) iyo tiriyeyaasha Dawaafka iyo Sacyiga ayaa la tirtirayaa.',
       'preferences': 'Muuqaalka, cabbirka qoraalka, gaarsiinta, codka iyo jawaab-celinta tiriyaha ayaa dib loogu celinayaa sidii hore. Luqadda, waxa la kaydiyay iyo horumarkaagu way sii jiraan.',
       'other': '',
     });
@@ -1936,18 +1728,6 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get ackAudioTitle => 'Codadka ducooyinka';
-
-  @override
-  String get ackAudioNone =>
-      'Weli cod duco ah kuma jiro app-ka. Marka cod lagu daro, akhriyaha iyo shatigiisa halkan ayaa lagu qori doonaa.';
-
-  @override
-  String ackAudioCount(int count) {
-    return '$count cod';
-  }
-
-  @override
   String get ackFontsTitle => 'Farta';
 
   @override
@@ -1977,7 +1757,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get privacyStoredBody =>
-      'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Saciga. App-ku xogtan meelna uma diro; kaydka taleefankaaga, haddii aad shiday, wuu koobiyeyn karaa.';
+      'Luqadda iyo dejintaada, waxa aad kaydisay, raadintii u dambeysay, liiska safarka, horumarka barashada iyo hagaha, iyo tiriyeyaasha Dawaafka iyo Sacyiga. App-ku xogtan meelna uma diro; kaydka taleefankaaga, haddii aad shiday, wuu koobiyeyn karaa.';
 
   @override
   String get privacyDeleteTitle => 'Sida xogta loo tirtiro';
@@ -1991,7 +1771,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get privacyChangesBody =>
-      'Haddii app-ku bilaabo isticmaal internet ama xog cusub, siyaasaddan waa la cusboonaysiin doonaa kahor.';
+      'Haddii app-ku bilaabo isticmaal internet ama xog cusub, siyaasaddan waa la cusboonaysiin doonaa ka hor.';
 
   @override
   String get settingsOn => 'Shidan';
@@ -2029,7 +1809,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get placesCatRitual => 'Goobaha cibaadada Xajka';
 
   @override
-  String get placesCatMiqat => 'Miiqaadyada';
+  String get placesCatMiqat => 'Miiqaatyada';
 
   @override
   String get placesCatCemetery => 'Qabuuraha';
@@ -2084,7 +1864,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String mapAreaName(String area) {
     String _temp0 = intl.Intl.selectLogic(area, {
       'makkah': 'Makka',
-      'mina': 'Mina',
+      'mina': 'Minaa',
       'muzdalifah': 'Muzdalifa',
       'arafat': 'Carafaad',
       'madinah': 'Madiina',
@@ -2109,7 +1889,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get mapOfflineWarning =>
-      'Khariidaddu ma muujinayso xiritaanka ku-meel-gaarka ah, nidaamka isku-buuqa Xajka iyo meelaha la xiray. Raac tilmaamaha maamulka.';
+      'Khariidaddu ma muujinayso xiritaanka ku-meel-gaarka ah, habaynta dadweynaha ee Xajka iyo meelaha la xiray. Raac tilmaamaha maamulka.';
 
   @override
   String get mapOutsideArea => 'Goobtaadu waxay ka baxsan tahay khariidaddan.';
@@ -2157,7 +1937,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get locationPrivacy =>
-      'Goobtaada waxaa loo isticmaalaa taleefanka gudihiisa oo keliya; meelna looma diro, lamana keydiyo.';
+      'Goobtaada waxaa loo isticmaalaa taleefanka gudihiisa oo keliya; meelna looma diro, lamana kaydiyo.';
 
   @override
   String get locationBrowseWithout =>
@@ -2205,4 +1985,19 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get placesCityFilterMadinah => 'Goobaha Madiina';
+
+  @override
+  String get duaSearchHint => 'Raadi duco';
+
+  @override
+  String get duaSearchEmpty => 'Duco la mid ah lama helin';
+
+  @override
+  String get duaGroupStages => 'Marxaladaha Cumrada iyo Xajka';
+
+  @override
+  String get duaGroupTravel => 'Safarka iyo soo noqoshada';
+
+  @override
+  String get duaGroupAnyTime => 'Waqti kasta';
 }

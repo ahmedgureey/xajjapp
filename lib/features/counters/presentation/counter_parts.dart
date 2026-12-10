@@ -405,7 +405,7 @@ class _RoundButton extends StatelessWidget {
   }
 }
 
-/// Vibration (on by default) and sound (off by default).
+/// Vibration (on by default).
 class CounterFeedbackSettings extends StatelessWidget {
   const CounterFeedbackSettings({super.key, required this.counters});
 
@@ -429,14 +429,6 @@ class CounterFeedbackSettings extends StatelessWidget {
             title: Text(l10n.counterVibrate),
             value: counters.vibrate,
             onChanged: counters.setVibrate,
-          ),
-          SwitchListTile(
-            key: const ValueKey('counter-sound'),
-            contentPadding: EdgeInsets.zero,
-            title: Text(l10n.counterSound),
-            subtitle: Text(l10n.counterSoundHint),
-            value: counters.sound,
-            onChanged: counters.setSound,
           ),
         ],
       ),

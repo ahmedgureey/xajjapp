@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:xajjapp/app.dart';
-import 'package:xajjapp/core/audio/audio_controller.dart';
 import 'package:xajjapp/core/content/content_repository.dart';
 import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
@@ -16,7 +15,6 @@ import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
-import '../helpers/fake_audio_engine.dart';
 import '../helpers/test_app.dart';
 
 Finder _key(String k) => find.byKey(ValueKey(k));
@@ -47,7 +45,6 @@ Future<AppServices> _pump(
       channel: prod ? PublicationChannel.prod : PublicationChannel.dev,
     ),
     bookmarks: BookmarksController(store)..load(),
-    audio: AudioController(FakeAudioEngine.new),
     guide: GuideSessionController(store)..load(),
     counters: CounterController(store, clock: () => _now)..load(),
   );
@@ -224,24 +221,11 @@ void main() {
     });
 
     testWidgets('no validity claim; feedback settings', (tester) async {
-      final AppServices s = await _pump(
-        tester,
-        '/tools/tawaf?step=umrah_tawaf',
-      );
+      await _pump(tester, '/tools/tawaf?step=umrah_tawaf');
       expect(_key('counter-no-validity'), findsOneWidget);
       await _tap(tester, 'counter-feedback');
       expect(
         tester.widget<SwitchListTile>(_key('counter-vibrate')).value,
-        isTrue,
-      );
-      expect(
-        tester.widget<SwitchListTile>(_key('counter-sound')).value,
-        isFalse,
-      );
-      await _tap(tester, 'counter-sound');
-      expect(s.counters.sound, isTrue);
-      expect(
-        (s.store.readJson('counters.v1')!['feedback']! as Map)['sound'],
         isTrue,
       );
     });
@@ -282,7 +266,7 @@ void main() {
       expect(_key('sai-next-passage'), findsNothing);
       expect(
         find.text(
-          'Toddobada socod waa la tiriyay. Waxaad ku dhammaatay Marwa.',
+          'Toddobada socod waa la tiriyay. Waxaad ku dhammaysay Marwa.',
         ),
         findsOneWidget,
       );
@@ -387,7 +371,7 @@ void main() {
       expect(find.textContaining('Xajka Qiraan · '), findsOneWidget);
       // Switching to Sa'i stays in the same ritual.
       await _tap(tester, 'counter-type');
-      await tester.tap(find.text('Saciga').first);
+      await tester.tap(find.text('Sacyiga').first);
       await tester.pumpAndSettle();
       expect(_screen('S20'), findsOneWidget);
       expect(find.textContaining('Xajka Qiraan · '), findsOneWidget);

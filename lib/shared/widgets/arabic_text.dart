@@ -38,7 +38,7 @@ class ArabicText extends StatelessWidget {
 }
 
 /// Arabic text with optional transliteration and translation
-/// (dua cards, the audio player header).
+/// (dua cards).
 class ArabicTextCard extends StatelessWidget {
   const ArabicTextCard({
     super.key,

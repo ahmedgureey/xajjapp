@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:xajjapp/app.dart';
-import 'package:xajjapp/core/audio/audio_controller.dart';
 import 'package:xajjapp/core/content/content_repository.dart';
 import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
@@ -17,7 +16,6 @@ import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/core/theme/design_tokens.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
-import '../helpers/fake_audio_engine.dart';
 import '../helpers/test_app.dart';
 
 Finder _key(String k) => find.byKey(ValueKey(k));
@@ -383,7 +381,7 @@ void main() {
     expect(_screen('S13a'), findsOneWidget);
     expect(s.guide.session!.status, GuideStatus.paused);
     expect(_key('guided-status'), findsOneWidget);
-    expect(find.text('Dib u bilow hagaha'), findsOneWidget);
+    expect(find.text('Ka sii wad hagaha'), findsOneWidget);
     await _tap(tester, 'guided-continue');
     expect(s.guide.session!.status, GuideStatus.active);
     expect(_stored(s), 'umrah_ihram');
@@ -502,7 +500,6 @@ void main() {
       store: store,
       content: ContentRepository(loader, channel: PublicationChannel.prod),
       bookmarks: BookmarksController(store)..load(),
-      audio: AudioController(FakeAudioEngine.new),
       guide: GuideSessionController(store)..load(),
       counters: CounterController(store)..load(),
     );

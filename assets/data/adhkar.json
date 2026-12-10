@@ -21,11 +21,11 @@
       },
       "translations": {
         "so": {
-          "text": "Allow, adigaa Rabbigay ah, ilaah aan adiga ahayn ma jiro. Adigaa i abuuray, anna waxaan ahay addoonkaaga, waxaanan ku taaganahay ballantaada iyo yabooha inta aan karo. Waxaan kaa magan galayaa sharka waxaan sameeyay. Waan qirayaa nicmadaada aad igu galisay, waanan qirayaa dembigayga, ee ii dambi dhaaf, maxaa yeelay dembiyada cid aan adiga ahayn ma dhaafto.",
+          "text": "Allow, adigaa Rabbigay ah, ilaah aan adiga ahayn ma jiro. Adigaa i abuuray, anna waxaan ahay addoonkaaga, waxaanan ku taaganahay ballantaada iyo yaboohdaada inta aan karo. Waxaan kaa magan galayaa sharka wixii aan sameeyay. Waan qirayaa nicmadaada aad igu galisay, waanan qirayaa dembigayga, ee ii dembi dhaaf, maxaa yeelay dembiyada cid aan adiga ahayn ma dhaafto.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -33,6 +33,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -64,7 +70,6 @@
         "h:bukhari:6306"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -96,11 +101,11 @@
       },
       "translations": {
         "so": {
-          "text": "Magaca Alle oo magaciisa la jira aan waxba dhulka iyo samada wax ku yeelayn, isaguna waa Maqle, Ogaal.",
+          "text": "Magaca Alle, kan magaciisa la jiro aanay waxba oo dhulka ama samada ku jira waxyeelayn; isaguna waa Maqle, Ogaal.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -108,6 +113,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -139,7 +150,6 @@
         "h:abu_dawud:5088"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -214,7 +224,6 @@
         "h:abu_dawud:5068"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -289,7 +298,6 @@
         "h:abu_dawud:5068"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,
@@ -321,11 +329,11 @@
       },
       "translations": {
         "so": {
-          "text": "Allow, waxaan kaa weydiisanayaa caafimaad adduunka iyo aakhiro. Allow, waxaan kaa weydiisanayaa cafis iyo caafimaad diintayda, adduunkayga, qoyskayga iyo hantidayda. Allow, ceebahayga qari.",
+          "text": "Allow, waxaan kaa weydiisanayaa caafimaad adduun iyo aakhiro. Allow, waxaan kaa weydiisanayaa cafis iyo caafimaad xagga diintayda, adduunkayga, qoyskayga iyo hantidayda. Allow, ceebahayga qari.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -333,6 +341,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-10",
+                "by": "editor:ai-draft",
+                "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
               }
             ]
           }
@@ -364,7 +378,6 @@
         "h:abu_dawud:5074"
       ],
       "relatedStepIds": [],
-      "audioId": null,
       "review": {
         "status": "draft",
         "revision": 1,

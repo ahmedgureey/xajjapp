@@ -64,27 +64,17 @@ void main() {
           'chk_visa',
           'chk_tickets',
           'chk_accommodation',
-          'chk_id_docs',
           'chk_emergency_contacts',
           'chk_ihram_men',
           'chk_women_clothing',
           'chk_footwear',
-          'chk_extra_clothing',
-          'chk_clothing_bag',
           'chk_medication',
           'chk_prescriptions',
           'chk_hygiene',
-          'chk_masks',
-          'chk_first_aid',
-          'chk_unscented',
           'chk_phone',
           'chk_charger',
           'chk_power_bank',
-          'chk_adapter',
-          'chk_dua_collection',
-          'chk_offline_guide',
           'chk_water_bottle',
-          'chk_small_bag',
         ]),
       );
     });
@@ -96,7 +86,7 @@ void main() {
       expect(kind('chk_vaccination'), ChecklistKind.official);
       expect(kind('chk_passport'), ChecklistKind.official);
       expect(kind('chk_ihram_men'), ChecklistKind.ihram);
-      expect(kind('chk_unscented'), ChecklistKind.ihram);
+      expect(kind('chk_women_clothing'), ChecklistKind.ihram);
       expect(kind('chk_phone'), ChecklistKind.practical);
     });
 

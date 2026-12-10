@@ -85,23 +85,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get draftNotReviewed => 'DRAFT — NOT REVIEWED';
 
   @override
-  String get audioPlay => 'Play';
-
-  @override
-  String get audioPause => 'Pause';
-
-  @override
-  String get audioPrevious => 'Previous';
-
-  @override
-  String get audioNext => 'Next';
-
-  @override
-  String audioSpeed(String speed) {
-    return 'Speed $speed';
-  }
-
-  @override
   String get counterIncrease => 'Add one round';
 
   @override
@@ -526,9 +509,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get referencePending => 'Reference pending.';
 
   @override
-  String get audioPendingNote => 'Audio will be added in a later update.';
-
-  @override
   String get bookmarkComingSoon => 'Bookmarking is coming soon';
 
   @override
@@ -545,13 +525,6 @@ class AppLocalizationsEn extends AppLocalizations {
     });
     return '$_temp0';
   }
-
-  @override
-  String get searchStartTitle => 'What are you looking for?';
-
-  @override
-  String get searchStartBody =>
-      'Search steps, duas, evidence, rulings and special circumstances. You can type in Somali, English or Arabic.';
 
   @override
   String get searchNoResultsTitle => 'No results';
@@ -574,9 +547,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get searchSuggestions => 'Suggested searches';
-
-  @override
   String bookmarkFilter(String filter) {
     String _temp0 = intl.Intl.selectLogic(filter, {
       'all': 'All',
@@ -597,12 +567,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get bookmarksEmptyBody =>
       'Steps, duas, evidence and rulings you save will appear here. Tap the bookmark button on a page to save it.';
-
-  @override
-  String get settingsTextSize => 'Text size';
-
-  @override
-  String get settingsAudio => 'Audio';
 
   @override
   String get settingsInfo => 'Information';
@@ -978,37 +942,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bookmarkRemovedNote => 'Removed from saved';
 
   @override
-  String get duaRelatedSteps => 'Related Hajj and Umrah steps';
-
-  @override
   String get duaPrevious => 'Previous dua';
 
   @override
   String get duaNext => 'Next dua';
-
-  @override
-  String get audioNotAvailable =>
-      'No recording yet. A recording is added only after a licensed reciter’s audio has been checked against this text.';
-
-  @override
-  String get audioError => 'This recording could not be played.';
-
-  @override
-  String get audioRestart => 'Restart';
-
-  @override
-  String get audioRepeat => 'Repeat';
-
-  @override
-  String audioReciter(String name) {
-    return 'Reciter: $name';
-  }
-
-  @override
-  String get audioLoading => 'Loading recording…';
-
-  @override
-  String get bookmarksFilterEmpty => 'Nothing saved in this filter yet.';
 
   @override
   String get guidedActiveTitle => 'Your guide';
@@ -1307,12 +1244,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get counterVibrate => 'Vibration';
 
   @override
-  String get counterSound => 'Sound';
-
-  @override
-  String get counterSoundHint => 'Off by default.';
-
-  @override
   String get counterOpen => 'Open the counter';
 
   @override
@@ -1482,40 +1413,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'The checklist could not be opened. Please restart the app.';
 
   @override
-  String checklistDoneLine(int done, int total) {
-    return '$done of $total ready';
-  }
-
-  @override
-  String checklistRemaining(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count items left',
-      one: '1 item left',
-      zero: 'Nothing left',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get checklistOfficialNote =>
-      'Travel, visa and vaccination requirements change. Verify the current official requirements before you travel. This list is not a set of permanent rules.';
-
-  @override
-  String get checklistPracticalNote =>
-      'This list is practical advice, not religious obligations. For the rules of Ihram and the rites, see the guide.';
-
-  @override
-  String get checklistIhramLink => 'What is not allowed in Ihram';
-
-  @override
-  String get checklistFilterAll => 'All';
-
-  @override
-  String get checklistHideDone => 'Hide completed items';
-
-  @override
   String get checklistCategoryDone => 'Nothing to show in this category.';
 
   @override
@@ -1563,27 +1460,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get checklistSave => 'Save';
 
   @override
-  String get checklistReset => 'Reset the checklist';
-
-  @override
-  String get checklistResetTitle => 'Reset the checklist?';
-
-  @override
-  String get checklistResetBody =>
-      'Every tick will be cleared. Items you added stay.';
-
-  @override
-  String get checklistResetConfirm => 'Reset';
-
-  @override
   String get progressRingLabel => 'Progress';
-
-  @override
-  String get checklistRingLabel => 'Ready';
-
-  @override
-  String get searchSuggestionTerms =>
-      'Tawaf, Sa\'i, Ihram, Arafah, Talbiyah, Menstruation, Miqat, Farewell Tawaf';
 
   @override
   String get searchRecent => 'Recent searches';
@@ -1647,19 +1524,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bookmarksSearchHint => 'Search saved items…';
 
   @override
-  String bookmarksSort(String sort) {
-    String _temp0 = intl.Intl.selectLogic(sort, {
-      'recent': 'Recently saved',
-      'title': 'Title',
-      'other': 'Recently saved',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get bookmarksSortLabel => 'Sort by';
-
-  @override
   String get bookmarksClearAll => 'Clear all';
 
   @override
@@ -1712,73 +1576,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsThemeTitle => 'Theme';
-
-  @override
-  String textSizeOption(String size) {
-    String _temp0 = intl.Intl.selectLogic(size, {
-      'small': 'Small',
-      'normal': 'Default',
-      'large': 'Large',
-      'extraLarge': 'Extra large',
-      'other': 'Default',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get textSizeHint =>
-      'Your phone\'s text size is kept; this is added to it.';
-
-  @override
-  String get textSizePreviewTitle => 'Preview';
-
-  @override
-  String get textSizePreviewBody => 'This text shows the size you chose.';
-
-  @override
-  String get textSizePreviewArabic => 'هَذَا نَصٌّ عَرَبِيٌّ لِلتَّجْرِبَةِ';
-
-  @override
-  String get audioDefaultSpeed => 'Playback speed';
-
-  @override
-  String audioSpeedValue(String speed) {
-    return '$speed×';
-  }
-
-  @override
-  String get audioRepeatSetting => 'Repeat playback';
-
-  @override
-  String get audioRepeatHint => 'A dua repeats until you stop it.';
-
-  @override
-  String get audioVolumeSetting => 'Volume';
-
-  @override
-  String get audioVolumeHint => 'Relative to your phone\'s volume.';
-
-  @override
-  String audioVolumeValue(int percent) {
-    return '$percent%';
-  }
-
-  @override
-  String get audioNeverAutoplay =>
-      'Audio never starts by itself. Tap Play to listen.';
-
-  @override
-  String get counterSoundSetting => 'Counter sound';
-
-  @override
-  String get counterSoundSettingHint =>
-      'A short click on each count. Off by default.';
-
-  @override
-  String get counterVibrateSetting => 'Counter vibration';
-
-  @override
-  String get counterVibrateSettingHint => 'A short vibration on each count.';
 
   @override
   String get settingsAccessibility => 'Accessibility';
@@ -1925,18 +1722,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String ackIllustrationsCount(int count) {
     return '$count illustrations';
-  }
-
-  @override
-  String get ackAudioTitle => 'Dua recordings';
-
-  @override
-  String get ackAudioNone =>
-      'No dua recordings are included yet. When recordings are added, the reciter and licence will be listed here.';
-
-  @override
-  String ackAudioCount(int count) {
-    return '$count recordings';
   }
 
   @override
@@ -2198,4 +1983,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get placesCityFilterMadinah => 'Madinah places';
+
+  @override
+  String get duaSearchHint => 'Search duas';
+
+  @override
+  String get duaSearchEmpty => 'No matching dua';
+
+  @override
+  String get duaGroupStages => 'Stages of Umrah and Hajj';
+
+  @override
+  String get duaGroupTravel => 'Travel and return';
+
+  @override
+  String get duaGroupAnyTime => 'Any time';
 }

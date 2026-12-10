@@ -21,6 +21,12 @@ class HomeScreen extends StatelessWidget {
 
     final List<FeatureItem> quick = [
       FeatureItem(
+        key: const ValueKey('home-checklist'),
+        label: l10n.screenChecklist,
+        iconWidget: const AssetSvgIcon('checklist'),
+        onTap: () => context.push(AppRoutes.checklist),
+      ),
+      FeatureItem(
         key: const ValueKey('home-mode-learning'),
         label: l10n.modeLearning,
         iconWidget: const AssetSvgIcon('guide'),
@@ -55,12 +61,6 @@ class HomeScreen extends StatelessWidget {
         label: l10n.screenSaiCounter,
         iconWidget: const AssetSvgIcon('sai_counter'),
         onTap: () => context.push(AppRoutes.saiCounter),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-checklist'),
-        label: l10n.screenChecklist,
-        iconWidget: const AssetSvgIcon('checklist'),
-        onTap: () => context.push(AppRoutes.checklist),
       ),
       FeatureItem(
         key: const ValueKey('home-progress'),
