@@ -118,12 +118,6 @@ abstract class AppLocalizations {
   /// **'Luqadda'**
   String get settingsLanguage;
 
-  /// Settings: light/dark theme section.
-  ///
-  /// In so, this message translates to:
-  /// **'Muuqaalka'**
-  String get settingsTheme;
-
   /// Theme option: follow the phone setting.
   ///
   /// In so, this message translates to:
@@ -232,12 +226,6 @@ abstract class AppLocalizations {
   /// **'Habka khaldan'**
   String get wrongWay;
 
-  /// Label on unreviewed placeholder content.
-  ///
-  /// In so, this message translates to:
-  /// **'QABYO — LAMA HUBIN'**
-  String get draftNotReviewed;
-
   /// Counter: increase.
   ///
   /// In so, this message translates to:
@@ -315,30 +303,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Nidaamka naqshadda (dev)'**
   String get designSystemTitle;
-
-  /// Screen title: Home (S04).
-  ///
-  /// In so, this message translates to:
-  /// **'Hoyga'**
-  String get screenHome;
-
-  /// Screen title: Guides hub (S05).
-  ///
-  /// In so, this message translates to:
-  /// **'Hagaha'**
-  String get screenGuides;
-
-  /// Screen title: Umrah overview (S06).
-  ///
-  /// In so, this message translates to:
-  /// **'Cumrada'**
-  String get screenUmrah;
-
-  /// Screen title: Hajj (S07 entry).
-  ///
-  /// In so, this message translates to:
-  /// **'Xajka'**
-  String get screenHajj;
 
   /// Screen title: Hajj types (S07).
   ///
@@ -436,24 +400,6 @@ abstract class AppLocalizations {
   /// **'Mawduuc: {id}'**
   String screenTopic(String id);
 
-  /// Placeholder title for a guided session screen.
-  ///
-  /// In so, this message translates to:
-  /// **'Hagid tallaabo-tallaabo: {id}'**
-  String screenGuidedSession(String id);
-
-  /// Placeholder link to the onboarding language screen.
-  ///
-  /// In so, this message translates to:
-  /// **'Bilowga: luqadda'**
-  String get linkOnboardingLanguage;
-
-  /// Placeholder link to a sample step.
-  ///
-  /// In so, this message translates to:
-  /// **'Tallaabo (tusaale)'**
-  String get sampleStep;
-
   /// Placeholder link to a sample dua.
   ///
   /// In so, this message translates to:
@@ -471,12 +417,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Mawduuc (tusaale)'**
   String get sampleTopic;
-
-  /// Placeholder link to a sample guided session.
-  ///
-  /// In so, this message translates to:
-  /// **'Hagid (tusaale)'**
-  String get sampleGuidedSession;
 
   /// About screen: content channel (dev, staging or prod).
   ///
@@ -532,41 +472,11 @@ abstract class AppLocalizations {
   /// **'{count, plural, =0{Wareeg kale ma harin} =1{Hal wareeg ayaa haray} other{{count} wareeg ayaa haray}}'**
   String roundsLeft(int count);
 
-  /// Home banner under "My progress".
-  ///
-  /// In so, this message translates to:
-  /// **'Eeg tallaabooyinka aad dhammaysay'**
-  String get homeProgressHint;
-
   /// Badge on a feature that arrives in a later update.
   ///
   /// In so, this message translates to:
   /// **'Dhawaan'**
   String get comingSoon;
-
-  /// Title on a screen whose feature is built in a later phase.
-  ///
-  /// In so, this message translates to:
-  /// **'Qaybtan weli diyaar ma aha'**
-  String get pendingFeatureTitle;
-
-  /// Body on a screen whose feature is built in a later phase.
-  ///
-  /// In so, this message translates to:
-  /// **'Waxaa lagu dari doonaa cusboonaysiin dambe. Waxa hadda halkan ka muuqda waa naqshad keliya.'**
-  String get pendingFeatureBody;
-
-  /// Title of the notice shown where religious content is not yet approved.
-  ///
-  /// In so, this message translates to:
-  /// **'Nuxurka waa la sugayaa'**
-  String get contentPendingTitle;
-
-  /// Body of the notice shown where religious content is not yet approved.
-  ///
-  /// In so, this message translates to:
-  /// **'Tilmaamaha iyo daliilada waxaa lagu dari doonaa kaddib marka ay culimadu hubiyaan. Halkan lagama soo bandhigin tilmaam diini ah.'**
-  String get contentPendingBody;
 
   /// Marker on sample cards that only show the layout.
   ///
@@ -604,29 +514,11 @@ abstract class AppLocalizations {
   /// **'Tallaabooyinka Cumrada'**
   String get homeCardUmrahHint;
 
-  /// Home card that resumes the last guide.
-  ///
-  /// In so, this message translates to:
-  /// **'Sii wad barashada'**
-  String get homeContinueTitle;
-
   /// Name of a guide, used on the Continue card.
   ///
   /// In so, this message translates to:
   /// **'{ritual, select, umrah{Cumrada} hajj{Xajka} hajj_tamattu{Xajka Tamattuc} hajj_qiran{Xajka Qiraan} hajj_ifrad{Xajka Ifraad} other{Hagaha}}'**
   String ritualName(String ritual);
-
-  /// How many steps of a guide are done.
-  ///
-  /// In so, this message translates to:
-  /// **'{count, plural, =0{Tallaabo lama dhammayn} =1{1 tallaabo ayaa la dhammeeyay} other{{count} tallaabo ayaa la dhammeeyay}}'**
-  String stepsDone(int count);
-
-  /// Home section with the two ways to use the guides.
-  ///
-  /// In so, this message translates to:
-  /// **'Dooro habka'**
-  String get homeModesTitle;
 
   /// Learning mode name.
   ///
@@ -645,18 +537,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Habka gudashada'**
   String get modeGuided;
-
-  /// Guided mode description.
-  ///
-  /// In so, this message translates to:
-  /// **'Tallaabo-tallaabo ayaa laguu hagayaa inta aad gudanayso'**
-  String get modeGuidedHint;
-
-  /// Home section with shortcuts.
-  ///
-  /// In so, this message translates to:
-  /// **'Gelitaan degdeg ah'**
-  String get homeQuickTitle;
 
   /// Home section heading over Guided mode, Learning mode, Duas and Places (Home refinement). Short.
   ///
@@ -681,12 +561,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'{type, select, tamattu{التمتّع} qiran{القِران} ifrad{الإفراد} other{الحج}}'**
   String hajjTypeArabic(String type);
-
-  /// Section: overview.
-  ///
-  /// In so, this message translates to:
-  /// **'Guudmar'**
-  String get sectionOverview;
 
   /// Section: the steps of a rite.
   ///
@@ -772,12 +646,6 @@ abstract class AppLocalizations {
   /// **'Meesha sawirka: {title}'**
   String illustrationPlaceholderLabel(String title);
 
-  /// Shown where evidence will appear.
-  ///
-  /// In so, this message translates to:
-  /// **'Daliilka (aayad ama xadiis) waxaa lagu dari doonaa marka la hubiyo isha iyo qoraalka.'**
-  String get evidencePendingBody;
-
   /// Intro on the Guided mode screen (describes the app feature).
   ///
   /// In so, this message translates to:
@@ -789,12 +657,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Maxaad gudanaysaa?'**
   String get guidedChooseRitual;
-
-  /// Duas screen: list of categories.
-  ///
-  /// In so, this message translates to:
-  /// **'Qaybaha'**
-  String get duaCategoriesSection;
 
   /// Name of a dua category.
   ///
@@ -814,41 +676,17 @@ abstract class AppLocalizations {
   /// **'Qoraalka Carabiga'**
   String get arabicTextLabel;
 
-  /// Shown where the Arabic dua text will appear.
-  ///
-  /// In so, this message translates to:
-  /// **'Qoraalka Carabiga waxaa lagu dari doonaa kaddib hubinta.'**
-  String get duaArabicPending;
-
   /// Section: translation.
   ///
   /// In so, this message translates to:
   /// **'Turjumaadda'**
   String get translationLabel;
 
-  /// Shown where a translation will appear.
-  ///
-  /// In so, this message translates to:
-  /// **'Turjumaadda waa la sugayaa.'**
-  String get translationPending;
-
   /// Section: source reference.
   ///
   /// In so, this message translates to:
   /// **'Tixraaca'**
   String get referenceLabel;
-
-  /// Shown where a source reference will appear.
-  ///
-  /// In so, this message translates to:
-  /// **'Tixraaca waa la sugayaa.'**
-  String get referencePending;
-
-  /// Tooltip of the disabled bookmark button.
-  ///
-  /// In so, this message translates to:
-  /// **'Kaydintu dhawaan ayay iman doontaa'**
-  String get bookmarkComingSoon;
 
   /// Search filter chip.
   ///
@@ -873,12 +711,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'{count, plural, =0{Natiijo ma jirto} =1{1 natiijo} other{{count} natiijo}}'**
   String searchResultsCount(int count);
-
-  /// Bookmarks filter chip.
-  ///
-  /// In so, this message translates to:
-  /// **'{filter, select, all{Dhammaan} hajj{Xaj} umrah{Cumro} duas{Ducooyin} evidence{Daliillo} rulings{Axkaam} special{Xaaladaha gaarka ah} other{Dhammaan}}'**
-  String bookmarkFilter(String filter);
 
   /// Bookmarks: nothing saved.
   ///
@@ -945,24 +777,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'App-ku ma ururiyo, mana diro xog adiga kugu saabsan, mana isticmaalo falanqayn.'**
   String get privacyNoTrackingBody;
-
-  /// Privacy: data on the device.
-  ///
-  /// In so, this message translates to:
-  /// **'Xogtaadu taleefankaaga ayay ku kaydsan tahay'**
-  String get privacyLocalTitle;
-
-  /// Privacy: data on the device (detail).
-  ///
-  /// In so, this message translates to:
-  /// **'Luqadda, muuqaalka iyo horumarkaagu waxay ku kaydsan yihiin qalabkan. App-ku meelna uma diro. Haddii kaydka taleefanka (Google ama iCloud) uu shidan yahay, taleefanku wuu ku dari karaa kaydkaas. Marka app-ka la saaro, qalabkan waa laga tirtiraa.'**
-  String get privacyLocalBody;
-
-  /// Section that is not written yet.
-  ///
-  /// In so, this message translates to:
-  /// **'Qaybtan waxaa lagu dari doonaa kaddib dib-u-eegista culimada.'**
-  String get sectionPending;
 
   /// Chip on an evidence card: Quran.
   ///
@@ -1042,12 +856,6 @@ abstract class AppLocalizations {
   /// **'Sharaxaad'**
   String get explanationTitle;
 
-  /// Number of evidence texts on a screen.
-  ///
-  /// In so, this message translates to:
-  /// **'{count, plural, =1{1 daliil} other{{count} daliil}}'**
-  String evidenceCount(int count);
-
   /// Hajj comparison screen title and link.
   ///
   /// In so, this message translates to:
@@ -1120,12 +928,6 @@ abstract class AppLocalizations {
   /// **'Ducooyinka iyo Adkaarta'**
   String get sectionDuas;
 
-  /// Step duas section while none is verified.
-  ///
-  /// In so, this message translates to:
-  /// **'Ducooyinka tallaabadan waxaa lagu dari doonaa kaddib marka la hubiyo qoraalkooda iyo isha.'**
-  String get duasPendingBody;
-
   /// Step section: religious classification.
   ///
   /// In so, this message translates to:
@@ -1143,12 +945,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Tartiibka iyo waqtiga'**
   String get sectionOrderNote;
-
-  /// Notice above draft guide content.
-  ///
-  /// In so, this message translates to:
-  /// **'Tilmaamahan waa qabyo aan culimadu weli hubin. Ka hubso culimada ka hor intaadan ku tiirsanaan.'**
-  String get draftContentNotice;
 
   /// Day and place of a step.
   ///
@@ -1246,23 +1042,11 @@ abstract class AppLocalizations {
   /// **'Fidyo, dam iyo hadyi'**
   String get fidyaDamHady;
 
-  /// Intro on every Phase 10 guidance list.
-  ///
-  /// In so, this message translates to:
-  /// **'Tilmaamahan waa qabyo aan weli culimo dib u eegin. Meesha madhabyadu ku kala duwan yihiin, aragti kasta waa la muujiyay.'**
-  String get guidanceIntro;
-
   /// Section header for a topic’s practical points.
   ///
   /// In so, this message translates to:
   /// **'Tilmaam ficil ah'**
   String get sectionPracticalGuidance;
-
-  /// Section header for links to guide steps.
-  ///
-  /// In so, this message translates to:
-  /// **'Tallaabooyinka la xiriira'**
-  String get sectionRelatedSteps;
 
   /// Note on topics that need individual scholarly advice.
   ///
@@ -1918,12 +1702,6 @@ abstract class AppLocalizations {
   /// **'La xiray'**
   String get progressStatusFinished;
 
-  /// Marked of applicable steps.
-  ///
-  /// In so, this message translates to:
-  /// **'{done} ka mid ah {total} tallaabo ayaa la calaamadeeyay'**
-  String progressStepsLine(int done, int total);
-
   /// Phase 14 progress and checklist.
   ///
   /// In so, this message translates to:
@@ -1941,12 +1719,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Tallaabada hadda: {step}'**
   String progressCurrentStep(String step);
-
-  /// Phase 14 progress and checklist.
-  ///
-  /// In so, this message translates to:
-  /// **'Calaamadee tallaabooyinka'**
-  String get progressManageSteps;
 
   /// Phase 14 progress and checklist.
   ///
@@ -2101,7 +1873,7 @@ abstract class AppLocalizations {
   /// Phase 14 progress and checklist.
   ///
   /// In so, this message translates to:
-  /// **'Ma sameynayo'**
+  /// **'Lama sameynayo'**
   String get progressExcluded;
 
   /// Phase 14 progress and checklist.
@@ -2380,120 +2152,6 @@ abstract class AppLocalizations {
   /// **'Muuqaalka'**
   String get settingsAppearance;
 
-  /// settingsThemeTitle
-  ///
-  /// In so, this message translates to:
-  /// **'Midabka'**
-  String get settingsThemeTitle;
-
-  /// settingsAccessibility
-  ///
-  /// In so, this message translates to:
-  /// **'Gaarsiinta'**
-  String get settingsAccessibility;
-
-  /// a11yLargeText
-  ///
-  /// In so, this message translates to:
-  /// **'Qoraal weyn'**
-  String get a11yLargeText;
-
-  /// a11yLargeTextHint
-  ///
-  /// In so, this message translates to:
-  /// **'Qoraalka app-ka oo dhan ayaa la weyneeyaa.'**
-  String get a11yLargeTextHint;
-
-  /// a11yHighContrast
-  ///
-  /// In so, this message translates to:
-  /// **'Isbarbardhig sare'**
-  String get a11yHighContrast;
-
-  /// a11yHighContrastHint
-  ///
-  /// In so, this message translates to:
-  /// **'Qoraalka, xuduudaha iyo badhamada ayaa la xoojiyaa.'**
-  String get a11yHighContrastHint;
-
-  /// a11yReduceMotion
-  ///
-  /// In so, this message translates to:
-  /// **'Dhaqdhaqaaq yar'**
-  String get a11yReduceMotion;
-
-  /// a11yReduceMotionHint
-  ///
-  /// In so, this message translates to:
-  /// **'Bog-u-gudubka iyo dhaqdhaqaaqa aan loo baahnayn waa la joojiyaa.'**
-  String get a11yReduceMotionHint;
-
-  /// a11ySystemMotionOn
-  ///
-  /// In so, this message translates to:
-  /// **'Taleefankaagu wuxuu codsaday dhaqdhaqaaq yar, waana la raacayaa.'**
-  String get a11ySystemMotionOn;
-
-  /// a11yReadable
-  ///
-  /// In so, this message translates to:
-  /// **'Akhris fudud'**
-  String get a11yReadable;
-
-  /// a11yReadableHint
-  ///
-  /// In so, this message translates to:
-  /// **'Meel bannaan oo badan oo u dhexeysa sadarrada iyo qoraal madow.'**
-  String get a11yReadableHint;
-
-  /// settingsData
-  ///
-  /// In so, this message translates to:
-  /// **'Maaraynta xogta'**
-  String get settingsData;
-
-  /// dataContentKept
-  ///
-  /// In so, this message translates to:
-  /// **'Ficillada halkan waxay tirtiraan xogtaada oo keliya. Nuxurka diinta ee app-ka ku jira weligiis lama tirtiro.'**
-  String get dataContentKept;
-
-  /// Data management action titles.
-  ///
-  /// In so, this message translates to:
-  /// **'{action, select, search{Tirtir taariikhda raadinta} bookmarks{Tirtir waxa la kaydiyay} checklist{Dib u deji liiska safarka} learning{Dib u deji horumarka barashada} ritual{Dib u deji horumarka cibaadada} preferences{Soo celi dejinta caadiga ah} other{}}'**
-  String dataAction(String action);
-
-  /// What each data action removes.
-  ///
-  /// In so, this message translates to:
-  /// **'{action, select, search{Raadintii u dambeysay ayaa laga tirtirayaa qalabkan.} bookmarks{Dhammaan waxa aad kaydisay ayaa laga saarayaa liiska. Nuxurka laftiisa lama taabanayo.} checklist{Calaamadaha liiska safarka ayaa laga qaadayaa. Shayada aad ku dartay way sii jiraan.} learning{Tallaabooyinka aad akhriday ama baratay ee Habka Barashada ayaa la tirtirayaa.} ritual{Hagayaasha tallaabo-tallaabada ah (kuwa socda iyo kuwa dhammaaday) iyo tiriyeyaasha Dawaafka iyo Sacyiga ayaa la tirtirayaa.} preferences{Muuqaalka, cabbirka qoraalka, gaarsiinta, codka iyo jawaab-celinta tiriyaha ayaa dib loogu celinayaa sidii hore. Luqadda, waxa la kaydiyay iyo horumarkaagu way sii jiraan.} other{}}'**
-  String dataActionBody(String action);
-
-  /// dataCannotUndo
-  ///
-  /// In so, this message translates to:
-  /// **'Tan lagama noqon karo.'**
-  String get dataCannotUndo;
-
-  /// dataConfirm
-  ///
-  /// In so, this message translates to:
-  /// **'{action, select, preferences{Soo celi} other{Tirtir}}'**
-  String dataConfirm(String action);
-
-  /// dataDone
-  ///
-  /// In so, this message translates to:
-  /// **'Waa la sameeyay.'**
-  String get dataDone;
-
-  /// settingsAboutSection
-  ///
-  /// In so, this message translates to:
-  /// **'Ku saabsan'**
-  String get settingsAboutSection;
-
   /// aboutAppVersion
   ///
   /// In so, this message translates to:
@@ -2667,18 +2325,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Haddii app-ku bilaabo isticmaal internet ama xog cusub, siyaasaddan waa la cusboonaysiin doonaa ka hor.'**
   String get privacyChangesBody;
-
-  /// settingsOn
-  ///
-  /// In so, this message translates to:
-  /// **'Shidan'**
-  String get settingsOn;
-
-  /// settingsOff
-  ///
-  /// In so, this message translates to:
-  /// **'Dansan'**
-  String get settingsOff;
 
   /// placesTitle
   ///

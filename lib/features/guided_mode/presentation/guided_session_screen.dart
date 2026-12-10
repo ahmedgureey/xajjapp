@@ -11,6 +11,7 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../../guides/presentation/step_repeats.dart';
 import '../../progress/guide_actions.dart';
 import 'guided_counter_slot.dart';
 import 'guided_mode_screen.dart' show confirmGuideReset;
@@ -105,13 +106,13 @@ class _GuidedStepPage extends StatelessWidget {
     final String? day = g?.section(step.sectionId)?.day.pick(locale);
     final String? location = step.location.pick(locale);
     final String? condition = step.condition.pick(locale);
-    final String? orderNote = step.orderNote.pick(locale);
+    final String? orderNote = StepRepeats.newOrderNote(step, steps, locale);
     List<String> pick(List<LocalizedText> l) => [
       for (final LocalizedText x in l) ?x.pick(locale),
     ];
     final List<String> actions = pick(step.actions);
     final List<String> instructions = pick(step.instructions);
-    final List<String> warnings = pick(step.warnings);
+    final List<String> warnings = StepRepeats.newWarnings(step, steps, locale);
     final List<Illustration> illustrations = content.illustrationsForStep(
       step.id,
     );

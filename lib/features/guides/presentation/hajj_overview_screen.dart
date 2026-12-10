@@ -1,16 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 
 import '../../../core/content/content_models.dart';
-import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
-import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
-import 'guide_links.dart';
 import 'guide_timeline.dart';
 
 /// S08 One Hajj type: meaning, intention and its own timeline of steps,
-/// read from `assets/data/hajj_<type>.json`.
+/// read from `assets/data/hajj_<type>.json`. The comparison and guidance
+/// links are on the Hajj guide screen (S07) one step back, not repeated
+/// on each type.
 ///
 /// When the guide may not be shown (production before approval), the
 /// screen keeps the pending layout and lists no steps.
@@ -40,15 +38,6 @@ class HajjOverviewScreen extends StatelessWidget {
             );
           },
         ),
-        const SizedBox(height: AppSpacing.md),
-        AppListCard(
-          key: const ValueKey('link-compare'),
-          leading: const SvgIconBadge('hajj'),
-          title: l10n.hajjCompareTitle,
-          subtitle: l10n.hajjCompareHint,
-          onTap: () => context.push(AppRoutes.hajjCompare),
-        ),
-        const GuideMoreLinks(ritual: 'hajj'),
       ],
     );
   }

@@ -476,12 +476,13 @@ void main() {
     expect(_key('home-continue'), findsNothing);
   });
 
-  testWidgets('learning hub links to guided mode', (tester) async {
-    await pumpApp(tester, initialLocation: AppRoutes.guides);
-    await _tap(tester, 'guides-to-guided');
-    expect(_screen('S13a'), findsOneWidget);
+  testWidgets('guided mode links to the learning hub', (tester) async {
+    await pumpApp(tester, initialLocation: AppRoutes.guidedMode);
     await _tap(tester, 'guided-to-learning');
     expect(_screen('S05'), findsOneWidget);
+    // Guided mode and the two guides are on Home, not listed again here.
+    expect(_key('guides-to-guided'), findsNothing);
+    expect(_key('guides-umrah'), findsNothing);
   });
 
   testWidgets('unknown ritual in the route is not found', (tester) async {

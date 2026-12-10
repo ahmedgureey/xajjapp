@@ -213,7 +213,7 @@ class _TopicPage extends StatelessWidget {
           ),
         ],
         if (steps.isNotEmpty) ...[
-          SectionHeader(title: l10n.sectionRelatedSteps),
+          SectionHeader(title: l10n.relatedStepsTitle),
           for (final GuideStep s in steps) ...[
             AppListCard(
               key: ValueKey('topic-step-${s.id}'),

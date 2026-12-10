@@ -199,7 +199,7 @@ class _SessionCard extends StatelessWidget {
           ),
           const SizedBox(height: AppSpacing.sm),
           Text(
-            l10n.progressStepsLine(rp.completed, rp.total),
+            l10n.guidedProgress(rp.completed, rp.total),
             key: const ValueKey('progress-counts'),
             style: t.bodyLarge,
           ),
@@ -251,7 +251,7 @@ class _SessionCard extends StatelessWidget {
           const SizedBox(height: AppSpacing.sm),
           AppButton.secondary(
             key: const ValueKey('progress-manage'),
-            label: l10n.progressManageSteps,
+            label: l10n.progressStepsTitle,
             onPressed: () => context.push(AppRoutes.progressSteps),
           ),
           const SizedBox(height: AppSpacing.sm),
@@ -390,7 +390,7 @@ class _OtherSessionCard extends StatelessWidget {
       leading: SvgIconBadge(session.ritual == 'umrah' ? 'umrah' : 'hajj'),
       title: l10n.ritualName(session.ritual),
       subtitle: l10n.percentValue(rp.percent),
-      description: l10n.progressStepsLine(rp.completed, rp.total),
+      description: l10n.guidedProgress(rp.completed, rp.total),
       onTap: () async {
         await GuideActions.start(services, session.ritual, session.stepId);
         if (context.mounted) {
@@ -460,7 +460,7 @@ class _HistoryCard extends StatelessWidget {
         progressDate(session.finishedAt ?? session.updatedAt),
       ),
       description: [
-        l10n.progressStepsLine(rp.completed, rp.total),
+        l10n.guidedProgress(rp.completed, rp.total),
         if (counted > 0) l10n.progressCountersKept(counted),
       ].join(' · '),
       showChevron: false,

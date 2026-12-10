@@ -93,7 +93,7 @@ class _StepList extends StatelessWidget {
         Text(l10n.progressStepsIntro, style: t.bodyLarge),
         const SizedBox(height: AppSpacing.sm),
         Text(
-          l10n.progressStepsLine(rp.completed, rp.total),
+          l10n.guidedProgress(rp.completed, rp.total),
           key: const ValueKey('progress-counts'),
           style: t.titleMedium,
         ),

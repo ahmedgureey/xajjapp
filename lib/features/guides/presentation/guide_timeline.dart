@@ -8,6 +8,7 @@ import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import 'step_repeats.dart';
 
 /// Pending layout of a guide overview, used while the guide may not be
 /// shown (production before approval).
@@ -82,11 +83,7 @@ class GuideTimelineBody extends StatelessWidget {
       final String? onlyTitle = own.length == 1
           ? own.first.title.pick(locale)
           : null;
-      final bool repeats =
-          sectionTitle != null &&
-          onlyTitle != null &&
-          (_norm(onlyTitle).contains(_norm(sectionTitle)) ||
-              _norm(sectionTitle).contains(_norm(onlyTitle)));
+      final bool repeats = StepRepeats.titleRepeats(sectionTitle, onlyTitle);
       timeline.add(
         TimelineSectionLabel(
           key: ValueKey('section-${section.id}'),
@@ -143,7 +140,4 @@ class GuideTimelineBody extends StatelessWidget {
       ],
     );
   }
-
-  static String _norm(String s) =>
-      s.toLowerCase().replaceAll(RegExp(r'[\s\-‑]+'), ' ').trim();
 }

@@ -65,7 +65,7 @@ void main() {
         await _reveal(tester, _key(k));
         expect(_key(k), findsOneWidget, reason: k);
       }
-      for (final String title in ['Luqadda', 'Muuqaalka', 'Ku saabsan']) {
+      for (final String title in ['Luqadda', 'Muuqaalka', 'Macluumaad']) {
         final Finder h = find.widgetWithText(SectionHeader, title);
         await _reveal(tester, h);
         expect(h, findsOneWidget, reason: title);

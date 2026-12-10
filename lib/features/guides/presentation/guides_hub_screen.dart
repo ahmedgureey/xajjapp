@@ -8,8 +8,10 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S05 Guides hub — the entry of Learning mode. Lists every guide area,
-/// with "Continue reading" (last step read) and a link to Guided mode.
+/// S05 Guides hub — the entry of Learning mode: "Continue reading" (last
+/// step read) and the guidance areas around the two guides. The Umrah and
+/// Hajj guides and Guided mode are not listed again: they are on Home
+/// (owner's request, no repeated links).
 /// Steps can be read in any order; nothing here is marked as completed.
 class GuidesHubScreen extends StatelessWidget {
   const GuidesHubScreen({super.key});
@@ -19,13 +21,6 @@ class GuidesHubScreen extends StatelessWidget {
     final AppLocalizations l10n = context.l10n;
     final LearningPosition? learning = AppScope.of(context).guide.learning;
     final List<(String, Widget, String, String)> entries = [
-      (
-        'umrah',
-        const SvgIconBadge('umrah'),
-        l10n.umrahGuideTitle,
-        AppRoutes.umrah,
-      ),
-      ('hajj', const SvgIconBadge('hajj'), l10n.hajjGuideTitle, AppRoutes.hajj),
       (
         'audience',
         const Icon(AppIcons.audience),
@@ -93,14 +88,6 @@ class GuidesHubScreen extends StatelessWidget {
           ),
           const ListGap(),
         ],
-        const SizedBox(height: AppSpacing.sm),
-        AppListCard(
-          key: const ValueKey('guides-to-guided'),
-          leading: const SvgIconBadge('miqat'),
-          title: l10n.modeGuided,
-          description: l10n.modeGuidedHint,
-          onTap: () => context.push(AppRoutes.guidedMode),
-        ),
       ],
     );
   }

@@ -37,38 +37,12 @@ class SettingsScreen extends StatelessWidget {
             ),
             SectionHeader(title: l10n.settingsAppearance),
             _ThemeChoices(settings: settings),
-            SectionHeader(title: l10n.settingsAboutSection),
+            // "Information": the first link is already called "About".
+            SectionHeader(title: l10n.settingsInfo),
             const _AboutLinks(),
           ],
         );
       },
-    );
-  }
-}
-
-/// A small heading inside a section ("Midabka").
-class _SubHeading extends StatelessWidget {
-  const _SubHeading(this.text, this.icon);
-
-  final String text;
-  final IconData icon;
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: AppSpacing.xs),
-      child: Semantics(
-        header: true,
-        child: Row(
-          children: [
-            Icon(icon, color: context.palette.goldText, size: AppSizes.iconMd),
-            const SizedBox(width: AppSpacing.xs),
-            Expanded(
-              child: Text(text, style: Theme.of(context).textTheme.titleSmall),
-            ),
-          ],
-        ),
-      ),
     );
   }
 }
@@ -89,7 +63,6 @@ class _ThemeChoices extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _SubHeading(l10n.settingsThemeTitle, AppIcons.theme),
         for (final MapEntry<ThemeMode, (String, IconData)> o
             in options.entries) ...[
           AppListCard(

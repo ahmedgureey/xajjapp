@@ -19,9 +19,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsLanguage => 'Language';
 
   @override
-  String get settingsTheme => 'Appearance';
-
-  @override
   String get themeSystem => 'Same as phone';
 
   @override
@@ -82,9 +79,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wrongWay => 'Wrong way';
 
   @override
-  String get draftNotReviewed => 'DRAFT — NOT REVIEWED';
-
-  @override
   String get counterIncrease => 'Add one round';
 
   @override
@@ -126,18 +120,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get designSystemTitle => 'Design system (dev)';
-
-  @override
-  String get screenHome => 'Home';
-
-  @override
-  String get screenGuides => 'Guides';
-
-  @override
-  String get screenUmrah => 'Umrah';
-
-  @override
-  String get screenHajj => 'Hajj';
 
   @override
   String get screenHajjTypes => 'Hajj types';
@@ -204,17 +186,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String screenGuidedSession(String id) {
-    return 'Guided session: $id';
-  }
-
-  @override
-  String get linkOnboardingLanguage => 'Onboarding: language';
-
-  @override
-  String get sampleStep => 'Step (sample)';
-
-  @override
   String get sampleDua => 'Dua (sample)';
 
   @override
@@ -222,9 +193,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sampleTopic => 'Topic (sample)';
-
-  @override
-  String get sampleGuidedSession => 'Guided session (sample)';
 
   @override
   String aboutContentChannel(String channel) {
@@ -279,24 +247,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get homeProgressHint => 'See the steps you have completed';
-
-  @override
   String get comingSoon => 'Coming soon';
-
-  @override
-  String get pendingFeatureTitle => 'This section is not ready yet';
-
-  @override
-  String get pendingFeatureBody =>
-      'It will be added in a later update. What you see here for now is layout only.';
-
-  @override
-  String get contentPendingTitle => 'Content awaiting review';
-
-  @override
-  String get contentPendingBody =>
-      'Instructions and evidence will be added after scholars review them. No religious instructions are shown here.';
 
   @override
   String get placeholderSampleLabel => 'SAMPLE — NOT APPROVED CONTENT';
@@ -317,9 +268,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeCardUmrahHint => 'Steps of Umrah';
 
   @override
-  String get homeContinueTitle => 'Continue learning';
-
-  @override
   String ritualName(String ritual) {
     String _temp0 = intl.Intl.selectLogic(ritual, {
       'umrah': 'Umrah',
@@ -333,21 +281,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String stepsDone(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count steps done',
-      one: '1 step done',
-      zero: 'No steps done',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get homeModesTitle => 'Choose a mode';
-
-  @override
   String get modeLearning => 'Learning mode';
 
   @override
@@ -355,13 +288,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get modeGuided => 'Guided mode';
-
-  @override
-  String get modeGuidedHint =>
-      'Step-by-step guidance while you perform the rites';
-
-  @override
-  String get homeQuickTitle => 'Quick access';
 
   @override
   String get homeSectionGuides => 'Guides';
@@ -382,9 +308,6 @@ class AppLocalizationsEn extends AppLocalizations {
     });
     return '$_temp0';
   }
-
-  @override
-  String get sectionOverview => 'Overview';
 
   @override
   String get sectionSteps => 'Steps';
@@ -453,18 +376,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get evidencePendingBody =>
-      'The evidence (a verse or hadith) will be added once its source and text are verified.';
-
-  @override
   String get guidedModeIntro =>
       'Follow your Hajj or Umrah one step at a time, without the internet. You mark each step yourself when you have done it.';
 
   @override
   String get guidedChooseRitual => 'What are you performing?';
-
-  @override
-  String get duaCategoriesSection => 'Categories';
 
   @override
   String duaCategory(String category) {
@@ -496,23 +412,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get arabicTextLabel => 'Arabic text';
 
   @override
-  String get duaArabicPending =>
-      'The Arabic text will be added after verification.';
-
-  @override
   String get translationLabel => 'Translation';
 
   @override
-  String get translationPending => 'Translation pending.';
-
-  @override
   String get referenceLabel => 'Reference';
-
-  @override
-  String get referencePending => 'Reference pending.';
-
-  @override
-  String get bookmarkComingSoon => 'Bookmarking is coming soon';
 
   @override
   String searchFilter(String filter) {
@@ -546,21 +449,6 @@ class AppLocalizationsEn extends AppLocalizations {
       one: '1 result',
       zero: 'No results',
     );
-    return '$_temp0';
-  }
-
-  @override
-  String bookmarkFilter(String filter) {
-    String _temp0 = intl.Intl.selectLogic(filter, {
-      'all': 'All',
-      'hajj': 'Hajj',
-      'umrah': 'Umrah',
-      'duas': 'Duas',
-      'evidence': 'Evidence',
-      'rulings': 'Rulings',
-      'special': 'Special circumstances',
-      'other': 'All',
-    });
     return '$_temp0';
   }
 
@@ -599,17 +487,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get privacyNoTrackingBody =>
       'The app does not collect or send any data about you and uses no analytics.';
-
-  @override
-  String get privacyLocalTitle => 'Your data is kept on your phone';
-
-  @override
-  String get privacyLocalBody =>
-      'Language, theme and progress are stored on this device. The app sends them nowhere. If your phone\'s own backup (Google or iCloud) is on, the phone may include them in that backup. Uninstalling the app removes them from this device.';
-
-  @override
-  String get sectionPending =>
-      'This section will be added after scholarly review.';
 
   @override
   String get evidenceTypeQuran => 'Quran';
@@ -672,17 +549,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get explanationTitle => 'Explanation';
 
   @override
-  String evidenceCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count evidence texts',
-      one: '1 evidence text',
-    );
-    return '$_temp0';
-  }
-
-  @override
   String get hajjCompareTitle => 'Compare the Hajj types';
 
   @override
@@ -741,10 +607,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sectionDuas => 'Duas and Adhkar';
 
   @override
-  String get duasPendingBody =>
-      'Duas for this step will be added once their wording and source are verified.';
-
-  @override
   String get sectionClassification => 'Ruling';
 
   @override
@@ -752,10 +614,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sectionOrderNote => 'Order and timing';
-
-  @override
-  String get draftContentNotice =>
-      'These instructions are a draft not yet checked by scholars. Confirm with a scholar before relying on them.';
 
   @override
   String stepDayLocation(String day, String location) {
@@ -811,14 +669,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get fidyaDamHady => 'Fidya, dam and hady';
 
   @override
-  String get guidanceIntro =>
-      'This guidance is a draft not yet reviewed by scholars. Where the schools differ, each view is shown.';
-
-  @override
   String get sectionPracticalGuidance => 'Practical guidance';
-
-  @override
-  String get sectionRelatedSteps => 'Related steps';
 
   @override
   String get askScholarNote =>
@@ -1275,11 +1126,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get progressStatusFinished => 'Finished';
 
   @override
-  String progressStepsLine(int done, int total) {
-    return '$done of $total steps marked';
-  }
-
-  @override
   String get progressCompletedLabel => 'Marked';
 
   @override
@@ -1289,9 +1135,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String progressCurrentStep(String step) {
     return 'Current step: $step';
   }
-
-  @override
-  String get progressManageSteps => 'Mark steps';
 
   @override
   String get progressReset => 'Reset progress';
@@ -1394,7 +1237,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Conditional · counted only if it applies to you';
 
   @override
-  String get progressExcluded => 'Not doing';
+  String get progressExcluded => 'Excluded';
 
   @override
   String get progressExclude => 'Not doing this';
@@ -1578,95 +1421,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsAppearance => 'Appearance';
 
   @override
-  String get settingsThemeTitle => 'Theme';
-
-  @override
-  String get settingsAccessibility => 'Accessibility';
-
-  @override
-  String get a11yLargeText => 'Larger text';
-
-  @override
-  String get a11yLargeTextHint => 'Makes all text in the app larger.';
-
-  @override
-  String get a11yHighContrast => 'High contrast';
-
-  @override
-  String get a11yHighContrastHint => 'Stronger text, borders and buttons.';
-
-  @override
-  String get a11yReduceMotion => 'Reduce motion';
-
-  @override
-  String get a11yReduceMotionHint =>
-      'Turns off page transitions and other non-essential motion.';
-
-  @override
-  String get a11ySystemMotionOn =>
-      'Your phone asks for reduced motion, and the app follows it.';
-
-  @override
-  String get a11yReadable => 'Enhanced readability';
-
-  @override
-  String get a11yReadableHint => 'More space between lines and darker text.';
-
-  @override
-  String get settingsData => 'Data management';
-
-  @override
-  String get dataContentKept =>
-      'These actions remove only your own data. The religious content in the app is never removed.';
-
-  @override
-  String dataAction(String action) {
-    String _temp0 = intl.Intl.selectLogic(action, {
-      'search': 'Clear search history',
-      'bookmarks': 'Clear bookmarks',
-      'checklist': 'Reset travel checklist',
-      'learning': 'Reset learning progress',
-      'ritual': 'Reset ritual progress',
-      'preferences': 'Restore default settings',
-      'other': '',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String dataActionBody(String action) {
-    String _temp0 = intl.Intl.selectLogic(action, {
-      'search': 'Your recent searches will be removed from this device.',
-      'bookmarks': 'Everything you saved will be removed from the list. The content itself is not affected.',
-      'checklist': 'All ticks on the travel checklist will be cleared. Items you added stay.',
-      'learning':
-          'The steps you read or studied in Learning Mode will be cleared.',
-      'ritual': 'Step-by-step guide sessions (open and finished) and the Tawaf and Sa\'i counters will be deleted.',
-      'preferences': 'Appearance, text size, accessibility, audio and counter feedback go back to their defaults. Your language, saved items and progress stay.',
-      'other': '',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get dataCannotUndo => 'This cannot be undone.';
-
-  @override
-  String dataConfirm(String action) {
-    String _temp0 = intl.Intl.selectLogic(action, {
-      'preferences': 'Restore',
-      'other': 'Clear',
-    });
-    return '$_temp0';
-  }
-
-  @override
-  String get dataDone => 'Done.';
-
-  @override
-  String get settingsAboutSection => 'About';
-
-  @override
   String aboutAppVersion(String version) {
     return 'App version: $version';
   }
@@ -1772,12 +1526,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get privacyChangesBody =>
       'If the app ever starts using the internet or new data, this policy will be updated first.';
-
-  @override
-  String get settingsOn => 'On';
-
-  @override
-  String get settingsOff => 'Off';
 
   @override
   String get placesTitle => 'Places to Visit';

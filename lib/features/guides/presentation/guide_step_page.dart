@@ -13,6 +13,7 @@ import '../../../navigation/app_routes.dart';
 import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
 import '../../counters/counter_steps.dart';
+import 'step_repeats.dart';
 
 /// S10 for a guide step (Umrah or one Hajj type), from the content files:
 /// title and position, day and place, illustration area, instructions,
@@ -47,16 +48,16 @@ class GuideStepPage extends StatelessWidget {
     final String? day = section?.day.pick(locale);
     final String? location = step.location.pick(locale);
     final String? condition = step.condition.pick(locale);
-    final String? orderNote = step.orderNote.pick(locale);
+    // A note or warning the step before (same day) already showed is not
+    // repeated; the content files keep it.
+    final String? orderNote = StepRepeats.newOrderNote(step, steps, locale);
     final List<String> instructions = [
       for (final LocalizedText i in step.instructions) ?i.pick(locale),
     ];
     final List<String> actions = [
       for (final LocalizedText a in step.actions) ?a.pick(locale),
     ];
-    final List<String> warnings = [
-      for (final LocalizedText w in step.warnings) ?w.pick(locale),
-    ];
+    final List<String> warnings = StepRepeats.newWarnings(step, steps, locale);
     final StepRuling? ruling = content.rulingForStep(step.id);
     final List<Mistake> mistakes = content.mistakesForStep(step.id);
     // Counted steps offer a practice counter: Learning Mode never
@@ -70,9 +71,25 @@ class GuideStepPage extends StatelessWidget {
                 ? l10n.screenTawafCounter
                 : l10n.screenSaiCounter,
           );
-    final List<Illustration> illustrations = content.illustrationsForStep(
-      step.id,
-    );
+    // A mistake picture shows inside its mistake card below, not again in
+    // the picture list (owner's request: no image twice on one page).
+    final Map<String, List<Illustration>> mistakeImages = {
+      for (final Mistake m in mistakes)
+        m.id: [
+          for (final String id in m.illustrationIds)
+            if (content.illustration(id) case final Illustration i
+                when i.category == 'common_mistake')
+              i,
+        ],
+    };
+    final Set<String> shownWithMistake = {
+      for (final List<Illustration> l in mistakeImages.values)
+        for (final Illustration i in l) i.id,
+    };
+    final List<Illustration> illustrations = [
+      for (final Illustration i in content.illustrationsForStep(step.id))
+        if (!shownWithMistake.contains(i.id)) i,
+    ];
     final List<Dua> duas = [
       for (final String id in step.duaIds) ?content.dua(id),
     ];
@@ -114,7 +131,11 @@ class GuideStepPage extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  if (section != null)
+                  if (section != null &&
+                      !StepRepeats.titleRepeats(
+                        section.title.pick(locale),
+                        title,
+                      ))
                     Text(
                       section.title.pick(locale) ?? section.id,
                       style: t.titleSmall,
@@ -245,6 +266,8 @@ class GuideStepPage extends StatelessWidget {
             key: ValueKey('step-mistake-${m.id}'),
             mistake: m,
             locale: locale,
+            illustrations: mistakeImages[m.id] ?? const [],
+            content: content,
           ),
           const ListGap(),
         ],
@@ -365,10 +388,18 @@ class _Warning extends StatelessWidget {
 }
 
 class _MistakeCard extends StatelessWidget {
-  const _MistakeCard({super.key, required this.mistake, required this.locale});
+  const _MistakeCard({
+    super.key,
+    required this.mistake,
+    required this.locale,
+    required this.illustrations,
+    required this.content,
+  });
 
   final Mistake mistake;
   final String locale;
+  final List<Illustration> illustrations;
+  final ContentSnapshot content;
 
   @override
   Widget build(BuildContext context) {
@@ -392,6 +423,10 @@ class _MistakeCard extends StatelessWidget {
           line(AppIcons.wrong, p.error, mistake.mistake.pick(locale)),
           const SizedBox(height: AppSpacing.xs),
           line(AppIcons.correct, p.success, mistake.correct.pick(locale)),
+          if (illustrations.isNotEmpty) ...[
+            const SizedBox(height: AppSpacing.sm),
+            IllustrationGrid(illustrations: illustrations, content: content),
+          ],
         ],
       ),
     );
