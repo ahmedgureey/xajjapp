@@ -51,7 +51,7 @@ void main() {
       for (int i = 0; i < AppRoutes.umrahSteps.length; i++) {
         final Finder tile = _key('step-${AppRoutes.umrahSteps[i]}');
         await _reveal(tester, tile);
-        expect(tester.widget<StepTile>(tile).number, i + 1);
+        expect(tester.widget<TimelineStepTile>(tile).number, i + 1);
       }
     });
 
@@ -130,7 +130,7 @@ void main() {
       expect(_screen('S08'), findsOneWidget);
       expect(find.text('التمتّع'), findsOneWidget); // overline
       expect(_key('draft-content'), findsNothing);
-      expect(find.byType(StepTile), findsWidgets);
+      expect(find.byType(TimelineStepTile), findsWidgets);
     });
   });
 

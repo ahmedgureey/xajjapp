@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/content/content_models.dart';
 import '../../../core/content/content_repository.dart';
+import '../../../core/content/content_types.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
@@ -24,6 +25,12 @@ class GuidePendingBody extends StatelessWidget {
 
 /// Meaning, intention and the timeline of numbered steps grouped by
 /// section (day or place), shared by the Umrah and Hajj overviews.
+///
+/// Timeline design (owner's reference): a rail with numbered circles on
+/// the start side, one card per step with its ruling badge from
+/// `rulings.json`; pillars are gold. Text that only repeats is left out:
+/// a section heading whose only step already carries its name shows just
+/// the day.
 class GuideTimelineBody extends StatelessWidget {
   const GuideTimelineBody({
     super.key,
@@ -38,6 +45,16 @@ class GuideTimelineBody extends StatelessWidget {
   final ContentSnapshot content;
   final String timelineTitle;
 
+  /// Badge order: what matters most first. Other categories (mubah,
+  /// makruh, haram) describe a prohibition or a choice, not the step
+  /// itself, so they get no badge.
+  static const List<RulingCategory> _badgeOrder = [
+    RulingCategory.rukn,
+    RulingCategory.wajib,
+    RulingCategory.shart,
+    RulingCategory.sunnah,
+  ];
+
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
@@ -45,6 +62,63 @@ class GuideTimelineBody extends StatelessWidget {
     final String locale = Localizations.localeOf(context).languageCode;
     final String? intro = guide.intro.pick(locale);
     final String? intention = guide.intention.pick(locale);
+
+    String classLabel(RulingCategory c) =>
+        content.bundle.classifications
+            .where((i) => i.id == c.wire)
+            .firstOrNull
+            ?.label
+            .pick(locale) ??
+        c.wire;
+
+    final List<Widget> timeline = [];
+    for (final GuideSection section in guide.sections) {
+      final List<GuideStep> own = [
+        for (final GuideStep s in steps)
+          if (s.sectionId == section.id) s,
+      ];
+      if (own.isEmpty) continue;
+      final String? sectionTitle = section.title.pick(locale);
+      final String? onlyTitle = own.length == 1
+          ? own.first.title.pick(locale)
+          : null;
+      final bool repeats =
+          sectionTitle != null &&
+          onlyTitle != null &&
+          (_norm(onlyTitle).contains(_norm(sectionTitle)) ||
+              _norm(sectionTitle).contains(_norm(onlyTitle)));
+      timeline.add(
+        TimelineSectionLabel(
+          key: ValueKey('section-${section.id}'),
+          title: repeats ? null : (sectionTitle ?? section.id),
+          day: section.day.pick(locale),
+          first: timeline.isEmpty,
+        ),
+      );
+      for (final GuideStep s in own) {
+        final StepRuling? ruling = content.rulingForStep(s.id);
+        final Set<RulingCategory> cats = {
+          for (final RulingPosition pos in ruling?.positions ?? const [])
+            ?pos.category,
+        };
+        final List<RulingCategory> shown = [
+          for (final RulingCategory c in _badgeOrder)
+            if (cats.contains(c)) c,
+        ];
+        timeline.add(
+          TimelineStepTile(
+            key: ValueKey('step-${s.id}'),
+            number: steps.indexOf(s) + 1,
+            title: s.title.pick(locale) ?? s.id,
+            badge: shown.isEmpty ? null : shown.map(classLabel).join(' / '),
+            highlight: cats.contains(RulingCategory.rukn),
+            last: identical(s, steps.last),
+            onTap: () => context.push(AppRoutes.step(s.id)),
+          ),
+        );
+      }
+    }
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -58,55 +132,18 @@ class GuideTimelineBody extends StatelessWidget {
           Text(intention, style: t.bodyLarge),
         ],
         SectionHeader(title: timelineTitle),
-        Text(
-          l10n.stepCount(steps.length),
-          style: t.bodyMedium!.copyWith(color: context.palette.textSecondary),
+        Padding(
+          padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+          child: Text(
+            l10n.stepCount(steps.length),
+            style: t.bodyMedium!.copyWith(color: context.palette.textSecondary),
+          ),
         ),
-        for (final GuideSection section in guide.sections)
-          if (steps.any((s) => s.sectionId == section.id)) ...[
-            _SectionLabel(section: section, locale: locale),
-            for (final GuideStep s in steps)
-              if (s.sectionId == section.id) ...[
-                StepTile(
-                  key: ValueKey('step-${s.id}'),
-                  number: steps.indexOf(s) + 1,
-                  title: s.title.pick(locale) ?? s.id,
-                  onTap: () => context.push(AppRoutes.step(s.id)),
-                ),
-                const ListGap(),
-              ],
-          ],
+        ...timeline,
       ],
     );
   }
-}
 
-/// Section heading in the timeline: "Maalinta Carafo — 9ka Dul-Xijjah".
-class _SectionLabel extends StatelessWidget {
-  const _SectionLabel({required this.section, required this.locale});
-
-  final GuideSection section;
-  final String locale;
-
-  @override
-  Widget build(BuildContext context) {
-    final AppPalette p = context.palette;
-    final TextTheme t = Theme.of(context).textTheme;
-    final String? day = section.day.pick(locale);
-    return Padding(
-      key: ValueKey('section-${section.id}'),
-      padding: const EdgeInsetsDirectional.only(
-        top: AppSpacing.md,
-        bottom: AppSpacing.xs,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(section.title.pick(locale) ?? section.id, style: t.titleSmall),
-          if (day != null)
-            Text(day, style: t.labelMedium!.copyWith(color: p.goldText)),
-        ],
-      ),
-    );
-  }
+  static String _norm(String s) =>
+      s.toLowerCase().replaceAll(RegExp(r'[\s\-‑]+'), ' ').trim();
 }

@@ -72,7 +72,7 @@ void main() {
       for (int i = 0; i < AppRoutes.umrahSteps.length; i++) {
         final Finder tile = _key('step-${AppRoutes.umrahSteps[i]}');
         await _reveal(tester, tile);
-        expect(tester.widget<StepTile>(tile).number, i + 1);
+        expect(tester.widget<TimelineStepTile>(tile).number, i + 1);
       }
       // Guidance links (Phase 10 screens) stay at the end.
       for (final String link in [
