@@ -606,7 +606,13 @@
         "en": "The Cave of Thawr is where the Prophet ﷺ and Abu Bakr hid for three nights on their Hijra to Madinah.",
         "ar": "غَارُ ثَوْرٍ هُوَ الْغَارُ الَّذِي اخْتَبَأَ فِيهِ النَّبِيُّ ﷺ وَأَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ ثَلَاثَ لَيَالٍ فِي هِجْرَتِهِمَا إِلَى الْمَدِينَةِ."
       },
-      "image": null,
+      "image": {
+        "file": "assets/images/places/ghar_thawr.jpg",
+        "author": "Abdelrhman 1990",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mecca_9.jpg"
+      },
       "coordinates": {
         "source": "OpenStreetMap node/4394613601",
         "checkedAgainst": "Wikidata Q6025084"
@@ -614,7 +620,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -640,6 +646,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Photo added (owner approved the download): File:Mecca 9.jpg, Abdelrhman 1990, CC BY-SA 3.0, resized to 960 px. Text unchanged."
           }
         ]
       },
@@ -2060,7 +2072,13 @@
         "en": "The Rawdah is the part of the Prophet's Mosque between his house and his pulpit, marked by a green carpet.",
         "ar": "الرَّوْضَةُ الشَّرِيفَةُ جُزْءٌ مِنَ الْمَسْجِدِ النَّبَوِيِّ بَيْنَ بَيْتِ النَّبِيِّ ﷺ وَمِنْبَرِهِ، وَيُمَيِّزُهَا سَجَّادٌ أَخْضَرُ."
       },
-      "image": null,
+      "image": {
+        "file": "assets/images/places/rawdah.jpg",
+        "author": "Uleke",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rawdah_by_Uleke.jpg"
+      },
       "coordinates": {
         "source": "OpenStreetMap way/626051161",
         "checkedAgainst": "Wikidata Q12187922"
@@ -2068,7 +2086,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 5,
+        "revision": 6,
         "approvals": [],
         "history": [
           {
@@ -2100,6 +2118,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 6,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Photo added (owner approved the download): File:Rawdah by Uleke.jpg, Uleke, CC BY-SA 3.0, resized to 960 px. Text unchanged."
           }
         ]
       },
@@ -2582,7 +2606,13 @@
         "en": "The Uhud Martyrs Cemetery lies at the foot of Mount Uhud, where the martyrs of the Battle of Uhud are buried.",
         "ar": "مَقْبَرَةُ شُهَدَاءِ أُحُدٍ عِنْدَ سَفْحِ جَبَلِ أُحُدٍ، وَفِيهَا دُفِنَ شُهَدَاءُ الْغَزْوَةِ."
       },
-      "image": null,
+      "image": {
+        "file": "assets/images/places/uhud_martyrs.jpg",
+        "author": "khadim-un-nabi Rao",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maqbara_sayyed_us_Shuhada_(_Uhud_Battle_field)_-_panoramio.jpg"
+      },
       "coordinates": {
         "source": "OpenStreetMap way/444240032",
         "checkedAgainst": null
@@ -2590,7 +2620,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -2616,6 +2646,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Photo added (owner approved the download): File:Maqbara sayyed us Shuhada ( Uhud Battle field) - panoramio.jpg, khadim-un-nabi Rao, CC BY-SA 3.0, resized to 960 px. Text unchanged."
           }
         ]
       },
@@ -2888,7 +2924,13 @@
         "en": "Masjid al-Jumu'ah is on the road between Quba and the Prophet's Mosque.",
         "ar": "مَسْجِدُ الْجُمُعَةِ عَلَى الطَّرِيقِ بَيْنَ قُبَاءٍ وَالْمَسْجِدِ النَّبَوِيِّ."
       },
-      "image": null,
+      "image": {
+        "file": "assets/images/places/masjid_jumuah.jpg",
+        "author": "Imam Khairul Annas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Masjid_Jum%27ah.jpg"
+      },
       "coordinates": {
         "source": "OpenStreetMap way/457212681",
         "checkedAgainst": null
@@ -2896,7 +2938,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -2922,6 +2964,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Photo added (owner approved the download): File:Masjid Jum'ah.jpg, Imam Khairul Annas, CC BY-SA 3.0, resized to 960 px. Text unchanged."
           }
         ]
       },

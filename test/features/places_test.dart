@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -349,19 +350,33 @@ void main() {
       }
     });
 
-    testWidgets('place without a licensed photo shows a plain tile', (
-      tester,
-    ) async {
+    // The four places that had no photo got licensed ones (2026-12-11):
+    // every place now shows a photo with its credit.
+    testWidgets('Rawdah shows its licensed photo and credit', (tester) async {
       await pumpApp(
         tester,
         initialLocation: AppRoutes.place('rawdah'),
         location: FakeLocationService(status: LocationStatus.denied),
       );
-      expect(
-        find.byKey(const ValueKey('place-noimage-rawdah')),
-        findsOneWidget,
-      );
-      expect(find.byKey(const ValueKey('place-photo-credit')), findsNothing);
+      expect(find.byKey(const ValueKey('place-image-rawdah')), findsOneWidget);
+      expect(find.byKey(const ValueKey('place-noimage-rawdah')), findsNothing);
+      expect(find.byKey(const ValueKey('place-photo-credit')), findsOneWidget);
+    });
+
+    test('every place has a licensed photo file', () {
+      final List<Object?> places =
+          (jsonDecode(File('assets/data/places.json').readAsStringSync())
+                  as Map<String, Object?>)['records']!
+              as List<Object?>;
+      for (final Object? p in places) {
+        final Map<String, Object?> r = p! as Map<String, Object?>;
+        final Map<String, Object?>? img = r['image'] as Map<String, Object?>?;
+        expect(img, isNotNull, reason: '${r['id']}');
+        expect(File(img!['file']! as String).existsSync(), isTrue);
+        for (final String k in ['author', 'license', 'source']) {
+          expect(img[k], isNotNull, reason: '${r['id']} $k');
+        }
+      }
     });
 
     testWidgets('offline map draws streets and markers with no tiles', (

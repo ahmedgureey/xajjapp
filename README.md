@@ -36,6 +36,11 @@ dart run tool/release_gate.dart                # must not say BLOCKED before rel
   `powershell -File tool/build_android.ps1`
   (forces `--dart-define=CONTENT_CHANNEL=prod`; never build a release
   with `CONTENT_CHANNEL=dev`, which would include draft content).
+  While no content is approved, the prod APK shows empty screens.
+- Android TEST APK for the owner's phone (draft content, with its draft
+  mark): `powershell -File tool/build_android_test.ps1`. It writes
+  `build/app/outputs/flutter-apk/hagaha-test-<version>.apk`. Do not
+  publish it.
 - Release signing is **not configured**: the release build currently uses
   the debug key. Never commit a keystore or `key.properties`.
 - iOS needs macOS with Xcode; no iOS build has been made yet.

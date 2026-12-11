@@ -2,7 +2,7 @@ name: xajjapp
 description: "Hagaha Xajka iyo Cumrada — offline Hajj and Umrah guide."
 publish_to: 'none'
 
-version: 0.1.1+2
+version: 0.1.3+4
 
 environment:
   sdk: ^3.13.5

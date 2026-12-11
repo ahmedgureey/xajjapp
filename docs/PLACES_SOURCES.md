@@ -72,15 +72,21 @@ resizing.
 | seven_mosques | seven_mosques.jpg | Imam Khairul Annas | CC BY-SA 3.0 | Commons file "Sab'u Masajid.jpg" |
 | masjid_ghamamah | masjid_ghamamah.jpg | Diego Delso | CC BY-SA 4.0 | Commons file "Mezquita de Al-Ghamama, Medina, Arabia Saudita, 2025-05-22, DD 03.jpg" |
 | dhul_hulayfah | dhul_hulayfah.jpg | Aiman titi | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Abiar_Ali.jpg |
+| ghar_thawr | ghar_thawr.jpg | Abdelrhman 1990 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Mecca_9.jpg |
+| masjid_jumuah | masjid_jumuah.jpg | Imam Khairul Annas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Masjid_Jum%27ah.jpg |
+| rawdah | rawdah.jpg | Uleke | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Rawdah_by_Uleke.jpg |
+| uhud_martyrs | uhud_martyrs.jpg | khadim-un-nabi Rao | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Maqbara_sayyed_us_Shuhada_(_Uhud_Battle_field)_-_panoramio.jpg |
 
 The exact source URL of every photo, including the percent-encoded Arabic
 file names, is stored in each record's `image.source` field and in
 `tool/places_data/imgmeta.json`.
 
-**Missing photos.** No suitably licensed photo was found for: `ghar_thawr`,
-`rawdah`, `uhud_martyrs`, `masjid_jumuah`. These places show a plain icon
-tile labelled "No licensed photo available". No image was generated or
-substituted.
+**Photos added 2026-12-11.** The four places that had no photo (`ghar_thawr`,
+`rawdah`, `uhud_martyrs`, `masjid_jumuah`) now have one. The owner approved the
+download. Each original was fetched from upload.wikimedia.org, checked by eye
+(it shows the named place), resized to 960 px wide and re-encoded as JPEG
+(quality 80, EXIF and GPS data dropped); nothing else was changed. Every
+place now has a licensed photo.
 
 Three first choices were replaced for quality: a 19th-century Haram photo, a
 blurred Muzdalifah photo and a 1965 Jabal al-Rahmah photo.
