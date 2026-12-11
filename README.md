@@ -39,8 +39,12 @@ dart run tool/release_gate.dart                # must not say BLOCKED before rel
   While no content is approved, the prod APK shows empty screens.
 - Android TEST APK for the owner's phone (draft content, with its draft
   mark): `powershell -File tool/build_android_test.ps1`. It writes
-  `build/app/outputs/flutter-apk/hagaha-test-<version>.apk`. Do not
-  publish it.
+  `hagaha-test-<version>.apk` (universal) and `hagaha-test-arm64-<version>.apk`
+  (most phones) to `build/app/outputs/flutter-apk/`. All APKs share one
+  versionCode, the pubspec build number (`force-version-code-ignoring-abi`
+  in `android/gradle.properties`). Keep it as it is (the owner does not want a
+  new version for each build): the same versionCode installs as an update,
+  only a lower one is refused ("package appears to be invalid"). Do not publish them.
 - Release signing is **not configured**: the release build currently uses
   the debug key. Never commit a keystore or `key.properties`.
 - iOS needs macOS with Xcode; no iOS build has been made yet.

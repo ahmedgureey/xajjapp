@@ -309,7 +309,7 @@ void main() {
       await pumpApp(tester, initialLocation: AppRoutes.about);
       expect(_screen('S30'), findsOneWidget);
       expect(find.text('HAGAHA XAJKA'), findsWidgets);
-      expect(find.text('Nooca app-ka: 0.1.3+4'), findsOneWidget);
+      expect(find.text('Nooca app-ka: 0.1.5+3000'), findsOneWidget);
       expect(find.byType(Image), findsOneWidget);
       // Removed at the owner's request; their screens stay.
       expect(_key('about-content-version'), findsNothing);

@@ -2,8 +2,8 @@
 /// `version:` in pubspec.yaml (a test checks this); no package is needed
 /// to read it at runtime.
 abstract final class AppInfo {
-  static const String version = '0.1.3';
-  static const String build = '4';
+  static const String version = '0.1.5';
+  static const String build = '3000';
 
   /// Owner's contact, shown in Settings → Contact.
   static const String contactWhatsApp = '0612341376';
