@@ -18,6 +18,7 @@ class AppSettings {
     this.highContrast = false,
     this.reduceMotion = false,
     this.readable = false,
+    this.sepia = false,
   });
 
   static const int version = 2;
@@ -42,6 +43,9 @@ class AppSettings {
   /// Enhanced readability: more line spacing and darker secondary text.
   final bool readable;
 
+  /// "Bunni": warm sepia colours. Used with the light theme only.
+  final bool sepia;
+
   /// Unknown or invalid values fall back to the defaults, field by field,
   /// so schema 1 (locale, theme, onboarded) reads without loss.
   factory AppSettings.fromJson(Map<String, Object?> json) {
@@ -60,6 +64,7 @@ class AppSettings {
       highContrast: flag('highContrast'),
       reduceMotion: flag('reduceMotion'),
       readable: flag('readable'),
+      sepia: flag('sepia'),
     );
   }
 
@@ -71,6 +76,7 @@ class AppSettings {
     'highContrast': highContrast,
     'reduceMotion': reduceMotion,
     'readable': readable,
+    'sepia': sepia,
   };
 
   AppSettings copyWith({
@@ -80,6 +86,7 @@ class AppSettings {
     bool? highContrast,
     bool? reduceMotion,
     bool? readable,
+    bool? sepia,
   }) => AppSettings(
     localeCode: localeCode ?? this.localeCode,
     themeMode: themeMode ?? this.themeMode,
@@ -87,6 +94,7 @@ class AppSettings {
     highContrast: highContrast ?? this.highContrast,
     reduceMotion: reduceMotion ?? this.reduceMotion,
     readable: readable ?? this.readable,
+    sepia: sepia ?? this.sepia,
   );
 
   @override
@@ -115,6 +123,7 @@ class SettingsController extends ChangeNotifier {
   bool get highContrast => _settings.highContrast;
   bool get reduceMotion => _settings.reduceMotion;
   bool get readable => _settings.readable;
+  bool get sepia => _settings.sepia;
   bool get readOnly => _readOnly;
 
   /// Reads stored settings (synchronous). Call before `runApp`
@@ -133,8 +142,13 @@ class SettingsController extends ChangeNotifier {
     await _update(_settings.copyWith(localeCode: code));
   }
 
+  /// Light or dark; turns sepia off.
   Future<void> setThemeMode(ThemeMode mode) =>
-      _update(_settings.copyWith(themeMode: mode));
+      _update(_settings.copyWith(themeMode: mode, sepia: false));
+
+  /// "Bunni": the light theme in sepia colours.
+  Future<void> setSepia() =>
+      _update(_settings.copyWith(themeMode: ThemeMode.light, sepia: true));
 
   Future<void> setHighContrast(bool on) =>
       _update(_settings.copyWith(highContrast: on));

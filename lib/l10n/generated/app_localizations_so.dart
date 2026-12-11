@@ -28,6 +28,9 @@ class AppLocalizationsSo extends AppLocalizations {
   String get themeDark => 'Mugdi';
 
   @override
+  String get themeSepia => 'Bunni';
+
+  @override
   String aboutContentVersion(String version) {
     return 'Nooca nuxurka: $version';
   }
@@ -281,11 +284,10 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get modeLearning => 'Habka barashada';
+  String get modeLearning => 'Tilmaamo dheeraad';
 
   @override
-  String get modeLearningHint =>
-      'Akhri tallaabooyinka iyo daliilada si aad u barato';
+  String get modeLearningHint => 'Ka sii wad akhriska halkii aad ka joogtay';
 
   @override
   String get modeGuided => 'Habka gudashada';

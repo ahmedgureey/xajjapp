@@ -147,7 +147,8 @@ class FeatureTile extends StatelessWidget {
 /// * [compact]: row tiles, two columns on a phone, one at large text or on
 ///   a very narrow screen. The column count always divides the number of
 ///   items (4 items: 4, 2 or 1 columns), so a section never ends with a
-///   lone tile.
+///   lone tile, unless [evenRows] is false: then the last row may be
+///   partly empty (Home keeps two per row with three tiles).
 ///
 /// [fitLabels] lets several grids share one label size: the scale is
 /// computed from these labels instead of only this grid's.
@@ -157,11 +158,15 @@ class FeatureGrid extends StatelessWidget {
     required this.items,
     this.compact = false,
     this.fitLabels,
+    this.evenRows = true,
   });
 
   final List<FeatureItem> items;
   final bool compact;
   final List<String>? fitLabels;
+
+  /// Compact grids only: reduce the columns until every row is full.
+  final bool evenRows;
 
   /// Narrowest tile, at 100% text, that keeps a word like "Ducooyinka" whole.
   static const double minTileWidth = 104;
@@ -178,7 +183,9 @@ class FeatureGrid extends StatelessWidget {
         final double width = constraints.maxWidth;
         final double min = compact ? minRowTileWidth : minTileWidth;
         int columns = ((width + gap) / (min * scale + gap)).floor().clamp(1, 4);
-        if (compact) {
+        if (compact && !evenRows) {
+          columns = columns.clamp(1, items.length);
+        } else if (compact) {
           while (columns > 1 && items.length % columns != 0) {
             columns--;
           }

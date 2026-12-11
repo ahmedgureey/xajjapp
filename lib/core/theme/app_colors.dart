@@ -71,6 +71,15 @@ abstract final class AppColors {
   static const Color parchmentDark = Color(0xFF2A2417);
   static const Color parchmentBorderDark = Color(0xFF4D4127);
 
+  // Sepia ("Bunni") reading theme: warm paper and brown ink.
+  static const Color sepia50 = Color(0xFFF4ECD8); // background
+  static const Color sepia25 = Color(0xFFFBF6EA); // cards
+  static const Color sepia100 = Color(0xFFEADFC6); // tracks, fields
+  static const Color sepia200 = Color(0xFFDCCBA8); // borders
+  static const Color sepia300 = Color(0xFFC6B08A); // strong borders
+  static const Color sepiaInk900 = Color(0xFF3B2F20); // text
+  static const Color sepiaInk600 = Color(0xFF5F4D36); // secondary text
+
   // Step number badge
   static const Color badgeLight = Color(0xFFEFE5CF);
   static const Color onBadgeLight = Color(0xFF5A4720);

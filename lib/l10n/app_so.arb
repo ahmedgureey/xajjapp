@@ -25,6 +25,10 @@
   "@themeDark": {
     "description": "Theme option: dark."
   },
+  "themeSepia": "Bunni",
+  "@themeSepia": {
+    "description": "Theme option: warm brown (sepia) reading colours."
+  },
   "aboutContentVersion": "Nooca nuxurka: {version}",
   "@aboutContentVersion": {
     "description": "About screen: bundled content version.",
@@ -389,11 +393,11 @@
       }
     }
   },
-  "modeLearning": "Habka barashada",
+  "modeLearning": "Tilmaamo dheeraad",
   "@modeLearning": {
     "description": "Learning mode name."
   },
-  "modeLearningHint": "Akhri tallaabooyinka iyo daliilada si aad u barato",
+  "modeLearningHint": "Ka sii wad akhriska halkii aad ka joogtay",
   "@modeLearningHint": {
     "description": "Learning mode description."
   },

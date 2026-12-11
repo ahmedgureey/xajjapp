@@ -87,10 +87,6 @@ class _SearchScreenState extends State<SearchScreen> {
         SearchCategory.special,
       }),
       page(l10n.commonMistakes, AppRoutes.mistakes, {h, u}),
-      for (final String r in AppRoutes.evidenceRituals)
-        page(l10n.evidenceFor(r), AppRoutes.evidence(r), {
-          SearchCategory.evidence,
-        }),
       page(l10n.modeGuided, AppRoutes.guidedMode, {h, u}),
       page(l10n.screenDuas, AppRoutes.duas, {SearchCategory.duas}),
       for (final String c in AppRoutes.duaCategories)

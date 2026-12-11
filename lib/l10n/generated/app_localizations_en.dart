@@ -28,6 +28,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get themeDark => 'Dark';
 
   @override
+  String get themeSepia => 'Sepia';
+
+  @override
   String aboutContentVersion(String version) {
     return 'Content version: $version';
   }
@@ -281,10 +284,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get modeLearning => 'Learning mode';
+  String get modeLearning => 'More guidance';
 
   @override
-  String get modeLearningHint => 'Read the steps and their evidence to learn';
+  String get modeLearningHint => 'Continue reading where you stopped';
 
   @override
   String get modeGuided => 'Guided mode';

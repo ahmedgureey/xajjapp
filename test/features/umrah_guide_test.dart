@@ -79,10 +79,11 @@ void main() {
         'link-audience',
         'link-mistakes',
         'link-special',
-        'link-evidence',
       ]) {
         await _reveal(tester, _key(link));
       }
+      // The evidence link was removed (owner's request).
+      expect(_key('link-evidence'), findsNothing);
     });
 
     testWidgets('a step opens from the timeline', (tester) async {

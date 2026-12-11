@@ -109,16 +109,13 @@ void main() {
         ('link-audience', 'S23'),
         ('link-mistakes', 'S25'),
         ('link-special', 'S24'),
-        ('link-evidence', 'S11b'),
       ]) {
         await _tapKey(tester, link);
         expect(_screen(screen), findsOneWidget, reason: link);
-        // Phase 10 filled S23, S24 and S25 with draft guidance.
-        if (screen == 'S11b') {
-          expect(_key('pending-content'), findsNothing, reason: link);
-        }
         await _back(tester);
       }
+      // The evidence link was removed (owner's request).
+      expect(_key('link-evidence'), findsNothing);
     });
 
     // Phase 07: the type screen lists its draft steps in the dev channel
@@ -240,19 +237,20 @@ void main() {
   });
 
   group('Settings', () {
-    testWidgets('theme rows switch Light / Dark / System', (tester) async {
+    testWidgets('theme rows switch Light / Dark / Sepia', (tester) async {
       final AppServices services = await pumpApp(
         tester,
         initialLocation: AppRoutes.settings,
       );
-      for (final ThemeMode mode in [
-        ThemeMode.dark,
-        ThemeMode.light,
-        ThemeMode.system,
-      ]) {
+      for (final ThemeMode mode in [ThemeMode.dark, ThemeMode.light]) {
         await _tapKey(tester, 'theme-${mode.name}');
         expect(services.settings.themeMode, mode);
+        expect(services.settings.sepia, isFalse);
       }
+      await _tapKey(tester, 'theme-sepia');
+      expect(services.settings.themeMode, ThemeMode.light);
+      expect(services.settings.sepia, isTrue);
+      expect(find.byKey(const ValueKey('design-system-link')), findsNothing);
     });
 
     testWidgets('no text size or audio settings, nothing coming soon', (

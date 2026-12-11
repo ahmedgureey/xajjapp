@@ -8,10 +8,11 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S05 Guides hub — the entry of Learning mode: "Continue reading" (last
-/// step read) and the guidance areas around the two guides. The Umrah and
-/// Hajj guides and Guided mode are not listed again: they are on Home
-/// (owner's request, no repeated links).
+/// S05 Guides hub, shown as "More guidance" (Tilmaamo dheeraad): only
+/// "Continue reading" (last step read). Home opens that step directly.
+/// Ihram prohibitions and fidya are reached from the men & women screen;
+/// men & women, special circumstances and common mistakes from the Umrah
+/// and Hajj screens (owner's request, no repeated links).
 /// Steps can be read in any order; nothing here is marked as completed.
 class GuidesHubScreen extends StatelessWidget {
   const GuidesHubScreen({super.key});
@@ -20,45 +21,6 @@ class GuidesHubScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
     final LearningPosition? learning = AppScope.of(context).guide.learning;
-    final List<(String, Widget, String, String)> entries = [
-      (
-        'audience',
-        const Icon(AppIcons.audience),
-        l10n.guidanceMenWomen,
-        AppRoutes.audience,
-      ),
-      (
-        'prohibitions',
-        const Icon(AppIcons.warning),
-        l10n.ihramProhibitions,
-        AppRoutes.prohibitions,
-      ),
-      ('fidya', const Icon(AppIcons.info), l10n.fidyaDamHady, AppRoutes.fidya),
-      (
-        'special',
-        const Icon(AppIcons.special),
-        l10n.specialCircumstances,
-        AppRoutes.special,
-      ),
-      (
-        'mistakes',
-        const SvgIconBadge('mistakes'),
-        l10n.commonMistakes,
-        AppRoutes.mistakes,
-      ),
-      (
-        'evidence-umrah',
-        const Icon(AppIcons.evidence),
-        l10n.evidenceFor('umrah'),
-        AppRoutes.evidence('umrah'),
-      ),
-      (
-        'evidence-hajj',
-        const Icon(AppIcons.evidence),
-        l10n.evidenceFor('hajj'),
-        AppRoutes.evidence('hajj'),
-      ),
-    ];
     return AppScrollPage(
       screenId: 'S05',
       title: l10n.modeLearning,
@@ -76,17 +38,6 @@ class GuidesHubScreen extends StatelessWidget {
             subtitle: l10n.ritualName(learning.ritual),
             onTap: () => context.push(AppRoutes.step(learning.stepId)),
           ),
-          const SizedBox(height: AppSpacing.md),
-        ],
-        for (final (String id, Widget icon, String title, String route)
-            in entries) ...[
-          AppListCard(
-            key: ValueKey('guides-$id'),
-            leading: icon,
-            title: title,
-            onTap: () => context.push(route),
-          ),
-          const ListGap(),
         ],
       ],
     );

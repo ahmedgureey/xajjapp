@@ -7,11 +7,13 @@ import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
 /// "More guidance" links shared by the Umrah, Hajj and Hajj-type screens:
-/// men & women, common mistakes, special circumstances and evidence.
+/// men & women, common mistakes and special circumstances. The evidence
+/// link was removed at the owner's request (each step still shows its
+/// own evidence).
 class GuideMoreLinks extends StatelessWidget {
   const GuideMoreLinks({super.key, required this.ritual});
 
-  /// `umrah` or `hajj`: picks the evidence screen.
+  /// `umrah` or `hajj` (the screen the links are shown on).
   final String ritual;
 
   @override
@@ -40,13 +42,6 @@ class GuideMoreLinks extends StatelessWidget {
           leading: const Icon(AppIcons.special),
           title: l10n.specialCircumstances,
           onTap: () => context.push(AppRoutes.special),
-        ),
-        const ListGap(),
-        AppListCard(
-          key: const ValueKey('link-evidence'),
-          leading: const Icon(AppIcons.evidence),
-          title: l10n.evidenceFor(ritual),
-          onTap: () => context.push(AppRoutes.evidence(ritual)),
         ),
       ],
     );

@@ -146,6 +146,45 @@ class AppPalette extends ThemeExtension<AppPalette> {
     shadow: AppColors.shadowLight,
   );
 
+  /// "Bunni" (sepia): the light palette on warm paper with brown ink, for
+  /// long reading. Brand green and gold are unchanged.
+  static const AppPalette sepia = AppPalette(
+    brightness: Brightness.light,
+    background: AppColors.sepia50,
+    surface: AppColors.sepia25,
+    surfaceMuted: AppColors.sepia100,
+    border: AppColors.sepia200,
+    borderStrong: AppColors.sepia300,
+    textPrimary: AppColors.sepiaInk900,
+    textSecondary: AppColors.sepiaInk600,
+    primary: AppColors.green700,
+    primaryPressed: AppColors.green800,
+    onPrimary: Colors.white,
+    primaryContainer: AppColors.green50,
+    onPrimaryContainer: AppColors.green700,
+    primaryText: AppColors.green700,
+    gold: AppColors.gold600,
+    onGold: AppColors.ink900,
+    goldContainer: AppColors.gold100,
+    onGoldContainer: AppColors.ink900,
+    goldText: AppColors.gold700,
+    success: AppColors.success700,
+    successContainer: AppColors.successTintLight,
+    error: AppColors.error700,
+    errorContainer: AppColors.errorTintLight,
+    neutralButton: AppColors.grey600,
+    onNeutralButton: Colors.white,
+    evidenceBackground: AppColors.parchmentLight,
+    evidenceBorder: AppColors.parchmentBorderLight,
+    badgeBackground: AppColors.badgeLight,
+    onBadge: AppColors.onBadgeLight,
+    navSelected: AppColors.green700,
+    navUnselected: AppColors.sepiaInk600,
+    scrim: AppColors.scrim,
+    featureIcon: AppColors.green700,
+    shadow: AppColors.shadowLight,
+  );
+
   static const AppPalette dark = AppPalette(
     brightness: Brightness.dark,
     background: AppColors.night950,

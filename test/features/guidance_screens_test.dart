@@ -66,12 +66,26 @@ Future<void> _pumpProd(WidgetTester tester, String location) async {
 }
 
 void main() {
-  testWidgets('hub and S23 lead to the four guidance lists', (tester) async {
+  testWidgets('More guidance lists no topics', (tester) async {
     await pumpApp(tester, initialLocation: AppRoutes.guides);
-    for (final String id in ['audience', 'prohibitions', 'fidya', 'special']) {
-      await _reveal(tester, _key('guides-$id'));
+    // "More guidance" keeps only Continue reading (owner's request); the
+    // topics are linked from the Umrah, Hajj and men & women screens.
+    expect(find.text('Tilmaamo dheeraad'), findsWidgets);
+    for (final String id in [
+      'prohibitions',
+      'fidya',
+      'audience',
+      'special',
+      'mistakes',
+      'evidence-umrah',
+      'evidence-hajj',
+    ]) {
+      expect(_key('guides-$id'), findsNothing, reason: id);
     }
-    await _tap(tester, 'guides-audience');
+  });
+
+  testWidgets('S23 leads to the four guidance lists', (tester) async {
+    await pumpApp(tester, initialLocation: AppRoutes.audience);
     expect(_screen('S23'), findsOneWidget);
     for (final (String link, String screen) in [
       ('audience-men', 'S23m'),

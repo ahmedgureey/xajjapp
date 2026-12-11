@@ -13,14 +13,14 @@ import '../helpers/test_app.dart';
 const Map<String, String> _entries = {
   'home-hajj': 'screen-S07',
   'home-umrah': 'screen-S06',
-  'home-mode-learning': 'screen-S05',
-  'home-mode-guided': 'screen-S13a',
+  // No reading yet: Continue reading opens the Umrah guide.
+  'home-continue-reading': 'screen-S06',
+  'home-map': 'screen-P07',
   'home-places': 'screen-P01',
   'home-duas': 'screen-S15',
   'home-tawaf': 'screen-S19c',
   'home-sai': 'screen-S20c',
   'home-checklist': 'screen-S21',
-  'home-progress': 'screen-S22',
 };
 
 void main() {
@@ -74,10 +74,11 @@ void main() {
     expect(find.text('Xajka Qiraan'), findsNothing);
   });
 
-  // Home refinement: app name, search, the two guide cards, then "Tools"
-  // (checklist first, owner's request) and "Guides", each a 2 x 2 block of
-  // row tiles on a phone. The duplicate "Tools" tile is gone.
-  testWidgets('Home sections: Tools then Guides, 2 x 2 on a phone', (
+  // Home refinement: app name, the two guide cards, then "Tools"
+  // (checklist first, owner's request) and "Guides", three tiles each, two
+  // per row on a phone as before (the third tile starts a second row). Guided mode and progress left Home (owner's
+  // request).
+  testWidgets('Home sections: Tools then Guides, two per row on a phone', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(390, 844);
@@ -97,18 +98,21 @@ void main() {
     expect(y('home-title'), lessThan(y('home-hajj')));
     expect(y('home-hajj'), lessThan(y('home-section-tools')));
     expect(y('home-section-tools'), lessThan(y('home-checklist')));
-    expect(y('home-progress'), lessThan(y('home-section-guides')));
-    expect(y('home-section-guides'), lessThan(y('home-mode-guided')));
+    expect(y('home-sai'), lessThan(y('home-section-guides')));
+    expect(y('home-section-guides'), lessThan(y('home-continue-reading')));
+    expect(find.byKey(const ValueKey('home-mode-learning')), findsNothing);
+    expect(find.byKey(const ValueKey('home-progress')), findsNothing);
+    expect(find.byKey(const ValueKey('home-mode-guided')), findsNothing);
 
     // Tools: checklist first, two per row.
     expect(y('home-tawaf'), y('home-checklist'));
     expect(x('home-checklist'), lessThan(x('home-tawaf')));
     expect(y('home-sai'), greaterThan(y('home-checklist')));
-    expect(y('home-progress'), y('home-sai'));
+    expect(x('home-sai'), x('home-checklist'));
     // Guides: two per row.
-    expect(y('home-mode-learning'), y('home-mode-guided'));
-    expect(y('home-places'), y('home-duas'));
-    expect(y('home-duas'), greaterThan(y('home-mode-guided')));
+    expect(y('home-duas'), y('home-continue-reading'));
+    expect(y('home-places'), greaterThan(y('home-duas')));
+    expect(y('home-map'), y('home-places'));
   });
 
   testWidgets('Home tiles keep a 48 dp touch target and one label size', (

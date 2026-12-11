@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 
 import '../../../core/config/app_info.dart';
 import '../../../core/data/asset_paths.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
-import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
 /// S30 About: app icon, name, purpose, app version and the sources.
@@ -54,12 +52,6 @@ class AboutScreen extends StatelessWidget {
           leading: const Icon(AppIcons.info),
           title: l10n.aboutAppVersion('${AppInfo.version}+${AppInfo.build}'),
           showChevron: false,
-        ),
-        const ListGap(),
-        AppListCard(
-          leading: const Icon(AppIcons.sources),
-          title: l10n.aboutSources,
-          onTap: () => context.push(AppRoutes.sources),
         ),
       ],
     );

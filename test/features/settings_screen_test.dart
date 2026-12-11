@@ -58,7 +58,7 @@ void main() {
         'locale-so',
         'theme-light',
         'theme-dark',
-        'theme-system',
+        'theme-sepia',
         'settings-about',
         'contact-whatsapp',
         'contact-email',
@@ -199,7 +199,7 @@ void main() {
       expect(directionOf(tester, _screen('S28')), TextDirection.ltr);
     });
 
-    testWidgets('theme: light, dark and the phone setting', (tester) async {
+    testWidgets('theme: light, dark and sepia (Bunni)', (tester) async {
       final InMemoryPreferencesStore store = InMemoryPreferencesStore();
       await pumpApp(tester, store: store, initialLocation: AppRoutes.settings);
       tester.platformDispatcher.platformBrightnessTestValue = Brightness.dark;
@@ -215,9 +215,16 @@ void main() {
       await _tap(tester, 'theme-dark');
       expect(_palette(tester).isDark, isTrue);
 
-      tester.platformDispatcher.platformBrightnessTestValue = Brightness.light;
-      await _tap(tester, 'theme-system');
+      await _tap(tester, 'theme-sepia');
       expect(_palette(tester).isDark, isFalse);
+      expect(_palette(tester).background, AppPalette.sepia.background);
+      expect(_stored(store, StorageKeys.settings)['sepia'], isTrue);
+      expect(find.text('Bunni'), findsOneWidget);
+      expect(find.text('Sida taleefanka'), findsNothing);
+
+      await _tap(tester, 'theme-light');
+      expect(_palette(tester).background, AppPalette.light.background);
+      expect(_stored(store, StorageKeys.settings)['sepia'], isFalse);
     });
 
     testWidgets('text follows the phone setting, capped at 2x', (tester) async {

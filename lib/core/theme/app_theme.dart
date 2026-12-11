@@ -14,16 +14,20 @@ abstract final class AppTheme {
   /// The theme for the user's accessibility choices (Phase 16):
   /// [highContrast] uses the stronger palette, [readable] adds line
   /// spacing and shows secondary text in the primary text colour,
-  /// [reduceMotion] replaces page transitions with an instant switch.
+  /// [reduceMotion] replaces page transitions with an instant switch,
+  /// [sepia] uses the warm "Bunni" palette for the light theme.
   static ThemeData of(
     Brightness brightness, {
     bool highContrast = false,
     bool readable = false,
     bool reduceMotion = false,
     bool arabicScript = false,
+    bool sepia = false,
   }) {
     final AppPalette base = brightness == Brightness.dark
         ? AppPalette.dark
+        : sepia
+        ? AppPalette.sepia
         : AppPalette.light;
     return build(
       highContrast ? base.highContrast() : base,

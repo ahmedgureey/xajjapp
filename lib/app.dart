@@ -45,6 +45,7 @@ class _HagahaAppState extends State<HagahaApp> {
             readable: s.readable,
             reduceMotion: s.reduceMotion,
             arabicScript: widget.services.settings.locale.languageCode == 'ar',
+            sepia: s.sepia,
           );
           return MaterialApp.router(
             onGenerateTitle: (context) => context.l10n.appTitle,

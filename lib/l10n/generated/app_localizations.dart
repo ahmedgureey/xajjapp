@@ -136,6 +136,12 @@ abstract class AppLocalizations {
   /// **'Mugdi'**
   String get themeDark;
 
+  /// Theme option: warm brown (sepia) reading colours.
+  ///
+  /// In so, this message translates to:
+  /// **'Bunni'**
+  String get themeSepia;
+
   /// About screen: bundled content version.
   ///
   /// In so, this message translates to:
@@ -523,13 +529,13 @@ abstract class AppLocalizations {
   /// Learning mode name.
   ///
   /// In so, this message translates to:
-  /// **'Habka barashada'**
+  /// **'Tilmaamo dheeraad'**
   String get modeLearning;
 
   /// Learning mode description.
   ///
   /// In so, this message translates to:
-  /// **'Akhri tallaabooyinka iyo daliilada si aad u barato'**
+  /// **'Ka sii wad akhriska halkii aad ka joogtay'**
   String get modeLearningHint;
 
   /// Guided mode name.

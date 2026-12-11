@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
@@ -16,8 +15,9 @@ import '../../../shared/widgets/widgets.dart';
 /// S28 Settings (owner's design, after Phase 07): grouped cards.
 ///
 /// * Language: one card, a radio row per language in its own script.
-/// * Appearance: "Screen colour" as a three-part switch (light, dark, the
-///   phone's setting).
+/// * Appearance: "Screen colour" as a three-part switch: light, dark and
+///   sepia ("Bunni"). Until one is chosen the app follows the phone, and
+///   the matching light or dark choice shows as selected.
 /// * Contact: WhatsApp number and email; a tap opens WhatsApp or the mail
 ///   app, or copies the value when no app can open it.
 /// * About the app.
@@ -52,15 +52,6 @@ class SettingsScreen extends StatelessWidget {
               title: l10n.screenAbout,
               onTap: () => context.push(AppRoutes.about),
             ),
-            if (!kReleaseMode) ...[
-              const ListGap(),
-              AppListCard(
-                key: const ValueKey('design-system-link'),
-                leading: const Icon(Icons.palette_outlined),
-                title: l10n.designSystemTitle,
-                onTap: () => context.push(AppRoutes.designSystem),
-              ),
-            ],
           ],
         );
       },
@@ -215,10 +206,32 @@ class _AppearanceCard extends StatelessWidget {
     final AppLocalizations l10n = context.l10n;
     final AppPalette p = context.palette;
     final TextTheme t = Theme.of(context).textTheme;
-    final List<(ThemeMode, String, IconData)> options = [
-      (ThemeMode.light, l10n.themeLight, Icons.light_mode_outlined),
-      (ThemeMode.dark, l10n.themeDark, Icons.dark_mode_outlined),
-      (ThemeMode.system, l10n.themeSystem, AppIcons.phone),
+    // Which choice is on: sepia, an explicit light/dark, or (by default)
+    // the phone's own brightness.
+    final String current = settings.sepia
+        ? 'sepia'
+        : switch (settings.themeMode) {
+            ThemeMode.light => 'light',
+            ThemeMode.dark => 'dark',
+            ThemeMode.system =>
+              MediaQuery.platformBrightnessOf(context) == Brightness.dark
+                  ? 'dark'
+                  : 'light',
+          };
+    final List<(String, String, IconData, VoidCallback)> options = [
+      (
+        'light',
+        l10n.themeLight,
+        Icons.light_mode_outlined,
+        () => settings.setThemeMode(ThemeMode.light),
+      ),
+      (
+        'dark',
+        l10n.themeDark,
+        Icons.dark_mode,
+        () => settings.setThemeMode(ThemeMode.dark),
+      ),
+      ('sepia', l10n.themeSepia, Icons.menu_book, settings.setSepia),
     ];
     return _Card(
       padding: const EdgeInsets.all(AppSpacing.md),
@@ -245,11 +258,11 @@ class _AppearanceCard extends StatelessWidget {
                     if (i > 0) const SizedBox(width: AppSpacing.xxs),
                     Expanded(
                       child: _Segment(
-                        key: ValueKey('theme-${options[i].$1.name}'),
+                        key: ValueKey('theme-${options[i].$1}'),
                         label: options[i].$2,
                         icon: options[i].$3,
-                        selected: settings.themeMode == options[i].$1,
-                        onTap: () => settings.setThemeMode(options[i].$1),
+                        selected: current == options[i].$1,
+                        onTap: options[i].$4,
                       ),
                     ),
                   ],

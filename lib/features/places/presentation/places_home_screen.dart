@@ -68,13 +68,6 @@ class _PlacesHomeScreenState extends State<PlacesHomeScreen> {
               const SizedBox(height: AppSpacing.md),
               SectionHeader(title: l10n.placesToolsSection),
               AppListCard(
-                key: const ValueKey('places-tool-map'),
-                leading: const _IconBadge(Icons.map_outlined),
-                title: l10n.mapTitle,
-                onTap: () => context.push(AppRoutes.placesMap()),
-              ),
-              const ListGap(),
-              AppListCard(
                 key: const ValueKey('places-tool-location'),
                 leading: const _IconBadge(Icons.my_location),
                 title: l10n.locationTitle,

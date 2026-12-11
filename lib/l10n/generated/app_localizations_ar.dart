@@ -28,6 +28,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get themeDark => 'دَاكِنٌ';
 
   @override
+  String get themeSepia => 'بُنِّيٌّ';
+
+  @override
   String aboutContentVersion(String version) {
     return 'إِصْدَارُ الْمُحْتَوَى: $version';
   }
@@ -287,11 +290,10 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get modeLearning => 'وَضْعُ التَّعَلُّمِ';
+  String get modeLearning => 'تَعْلِيمَاتٌ إِضَافِيَّةٌ';
 
   @override
-  String get modeLearningHint =>
-      'اقْرَأِ الْخُطُوَاتِ وَأَدِلَّتَهَا لِتَتَعَلَّمَ';
+  String get modeLearningHint => 'تَابِعِ الْقِرَاءَةَ مِنْ حَيْثُ تَوَقَّفْتَ';
 
   @override
   String get modeGuided => 'وَضْعُ الْأَدَاءِ';

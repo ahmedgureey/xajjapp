@@ -3,6 +3,8 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/data/asset_paths.dart';
+import '../../../core/state/app_scope.dart';
+import '../../../core/state/guide_session_controller.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
@@ -12,9 +14,13 @@ import '../../../shared/widgets/widgets.dart';
 ///
 /// 1. the app name and the search entry;
 /// 2. the big Xaj / Cumro cards (the two guides);
-/// 3. "Tools": checklist (first, at the owner's request), the Tawaf and
-///    Sa'i counters and progress;
-/// 4. "Guides": guided mode, learning mode, duas and places.
+/// 3. "Tools": checklist (first, at the owner's request) and the Tawaf
+///    and Sa'i counters;
+/// 4. "Guides": continue reading (last step read), duas, places and the
+///    offline maps (moved here from Places, owner's request).
+///
+/// Guided mode and progress are no longer on Home (owner's request); they
+/// stay reachable from Search, the Tools hub and an open guide.
 ///
 /// The old single "Quick access" grid of nine equal tiles mixed tools,
 /// modes and resources, and its "Tools" tile only repeated four entries
@@ -47,25 +53,23 @@ class HomeScreen extends StatelessWidget {
         iconWidget: const AssetSvgIcon('sai_counter'),
         onTap: () => context.push(AppRoutes.saiCounter),
       ),
-      FeatureItem(
-        key: const ValueKey('home-progress'),
-        label: l10n.screenProgress,
-        iconWidget: const AssetSvgIcon('progress'),
-        onTap: () => context.push(AppRoutes.progress),
-      ),
     ];
     final List<FeatureItem> guides = [
+      // Opens the last step read; before any reading, the Umrah guide.
       FeatureItem(
-        key: const ValueKey('home-mode-guided'),
-        label: l10n.modeGuided,
-        iconWidget: const AssetSvgIcon('miqat'),
-        onTap: () => context.push(AppRoutes.guidedMode),
-      ),
-      FeatureItem(
-        key: const ValueKey('home-mode-learning'),
-        label: l10n.modeLearning,
+        key: const ValueKey('home-continue-reading'),
+        label: l10n.learningContinue,
         iconWidget: const AssetSvgIcon('guide'),
-        onTap: () => context.push(AppRoutes.guides),
+        onTap: () {
+          final LearningPosition? learning = AppScope.of(context)
+              .guide
+              .learning;
+          context.push(
+            learning == null
+                ? AppRoutes.umrah
+                : AppRoutes.step(learning.stepId),
+          );
+        },
       ),
       FeatureItem(
         key: const ValueKey('home-duas'),
@@ -78,6 +82,12 @@ class HomeScreen extends StatelessWidget {
         label: l10n.placesTitle,
         iconWidget: const AssetSvgIcon('places'),
         onTap: () => context.push(AppRoutes.places),
+      ),
+      FeatureItem(
+        key: const ValueKey('home-map'),
+        label: l10n.mapTitle,
+        icon: Icons.map_outlined,
+        onTap: () => context.push(AppRoutes.placesMap()),
       ),
     ];
     // Both sections share one label size.
@@ -137,12 +147,22 @@ class HomeScreen extends StatelessWidget {
                   key: const ValueKey('home-section-tools'),
                   title: l10n.screenTools,
                 ),
-                FeatureGrid(items: tools, compact: true, fitLabels: labels),
+                FeatureGrid(
+                  items: tools,
+                  compact: true,
+                  evenRows: false,
+                  fitLabels: labels,
+                ),
                 SectionHeader(
                   key: const ValueKey('home-section-guides'),
                   title: l10n.homeSectionGuides,
                 ),
-                FeatureGrid(items: guides, compact: true, fitLabels: labels),
+                FeatureGrid(
+                  items: guides,
+                  compact: true,
+                  evenRows: false,
+                  fitLabels: labels,
+                ),
               ],
             ),
           ),

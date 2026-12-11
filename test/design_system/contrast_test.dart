@@ -5,7 +5,11 @@ import 'package:xajjapp/core/theme/contrast.dart';
 
 /// WCAG 2.2: text ≥ 4.5:1; large text, icons and UI parts ≥ 3:1.
 void main() {
-  for (final AppPalette p in [AppPalette.light, AppPalette.dark]) {
+  for (final AppPalette p in [
+    AppPalette.light,
+    AppPalette.dark,
+    AppPalette.sepia,
+  ]) {
     final String mode = p.isDark ? 'dark' : 'light';
 
     final Map<String, (Color, Color, double)> pairs = {
