@@ -14,7 +14,7 @@
       "names": {
         "so": "Masjidka Xaramka",
         "en": "Masjid Al-Haram",
-        "ar": "المسجد الحرام"
+        "ar": "الْمَسْجِدُ الْحَرَامُ"
       },
       "lat": 21.42471,
       "lng": 39.824,
@@ -23,7 +23,7 @@
       "summary": {
         "so": "Masjidka Xaramka waa goobta ugu barakaysan Islaamka. Kacbada ayaa ku taal bartamihiisa, waxaana ku jira Maqaamka Ibraahim, ceelka Samsam iyo Safa iyo Marwa.",
         "en": "Masjid al-Haram is the holiest place in Islam. The Kaaba stands at its centre, and it holds the Station of Ibrahim, the Zamzam well, and Safa and Marwa.",
-        "ar": "المسجد الحرام أقدس بقاع الإسلام، تتوسطه الكعبة المشرفة، ويضم مقام إبراهيم وبئر زمزم والصفا والمروة."
+        "ar": "الْمَسْجِدُ الْحَرَامُ أَقْدَسُ بِقَاعِ الْإِسْلَامِ، تَتَوَسَّطُهُ الْكَعْبَةُ الْمُشَرَّفَةُ، وَيَضُمُّ مَقَامَ إِبْرَاهِيمَ وَبِئْرَ زَمْزَمَ وَالصَّفَا وَالْمَرْوَةَ."
       },
       "image": {
         "file": "assets/images/places/masjid_al_haram.jpg",
@@ -39,7 +39,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -59,6 +59,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -67,7 +73,7 @@
           "title": {
             "so": "Baytka Alle",
             "en": "The House of Allah",
-            "ar": "بيت الله الحرام"
+            "ar": "بَيْتُ اللَّهِ الْحَرَامُ"
           },
           "paragraphs": [
             {
@@ -82,40 +88,40 @@
           "title": {
             "so": "Muhiimadda",
             "en": "Significance",
-            "ar": "المكانة"
+            "ar": "الْمَكَانَةُ"
           },
           "paragraphs": [
             {
               "so": "Waa mid ka mid ah saddexda masjid ee loo safro cibaado ahaan (Bukhaari 1189). Salaadda lagu tukado waxay ka khayr badan tahay boqol kun oo salaadood oo meel kale lagu tukado (Ibn Maajah 1406). Waa xaram: waa la mamnuucay in la dhibaateeyo nafleydiisa ama la gooyo dhirtiisa.",
               "en": "It is one of the three mosques to which people travel for worship (Bukhari 1189). A prayer in it is better than a hundred thousand prayers elsewhere (Ibn Majah 1406). It is a sanctuary: harming its living creatures and cutting its plants is forbidden.",
-              "ar": "هو أحد المساجد الثلاثة التي تُشد إليها الرحال (البخاري 1189)، والصلاة فيه أفضل من مائة ألف صلاة فيما سواه (ابن ماجه 1406). وهو حرم يُمنع فيه إيذاء الصيد وقطع الشجر."
+              "ar": "هُوَ أَحَدُ الْمَسَاجِدِ الثَّلَاثَةِ الَّتِي تُشَدُّ إِلَيْهَا الرِّحَالُ (الْبُخَارِيُّ 1189)، وَالصَّلَاةُ فِيهِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ (ابْنُ مَاجَهْ 1406). وَهُوَ حَرَمٌ يُمْنَعُ فِيهِ إِيذَاءُ الصَّيْدِ وَقَطْعُ الشَّجَرِ."
             }
           ],
           "bullets": [
             {
               "so": "Kacbada: qiblada Muslimiinta, dawaafkuna hareeraheeda ayuu ka dhacaa.",
               "en": "The Kaaba: the qibla of Muslims, around which tawaf is performed.",
-              "ar": "الكعبة المشرفة: قبلة المسلمين، ويُطاف حولها."
+              "ar": "الْكَعْبَةُ الْمُشَرَّفَةُ: قِبْلَةُ الْمُسْلِمِينَ، وَيُطَافُ حَوْلَهَا."
             },
             {
               "so": "Dhagaxa Madow: dawaafku wuxuu ka bilaabmaa aagiisa.",
               "en": "The Black Stone: tawaf begins in line with it.",
-              "ar": "الحجر الأسود: يبدأ الطواف من محاذاته."
+              "ar": "الْحَجَرُ الْأَسْوَدُ: يَبْدَأُ الطَّوَافُ مِنْ مُحَاذَاتِهِ."
             },
             {
               "so": "Maqaamka Ibraahim: dhagaxii Nabi Ibraahim (CS) ku istaagay markuu dhisayay Kacbada; waxaa la amray in loo yeesho meel salaadeed (Al-Baqara 2:125).",
               "en": "The Station of Ibrahim: the stone Prophet Ibrahim stood on while building the Kaaba; believers were told to take it as a place of prayer (Al-Baqarah 2:125).",
-              "ar": "مقام إبراهيم: الحجر الذي قام عليه إبراهيم عليه السلام عند بناء الكعبة، وأُمرنا باتخاذه مصلى (البقرة 125)."
+              "ar": "مَقَامُ إِبْرَاهِيمَ: الْحَجَرُ الَّذِي قَامَ عَلَيْهِ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ عِنْدَ بِنَاءِ الْكَعْبَةِ، وَأُمِرْنَا بِاتِّخَاذِهِ مُصَلًّى (الْبَقَرَةُ 125)."
             },
             {
               "so": "Ceelka Samsam: biyaha barakaysan ee u soo burqaday Nabi Ismaaciil (CS) iyo hooyadiis Haajar.",
               "en": "The Zamzam well: the blessed water that sprang up for Prophet Ismail and his mother Hajar.",
-              "ar": "بئر زمزم: الماء المبارك الذي نبع لإسماعيل عليه السلام وأمه هاجر."
+              "ar": "بِئْرُ زَمْزَمَ: الْمَاءُ الْمُبَارَكُ الَّذِي نَبَعَ لِإِسْمَاعِيلَ عَلَيْهِ السَّلَامُ وَأُمِّهِ هَاجَرَ."
             },
             {
               "so": "Safa iyo Marwa: labada buur ee Sacyiga, waxay xusuusinayaan socodkii Haajar markay biyo raadinaysay.",
               "en": "Safa and Marwa: the two hills of Sa'i, recalling Hajar's search for water.",
-              "ar": "الصفا والمروة: موضع السعي، تذكيرًا بسعي هاجر بحثًا عن الماء."
+              "ar": "الصَّفَا وَالْمَرْوَةُ: مَوْضِعُ السَّعْيِ، تَذْكِيرًا بِسَعْيِ هَاجَرَ بَحْثًا عَنِ الْمَاءِ."
             }
           ]
         },
@@ -123,13 +129,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Masjidka waxaa la ballaariyay marar badan. Ballaarintii ugu horreysay waxay dhacday xilligii Khaliifka Cumar ibn Al-Khaddaab (RC). Qaar ka mid ah barxadihii xilligii Cusmaaniyiinta ayaa weli ku jira, ballaarintii casriga ahaydna waxay masjidka ka dhigtay mid qaada malaayiin tukadayaal ah.",
               "en": "The mosque has been expanded many times. The first expansion was under Caliph Umar ibn al-Khattab. Parts of the Ottoman porticoes still stand, and modern expansions made room for millions of worshippers.",
-              "ar": "وُسِّع المسجد مرات كثيرة، وكانت أول توسعة في عهد الخليفة عمر بن الخطاب رضي الله عنه، ولا تزال أجزاء من الأروقة العثمانية قائمة، ثم جاءت التوسعات الحديثة فاتسع لملايين المصلين."
+              "ar": "وُسِّعَ الْمَسْجِدُ مَرَّاتٍ كَثِيرَةً، وَكَانَتْ أَوَّلُ تَوْسِعَةٍ فِي عَهْدِ الْخَلِيفَةِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ، وَلَا تَزَالُ أَجْزَاءٌ مِنَ الْأَرْوِقَةِ الْعُثْمَانِيَّةِ قَائِمَةً، ثُمَّ جَاءَتِ التَّوْسِعَاتُ الْحَدِيثَةُ فَاتَّسَعَ لِمَلَايِينِ الْمُصَلِّينَ."
             }
           ],
           "bullets": []
@@ -146,7 +152,7 @@
       "names": {
         "so": "Kacbada Barakaysan",
         "en": "The Holy Kaaba",
-        "ar": "الكعبة المشرفة"
+        "ar": "الْكَعْبَةُ الْمُشَرَّفَةُ"
       },
       "lat": 21.42251,
       "lng": 39.82618,
@@ -155,7 +161,7 @@
       "summary": {
         "so": "Kacbada waa guriga Alle ee ku yaal bartamaha Masjidka Xaramka. Waa qiblada Muslimiinta, hareeraheedana dawaafka ayaa lagu guto.",
         "en": "The Kaaba is the House of Allah at the centre of Masjid al-Haram. It is the qibla of Muslims, and tawaf is performed around it.",
-        "ar": "الكعبة المشرفة بيت الله في وسط المسجد الحرام، وهي قبلة المسلمين، ويُطاف حولها."
+        "ar": "الْكَعْبَةُ الْمُشَرَّفَةُ بَيْتُ اللَّهِ فِي وَسَطِ الْمَسْجِدِ الْحَرَامِ، وَهِيَ قِبْلَةُ الْمُسْلِمِينَ، وَيُطَافُ حَوْلَهَا."
       },
       "image": {
         "file": "assets/images/places/kaaba.jpg",
@@ -171,7 +177,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -191,6 +197,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -199,7 +211,7 @@
           "title": {
             "so": "Muhiimadda",
             "en": "Significance",
-            "ar": "المكانة"
+            "ar": "الْمَكَانَةُ"
           },
           "paragraphs": [
             {
@@ -212,22 +224,22 @@
             {
               "so": "Dhagaxa Madow: wuxuu ku yaallaa geeska bari; dawaafku halkiisa ayuu ka bilaabmaa.",
               "en": "The Black Stone: set in the eastern corner; tawaf starts in line with it.",
-              "ar": "الحجر الأسود: في الركن الشرقي، ومنه يبدأ الطواف."
+              "ar": "الْحَجَرُ الْأَسْوَدُ: فِي الرُّكْنِ الشَّرْقِيِّ، وَمِنْهُ يَبْدَأُ الطَّوَافُ."
             },
             {
               "so": "Rukunka Yamaaniga: geeska koonfur-galbeed ee Kacbada.",
               "en": "The Yemeni Corner: the south-western corner of the Kaaba.",
-              "ar": "الركن اليماني: الركن الجنوبي الغربي من الكعبة."
+              "ar": "الرُّكْنُ الْيَمَانِيُّ: الرُّكْنُ الْجَنُوبِيُّ الْغَرْبِيُّ مِنَ الْكَعْبَةِ."
             },
             {
               "so": "Xijir Ismaaciil (Xadiim): darbiga wareegsan ee waqooyiga; inta badan waa qayb ka mid ah Kacbada, dawaafkuna wuu ka baxsan yahay.",
               "en": "Hijr Ismail (Hatim): the curved wall on the north side; most of it is part of the Kaaba, so tawaf goes around it.",
-              "ar": "حِجر إسماعيل (الحطيم): الجدار المقوّس في الجهة الشمالية، وأكثره من الكعبة، فيكون الطواف من ورائه."
+              "ar": "حِجْرُ إِسْمَاعِيلَ (الْحَطِيمُ): الْجِدَارُ الْمُقَوَّسُ فِي الْجِهَةِ الشَّمَالِيَّةِ، وَأَكْثَرُهُ مِنَ الْكَعْبَةِ، فَيَكُونُ الطَّوَافُ مِنْ وَرَائِهِ."
             },
             {
               "so": "Kiswada: dahaarka madow ee Kacbada, sanad walba waa la beddelaa.",
               "en": "The Kiswa: the black cover of the Kaaba, replaced every year.",
-              "ar": "الكسوة: الغطاء الأسود للكعبة، ويُستبدل كل عام."
+              "ar": "الْكِسْوَةُ: الْغِطَاءُ الْأَسْوَدُ لِلْكَعْبَةِ، وَيُسْتَبْدَلُ كُلَّ عَامٍ."
             }
           ]
         },
@@ -235,13 +247,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Qurayshtu waxay dib u dhiseen Kacbada ka hor nabiyinimada, Nabiga ﷺ ayaana dhigay Dhagaxa Madow meeshiisa. Waxaa mar kale dhisay Cabdullaahi ibn Az-Zubayr, waxaana dib loo hagaajiyay xilligii Cusmaaniyiinta kadib daad.",
               "en": "Quraysh rebuilt the Kaaba before the prophethood, and the Prophet ﷺ set the Black Stone in its place. It was rebuilt again by Abdullah ibn al-Zubayr and restored in the Ottoman era after a flood.",
-              "ar": "أعادت قريش بناء الكعبة قبل البعثة، ووضع النبي ﷺ الحجر الأسود في موضعه، ثم بناها عبد الله بن الزبير، ورُمِّمت في العهد العثماني بعد سيل."
+              "ar": "أَعَادَتْ قُرَيْشٌ بِنَاءَ الْكَعْبَةِ قَبْلَ الْبِعْثَةِ، وَوَضَعَ النَّبِيُّ ﷺ الْحَجَرَ الْأَسْوَدَ فِي مَوْضِعِهِ، ثُمَّ بَنَاهَا عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ، وَرُمِّمَتْ فِي الْعَهْدِ الْعُثْمَانِيِّ بَعْدَ سَيْلٍ."
             }
           ],
           "bullets": []
@@ -258,7 +270,7 @@
       "names": {
         "so": "Buurta Nuur",
         "en": "Jabal Al-Nour",
-        "ar": "جبل النور"
+        "ar": "جَبَلُ النُّورِ"
       },
       "lat": 21.45778,
       "lng": 39.85973,
@@ -267,7 +279,7 @@
       "summary": {
         "so": "Jabal An-Nuur waa buur ku taal waqooyi-bari Makka. Meel u dhow dusheeda waxaa ku yaal Godka Xiraa, halkaas oo waxyigii ugu horreeyay uu ku soo degay.",
         "en": "Jabal al-Nour is a mountain north-east of Makkah. Near its top is the Cave of Hira, where the first revelation came.",
-        "ar": "جبل النور جبل في شمال شرق مكة، وقرب قمته غار حراء الذي نزل فيه أول الوحي."
+        "ar": "جَبَلُ النُّورِ جَبَلٌ فِي شَمَالِ شَرْقِ مَكَّةَ، وَقُرْبَ قِمَّتِهِ غَارُ حِرَاءٍ الَّذِي نَزَلَ فِيهِ أَوَّلُ الْوَحْيِ."
       },
       "image": {
         "file": "assets/images/places/jabal_al_nour.jpg",
@@ -279,6 +291,120 @@
       "coordinates": {
         "source": "OpenStreetMap node/1236462393",
         "checkedAgainst": "Wikidata Q1033157"
+      },
+      "lastVerified": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:dev-setup",
+            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:dev-setup",
+            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "so": "Taariikhda",
+            "en": "History",
+            "ar": "التَّارِيخُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Nabiga ﷺ ka hor nabiyinimada wuxuu ku cibaadaysan jiray Godka Xiraa. Halkaas ayuu Jibriil (CS) ugula yimid aayadihii ugu horreeyay ee suuradda Al-Calaq (96:1–5), sida ku xusan Saxiixa Bukhaari (3).",
+              "en": "Before the prophethood, the Prophet ﷺ used to seclude himself for worship in the Cave of Hira. There Jibril brought him the first verses of Surat al-Alaq (96:1–5), as reported in Sahih al-Bukhari (3).",
+              "ar": "كَانَ النَّبِيُّ ﷺ يَتَعَبَّدُ فِي غَارِ حِرَاءٍ قَبْلَ الْبِعْثَةِ، وَفِيهِ جَاءَهُ جِبْرِيلُ عَلَيْهِ السَّلَامُ بِأَوَّلِ آيَاتِ سُورَةِ الْعَلَقِ (1–5)، كَمَا فِي صَحِيحِ الْبُخَارِيِّ (3)."
+            }
+          ],
+          "bullets": []
+        },
+        {
+          "title": {
+            "so": "Booqashada",
+            "en": "Visiting",
+            "ar": "الزِّيَارَةُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
+              "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
+            }
+          ],
+          "bullets": [
+            {
+              "so": "Fuulitaanku wuu adag yahay, jaranjaro dheerna wuu leeyahay; biyo qaado, kana fogow kulaylka duhurka.",
+              "en": "The climb is steep with long stairs; carry water and avoid the midday heat.",
+              "ar": "الصُّعُودُ شَاقٌّ وَطَوِيلُ الدَّرَجِ؛ احْمِلِ الْمَاءَ وَتَجَنَّبْ حَرَّ الظَّهِيرَةِ."
+            },
+            {
+              "so": "Dhagxaanta iyo derbiyada ha u taaban baraka-raadin, waxna ha ku qorin.",
+              "en": "Do not touch rocks or walls seeking blessing, and do not write on them.",
+              "ar": "لَا يُتَمَسَّحُ بِالصُّخُورِ أَوِ الْجُدْرَانِ تَبَرُّكًا، وَلَا يُكْتَبُ عَلَيْهَا."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghar_hira",
+      "city": "makkah",
+      "area": "makkah",
+      "categories": [
+        "historical"
+      ],
+      "names": {
+        "so": "Godka Xiraa",
+        "en": "Cave of Hira",
+        "ar": "غَارُ حِرَاءٍ"
+      },
+      "lat": 21.45737,
+      "lng": 39.85919,
+      "osm": "node/3732559985",
+      "wikidata": "Q850602",
+      "summary": {
+        "so": "Godka Xiraa waa god yar oo u dhow dusha Jabal An-Nuur. Halkaas ayaa waxyigii ugu horreeyay ku soo degay.",
+        "en": "The Cave of Hira is a small cave near the top of Jabal al-Nour, where the first revelation came down.",
+        "ar": "غَارُ حِرَاءٍ غَارٌ صَغِيرٌ قُرْبَ قِمَّةِ جَبَلِ النُّورِ، وَفِيهِ نَزَلَ أَوَّلُ الْوَحْيِ."
+      },
+      "image": {
+        "file": "assets/images/places/ghar_hira.jpg",
+        "author": "User Nazli",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Cave_Hira.jpg"
+      },
+      "coordinates": {
+        "source": "OpenStreetMap node/3732559985",
+        "checkedAgainst": "Wikidata Q850602"
       },
       "lastVerified": "2026-12-09",
       "review": {
@@ -306,9 +432,9 @@
           },
           {
             "revision": 4,
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "by": "editor:ai-draft",
-            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -317,115 +443,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
-          },
-          "paragraphs": [
-            {
-              "so": "Nabiga ﷺ ka hor nabiyinimada wuxuu ku cibaadaysan jiray Godka Xiraa. Halkaas ayuu Jibriil (CS) ugula yimid aayadihii ugu horreeyay ee suuradda Al-Calaq (96:1–5), sida ku xusan Saxiixa Bukhaari (3).",
-              "en": "Before the prophethood, the Prophet ﷺ used to seclude himself for worship in the Cave of Hira. There Jibril brought him the first verses of Surat al-Alaq (96:1–5), as reported in Sahih al-Bukhari (3).",
-              "ar": "كان النبي ﷺ يتعبد في غار حراء قبل البعثة، وفيه جاءه جبريل عليه السلام بأول آيات سورة العلق (1–5)، كما في صحيح البخاري (3)."
-            }
-          ],
-          "bullets": []
-        },
-        {
-          "title": {
-            "so": "Booqashada",
-            "en": "Visiting",
-            "ar": "الزيارة"
-          },
-          "paragraphs": [
-            {
-              "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
-              "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
-            }
-          ],
-          "bullets": [
-            {
-              "so": "Fuulitaanku wuu adag yahay, jaranjaro dheerna wuu leeyahay; biyo qaado, kana fogow kulaylka duhurka.",
-              "en": "The climb is steep with long stairs; carry water and avoid the midday heat.",
-              "ar": "الصعود شاق وطويل الدرج؛ احمل الماء وتجنب حرّ الظهيرة."
-            },
-            {
-              "so": "Dhagxaanta iyo derbiyada ha u taaban baraka-raadin, waxna ha ku qorin.",
-              "en": "Do not touch rocks or walls seeking blessing, and do not write on them.",
-              "ar": "لا يُتمسَّح بالصخور أو الجدران تبركًا، ولا يُكتب عليها."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ghar_hira",
-      "city": "makkah",
-      "area": "makkah",
-      "categories": [
-        "historical"
-      ],
-      "names": {
-        "so": "Godka Xiraa",
-        "en": "Cave of Hira",
-        "ar": "غار حراء"
-      },
-      "lat": 21.45737,
-      "lng": 39.85919,
-      "osm": "node/3732559985",
-      "wikidata": "Q850602",
-      "summary": {
-        "so": "Godka Xiraa waa god yar oo u dhow dusha Jabal An-Nuur. Halkaas ayaa waxyigii ugu horreeyay ku soo degay.",
-        "en": "The Cave of Hira is a small cave near the top of Jabal al-Nour, where the first revelation came down.",
-        "ar": "غار حراء غار صغير قرب قمة جبل النور، وفيه نزل أول الوحي."
-      },
-      "image": {
-        "file": "assets/images/places/ghar_hira.jpg",
-        "author": "User Nazli",
-        "license": "Public domain",
-        "licenseUrl": null,
-        "source": "https://commons.wikimedia.org/wiki/File:Cave_Hira.jpg"
-      },
-      "coordinates": {
-        "source": "OpenStreetMap node/3732559985",
-        "checkedAgainst": "Wikidata Q850602"
-      },
-      "lastVerified": "2026-12-09",
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:dev-setup",
-            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:dev-setup",
-            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": {
-            "so": "Taariikhda",
-            "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Nabiga ﷺ wuxuu habeenno ku cibaadaysan jiray godkan. Jibriil (CS) ayaa halkan ugu yimid oo u akhriyay bilowga suuradda Al-Calaq (96:1–5); sheekadan waxay ku jirtaa Saxiixa Bukhaari (3).",
               "en": "The Prophet ﷺ would spend nights worshipping in this cave. Jibril came to him here and recited the opening of Surat al-Alaq (96:1–5); the account is in Sahih al-Bukhari (3).",
-              "ar": "كان النبي ﷺ يتعبد في هذا الغار الليالي، وفيه جاءه جبريل عليه السلام فأقرأه أول سورة العلق (1–5)، والخبر في صحيح البخاري (3)."
+              "ar": "كَانَ النَّبِيُّ ﷺ يَتَعَبَّدُ فِي هَذَا الْغَارِ اللَّيَالِيَ، وَفِيهِ جَاءَهُ جِبْرِيلُ عَلَيْهِ السَّلَامُ فَأَقْرَأَهُ أَوَّلَ سُورَةِ الْعَلَقِ (1–5)، وَالْخَبَرُ فِي صَحِيحِ الْبُخَارِيِّ (3)."
             }
           ],
           "bullets": []
@@ -434,20 +458,20 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": [
             {
               "so": "Dhagxaanta iyo derbiyada ha u taaban baraka-raadin, waxna ha ku qorin.",
               "en": "Do not touch rocks or walls seeking blessing, and do not write on them.",
-              "ar": "لا يُتمسَّح بالصخور أو الجدران تبركًا، ولا يُكتب عليها."
+              "ar": "لَا يُتَمَسَّحُ بِالصُّخُورِ أَوِ الْجُدْرَانِ تَبَرُّكًا، وَلَا يُكْتَبُ عَلَيْهَا."
             }
           ]
         }
@@ -463,7 +487,7 @@
       "names": {
         "so": "Buurta Thawr",
         "en": "Jabal Thawr",
-        "ar": "جبل ثور"
+        "ar": "جَبَلُ ثَوْرٍ"
       },
       "lat": 21.377,
       "lng": 39.84986,
@@ -472,7 +496,7 @@
       "summary": {
         "so": "Jabal Thawr waa buur ku taal koonfurta Makka. Godka Thawr oo u dhow dusheeda ayay Nabiga ﷺ iyo Abuu Bakar (RC) ku dhuunteen xilligii hijrada.",
         "en": "Jabal Thawr is a mountain south of Makkah. In the Cave of Thawr near its top, the Prophet ﷺ and Abu Bakr hid during the Hijra.",
-        "ar": "جبل ثور جبل في جنوب مكة، وفي غاره اختبأ النبي ﷺ وأبو بكر رضي الله عنه في الهجرة."
+        "ar": "جَبَلُ ثَوْرٍ جَبَلٌ فِي جَنُوبِ مَكَّةَ، وَفِي غَارِهِ اخْتَبَأَ النَّبِيُّ ﷺ وَأَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ فِي الْهِجْرَةِ."
       },
       "image": {
         "file": "assets/images/places/jabal_thawr.jpg",
@@ -488,7 +512,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -508,6 +532,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -516,7 +546,7 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
@@ -531,25 +561,25 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": [
             {
               "so": "Fuulitaanku wuu dheer yahay, wuuna adag yahay; biyo qaado.",
               "en": "The climb is long and hard; carry water.",
-              "ar": "الصعود طويل وشاق؛ احمل الماء."
+              "ar": "الصُّعُودُ طَوِيلٌ وَشَاقٌّ؛ احْمِلِ الْمَاءَ."
             },
             {
               "so": "Dhagxaanta iyo derbiyada ha u taaban baraka-raadin, waxna ha ku qorin.",
               "en": "Do not touch rocks or walls seeking blessing, and do not write on them.",
-              "ar": "لا يُتمسَّح بالصخور أو الجدران تبركًا، ولا يُكتب عليها."
+              "ar": "لَا يُتَمَسَّحُ بِالصُّخُورِ أَوِ الْجُدْرَانِ تَبَرُّكًا، وَلَا يُكْتَبُ عَلَيْهَا."
             }
           ]
         }
@@ -565,7 +595,7 @@
       "names": {
         "so": "Godka Thawr",
         "en": "Cave of Thawr",
-        "ar": "غار ثور"
+        "ar": "غَارُ ثَوْرٍ"
       },
       "lat": 21.37711,
       "lng": 39.84981,
@@ -574,7 +604,7 @@
       "summary": {
         "so": "Godka Thawr waa godkii Nabiga ﷺ iyo Abuu Bakar (RC) ku dhuunteen saddex habeen markii ay Madiina u hijroonayeen.",
         "en": "The Cave of Thawr is where the Prophet ﷺ and Abu Bakr hid for three nights on their Hijra to Madinah.",
-        "ar": "غار ثور هو الغار الذي اختبأ فيه النبي ﷺ وأبو بكر رضي الله عنه ثلاث ليال في هجرتهما إلى المدينة."
+        "ar": "غَارُ ثَوْرٍ هُوَ الْغَارُ الَّذِي اخْتَبَأَ فِيهِ النَّبِيُّ ﷺ وَأَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ ثَلَاثَ لَيَالٍ فِي هِجْرَتِهِمَا إِلَى الْمَدِينَةِ."
       },
       "image": null,
       "coordinates": {
@@ -584,7 +614,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -604,6 +634,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -612,7 +648,7 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
@@ -627,20 +663,20 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": [
             {
               "so": "Dhagxaanta iyo derbiyada ha u taaban baraka-raadin, waxna ha ku qorin.",
               "en": "Do not touch rocks or walls seeking blessing, and do not write on them.",
-              "ar": "لا يُتمسَّح بالصخور أو الجدران تبركًا، ولا يُكتب عليها."
+              "ar": "لَا يُتَمَسَّحُ بِالصُّخُورِ أَوِ الْجُدْرَانِ تَبَرُّكًا، وَلَا يُكْتَبُ عَلَيْهَا."
             }
           ]
         }
@@ -657,7 +693,7 @@
       "names": {
         "so": "Qabuuraha Mucallaa",
         "en": "Jannat Al-Mualla",
-        "ar": "مقبرة المعلاة"
+        "ar": "مَقْبَرَةُ الْمَعْلَاةِ"
       },
       "lat": 21.43513,
       "lng": 39.8288,
@@ -666,7 +702,7 @@
       "summary": {
         "so": "Jannat Al-Mucallaa waa qabuuraha taariikhiga ah ee Makka, waxayna ku taal xaafadda Al-Xajuun.",
         "en": "Jannat al-Mualla is the historic cemetery of Makkah, in the al-Hajun district.",
-        "ar": "مقبرة المعلاة مقبرة مكة التاريخية، وتقع في حي الحجون."
+        "ar": "مَقْبَرَةُ الْمَعْلَاةِ مَقْبَرَةُ مَكَّةَ التَّارِيخِيَّةُ، وَتَقَعُ فِي حَيِّ الْحَجُونِ."
       },
       "image": {
         "file": "assets/images/places/jannat_al_mualla.jpg",
@@ -678,103 +714,6 @@
       "coordinates": {
         "source": "OpenStreetMap relation/6046910",
         "checkedAgainst": "Wikidata Q42004"
-      },
-      "lastVerified": "2026-12-09",
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:dev-setup",
-            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:dev-setup",
-            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": {
-            "so": "Taariikhda",
-            "en": "History",
-            "ar": "التاريخ"
-          },
-          "paragraphs": [
-            {
-              "so": "Sida ku xusan kutubta taariikhda, waxaa halkan lagu aasay Ummul Mu'miniin Khadiija bint Khuwaylid (RC) iyo qaar ka mid ah qaraabada Nabiga ﷺ.",
-              "en": "According to the history books, Khadijah bint Khuwaylid, Mother of the Believers, and some of the Prophet's ﷺ relatives are buried here.",
-              "ar": "تذكر كتب التاريخ أن أم المؤمنين خديجة بنت خويلد رضي الله عنها وبعض أقارب النبي ﷺ دُفنوا فيها."
-            }
-          ],
-          "bullets": []
-        },
-        {
-          "title": {
-            "so": "Booqashada",
-            "en": "Visiting",
-            "ar": "الزيارة"
-          },
-          "paragraphs": [
-            {
-              "so": "Booqashada qabuuraha waa sunno: waxay xusuusisaa aakhirada (Muslim 977). Booqdaha wuxuu salaamaa dadka qabuuraha ku jira oo u duceeyaa.",
-              "en": "Visiting graves is a Sunnah: it reminds of the Hereafter (Muslim 977). The visitor greets those buried there and prays for them.",
-              "ar": "زيارة القبور سنة، فهي تذكّر بالآخرة (مسلم 977)، ويسلّم الزائر على أهلها ويدعو لهم."
-            }
-          ],
-          "bullets": [
-            {
-              "so": "Lama dhunkado, lama taabto, laguma dawaafo qabuuraha, waxna lagama weydiisto dadka ku aasan.",
-              "en": "Graves are not kissed, touched or circled, and nothing is asked of those buried there.",
-              "ar": "لا تُقبَّل القبور ولا يُتمسَّح بها ولا يُطاف حولها، ولا يُطلب من أصحابها شيء."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mina",
-      "city": "makkah",
-      "area": "mina",
-      "categories": [
-        "ritual"
-      ],
-      "names": {
-        "so": "Minaa",
-        "en": "Mina",
-        "ar": "منى"
-      },
-      "lat": 21.41535,
-      "lng": 39.8925,
-      "osm": "node/7758270150",
-      "wikidata": "Q753276",
-      "summary": {
-        "so": "Minaa waa dooxo u dhexeysa Makka iyo Muzdalifa. Xujaajtu waxay halkan joogaan maalinta Tarwiyada iyo maalmaha Tashriiqa.",
-        "en": "Mina is a valley between Makkah and Muzdalifah. Pilgrims stay here on the Day of Tarwiyah and the Days of Tashriq.",
-        "ar": "منى وادٍ بين مكة ومزدلفة، يقيم فيه الحجاج يوم التروية وأيام التشريق."
-      },
-      "image": {
-        "file": "assets/images/places/mina.jpg",
-        "author": "Mubeen Rahman",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Mina_Overview.JPG"
-      },
-      "coordinates": {
-        "source": "OpenStreetMap node/7758270150",
-        "checkedAgainst": "Wikidata Q753276"
       },
       "lastVerified": "2026-12-09",
       "review": {
@@ -802,97 +741,87 @@
           },
           {
             "revision": 4,
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "by": "editor:ai-draft",
-            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
       "sections": [
         {
           "title": {
-            "so": "Cibaadada halkan lagu guto",
-            "en": "Rites performed here",
-            "ar": "المناسك في هذا الموضع"
+            "so": "Taariikhda",
+            "en": "History",
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
-              "so": "Alle wuxuu amray in maalmo tirsan lagu xuso (Al-Baqara 2:203). Nabiga ﷺ wuxuu Minaa ku tukaday shanta salaadood maalintii 8-aad, wuxuuna halkan ku laabtay maalmaha Tashriiqa (Muslim 1218).",
-              "en": "Allah commanded that He be remembered on the appointed days (Al-Baqarah 2:203). The Prophet ﷺ prayed five prayers in Mina on the 8th and returned here for the Days of Tashriq (Muslim 1218).",
-              "ar": "أمر الله بذكره في أيام معدودات (البقرة 203)، وصلى النبي ﷺ بمنى الصلوات الخمس يوم الثامن، ورجع إليها أيام التشريق (مسلم 1218)."
+              "so": "Sida ku xusan kutubta taariikhda, waxaa halkan lagu aasay Ummul Mu'miniin Khadiija bint Khuwaylid (RC) iyo qaar ka mid ah qaraabada Nabiga ﷺ.",
+              "en": "According to the history books, Khadijah bint Khuwaylid, Mother of the Believers, and some of the Prophet's ﷺ relatives are buried here.",
+              "ar": "تَذْكُرُ كُتُبُ التَّارِيخِ أَنَّ أُمَّ الْمُؤْمِنِينَ خَدِيجَةَ بِنْتَ خُوَيْلِدٍ رَضِيَ اللَّهُ عَنْهَا وَبَعْضَ أَقَارِبِ النَّبِيِّ ﷺ دُفِنُوا فِيهَا."
+            }
+          ],
+          "bullets": []
+        },
+        {
+          "title": {
+            "so": "Booqashada",
+            "en": "Visiting",
+            "ar": "الزِّيَارَةُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Booqashada qabuuraha waa sunno: waxay xusuusisaa aakhirada (Muslim 977). Booqdaha wuxuu salaamaa dadka qabuuraha ku jira oo u duceeyaa.",
+              "en": "Visiting graves is a Sunnah: it reminds of the Hereafter (Muslim 977). The visitor greets those buried there and prays for them.",
+              "ar": "زِيَارَةُ الْقُبُورِ سُنَّةٌ، فَهِيَ تُذَكِّرُ بِالْآخِرَةِ (مُسْلِمٌ 977)، وَيُسَلِّمُ الزَّائِرُ عَلَى أَهْلِهَا وَيَدْعُو لَهُمْ."
             }
           ],
           "bullets": [
             {
-              "so": "Maalinta 8-aad (Tarwiyada): joogitaanka Minaa.",
-              "en": "The 8th (Tarwiyah): staying in Mina.",
-              "ar": "اليوم الثامن (التروية): المبيت بمنى."
-            },
-            {
-              "so": "Maalinta 10-aad: tuurista Jamaraatul Caqaba, gowracidda iyo timo-jarka.",
-              "en": "The 10th: stoning Jamrat al-Aqabah, the sacrifice and cutting the hair.",
-              "ar": "اليوم العاشر: رمي جمرة العقبة والنحر والحلق أو التقصير."
-            },
-            {
-              "so": "Maalmaha 11–13: ku hoyashada Minaa iyo tuurista saddexda Jamaraad.",
-              "en": "The 11th–13th: spending the nights in Mina and stoning the three Jamarat.",
-              "ar": "الأيام 11–13: المبيت بمنى ورمي الجمرات الثلاث."
+              "so": "Lama dhunkado, lama taabto, laguma dawaafo qabuuraha, waxna lagama weydiisto dadka ku aasan.",
+              "en": "Graves are not kissed, touched or circled, and nothing is asked of those buried there.",
+              "ar": "لَا تُقَبَّلُ الْقُبُورُ وَلَا يُتَمَسَّحُ بِهَا وَلَا يُطَافُ حَوْلَهَا، وَلَا يُطْلَبُ مِنْ أَصْحَابِهَا شَيْءٌ."
             }
           ]
-        },
-        {
-          "title": {
-            "so": "Taariikhda",
-            "en": "History",
-            "ar": "التاريخ"
-          },
-          "paragraphs": [
-            {
-              "so": "Maanta Minaa waxay leedahay tobanaan kun oo teendho oo dab-u-adkaysi leh, kuwaas oo xujaajta u diyaarsan maalmaha Xajka.",
-              "en": "Today Mina holds tens of thousands of fire-resistant tents prepared for pilgrims during the days of Hajj.",
-              "ar": "تضم منى اليوم عشرات الآلاف من الخيام المقاومة للحريق المهيأة للحجاج في أيام الحج."
-            }
-          ],
-          "bullets": []
         }
       ]
     },
     {
-      "id": "jamarat",
+      "id": "mina",
       "city": "makkah",
       "area": "mina",
       "categories": [
         "ritual"
       ],
       "names": {
-        "so": "Jamaraadka",
-        "en": "Jamarat",
-        "ar": "الجمرات"
+        "so": "Minaa",
+        "en": "Mina",
+        "ar": "مِنًى"
       },
-      "lat": 21.42078,
-      "lng": 39.87267,
-      "osm": "way/440922995",
-      "wikidata": "Q1261987",
+      "lat": 21.41535,
+      "lng": 39.8925,
+      "osm": "node/7758270150",
+      "wikidata": "Q753276",
       "summary": {
-        "so": "Jamaraadku waa saddexda meelood ee Minaa lagu tuuro dhagxaanta yaryar: Jamrada Yar, tan Dhexe iyo Jamaraatul Caqaba.",
-        "en": "The Jamarat are the three places in Mina where pebbles are thrown: the Small, the Middle and Jamrat al-Aqabah.",
-        "ar": "الجمرات ثلاثة مواضع بمنى تُرمى فيها الحصى: الصغرى والوسطى وجمرة العقبة."
+        "so": "Minaa waa dooxo u dhexeysa Makka iyo Muzdalifa. Xujaajtu waxay halkan joogaan maalinta Tarwiyada iyo maalmaha Tashriiqa.",
+        "en": "Mina is a valley between Makkah and Muzdalifah. Pilgrims stay here on the Day of Tarwiyah and the Days of Tashriq.",
+        "ar": "مِنًى وَادٍ بَيْنَ مَكَّةَ وَمُزْدَلِفَةَ، يُقِيمُ فِيهِ الْحُجَّاجُ يَوْمَ التَّرْوِيَةِ وَأَيَّامَ التَّشْرِيقِ."
       },
       "image": {
-        "file": "assets/images/places/jamarat.jpg",
-        "author": "Al Jazeera English",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:The_sprawling_Jamarat_bridge_-_Flickr_-_Al_Jazeera_English.jpg"
+        "file": "assets/images/places/mina.jpg",
+        "author": "Mubeen Rahman",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mina_Overview.JPG"
       },
       "coordinates": {
-        "source": "OpenStreetMap way/440922995",
-        "checkedAgainst": "Wikidata Q1261987"
+        "source": "OpenStreetMap node/7758270150",
+        "checkedAgainst": "Wikidata Q753276"
       },
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -912,6 +841,18 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -920,7 +861,120 @@
           "title": {
             "so": "Cibaadada halkan lagu guto",
             "en": "Rites performed here",
-            "ar": "المناسك في هذا الموضع"
+            "ar": "الْمَنَاسِكُ فِي هَذَا الْمَوْضِعِ"
+          },
+          "paragraphs": [
+            {
+              "so": "Alle wuxuu amray in maalmo tirsan lagu xuso (Al-Baqara 2:203). Nabiga ﷺ wuxuu Minaa ku tukaday shanta salaadood maalintii 8-aad, wuxuuna halkan ku laabtay maalmaha Tashriiqa (Muslim 1218).",
+              "en": "Allah commanded that He be remembered on the appointed days (Al-Baqarah 2:203). The Prophet ﷺ prayed five prayers in Mina on the 8th and returned here for the Days of Tashriq (Muslim 1218).",
+              "ar": "أمر الله بذكره في أيام معدودات (البقرة 203)، وصلى النبي ﷺ بمنى الصلوات الخمس يوم الثامن، ورجع إليها أيام التشريق (مسلم 1218)."
+            }
+          ],
+          "bullets": [
+            {
+              "so": "Maalinta 8-aad (Tarwiyada): joogitaanka Minaa.",
+              "en": "The 8th (Tarwiyah): staying in Mina.",
+              "ar": "الْيَوْمُ الثَّامِنُ (التَّرْوِيَةُ): الْمَبِيتُ بِمِنًى."
+            },
+            {
+              "so": "Maalinta 10-aad: tuurista Jamaraatul Caqaba, gowracidda iyo timo-jarka.",
+              "en": "The 10th: stoning Jamrat al-Aqabah, the sacrifice and cutting the hair.",
+              "ar": "الْيَوْمُ الْعَاشِرُ: رَمْيُ جَمْرَةِ الْعَقَبَةِ وَالنَّحْرُ وَالْحَلْقُ أَوِ التَّقْصِيرُ."
+            },
+            {
+              "so": "Maalmaha 11–13: ku hoyashada Minaa iyo tuurista saddexda Jamaraad.",
+              "en": "The 11th–13th: spending the nights in Mina and stoning the three Jamarat.",
+              "ar": "الْأَيَّامُ 11–13: الْمَبِيتُ بِمِنًى وَرَمْيُ الْجَمَرَاتِ الثَّلَاثِ."
+            }
+          ]
+        },
+        {
+          "title": {
+            "so": "Taariikhda",
+            "en": "History",
+            "ar": "التَّارِيخُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Maanta Minaa waxay leedahay tobanaan kun oo teendho oo dab-u-adkaysi leh, kuwaas oo xujaajta u diyaarsan maalmaha Xajka.",
+              "en": "Today Mina holds tens of thousands of fire-resistant tents prepared for pilgrims during the days of Hajj.",
+              "ar": "تَضُمُّ مِنًى الْيَوْمَ عَشَرَاتِ الْآلَافِ مِنَ الْخِيَامِ الْمُقَاوِمَةِ لِلْحَرِيقِ الْمُهَيَّأَةِ لِلْحُجَّاجِ فِي أَيَّامِ الْحَجِّ."
+            }
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "id": "jamarat",
+      "city": "makkah",
+      "area": "mina",
+      "categories": [
+        "ritual"
+      ],
+      "names": {
+        "so": "Jamaraadka",
+        "en": "Jamarat",
+        "ar": "الْجَمَرَاتُ"
+      },
+      "lat": 21.42078,
+      "lng": 39.87267,
+      "osm": "way/440922995",
+      "wikidata": "Q1261987",
+      "summary": {
+        "so": "Jamaraadku waa saddexda meelood ee Minaa lagu tuuro dhagxaanta yaryar: Jamrada Yar, tan Dhexe iyo Jamaraatul Caqaba.",
+        "en": "The Jamarat are the three places in Mina where pebbles are thrown: the Small, the Middle and Jamrat al-Aqabah.",
+        "ar": "الْجَمَرَاتُ ثَلَاثَةُ مَوَاضِعَ بِمِنًى تُرْمَى فِيهَا الْحَصَى: الصُّغْرَى وَالْوُسْطَى وَجَمْرَةُ الْعَقَبَةِ."
+      },
+      "image": {
+        "file": "assets/images/places/jamarat.jpg",
+        "author": "Al Jazeera English",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_sprawling_Jamarat_bridge_-_Flickr_-_Al_Jazeera_English.jpg"
+      },
+      "coordinates": {
+        "source": "OpenStreetMap way/440922995",
+        "checkedAgainst": "Wikidata Q1261987"
+      },
+      "lastVerified": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "revision": 4,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:dev-setup",
+            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:dev-setup",
+            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "so": "Cibaadada halkan lagu guto",
+            "en": "Rites performed here",
+            "ar": "الْمَنَاسِكُ فِي هَذَا الْمَوْضِعِ"
           },
           "paragraphs": [
             {
@@ -933,12 +987,12 @@
             {
               "so": "Dhagxaantu waa yaryar, qiyaasta xabbad digir.",
               "en": "The pebbles are small, about the size of a chickpea.",
-              "ar": "الحصى صغيرة بقدر حبة الحمص."
+              "ar": "الْحَصَى صَغِيرَةٌ بِقَدْرِ حَبَّةِ الْحِمَّصِ."
             },
             {
               "so": "Ha tuurin kabo ama dhagxaan waaweyn, hana riixin dadka.",
               "en": "Do not throw shoes or large stones, and do not push people.",
-              "ar": "لا تُرمى النعال أو الحجارة الكبيرة، ولا يُزاحَم الناس."
+              "ar": "لَا تُرْمَى النِّعَالُ أَوِ الْحِجَارَةُ الْكَبِيرَةُ، وَلَا يُزَاحَمُ النَّاسُ."
             }
           ]
         },
@@ -946,13 +1000,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Si loo yareeyo ciriiriga, waxaa la dhisay buundo dhowr dabaq ah oo leh albaabbo badan oo laga galo laguna baxo.",
               "en": "To reduce crowding, a multi-level bridge was built with many entrances and exits.",
-              "ar": "للتخفيف من الزحام شُيّد جسر متعدد الطوابق بمداخل ومخارج كثيرة."
+              "ar": "لِلتَّخْفِيفِ مِنَ الزِّحَامِ شُيِّدَ جِسْرٌ مُتَعَدِّدُ الطَّوَابِقِ بِمَدَاخِلَ وَمَخَارِجَ كَثِيرَةٍ."
             }
           ],
           "bullets": []
@@ -970,7 +1024,7 @@
       "names": {
         "so": "Masjidka Khayf",
         "en": "Masjid Al-Khayf",
-        "ar": "مسجد الخيف"
+        "ar": "مَسْجِدُ الْخَيْفِ"
       },
       "lat": 21.41513,
       "lng": 39.87803,
@@ -979,7 +1033,7 @@
       "summary": {
         "so": "Masjidka Al-Khayf waa masjidka weyn ee Minaa, wuxuuna ku yaallaa cagta buurta koonfureed ee dooxada.",
         "en": "Masjid al-Khayf is the main mosque of Mina, at the foot of the southern mountain of the valley.",
-        "ar": "مسجد الخيف هو المسجد الكبير بمنى، ويقع في سفح الجبل الجنوبي من الوادي."
+        "ar": "مَسْجِدُ الْخَيْفِ هُوَ الْمَسْجِدُ الْكَبِيرُ بِمِنًى، وَيَقَعُ فِي سَفْحِ الْجَبَلِ الْجَنُوبِيِّ مِنَ الْوَادِي."
       },
       "image": {
         "file": "assets/images/places/masjid_al_khayf.jpg",
@@ -995,7 +1049,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1015,6 +1069,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1023,13 +1083,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Masjidku wuxuu ku dhisan yahay meel taariikh ahaan lagu xusay inuu Nabiga ﷺ ku tukaday maalmihii Minaa. Dib ayaa loo dhisay marar badan.",
               "en": "The mosque stands where history reports the Prophet ﷺ prayed during the days of Mina. It has been rebuilt several times.",
-              "ar": "يقوم المسجد في موضع تذكر كتب التاريخ أن النبي ﷺ صلى فيه أيام منى، وقد أعيد بناؤه مرات."
+              "ar": "يَقُومُ الْمَسْجِدُ فِي مَوْضِعٍ تَذْكُرُ كُتُبُ التَّارِيخِ أَنَّ النَّبِيَّ ﷺ صَلَّى فِيهِ أَيَّامَ مِنًى، وَقَدْ أُعِيدَ بِنَاؤُهُ مَرَّاتٍ."
             }
           ],
           "bullets": []
@@ -1038,13 +1098,13 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Xujaajtu waxay ku tukadaan salaadaha maalmaha Minaa. Ma jiro fadli gaar ah oo caddayn sugan leh oo looga safro.",
               "en": "Pilgrims pray there during the days in Mina. No authentic evidence establishes a special virtue for travelling to it.",
-              "ar": "يصلي فيه الحجاج أيام منى، ولا يثبت دليل صحيح على فضل خاص لقصده."
+              "ar": "يُصَلِّي فِيهِ الْحُجَّاجُ أَيَّامَ مِنًى، وَلَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى فَضْلٍ خَاصٍّ لِقَصْدِهِ."
             }
           ],
           "bullets": []
@@ -1061,7 +1121,7 @@
       "names": {
         "so": "Muzdalifa",
         "en": "Muzdalifah",
-        "ar": "مزدلفة"
+        "ar": "مُزْدَلِفَةُ"
       },
       "lat": 21.38634,
       "lng": 39.91514,
@@ -1070,7 +1130,7 @@
       "summary": {
         "so": "Muzdalifa waa bannaanka u dhexeeya Minaa iyo Carafaad. Xujaajtu waxay halkan ku hoydaan habeenka 10-aad kadib Carafaad.",
         "en": "Muzdalifah is the open land between Mina and Arafat. Pilgrims spend the night of the 10th here after Arafat.",
-        "ar": "مزدلفة أرض بين منى وعرفات، يبيت فيها الحجاج ليلة العاشر بعد الوقوف بعرفة."
+        "ar": "مُزْدَلِفَةُ أَرْضٌ بَيْنَ مِنًى وَعَرَفَاتٍ، يَبِيتُ فِيهَا الْحُجَّاجُ لَيْلَةَ الْعَاشِرِ بَعْدَ الْوُقُوفِ بِعَرَفَةَ."
       },
       "image": {
         "file": "assets/images/places/muzdalifah.jpg",
@@ -1086,7 +1146,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1112,6 +1172,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1120,30 +1186,30 @@
           "title": {
             "so": "Cibaadada halkan lagu guto",
             "en": "Rites performed here",
-            "ar": "المناسك في هذا الموضع"
+            "ar": "الْمَنَاسِكُ فِي هَذَا الْمَوْضِعِ"
           },
           "paragraphs": [
             {
               "so": "Alle wuxuu amray in markii laga dhaqaaqo Carafaad Alle lagu xuso Al-Mashcar Al-Xaraam agtiisa (Al-Baqara 2:198). Nabiga ﷺ wuxuu halkan isugu daray Maqrib iyo Cishaa, wuu hoyday, kadibna wuxuu taagnaa oo ducaysanayay ilaa uu waagu caddaaday, qorrax-soobaxa ka hor (Muslim 1218).",
               "en": "Allah commanded that He be remembered at al-Mash'ar al-Haram after leaving Arafat (Al-Baqarah 2:198). The Prophet ﷺ combined Maghrib and Isha here, spent the night, then stood in supplication until it was bright before sunrise (Muslim 1218).",
-              "ar": "أمر الله بذكره عند المشعر الحرام بعد الإفاضة من عرفات (البقرة 198)، وجمع النبي ﷺ فيها بين المغرب والعشاء وبات بها، ثم وقف يدعو حتى أسفر قبل طلوع الشمس (مسلم 1218)."
+              "ar": "أَمَرَ اللَّهُ بِذِكْرِهِ عِنْدَ الْمَشْعَرِ الْحَرَامِ بَعْدَ الْإِفَاضَةِ مِنْ عَرَفَاتٍ (الْبَقَرَةُ 198)، وَجَمَعَ النَّبِيُّ ﷺ فِيهَا بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ وَبَاتَ بِهَا، ثُمَّ وَقَفَ يَدْعُو حَتَّى أَسْفَرَ قَبْلَ طُلُوعِ الشَّمْسِ (مُسْلِمٌ 1218)."
             }
           ],
           "bullets": [
             {
               "so": "Isku darka Maqrib iyo Cishaa markaad timaado.",
               "en": "Combine Maghrib and Isha on arrival.",
-              "ar": "الجمع بين المغرب والعشاء عند الوصول."
+              "ar": "الْجَمْعُ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ عِنْدَ الْوُصُولِ."
             },
             {
               "so": "Dhagxaanta tuurista meel kasta waa laga soo qaadan karaa.",
               "en": "Pebbles for stoning may be collected anywhere.",
-              "ar": "يجوز التقاط حصى الرمي من أي مكان."
+              "ar": "يَجُوزُ الْتِقَاطُ حَصَى الرَّمْيِ مِنْ أَيِّ مَكَانٍ."
             },
             {
               "so": "Dadka tabarta yar waxaa loo oggol yahay inay ka dhaqaaqaan qaybta dambe ee habeenka.",
               "en": "The weak are allowed to leave in the later part of the night.",
-              "ar": "يُرخَّص للضعفة في الدفع آخر الليل."
+              "ar": "يُرَخَّصُ لِلضَّعَفَةِ فِي الدَّفْعِ آخِرَ اللَّيْلِ."
             }
           ]
         }
@@ -1160,7 +1226,7 @@
       "names": {
         "so": "Masjidka Al-Mashcar Al-Xaraam",
         "en": "Al-Mash'ar Al-Haram Mosque",
-        "ar": "مسجد المشعر الحرام"
+        "ar": "مَسْجِدُ الْمَشْعَرِ الْحَرَامِ"
       },
       "lat": 21.38621,
       "lng": 39.91248,
@@ -1169,7 +1235,7 @@
       "summary": {
         "so": "Masjidka Al-Mashcar Al-Xaraam wuxuu ku yaallaa Muzdalifa, meeshii Nabiga ﷺ ku taagnaa ducada subaxnimadii 10-aad.",
         "en": "Al-Mash'ar al-Haram Mosque is in Muzdalifah, where the Prophet ﷺ stood in supplication on the morning of the 10th.",
-        "ar": "مسجد المشعر الحرام في مزدلفة، حيث وقف النبي ﷺ يدعو صبيحة يوم العاشر."
+        "ar": "مَسْجِدُ الْمَشْعَرِ الْحَرَامِ فِي مُزْدَلِفَةَ، حَيْثُ وَقَفَ النَّبِيُّ ﷺ يَدْعُو صَبِيحَةَ يَوْمِ الْعَاشِرِ."
       },
       "image": {
         "file": "assets/images/places/mashar_haram.jpg",
@@ -1181,82 +1247,6 @@
       "coordinates": {
         "source": "OpenStreetMap way/457318293",
         "checkedAgainst": null
-      },
-      "lastVerified": "2026-12-09",
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:dev-setup",
-            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:dev-setup",
-            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": {
-            "so": "Cibaadada halkan lagu guto",
-            "en": "Rites performed here",
-            "ar": "المناسك في هذا الموضع"
-          },
-          "paragraphs": [
-            {
-              "so": "Qur'aanku wuxuu xusay xuska Alle ee Al-Mashcar Al-Xaraam (Al-Baqara 2:198). Salaadda subax kadib, Nabiga ﷺ wuxuu u jeestay qiblada oo ducaystay ilaa uu waagu caddaaday (Muslim 1218). Muzdalifa oo dhan waa meel istaag.",
-              "en": "The Quran mentions remembering Allah at al-Mash'ar al-Haram (Al-Baqarah 2:198). After Fajr the Prophet ﷺ faced the qibla and supplicated until it was bright (Muslim 1218). All of Muzdalifah is a place of standing.",
-              "ar": "ذكر القرآن ذكر الله عند المشعر الحرام (البقرة 198)، وبعد صلاة الفجر استقبل النبي ﷺ القبلة ودعا حتى أسفر (مسلم 1218)، ومزدلفة كلها موقف."
-            }
-          ],
-          "bullets": []
-        }
-      ]
-    },
-    {
-      "id": "arafat",
-      "city": "makkah",
-      "area": "arafat",
-      "categories": [
-        "ritual"
-      ],
-      "names": {
-        "so": "Carafaad",
-        "en": "Arafat",
-        "ar": "عرفات"
-      },
-      "lat": 21.35625,
-      "lng": 39.97663,
-      "osm": "way/1377422823",
-      "wikidata": "Q16912386",
-      "summary": {
-        "so": "Carafaad waa bannaan ku yaal bariga Makka. Istaagga Carafaad maalinta 9-aad ee Dul-Xijja waa rukunka ugu weyn ee Xajka.",
-        "en": "Arafat is a plain east of Makkah. Standing at Arafat on the 9th of Dhul-Hijjah is the greatest pillar of Hajj.",
-        "ar": "عرفات سهل في شرق مكة، والوقوف بعرفة يوم التاسع من ذي الحجة أعظم أركان الحج."
-      },
-      "image": {
-        "file": "assets/images/places/arafat.jpg",
-        "author": "Ali",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-        "source": "https://commons.wikimedia.org/wiki/File:Day_of_Hajj._Mecca,_Saudi_Arabia.jpg"
-      },
-      "coordinates": {
-        "source": "OpenStreetMap way/1377422823",
-        "checkedAgainst": "Wikidata Q16912386"
       },
       "lastVerified": "2026-12-09",
       "review": {
@@ -1284,9 +1274,9 @@
           },
           {
             "revision": 4,
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "by": "editor:ai-draft",
-            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1295,7 +1285,95 @@
           "title": {
             "so": "Cibaadada halkan lagu guto",
             "en": "Rites performed here",
-            "ar": "المناسك في هذا الموضع"
+            "ar": "الْمَنَاسِكُ فِي هَذَا الْمَوْضِعِ"
+          },
+          "paragraphs": [
+            {
+              "so": "Qur'aanku wuxuu xusay xuska Alle ee Al-Mashcar Al-Xaraam (Al-Baqara 2:198). Salaadda subax kadib, Nabiga ﷺ wuxuu u jeestay qiblada oo ducaystay ilaa uu waagu caddaaday (Muslim 1218). Muzdalifa oo dhan waa meel istaag.",
+              "en": "The Quran mentions remembering Allah at al-Mash'ar al-Haram (Al-Baqarah 2:198). After Fajr the Prophet ﷺ faced the qibla and supplicated until it was bright (Muslim 1218). All of Muzdalifah is a place of standing.",
+              "ar": "ذَكَرَ الْقُرْآنُ ذِكْرَ اللَّهِ عِنْدَ الْمَشْعَرِ الْحَرَامِ (الْبَقَرَةُ 198)، وَبَعْدَ صَلَاةِ الْفَجْرِ اسْتَقْبَلَ النَّبِيُّ ﷺ الْقِبْلَةَ وَدَعَا حَتَّى أَسْفَرَ (مُسْلِمٌ 1218)، وَمُزْدَلِفَةُ كُلُّهَا مَوْقِفٌ."
+            }
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "id": "arafat",
+      "city": "makkah",
+      "area": "arafat",
+      "categories": [
+        "ritual"
+      ],
+      "names": {
+        "so": "Carafaad",
+        "en": "Arafat",
+        "ar": "عَرَفَاتٌ"
+      },
+      "lat": 21.35625,
+      "lng": 39.97663,
+      "osm": "way/1377422823",
+      "wikidata": "Q16912386",
+      "summary": {
+        "so": "Carafaad waa bannaan ku yaal bariga Makka. Istaagga Carafaad maalinta 9-aad ee Dul-Xijja waa rukunka ugu weyn ee Xajka.",
+        "en": "Arafat is a plain east of Makkah. Standing at Arafat on the 9th of Dhul-Hijjah is the greatest pillar of Hajj.",
+        "ar": "عَرَفَاتٌ سَهْلٌ فِي شَرْقِ مَكَّةَ، وَالْوُقُوفُ بِعَرَفَةَ يَوْمَ التَّاسِعِ مِنْ ذِي الْحِجَّةِ أَعْظَمُ أَرْكَانِ الْحَجِّ."
+      },
+      "image": {
+        "file": "assets/images/places/arafat.jpg",
+        "author": "Ali",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Day_of_Hajj._Mecca,_Saudi_Arabia.jpg"
+      },
+      "coordinates": {
+        "source": "OpenStreetMap way/1377422823",
+        "checkedAgainst": "Wikidata Q16912386"
+      },
+      "lastVerified": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:dev-setup",
+            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:dev-setup",
+            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "so": "Cibaadada halkan lagu guto",
+            "en": "Rites performed here",
+            "ar": "الْمَنَاسِكُ فِي هَذَا الْمَوْضِعِ"
           },
           "paragraphs": [
             {
@@ -1308,17 +1386,17 @@
             {
               "so": "Hubi inaad ku jirto xuduudda Carafaad; calaamado ayaa tilmaamaya.",
               "en": "Make sure you are inside the boundary of Arafat; signs mark it.",
-              "ar": "تأكد أنك داخل حدود عرفات، وعليها علامات."
+              "ar": "تَأَكَّدْ أَنَّكَ دَاخِلَ حُدُودِ عَرَفَاتٍ، وَعَلَيْهَا عَلَامَاتٌ."
             },
             {
               "so": "Dooxada Curana qayb kama aha Carafaad.",
               "en": "Wadi Uranah is not part of Arafat.",
-              "ar": "وادي عُرنة ليس من عرفات."
+              "ar": "وَادِي عُرَنَةَ لَيْسَ مِنْ عَرَفَاتٍ."
             },
             {
               "so": "Carafaad oo dhan waa meel istaag; buurta looma baahna in la fuulo.",
               "en": "All of Arafat is a place of standing; there is no need to climb the hill.",
-              "ar": "عرفة كلها موقف، ولا حاجة لصعود الجبل."
+              "ar": "عَرَفَةُ كُلُّهَا مَوْقِفٌ، وَلَا حَاجَةَ لِصُعُودِ الْجَبَلِ."
             }
           ]
         },
@@ -1326,13 +1404,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Halkan ayuu Nabiga ﷺ ku jeediyay khudbaddii Xajkii Sagootinta, wuxuuna isku daray Duhur iyo Casar (Muslim 1218).",
               "en": "Here the Prophet ﷺ delivered the sermon of the Farewell Hajj and combined Zuhr and Asr (Muslim 1218).",
-              "ar": "هنا خطب النبي ﷺ خطبة حجة الوداع، وجمع بين الظهر والعصر (مسلم 1218)."
+              "ar": "هُنَا خَطَبَ النَّبِيُّ ﷺ خُطْبَةَ حَجَّةِ الْوَدَاعِ، وَجَمَعَ بَيْنَ الظُّهْرِ وَالْعَصْرِ (مُسْلِمٌ 1218)."
             }
           ],
           "bullets": []
@@ -1350,7 +1428,7 @@
       "names": {
         "so": "Buurta Raxmada",
         "en": "Jabal Al-Rahmah",
-        "ar": "جبل الرحمة"
+        "ar": "جَبَلُ الرَّحْمَةِ"
       },
       "lat": 21.35479,
       "lng": 39.9841,
@@ -1359,7 +1437,7 @@
       "summary": {
         "so": "Jabal Ar-Raxma waa buur yar oo ku taal Carafaad. Nabiga ﷺ wuxuu istaagay dhagxaanta cagteeda agtooda.",
         "en": "Jabal al-Rahmah is a small hill in Arafat. The Prophet ﷺ stood by the rocks at its foot.",
-        "ar": "جبل الرحمة جبل صغير في عرفات، وقف النبي ﷺ عند الصخرات في سفحه."
+        "ar": "جَبَلُ الرَّحْمَةِ جَبَلٌ صَغِيرٌ فِي عَرَفَاتٍ، وَقَفَ النَّبِيُّ ﷺ عِنْدَ الصَّخَرَاتِ فِي سَفْحِهِ."
       },
       "image": {
         "file": "assets/images/places/jabal_al_rahmah.jpg",
@@ -1371,104 +1449,6 @@
       "coordinates": {
         "source": "OpenStreetMap node/1236463804",
         "checkedAgainst": "Wikidata Q216894"
-      },
-      "lastVerified": "2026-12-09",
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:dev-setup",
-            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:dev-setup",
-            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": {
-            "so": "Taariikhda",
-            "en": "History",
-            "ar": "التاريخ"
-          },
-          "paragraphs": [
-            {
-              "so": "Nabiga ﷺ wuxuu ku istaagay agagaarka dhagxaanta cagta buurta, wuxuuna sheegay in Carafaad oo dhan ay tahay meel istaag (Muslim 1218).",
-              "en": "The Prophet ﷺ stood near the rocks at the foot of the hill and said that all of Arafat is a place of standing (Muslim 1218).",
-              "ar": "وقف النبي ﷺ عند الصخرات أسفل الجبل، وأخبر أن عرفة كلها موقف (مسلم 1218)."
-            }
-          ],
-          "bullets": []
-        },
-        {
-          "title": {
-            "so": "Booqashada",
-            "en": "Visiting",
-            "ar": "الزيارة"
-          },
-          "paragraphs": [
-            {
-              "so": "Fuulitaanka buurta qayb kama aha cibaadada Xajka, mana jiro fadli gaar ah oo caddayn sugan leh.",
-              "en": "Climbing the hill is not part of the rites of Hajj, and no authentic evidence gives it a special virtue.",
-              "ar": "صعود الجبل ليس من مناسك الحج، ولا يثبت له فضل خاص."
-            }
-          ],
-          "bullets": [
-            {
-              "so": "Dhagxaanta iyo derbiyada ha u taaban baraka-raadin, waxna ha ku qorin.",
-              "en": "Do not touch rocks or walls seeking blessing, and do not write on them.",
-              "ar": "لا يُتمسَّح بالصخور أو الجدران تبركًا، ولا يُكتب عليها."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "masjid_namirah",
-      "city": "makkah",
-      "area": "arafat",
-      "categories": [
-        "mosque",
-        "ritual"
-      ],
-      "names": {
-        "so": "Masjidka Namira",
-        "en": "Masjid Namirah",
-        "ar": "مسجد نمرة"
-      },
-      "lat": 21.35297,
-      "lng": 39.96635,
-      "osm": "way/112317307",
-      "wikidata": "Q12242853",
-      "summary": {
-        "so": "Masjidka Namira wuxuu ku yaallaa xadka galbeed ee Carafaad, meeshii Nabiga ﷺ ku khudbeeyay oo ku tukaday maalinta Carafaad.",
-        "en": "Masjid Namirah lies at the western edge of Arafat, where the Prophet ﷺ gave the sermon and prayed on the Day of Arafah.",
-        "ar": "مسجد نمرة على الحد الغربي لعرفات، حيث خطب النبي ﷺ وصلى يوم عرفة."
-      },
-      "image": {
-        "file": "assets/images/places/masjid_namirah.jpg",
-        "author": "Ilhamnobi",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Masjid_al-Namira.jpg"
-      },
-      "coordinates": {
-        "source": "OpenStreetMap way/112317307",
-        "checkedAgainst": "Wikidata Q12242853"
       },
       "lastVerified": "2026-12-09",
       "review": {
@@ -1496,9 +1476,119 @@
           },
           {
             "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "so": "Taariikhda",
+            "en": "History",
+            "ar": "التَّارِيخُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Nabiga ﷺ wuxuu ku istaagay agagaarka dhagxaanta cagta buurta, wuxuuna sheegay in Carafaad oo dhan ay tahay meel istaag (Muslim 1218).",
+              "en": "The Prophet ﷺ stood near the rocks at the foot of the hill and said that all of Arafat is a place of standing (Muslim 1218).",
+              "ar": "وَقَفَ النَّبِيُّ ﷺ عِنْدَ الصَّخَرَاتِ أَسْفَلَ الْجَبَلِ، وَأَخْبَرَ أَنَّ عَرَفَةَ كُلَّهَا مَوْقِفٌ (مُسْلِمٌ 1218)."
+            }
+          ],
+          "bullets": []
+        },
+        {
+          "title": {
+            "so": "Booqashada",
+            "en": "Visiting",
+            "ar": "الزِّيَارَةُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Fuulitaanka buurta qayb kama aha cibaadada Xajka, mana jiro fadli gaar ah oo caddayn sugan leh.",
+              "en": "Climbing the hill is not part of the rites of Hajj, and no authentic evidence gives it a special virtue.",
+              "ar": "صُعُودُ الْجَبَلِ لَيْسَ مِنْ مَنَاسِكِ الْحَجِّ، وَلَا يَثْبُتُ لَهُ فَضْلٌ خَاصٌّ."
+            }
+          ],
+          "bullets": [
+            {
+              "so": "Dhagxaanta iyo derbiyada ha u taaban baraka-raadin, waxna ha ku qorin.",
+              "en": "Do not touch rocks or walls seeking blessing, and do not write on them.",
+              "ar": "لَا يُتَمَسَّحُ بِالصُّخُورِ أَوِ الْجُدْرَانِ تَبَرُّكًا، وَلَا يُكْتَبُ عَلَيْهَا."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "masjid_namirah",
+      "city": "makkah",
+      "area": "arafat",
+      "categories": [
+        "mosque",
+        "ritual"
+      ],
+      "names": {
+        "so": "Masjidka Namira",
+        "en": "Masjid Namirah",
+        "ar": "مَسْجِدُ نَمِرَةَ"
+      },
+      "lat": 21.35297,
+      "lng": 39.96635,
+      "osm": "way/112317307",
+      "wikidata": "Q12242853",
+      "summary": {
+        "so": "Masjidka Namira wuxuu ku yaallaa xadka galbeed ee Carafaad, meeshii Nabiga ﷺ ku khudbeeyay oo ku tukaday maalinta Carafaad.",
+        "en": "Masjid Namirah lies at the western edge of Arafat, where the Prophet ﷺ gave the sermon and prayed on the Day of Arafah.",
+        "ar": "مَسْجِدُ نَمِرَةَ عَلَى الْحَدِّ الْغَرْبِيِّ لِعَرَفَاتٍ، حَيْثُ خَطَبَ النَّبِيُّ ﷺ وَصَلَّى يَوْمَ عَرَفَةَ."
+      },
+      "image": {
+        "file": "assets/images/places/masjid_namirah.jpg",
+        "author": "Ilhamnobi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Masjid_al-Namira.jpg"
+      },
+      "coordinates": {
+        "source": "OpenStreetMap way/112317307",
+        "checkedAgainst": "Wikidata Q12242853"
+      },
+      "lastVerified": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:dev-setup",
+            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:dev-setup",
+            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1507,13 +1597,13 @@
           "title": {
             "so": "Muhiimadda",
             "en": "Significance",
-            "ar": "المكانة"
+            "ar": "الْمَكَانَةُ"
           },
           "paragraphs": [
             {
               "so": "Nabiga ﷺ wuxuu dooxada Curana ku khudbeeyay, kadibna wuxuu isku daray Duhur iyo Casar (Muslim 1218). Qaybta hore ee masjidku waxay ka baxsan tahay xuduudda Carafaad, calaamado gudaha masjidka ku yaal ayaana tilmaamaya.",
               "en": "The Prophet ﷺ gave the sermon in Wadi Uranah, then combined Zuhr and Asr (Muslim 1218). The front part of the mosque lies outside the boundary of Arafat, and signs inside the mosque mark it.",
-              "ar": "خطب النبي ﷺ في بطن وادي عرنة ثم جمع بين الظهر والعصر (مسلم 1218)، ومقدمة المسجد خارج حدود عرفات، وتدل عليها علامات داخل المسجد."
+              "ar": "خَطَبَ النَّبِيُّ ﷺ فِي بَطْنِ وَادِي عُرَنَةَ ثُمَّ جَمَعَ بَيْنَ الظُّهْرِ وَالْعَصْرِ (مُسْلِمٌ 1218)، وَمُقَدِّمَةُ الْمَسْجِدِ خَارِجَ حُدُودِ عَرَفَاتٍ، وَتَدُلُّ عَلَيْهَا عَلَامَاتٌ دَاخِلَ الْمَسْجِدِ."
             }
           ],
           "bullets": []
@@ -1531,7 +1621,7 @@
       "names": {
         "so": "Masjidka Caa'isha (Tanciim)",
         "en": "Masjid Aisha (Al-Taneem)",
-        "ar": "مسجد عائشة (التنعيم)"
+        "ar": "مَسْجِدُ عَائِشَةَ (التَّنْعِيمُ)"
       },
       "lat": 21.4677,
       "lng": 39.80136,
@@ -1540,7 +1630,7 @@
       "summary": {
         "so": "Masjidka Caa'isha wuxuu ku yaallaa At-Tanciim, meesha ugu dhow ee ka baxsan xadka Xaramka. Dadka Makka jooga waxay halkan ka xirtaan ixraamka Cumrada.",
         "en": "Masjid Aisha is at al-Tan'im, the nearest point outside the Haram boundary. People staying in Makkah enter ihram for Umrah from here.",
-        "ar": "مسجد عائشة في التنعيم، أقرب موضع خارج حدود الحرم، ومنه يُحرم المقيمون بمكة للعمرة."
+        "ar": "مَسْجِدُ عَائِشَةَ فِي التَّنْعِيمِ، أَقْرَبُ مَوْضِعٍ خَارِجَ حُدُودِ الْحَرَمِ، وَمِنْهُ يُحْرِمُ الْمُقِيمُونَ بِمَكَّةَ لِلْعُمْرَةِ."
       },
       "image": {
         "file": "assets/images/places/masjid_aisha.jpg",
@@ -1556,7 +1646,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1582,6 +1672,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1590,20 +1686,20 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Nabiga ﷺ wuxuu amray in Cabdiraxmaan ibn Abii Bakar uu walaashiis Caa'isha (RC) geeyo At-Tanciim si ay uga xirato ixraamka Cumrada (Bukhaari 1784).",
               "en": "The Prophet ﷺ told Abd al-Rahman ibn Abi Bakr to take his sister Aisha to al-Tan'im so she could enter ihram for Umrah (Bukhari 1784).",
-              "ar": "أمر النبي ﷺ عبد الرحمن بن أبي بكر أن يُعمر أخته عائشة رضي الله عنها من التنعيم (البخاري 1784)."
+              "ar": "أَمَرَ النَّبِيُّ ﷺ عَبْدَ الرَّحْمَنِ بْنَ أَبِي بَكْرٍ أَنْ يُعْمِرَ أُخْتَهُ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا مِنَ التَّنْعِيمِ (الْبُخَارِيُّ 1784)."
             }
           ],
           "bullets": [
             {
               "so": "Qofka Makka jooga ee Cumro doonaya wuxuu u baxaa Xaramka dibaddiisa, sida At-Tanciim.",
               "en": "Someone in Makkah who wants Umrah goes outside the Haram, such as to al-Tan'im.",
-              "ar": "من كان بمكة وأراد العمرة خرج إلى الحل كالتنعيم."
+              "ar": "مَنْ كَانَ بِمَكَّةَ وَأَرَادَ الْعُمْرَةَ خَرَجَ إِلَى الْحِلِّ كَالتَّنْعِيمِ."
             }
           ]
         }
@@ -1620,7 +1716,7 @@
       "names": {
         "so": "Masjidka Jinniga",
         "en": "Masjid Al-Jinn",
-        "ar": "مسجد الجن"
+        "ar": "مَسْجِدُ الْجِنِّ"
       },
       "lat": 21.43339,
       "lng": 39.82892,
@@ -1629,7 +1725,7 @@
       "summary": {
         "so": "Masjidka Al-Jinn wuxuu ku yaallaa xaafadda Al-Xajuun ee Makka, agagaarka qabuuraha Al-Mucallaa.",
         "en": "Masjid al-Jinn is in the al-Hajun district of Makkah, near the al-Mualla cemetery.",
-        "ar": "مسجد الجن في حي الحجون بمكة، قرب مقبرة المعلاة."
+        "ar": "مَسْجِدُ الْجِنِّ فِي حَيِّ الْحَجُونِ بِمَكَّةَ، قُرْبَ مَقْبَرَةِ الْمَعْلَاةِ."
       },
       "image": {
         "file": "assets/images/places/masjid_al_jinn.jpg",
@@ -1645,7 +1741,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1665,6 +1761,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1673,13 +1775,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Taariikh ahaan waxaa la sheegaa in halkan ay tahay meeshii jinnigu ay ka dhageysteen Qur'aanka Nabiga ﷺ. Qur'aanku wuxuu xusay dhacdadan (Al-Jinn 72:1), sheekada habeenka jinnigana waxay ku jirtaa Saxiix Muslim (450). Goobta saxda ah waxaa lagu yaqaan riwaayadaha taariikhda.",
               "en": "By tradition this is where the jinn listened to the Quran from the Prophet ﷺ. The Quran mentions the event (Al-Jinn 72:1), and the night of the jinn is reported in Sahih Muslim (450). The exact site is known by tradition.",
-              "ar": "يُذكر تاريخيًا أنه الموضع الذي استمع فيه الجن القرآن من النبي ﷺ، وقد ذكر القرآن ذلك (الجن 1)، وخبر ليلة الجن في صحيح مسلم (450)، وتعيين الموضع مأخوذ من التاريخ."
+              "ar": "يُذْكَرُ تَارِيخِيًّا أَنَّهُ الْمَوْضِعُ الَّذِي اسْتَمَعَ فِيهِ الْجِنُّ الْقُرْآنَ مِنَ النَّبِيِّ ﷺ، وَقَدْ ذَكَرَ الْقُرْآنُ ذَلِكَ (الْجِنُّ 1)، وَخَبَرُ لَيْلَةِ الْجِنِّ فِي صَحِيحِ مُسْلِمٍ (450)، وَتَعْيِينُ الْمَوْضِعِ مَأْخُوذٌ مِنَ التَّارِيخِ."
             }
           ],
           "bullets": []
@@ -1688,13 +1790,13 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": []
@@ -1711,7 +1813,7 @@
       "names": {
         "so": "Xudaybiya",
         "en": "Hudaybiyyah",
-        "ar": "الحديبية"
+        "ar": "الْحُدَيْبِيَةُ"
       },
       "lat": 21.40053,
       "lng": 39.65651,
@@ -1720,7 +1822,7 @@
       "summary": {
         "so": "Xudaybiya waa goobta galbeedka Makka ee lagu saxiixay Heshiiskii Xudaybiya sanadkii 6-aad ee hijriga.",
         "en": "Hudaybiyyah is the site west of Makkah where the Treaty of Hudaybiyyah was made in 6 AH.",
-        "ar": "الحديبية موضع غرب مكة عُقد فيه صلح الحديبية سنة 6 هـ."
+        "ar": "الْحُدَيْبِيَةُ مَوْضِعٌ غَرْبَ مَكَّةَ عُقِدَ فِيهِ صُلْحُ الْحُدَيْبِيَةِ سَنَةَ 6 هـ."
       },
       "image": {
         "file": "assets/images/places/hudaybiyyah.jpg",
@@ -1736,7 +1838,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1756,6 +1858,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1764,13 +1872,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Nabiga ﷺ iyo asxaabtiisu waxay u yimaadeen Cumro, Qurayshna way ka hor istaageen. Halkan, geedka hoostiisa, waxaa ka dhacay Bayca Ar-Ridwaan, taas oo Qur'aanku xusay (Al-Fatx 48:18), waxaana la saxiixay heshiiska (Bukhaari 2731).",
               "en": "The Prophet ﷺ and his companions came for Umrah, and Quraysh blocked them. Here the Pledge of Ridwan took place under the tree, mentioned in the Quran (Al-Fath 48:18), and the treaty was made (Bukhari 2731).",
-              "ar": "جاء النبي ﷺ وأصحابه معتمرين فصدّتهم قريش، وهنا كانت بيعة الرضوان تحت الشجرة التي ذكرها القرآن (الفتح 18)، وعُقد الصلح (البخاري 2731)."
+              "ar": "جَاءَ النَّبِيُّ ﷺ وَأَصْحَابُهُ مُعْتَمِرِينَ فَصَدَّتْهُمْ قُرَيْشٌ، وَهُنَا كَانَتْ بَيْعَةُ الرِّضْوَانِ تَحْتَ الشَّجَرَةِ الَّتِي ذَكَرَهَا الْقُرْآنُ (الْفَتْحُ 18)، وَعُقِدَ الصُّلْحُ (الْبُخَارِيُّ 2731)."
             }
           ],
           "bullets": []
@@ -1779,13 +1887,13 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": []
@@ -1802,7 +1910,7 @@
       "names": {
         "so": "Masjidka Nabiga",
         "en": "Al-Masjid An-Nabawi",
-        "ar": "المسجد النبوي"
+        "ar": "الْمَسْجِدُ النَّبَوِيُّ"
       },
       "lat": 24.46864,
       "lng": 39.61117,
@@ -1811,7 +1919,7 @@
       "summary": {
         "so": "Masjidka Nabiga ﷺ waa masjidkii uu Nabiga ﷺ dhisay markuu Madiina yimid. Waa masjidka labaad ee ugu barakaysan Islaamka, waxaana ku jira Rawdada iyo qolkii Nabiga ﷺ lagu aasay.",
         "en": "The Prophet's Mosque was built by the Prophet ﷺ when he arrived in Madinah. It is the second holiest mosque in Islam and holds the Rawdah and the room where the Prophet ﷺ is buried.",
-        "ar": "المسجد النبوي بناه النبي ﷺ حين قدم المدينة، وهو ثاني المساجد في الفضل، ويضم الروضة الشريفة والحجرة التي دُفن فيها النبي ﷺ."
+        "ar": "الْمَسْجِدُ النَّبَوِيُّ بَنَاهُ النَّبِيُّ ﷺ حِينَ قَدِمَ الْمَدِينَةَ، وَهُوَ ثَانِي الْمَسَاجِدِ فِي الْفَضْلِ، وَيَضُمُّ الرَّوْضَةَ الشَّرِيفَةَ وَالْحُجْرَةَ الَّتِي دُفِنَ فِيهَا النَّبِيُّ ﷺ."
       },
       "image": {
         "file": "assets/images/places/masjid_nabawi.jpg",
@@ -1827,7 +1935,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1847,6 +1955,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1855,30 +1969,30 @@
           "title": {
             "so": "Muhiimadda",
             "en": "Significance",
-            "ar": "المكانة"
+            "ar": "الْمَكَانَةُ"
           },
           "paragraphs": [
             {
               "so": "Waa mid ka mid ah saddexda masjid ee loo safro cibaado ahaan (Bukhaari 1189). Salaadda lagu tukado waxay ka khayr badan tahay kun salaadood oo meel kale lagu tukado, marka laga reebo Masjidka Xaramka (Bukhaari 1190; Muslim 1394).",
               "en": "It is one of the three mosques to which people travel for worship (Bukhari 1189). A prayer in it is better than a thousand prayers elsewhere, except Masjid al-Haram (Bukhari 1190; Muslim 1394).",
-              "ar": "هو أحد المساجد الثلاثة التي تُشد إليها الرحال (البخاري 1189)، والصلاة فيه خير من ألف صلاة فيما سواه إلا المسجد الحرام (البخاري 1190، مسلم 1394)."
+              "ar": "هُوَ أَحَدُ الْمَسَاجِدِ الثَّلَاثَةِ الَّتِي تُشَدُّ إِلَيْهَا الرِّحَالُ (الْبُخَارِيُّ 1189)، وَالصَّلَاةُ فِيهِ خَيْرٌ مِنْ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ إِلَّا الْمَسْجِدَ الْحَرَامَ (الْبُخَارِيُّ 1190، مُسْلِمٌ 1394)."
             }
           ],
           "bullets": [
             {
               "so": "Rawdada: meesha u dhexeysa gurigii Nabiga ﷺ iyo minbarkiisa.",
               "en": "The Rawdah: the area between the Prophet's ﷺ house and his pulpit.",
-              "ar": "الروضة الشريفة: ما بين بيت النبي ﷺ ومنبره."
+              "ar": "الرَّوْضَةُ الشَّرِيفَةُ: مَا بَيْنَ بَيْتِ النَّبِيِّ ﷺ وَمِنْبَرِهِ."
             },
             {
               "so": "Qolka Nabiga ﷺ: waxaa ku aasan Nabiga ﷺ, Abuu Bakar iyo Cumar (RC).",
               "en": "The Prophet's ﷺ room: the Prophet ﷺ, Abu Bakr and Umar are buried there.",
-              "ar": "الحجرة النبوية: وفيها قبر النبي ﷺ وصاحبيه أبي بكر وعمر رضي الله عنهما."
+              "ar": "الْحُجْرَةُ النَّبَوِيَّةُ: وَفِيهَا قَبْرُ النَّبِيِّ ﷺ وَصَاحِبَيْهِ أَبِي بَكْرٍ وَعُمَرَ رَضِيَ اللَّهُ عَنْهُمَا."
             },
             {
               "so": "Minbarka iyo mixraabka Nabiga ﷺ.",
               "en": "The pulpit and the prayer niche of the Prophet ﷺ.",
-              "ar": "المنبر والمحراب النبوي."
+              "ar": "الْمِنْبَرُ وَالْمِحْرَابُ النَّبَوِيُّ."
             }
           ]
         },
@@ -1886,25 +2000,25 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Booqashada masjidka waa sunno; booqdaha wuxuu tukadaa, kadibna wuxuu salaamaa Nabiga ﷺ iyo labadiisa saaxiib si deggan. Booqashadu qayb kama aha Xajka.",
               "en": "Visiting the mosque is a Sunnah; the visitor prays, then calmly greets the Prophet ﷺ and his two companions. The visit is not part of Hajj.",
-              "ar": "زيارة المسجد سنة، فيصلي الزائر ثم يسلّم على النبي ﷺ وصاحبيه بسكينة، والزيارة ليست من مناسك الحج."
+              "ar": "زِيَارَةُ الْمَسْجِدِ سُنَّةٌ، فَيُصَلِّي الزَّائِرُ ثُمَّ يُسَلِّمُ عَلَى النَّبِيِّ ﷺ وَصَاحِبَيْهِ بِسَكِينَةٍ، وَالزِّيَارَةُ لَيْسَتْ مِنْ مَنَاسِكِ الْحَجِّ."
             }
           ],
           "bullets": [
             {
               "so": "Codka ha kor u qaadin, hana riixin dadka.",
               "en": "Do not raise your voice, and do not push people.",
-              "ar": "لا يُرفع الصوت ولا يُزاحَم الناس."
+              "ar": "لَا يُرْفَعُ الصَّوْتُ وَلَا يُزَاحَمُ النَّاسُ."
             },
             {
               "so": "Duco Alle keliya ayaa la weydiistaa; qabriga lama taabto lamana dawaafo.",
               "en": "Supplication is made to Allah alone; the grave is not touched or circled.",
-              "ar": "الدعاء لله وحده، ولا يُتمسَّح بالقبر ولا يُطاف به."
+              "ar": "الدُّعَاءُ لِلَّهِ وَحْدَهُ، وَلَا يُتَمَسَّحُ بِالْقَبْرِ وَلَا يُطَافُ بِهِ."
             }
           ]
         },
@@ -1912,13 +2026,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Nabiga ﷺ iyo asxaabtiisu waxay masjidka ku dhiseen leben dhoobo ah iyo jirridda timirta sanadkii 1-aad ee hijriga. Waxaa la ballaariyay xilligii Cumar iyo Cusmaan (RC) iyo dowlado badan oo kadib yimid, ilaa ballaarintii casriga ahayd ee dalladaha waaweyn leh.",
               "en": "The Prophet ﷺ and his companions built the mosque from mud brick and palm trunks in 1 AH. It was expanded under Umar and Uthman and many later states, up to the modern expansion with its large umbrellas.",
-              "ar": "بنى النبي ﷺ وأصحابه المسجد باللبن وجذوع النخل في السنة الأولى للهجرة، ثم وُسِّع في عهد عمر وعثمان رضي الله عنهما ودول كثيرة بعدهم، حتى التوسعة الحديثة بمظلاتها الكبيرة."
+              "ar": "بَنَى النَّبِيُّ ﷺ وَأَصْحَابُهُ الْمَسْجِدَ بِاللَّبِنِ وَجُذُوعِ النَّخْلِ فِي السَّنَةِ الْأُولَى لِلْهِجْرَةِ، ثُمَّ وُسِّعَ فِي عَهْدِ عُمَرَ وَعُثْمَانَ رَضِيَ اللَّهُ عَنْهُمَا وَدُوَلٍ كَثِيرَةٍ بَعْدَهُمْ، حَتَّى التَّوْسِعَةِ الْحَدِيثَةِ بِمِظَلَّاتِهَا الْكَبِيرَةِ."
             }
           ],
           "bullets": []
@@ -1935,7 +2049,7 @@
       "names": {
         "so": "Rawdada",
         "en": "Al-Rawdah",
-        "ar": "الروضة الشريفة"
+        "ar": "الرَّوْضَةُ الشَّرِيفَةُ"
       },
       "lat": 24.46755,
       "lng": 39.61119,
@@ -1944,7 +2058,7 @@
       "summary": {
         "so": "Rawdada waa qayb ka mid ah Masjidka Nabiga ﷺ oo u dhexeysa gurigiisii iyo minbarkiisa. Gogol cagaar ah ayaa lagu calaamadeeyay.",
         "en": "The Rawdah is the part of the Prophet's Mosque between his house and his pulpit, marked by a green carpet.",
-        "ar": "الروضة الشريفة جزء من المسجد النبوي بين بيت النبي ﷺ ومنبره، ويميزها سجاد أخضر."
+        "ar": "الرَّوْضَةُ الشَّرِيفَةُ جُزْءٌ مِنَ الْمَسْجِدِ النَّبَوِيِّ بَيْنَ بَيْتِ النَّبِيِّ ﷺ وَمِنْبَرِهِ، وَيُمَيِّزُهَا سَجَّادٌ أَخْضَرُ."
       },
       "image": null,
       "coordinates": {
@@ -1954,7 +2068,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1980,6 +2094,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1988,7 +2108,7 @@
           "title": {
             "so": "Muhiimadda",
             "en": "Significance",
-            "ar": "المكانة"
+            "ar": "الْمَكَانَةُ"
           },
           "paragraphs": [
             {
@@ -2003,20 +2123,20 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Rawdada waxaa lagu galaa ballan; hubi ballanta rasmiga ah intaadan tegin. Tuko oo ducayso, kadibna u bannee dadka kale.",
               "en": "Entry to the Rawdah is by appointment; check the official booking before you go. Pray and supplicate, then make room for others.",
-              "ar": "يكون دخول الروضة بحجز مسبق، فتحقّق من الحجز الرسمي قبل الذهاب، وصلِّ وادعُ ثم أفسح لغيرك."
+              "ar": "يَكُونُ دُخُولُ الرَّوْضَةِ بِحَجْزٍ مُسْبَقٍ، فَتَحَقَّقْ مِنَ الْحَجْزِ الرَّسْمِيِّ قَبْلَ الذَّهَابِ، وَصَلِّ وَادْعُ ثُمَّ أَفْسِحْ لِغَيْرِكَ."
             }
           ],
           "bullets": [
             {
               "so": "Ha riixin dadka; xasilloonidu waa qayb ka mid ah edebta masjidka.",
               "en": "Do not push people; calm is part of the manners of the mosque.",
-              "ar": "لا تزاحم الناس، فالسكينة من أدب المسجد."
+              "ar": "لَا تُزَاحِمِ النَّاسَ، فَالسَّكِينَةُ مِنْ أَدَبِ الْمَسْجِدِ."
             }
           ]
         }
@@ -2032,7 +2152,7 @@
       "names": {
         "so": "Masjidka Qubaa",
         "en": "Masjid Quba",
-        "ar": "مسجد قباء"
+        "ar": "مَسْجِدُ قُبَاءٍ"
       },
       "lat": 24.43936,
       "lng": 39.61725,
@@ -2041,7 +2161,7 @@
       "summary": {
         "so": "Masjidka Qubaa waa masjidkii ugu horreeyay ee Islaamka lagu dhiso. Wuxuu ku yaal koonfurta Madiina.",
         "en": "Masjid Quba is the first mosque built in Islam. It lies to the south of Madinah.",
-        "ar": "مسجد قباء أول مسجد بُني في الإسلام، ويقع جنوب المدينة."
+        "ar": "مَسْجِدُ قُبَاءٍ أَوَّلُ مَسْجِدٍ بُنِيَ فِي الْإِسْلَامِ، وَيَقَعُ جَنُوبَ الْمَدِينَةِ."
       },
       "image": {
         "file": "assets/images/places/masjid_quba.jpg",
@@ -2057,7 +2177,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -2083,6 +2203,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -2091,20 +2217,20 @@
           "title": {
             "so": "Muhiimadda",
             "en": "Significance",
-            "ar": "المكانة"
+            "ar": "الْمَكَانَةُ"
           },
           "paragraphs": [
             {
               "so": "Nabiga ﷺ ayaa dhisay markuu hijrada Madiina u yimid. Wuxuu u tegi jiray sabti walba, mar lugeynaya, mar fuushan (Bukhaari 1193; Muslim 1399). Salaadda masjidka Qubaa waxaa lagu tilmaamay inay leedahay ajarka Cumro (At-Tirmidhi 324; Ibn Maajah 1412).",
               "en": "The Prophet ﷺ built it when he arrived on the Hijra. He used to go there every Saturday, walking or riding (Bukhari 1193; Muslim 1399). A prayer in Masjid Quba is described as having the reward of an Umrah (Tirmidhi 324; Ibn Majah 1412).",
-              "ar": "بناه النبي ﷺ حين قدم مهاجرًا، وكان يأتيه كل سبت ماشيًا وراكبًا (البخاري 1193، مسلم 1399)، والصلاة فيه كعمرة (الترمذي 324، ابن ماجه 1412)."
+              "ar": "بَنَاهُ النَّبِيُّ ﷺ حِينَ قَدِمَ مُهَاجِرًا، وَكَانَ يَأْتِيهِ كُلَّ سَبْتٍ مَاشِيًا وَرَاكِبًا (الْبُخَارِيُّ 1193، مُسْلِمٌ 1399)، وَالصَّلَاةُ فِيهِ كَعُمْرَةٍ (التِّرْمِذِيُّ 324، ابْنُ مَاجَهْ 1412)."
             }
           ],
           "bullets": [
             {
               "so": "Waxaa sunno ah in qofku gurigiisa ku weyso qaato, kadibna u tago oo ku tukado.",
               "en": "It is Sunnah to make wudu at home, then go there and pray.",
-              "ar": "يُسن للزائر أن يتطهر في بيته ثم يأتيه فيصلي فيه."
+              "ar": "يُسَنُّ لِلزَّائِرِ أَنْ يَتَطَهَّرَ فِي بَيْتِهِ ثُمَّ يَأْتِيَهُ فَيُصَلِّيَ فِيهِ."
             }
           ]
         },
@@ -2112,13 +2238,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Masjidka waxaa la dib u dhisay oo la ballaariyay marar badan. Dhismaha hadda jira wuxuu leeyahay qubbado cad iyo afar munaaradood.",
               "en": "The mosque has been rebuilt and expanded many times. The present building has white domes and four minarets.",
-              "ar": "أُعيد بناء المسجد وتوسيعه مرات كثيرة، وللبناء الحالي قباب بيضاء وأربع مآذن."
+              "ar": "أُعِيدَ بِنَاءُ الْمَسْجِدِ وَتَوْسِيعُهُ مَرَّاتٍ كَثِيرَةً، وَلِلْبِنَاءِ الْحَالِيِّ قِبَابٌ بَيْضَاءُ وَأَرْبَعُ مَآذِنَ."
             }
           ],
           "bullets": []
@@ -2136,7 +2262,7 @@
       "names": {
         "so": "Masjidka Labada Qiblo",
         "en": "Masjid Al-Qiblatayn",
-        "ar": "مسجد القبلتين"
+        "ar": "مَسْجِدُ الْقِبْلَتَيْنِ"
       },
       "lat": 24.48415,
       "lng": 39.57881,
@@ -2145,7 +2271,7 @@
       "summary": {
         "so": "Masjidka Al-Qiblatayn (Labada Qiblo) wuxuu ku yaallaa waqooyi-galbeed Madiina. Taariikh ahaan waxaa la sheegaa inuu yahay meeshii qiblada laga beddelay Baytul-Maqdis loona beddelay Kacbada.",
         "en": "Masjid al-Qiblatayn (the Mosque of the Two Qiblas) is in north-west Madinah. By tradition it is where the qibla was changed from Jerusalem to the Kaaba.",
-        "ar": "مسجد القبلتين في شمال غرب المدينة، ويُذكر تاريخيًا أنه الموضع الذي تحولت فيه القبلة من بيت المقدس إلى الكعبة."
+        "ar": "مَسْجِدُ الْقِبْلَتَيْنِ فِي شَمَالِ غَرْبِ الْمَدِينَةِ، وَيُذْكَرُ تَارِيخِيًّا أَنَّهُ الْمَوْضِعُ الَّذِي تَحَوَّلَتْ فِيهِ الْقِبْلَةُ مِنْ بَيْتِ الْمَقْدِسِ إِلَى الْكَعْبَةِ."
       },
       "image": {
         "file": "assets/images/places/masjid_qiblatayn.jpg",
@@ -2161,7 +2287,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -2181,6 +2307,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -2189,13 +2321,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Qur'aanku wuxuu amray in wejiga loo jeediyo Masjidka Xaramka (Al-Baqara 2:144). Saxiixa Bukhaari (40) wuxuu sheegayaa nin soo maray dad tukanaya oo u sheegay isbeddelka, markaasay salaadda dhexdeeda u jeesteen Kacbada. Magaca masjidka ayaa xusaya dhacdadan.",
               "en": "The Quran commanded turning the face towards Masjid al-Haram (Al-Baqarah 2:144). Sahih al-Bukhari (40) reports a man passing people at prayer who told them of the change, and they turned towards the Kaaba in mid-prayer. The mosque's name recalls this event.",
-              "ar": "أمر القرآن بتولية الوجه شطر المسجد الحرام (البقرة 144)، وفي صحيح البخاري (40) أن رجلًا مرّ بقوم يصلون فأخبرهم بالتحويل فاستداروا إلى الكعبة في صلاتهم، واسم المسجد يذكّر بذلك."
+              "ar": "أَمَرَ الْقُرْآنُ بِتَوْلِيَةِ الْوَجْهِ شَطْرَ الْمَسْجِدِ الْحَرَامِ (الْبَقَرَةُ 144)، وَفِي صَحِيحِ الْبُخَارِيِّ (40) أَنَّ رَجُلًا مَرَّ بِقَوْمٍ يُصَلُّونَ فَأَخْبَرَهُمْ بِالتَّحْوِيلِ فَاسْتَدَارُوا إِلَى الْكَعْبَةِ فِي صَلَاتِهِمْ، وَاسْمُ الْمَسْجِدِ يُذَكِّرُ بِذَلِكَ."
             }
           ],
           "bullets": []
@@ -2204,13 +2336,13 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": []
@@ -2227,7 +2359,7 @@
       "names": {
         "so": "Qabuuraha Baqiic",
         "en": "Jannat Al-Baqi",
-        "ar": "بقيع الغرقد"
+        "ar": "بَقِيعُ الْغَرْقَدِ"
       },
       "lat": 24.46667,
       "lng": 39.61632,
@@ -2236,7 +2368,7 @@
       "summary": {
         "so": "Al-Baqiic waa qabuuraha ugu waaweyn ee Madiina, wuxuuna ku yaallaa dhinaca bari ee Masjidka Nabiga ﷺ.",
         "en": "Al-Baqi is the main cemetery of Madinah, on the eastern side of the Prophet's Mosque.",
-        "ar": "البقيع مقبرة المدينة الرئيسة، ويقع شرق المسجد النبوي."
+        "ar": "الْبَقِيعُ مَقْبَرَةُ الْمَدِينَةِ الرَّئِيسَةُ، وَيَقَعُ شَرْقَ الْمَسْجِدِ النَّبَوِيِّ."
       },
       "image": {
         "file": "assets/images/places/jannat_al_baqi.jpg",
@@ -2252,7 +2384,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -2272,6 +2404,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -2280,13 +2418,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Waxaa halkan lagu aasay asxaab badan iyo qaar ka mid ah xaasaskii Nabiga ﷺ iyo qoyskiisa. Nabiga ﷺ wuxuu u bixi jiray Al-Baqiic oo salaami jiray dadka ku aasan una ducayn jiray (Muslim 974).",
               "en": "Many companions are buried here, along with some of the Prophet's ﷺ wives and family. The Prophet ﷺ used to go out to al-Baqi, greet those buried there and pray for them (Muslim 974).",
-              "ar": "دُفن فيه كثير من الصحابة وبعض أمهات المؤمنين وآل البيت، وكان النبي ﷺ يخرج إلى البقيع فيسلّم على أهله ويدعو لهم (مسلم 974)."
+              "ar": "دُفِنَ فِيهِ كَثِيرٌ مِنَ الصَّحَابَةِ وَبَعْضُ أُمَّهَاتِ الْمُؤْمِنِينَ وَآلِ الْبَيْتِ، وَكَانَ النَّبِيُّ ﷺ يَخْرُجُ إِلَى الْبَقِيعِ فَيُسَلِّمُ عَلَى أَهْلِهِ وَيَدْعُو لَهُمْ (مُسْلِمٌ 974)."
             }
           ],
           "bullets": []
@@ -2295,25 +2433,25 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Booqashada qabuuraha waa sunno: waxay xusuusisaa aakhirada (Muslim 977). Booqdaha wuxuu salaamaa dadka qabuuraha ku jira oo u duceeyaa.",
               "en": "Visiting graves is a Sunnah: it reminds of the Hereafter (Muslim 977). The visitor greets those buried there and prays for them.",
-              "ar": "زيارة القبور سنة، فهي تذكّر بالآخرة (مسلم 977)، ويسلّم الزائر على أهلها ويدعو لهم."
+              "ar": "زِيَارَةُ الْقُبُورِ سُنَّةٌ، فَهِيَ تُذَكِّرُ بِالْآخِرَةِ (مُسْلِمٌ 977)، وَيُسَلِّمُ الزَّائِرُ عَلَى أَهْلِهَا وَيَدْعُو لَهُمْ."
             }
           ],
           "bullets": [
             {
               "so": "Lama dhunkado, lama taabto, laguma dawaafo qabuuraha, waxna lagama weydiisto dadka ku aasan.",
               "en": "Graves are not kissed, touched or circled, and nothing is asked of those buried there.",
-              "ar": "لا تُقبَّل القبور ولا يُتمسَّح بها ولا يُطاف حولها، ولا يُطلب من أصحابها شيء."
+              "ar": "لَا تُقَبَّلُ الْقُبُورُ وَلَا يُتَمَسَّحُ بِهَا وَلَا يُطَافُ حَوْلَهَا، وَلَا يُطْلَبُ مِنْ أَصْحَابِهَا شَيْءٌ."
             },
             {
               "so": "Ragga waxaa loo oggol yahay saacado booqasho oo go'an; hubi waqtiyada rasmiga ah.",
               "en": "Visiting hours apply for men; check the official times.",
-              "ar": "للزيارة أوقات محددة للرجال، فتحقق من المواعيد الرسمية."
+              "ar": "لِلزِّيَارَةِ أَوْقَاتٌ مُحَدَّدَةٌ لِلرِّجَالِ، فَتَحَقَّقْ مِنَ الْمَوَاعِيدِ الرَّسْمِيَّةِ."
             }
           ]
         }
@@ -2329,7 +2467,7 @@
       "names": {
         "so": "Buurta Uxud",
         "en": "Mount Uhud",
-        "ar": "جبل أحد"
+        "ar": "جَبَلُ أُحُدٍ"
       },
       "lat": 24.52211,
       "lng": 39.62253,
@@ -2338,7 +2476,7 @@
       "summary": {
         "so": "Buurta Uxud waa buur weyn oo ku taal waqooyiga Madiina. Agteeda ayuu ka dhacay dagaalkii Uxud sanadkii 3-aad ee hijriga.",
         "en": "Mount Uhud is a large mountain north of Madinah. The Battle of Uhud took place beside it in 3 AH.",
-        "ar": "جبل أحد جبل كبير شمال المدينة، وعنده وقعت غزوة أحد في السنة الثالثة للهجرة."
+        "ar": "جَبَلُ أُحُدٍ جَبَلٌ كَبِيرٌ شَمَالَ الْمَدِينَةِ، وَعِنْدَهُ وَقَعَتْ غَزْوَةُ أُحُدٍ فِي السَّنَةِ الثَّالِثَةِ لِلْهِجْرَةِ."
       },
       "image": {
         "file": "assets/images/places/jabal_uhud.jpg",
@@ -2354,7 +2492,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -2374,6 +2512,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -2382,7 +2526,7 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
@@ -2395,7 +2539,7 @@
             {
               "so": "Buurta Rumaata (Jabal Ar-Rumaat): meeshii Nabiga ﷺ dhigay qaansoleyda.",
               "en": "Jabal al-Rumat (Archers' Hill): where the Prophet ﷺ placed the archers.",
-              "ar": "جبل الرماة: حيث وضع النبي ﷺ الرماة."
+              "ar": "جَبَلُ الرُّمَاةِ: حَيْثُ وَضَعَ النَّبِيُّ ﷺ الرُّمَاةَ."
             }
           ]
         },
@@ -2403,13 +2547,13 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": []
@@ -2427,7 +2571,7 @@
       "names": {
         "so": "Qabuuraha Shuhadada Uxud",
         "en": "Uhud Martyrs Cemetery",
-        "ar": "مقبرة شهداء أحد"
+        "ar": "مَقْبَرَةُ شُهَدَاءِ أُحُدٍ"
       },
       "lat": 24.5038,
       "lng": 39.61175,
@@ -2436,110 +2580,12 @@
       "summary": {
         "so": "Qabuuraha Shuhadada Uxud waxay ku yaalaan cagta buurta Uxud. Waxaa halkan lagu aasay shuhadadii dagaalka Uxud.",
         "en": "The Uhud Martyrs Cemetery lies at the foot of Mount Uhud, where the martyrs of the Battle of Uhud are buried.",
-        "ar": "مقبرة شهداء أحد عند سفح جبل أحد، وفيها دُفن شهداء الغزوة."
+        "ar": "مَقْبَرَةُ شُهَدَاءِ أُحُدٍ عِنْدَ سَفْحِ جَبَلِ أُحُدٍ، وَفِيهَا دُفِنَ شُهَدَاءُ الْغَزْوَةِ."
       },
       "image": null,
       "coordinates": {
         "source": "OpenStreetMap way/444240032",
         "checkedAgainst": null
-      },
-      "lastVerified": "2026-12-09",
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:dev-setup",
-            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:dev-setup",
-            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": {
-            "so": "Taariikhda",
-            "en": "History",
-            "ar": "التاريخ"
-          },
-          "paragraphs": [
-            {
-              "so": "Waxaa ka mid ah shuhadada halkan ku aasan Xamza ibn Cabdul-Muddalib (RC), adeerkii Nabiga ﷺ, iyo Muscab ibn Cumayr (RC).",
-              "en": "Among the martyrs buried here are Hamzah ibn Abd al-Muttalib, the Prophet's ﷺ uncle, and Mus'ab ibn Umayr.",
-              "ar": "من الشهداء المدفونين هنا حمزة بن عبد المطلب عم النبي ﷺ، ومصعب بن عمير رضي الله عنهما."
-            }
-          ],
-          "bullets": []
-        },
-        {
-          "title": {
-            "so": "Booqashada",
-            "en": "Visiting",
-            "ar": "الزيارة"
-          },
-          "paragraphs": [
-            {
-              "so": "Booqashada qabuuraha waa sunno: waxay xusuusisaa aakhirada (Muslim 977). Booqdaha wuxuu salaamaa dadka qabuuraha ku jira oo u duceeyaa.",
-              "en": "Visiting graves is a Sunnah: it reminds of the Hereafter (Muslim 977). The visitor greets those buried there and prays for them.",
-              "ar": "زيارة القبور سنة، فهي تذكّر بالآخرة (مسلم 977)، ويسلّم الزائر على أهلها ويدعو لهم."
-            }
-          ],
-          "bullets": [
-            {
-              "so": "Lama dhunkado, lama taabto, laguma dawaafo qabuuraha, waxna lagama weydiisto dadka ku aasan.",
-              "en": "Graves are not kissed, touched or circled, and nothing is asked of those buried there.",
-              "ar": "لا تُقبَّل القبور ولا يُتمسَّح بها ولا يُطاف حولها، ولا يُطلب من أصحابها شيء."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "seven_mosques",
-      "city": "madinah",
-      "area": "madinah",
-      "categories": [
-        "mosque",
-        "historical"
-      ],
-      "names": {
-        "so": "Aagga Toddobada Masjid",
-        "en": "The Seven Mosques area",
-        "ar": "المساجد السبعة"
-      },
-      "lat": 24.4771,
-      "lng": 39.5951,
-      "osm": "way/1544963301",
-      "wikidata": "Q12192912",
-      "summary": {
-        "so": "Aagga Toddobada Masjid wuxuu ku yaallaa galbeedka Madiina, agagaarka goobtii dagaalka Al-Khandaq (Godka).",
-        "en": "The Seven Mosques area lies in west Madinah, near the site of the Battle of the Trench (al-Khandaq).",
-        "ar": "منطقة المساجد السبعة غرب المدينة، قرب موضع غزوة الخندق."
-      },
-      "image": {
-        "file": "assets/images/places/seven_mosques.jpg",
-        "author": "Imam Khairul Annas",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Sab%27u_Masajid.jpg"
-      },
-      "coordinates": {
-        "source": "OpenStreetMap way/1544963301",
-        "checkedAgainst": "Wikidata Q12192912"
       },
       "lastVerified": "2026-12-09",
       "review": {
@@ -2567,9 +2613,9 @@
           },
           {
             "revision": 4,
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "by": "editor:ai-draft",
-            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -2578,13 +2624,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
-              "so": "Sanadkii 5-aad ee hijriga Muslimiintu waxay qodeen god si ay Madiina uga difaacaan ciidamadii isbahaysiga. Qur'aanku wuxuu dhacdadan ku xusay suuradda Al-Axzaab (33:9–27). Masaajidda yaryar waxaa lagu magacaabay asxaab, waxayna ku dhisan yihiin meelo taariikh ahaan la xusay.",
-              "en": "In 5 AH the Muslims dug a trench to defend Madinah against the allied armies. The Quran mentions the event in Surat al-Ahzab (33:9–27). The small mosques are named after companions and stand at sites recorded by tradition.",
-              "ar": "في السنة الخامسة للهجرة حفر المسلمون الخندق للدفاع عن المدينة أمام الأحزاب، وذكر القرآن ذلك في سورة الأحزاب (9–27)، وقد سُمّيت المساجد الصغيرة بأسماء بعض الصحابة، وهي قائمة في مواضع تذكرها كتب التاريخ."
+              "so": "Waxaa ka mid ah shuhadada halkan ku aasan Xamza ibn Cabdul-Muddalib (RC), adeerkii Nabiga ﷺ, iyo Muscab ibn Cumayr (RC).",
+              "en": "Among the martyrs buried here are Hamzah ibn Abd al-Muttalib, the Prophet's ﷺ uncle, and Mus'ab ibn Umayr.",
+              "ar": "مِنَ الشُّهَدَاءِ الْمَدْفُونِينَ هُنَا حَمْزَةُ بْنُ عَبْدِ الْمُطَّلِبِ عَمُّ النَّبِيِّ ﷺ، وَمُصْعَبُ بْنُ عُمَيْرٍ رَضِيَ اللَّهُ عَنْهُمَا."
             }
           ],
           "bullets": []
@@ -2593,13 +2639,123 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Booqashada qabuuraha waa sunno: waxay xusuusisaa aakhirada (Muslim 977). Booqdaha wuxuu salaamaa dadka qabuuraha ku jira oo u duceeyaa.",
+              "en": "Visiting graves is a Sunnah: it reminds of the Hereafter (Muslim 977). The visitor greets those buried there and prays for them.",
+              "ar": "زِيَارَةُ الْقُبُورِ سُنَّةٌ، فَهِيَ تُذَكِّرُ بِالْآخِرَةِ (مُسْلِمٌ 977)، وَيُسَلِّمُ الزَّائِرُ عَلَى أَهْلِهَا وَيَدْعُو لَهُمْ."
+            }
+          ],
+          "bullets": [
+            {
+              "so": "Lama dhunkado, lama taabto, laguma dawaafo qabuuraha, waxna lagama weydiisto dadka ku aasan.",
+              "en": "Graves are not kissed, touched or circled, and nothing is asked of those buried there.",
+              "ar": "لَا تُقَبَّلُ الْقُبُورُ وَلَا يُتَمَسَّحُ بِهَا وَلَا يُطَافُ حَوْلَهَا، وَلَا يُطْلَبُ مِنْ أَصْحَابِهَا شَيْءٌ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seven_mosques",
+      "city": "madinah",
+      "area": "madinah",
+      "categories": [
+        "mosque",
+        "historical"
+      ],
+      "names": {
+        "so": "Aagga Toddobada Masjid",
+        "en": "The Seven Mosques area",
+        "ar": "الْمَسَاجِدُ السَّبْعَةُ"
+      },
+      "lat": 24.4771,
+      "lng": 39.5951,
+      "osm": "way/1544963301",
+      "wikidata": "Q12192912",
+      "summary": {
+        "so": "Aagga Toddobada Masjid wuxuu ku yaallaa galbeedka Madiina, agagaarka goobtii dagaalka Al-Khandaq (Godka).",
+        "en": "The Seven Mosques area lies in west Madinah, near the site of the Battle of the Trench (al-Khandaq).",
+        "ar": "مِنْطَقَةُ الْمَسَاجِدِ السَّبْعَةِ غَرْبَ الْمَدِينَةِ، قُرْبَ مَوْضِعِ غَزْوَةِ الْخَنْدَقِ."
+      },
+      "image": {
+        "file": "assets/images/places/seven_mosques.jpg",
+        "author": "Imam Khairul Annas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sab%27u_Masajid.jpg"
+      },
+      "coordinates": {
+        "source": "OpenStreetMap way/1544963301",
+        "checkedAgainst": "Wikidata Q12192912"
+      },
+      "lastVerified": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:dev-setup",
+            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:dev-setup",
+            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "so": "Taariikhda",
+            "en": "History",
+            "ar": "التَّارِيخُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Sanadkii 5-aad ee hijriga Muslimiintu waxay qodeen god si ay Madiina uga difaacaan ciidamadii isbahaysiga. Qur'aanku wuxuu dhacdadan ku xusay suuradda Al-Axzaab (33:9–27). Masaajidda yaryar waxaa lagu magacaabay asxaab, waxayna ku dhisan yihiin meelo taariikh ahaan la xusay.",
+              "en": "In 5 AH the Muslims dug a trench to defend Madinah against the allied armies. The Quran mentions the event in Surat al-Ahzab (33:9–27). The small mosques are named after companions and stand at sites recorded by tradition.",
+              "ar": "فِي السَّنَةِ الْخَامِسَةِ لِلْهِجْرَةِ حَفَرَ الْمُسْلِمُونَ الْخَنْدَقَ لِلدِّفَاعِ عَنِ الْمَدِينَةِ أَمَامَ الْأَحْزَابِ، وَذَكَرَ الْقُرْآنُ ذَلِكَ فِي سُورَةِ الْأَحْزَابِ (9–27)، وَقَدْ سُمِّيَتِ الْمَسَاجِدُ الصَّغِيرَةُ بِأَسْمَاءِ بَعْضِ الصَّحَابَةِ، وَهِيَ قَائِمَةٌ فِي مَوَاضِعَ تَذْكُرُهَا كُتُبُ التَّارِيخِ."
+            }
+          ],
+          "bullets": []
+        },
+        {
+          "title": {
+            "so": "Booqashada",
+            "en": "Visiting",
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": []
@@ -2617,7 +2773,7 @@
       "names": {
         "so": "Masjidka Qamaama",
         "en": "Masjid Al-Ghamamah",
-        "ar": "مسجد الغمامة"
+        "ar": "مَسْجِدُ الْغَمَامَةِ"
       },
       "lat": 24.4658,
       "lng": 39.60695,
@@ -2626,7 +2782,7 @@
       "summary": {
         "so": "Masjidka Al-Qamaama wuxuu ku yaallaa koonfur-galbeed Masjidka Nabiga ﷺ, meel u dhow.",
         "en": "Masjid al-Ghamamah stands a short distance south-west of the Prophet's Mosque.",
-        "ar": "مسجد الغمامة على مسافة قريبة جنوب غرب المسجد النبوي."
+        "ar": "مَسْجِدُ الْغَمَامَةِ عَلَى مَسَافَةٍ قَرِيبَةٍ جَنُوبَ غَرْبِ الْمَسْجِدِ النَّبَوِيِّ."
       },
       "image": {
         "file": "assets/images/places/masjid_ghamamah.jpg",
@@ -2638,6 +2794,104 @@
       "coordinates": {
         "source": "OpenStreetMap way/369055309",
         "checkedAgainst": "Wikidata Q12242769"
+      },
+      "lastVerified": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:dev-setup",
+            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:dev-setup",
+            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": {
+            "so": "Taariikhda",
+            "en": "History",
+            "ar": "التَّارِيخُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Taariikh ahaan waxaa la sheegaa inuu ku yaal meeshii salaadda ciidda lagu tukan jiray (musallaha) xilligii Nabiga ﷺ. Dhismaha hadda jira waxaa la dhisay xilligii Cusmaaniyiinta.",
+              "en": "By tradition it stands on the open prayer ground (musalla) used for the Eid prayers in the Prophet's ﷺ time. The present building dates from the Ottoman era.",
+              "ar": "يُذْكَرُ تَارِيخِيًّا أَنَّهُ فِي مَوْضِعِ الْمُصَلَّى الَّذِي كَانَتْ تُصَلَّى فِيهِ صَلَاةُ الْعِيدَيْنِ فِي عَهْدِ النَّبِيِّ ﷺ، وَالْبِنَاءُ الْحَالِيُّ مِنَ الْعَهْدِ الْعُثْمَانِيِّ."
+            }
+          ],
+          "bullets": []
+        },
+        {
+          "title": {
+            "so": "Booqashada",
+            "en": "Visiting",
+            "ar": "الزِّيَارَةُ"
+          },
+          "paragraphs": [
+            {
+              "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
+              "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
+            }
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "id": "masjid_jumuah",
+      "city": "madinah",
+      "area": "madinah",
+      "categories": [
+        "mosque",
+        "historical"
+      ],
+      "names": {
+        "so": "Masjidka Jimcaha",
+        "en": "Masjid Al-Jumu'ah",
+        "ar": "مَسْجِدُ الْجُمُعَةِ"
+      },
+      "lat": 24.44555,
+      "lng": 39.6155,
+      "osm": "way/457212681",
+      "wikidata": null,
+      "summary": {
+        "so": "Masjidka Al-Jumuca wuxuu ku yaallaa waddada u dhexeysa Qubaa iyo Masjidka Nabiga ﷺ.",
+        "en": "Masjid al-Jumu'ah is on the road between Quba and the Prophet's Mosque.",
+        "ar": "مَسْجِدُ الْجُمُعَةِ عَلَى الطَّرِيقِ بَيْنَ قُبَاءٍ وَالْمَسْجِدِ النَّبَوِيِّ."
+      },
+      "image": null,
+      "coordinates": {
+        "source": "OpenStreetMap way/457212681",
+        "checkedAgainst": null
       },
       "lastVerified": "2026-12-09",
       "review": {
@@ -2665,9 +2919,9 @@
           },
           {
             "revision": 4,
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "by": "editor:ai-draft",
-            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -2676,99 +2930,13 @@
           "title": {
             "so": "Taariikhda",
             "en": "History",
-            "ar": "التاريخ"
-          },
-          "paragraphs": [
-            {
-              "so": "Taariikh ahaan waxaa la sheegaa inuu ku yaal meeshii salaadda ciidda lagu tukan jiray (musallaha) xilligii Nabiga ﷺ. Dhismaha hadda jira waxaa la dhisay xilligii Cusmaaniyiinta.",
-              "en": "By tradition it stands on the open prayer ground (musalla) used for the Eid prayers in the Prophet's ﷺ time. The present building dates from the Ottoman era.",
-              "ar": "يُذكر تاريخيًا أنه في موضع المصلى الذي كانت تُصلّى فيه صلاة العيدين في عهد النبي ﷺ، والبناء الحالي من العهد العثماني."
-            }
-          ],
-          "bullets": []
-        },
-        {
-          "title": {
-            "so": "Booqashada",
-            "en": "Visiting",
-            "ar": "الزيارة"
-          },
-          "paragraphs": [
-            {
-              "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
-              "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
-            }
-          ],
-          "bullets": []
-        }
-      ]
-    },
-    {
-      "id": "masjid_jumuah",
-      "city": "madinah",
-      "area": "madinah",
-      "categories": [
-        "mosque",
-        "historical"
-      ],
-      "names": {
-        "so": "Masjidka Jimcaha",
-        "en": "Masjid Al-Jumu'ah",
-        "ar": "مسجد الجمعة"
-      },
-      "lat": 24.44555,
-      "lng": 39.6155,
-      "osm": "way/457212681",
-      "wikidata": null,
-      "summary": {
-        "so": "Masjidka Al-Jumuca wuxuu ku yaallaa waddada u dhexeysa Qubaa iyo Masjidka Nabiga ﷺ.",
-        "en": "Masjid al-Jumu'ah is on the road between Quba and the Prophet's Mosque.",
-        "ar": "مسجد الجمعة على الطريق بين قباء والمسجد النبوي."
-      },
-      "image": null,
-      "coordinates": {
-        "source": "OpenStreetMap way/457212681",
-        "checkedAgainst": null
-      },
-      "lastVerified": "2026-12-09",
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:dev-setup",
-            "change": "Drafted from OpenStreetMap coordinates, Wikimedia Commons photo metadata and reference-only citations. Needs sharia review of every religious statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:dev-setup",
-            "change": "Rewritten as summary + sections (original wording; Quran and hadith as references only). Needs sharia review of every statement, verification of each hadith number in the chosen edition, and Somali/Arabic language review."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": {
-            "so": "Taariikhda",
-            "en": "History",
-            "ar": "التاريخ"
+            "ar": "التَّارِيخُ"
           },
           "paragraphs": [
             {
               "so": "Kutubta siirada waxay sheegaan in halkan, oo ahaa degaanka Banii Saalim ibn Cawf, uu Nabiga ﷺ ku tukaday salaaddii Jimcaha ee ugu horreysay markuu Qubaa ka soo ambabaxay una socday Madiina.",
               "en": "The books of sirah report that here, in the land of Banu Salim ibn Awf, the Prophet ﷺ led his first Friday prayer as he travelled from Quba into Madinah.",
-              "ar": "تذكر كتب السيرة أن النبي ﷺ صلى هنا، في ديار بني سالم بن عوف، أول جمعة له وهو في طريقه من قباء إلى المدينة."
+              "ar": "تَذْكُرُ كُتُبُ السِّيرَةِ أَنَّ النَّبِيَّ ﷺ صَلَّى هُنَا، فِي دِيَارِ بَنِي سَالِمِ بْنِ عَوْفٍ، أَوَّلَ جُمُعَةٍ لَهُ وَهُوَ فِي طَرِيقِهِ مِنْ قُبَاءٍ إِلَى الْمَدِينَةِ."
             }
           ],
           "bullets": []
@@ -2777,13 +2945,13 @@
           "title": {
             "so": "Booqashada",
             "en": "Visiting",
-            "ar": "الزيارة"
+            "ar": "الزِّيَارَةُ"
           },
           "paragraphs": [
             {
               "so": "Ma jiro caddayn sugan oo sheegaysa cibaado gaar ah ama fadli gaar ah oo booqashada goobtan leh, booqashaduna qayb kama aha Xajka ama Cumrada. Waxaa loo booqdaa casharrada taariikhdeeda darteed.",
               "en": "No authentic evidence establishes a special act of worship or virtue for visiting this place, and visiting it is not part of Hajj or Umrah. It is visited for the lessons of its history.",
-              "ar": "لا يثبت دليل صحيح على عبادة مخصوصة أو فضل خاص لزيارة هذا المكان، وليست زيارته من مناسك الحج أو العمرة، وإنما يُزار للاعتبار بتاريخه."
+              "ar": "لَا يَثْبُتُ دَلِيلٌ صَحِيحٌ عَلَى عِبَادَةٍ مَخْصُوصَةٍ أَوْ فَضْلٍ خَاصٍّ لِزِيَارَةِ هَذَا الْمَكَانِ، وَلَيْسَتْ زِيَارَتُهُ مِنْ مَنَاسِكِ الْحَجِّ أَوِ الْعُمْرَةِ، وَإِنَّمَا يُزَارُ لِلِاعْتِبَارِ بِتَارِيخِهِ."
             }
           ],
           "bullets": []
@@ -2801,7 +2969,7 @@
       "names": {
         "so": "Dul-Xulayfa (Abyaar Cali)",
         "en": "Dhul-Hulayfah (Abyar Ali)",
-        "ar": "ذو الحليفة (أبيار علي)"
+        "ar": "ذُو الْحُلَيْفَةِ (أَبْيَارُ عَلِيٍّ)"
       },
       "lat": 24.41363,
       "lng": 39.54299,
@@ -2810,7 +2978,7 @@
       "summary": {
         "so": "Dul-Xulayfa (Abyaar Cali) waa miiqaatka dadka Madiina iyo kuwa jidkeeda soo mara. Halkan ayaa ixraamka laga xirtaa.",
         "en": "Dhul-Hulayfah (Abyar Ali) is the miqat for the people of Madinah and those who come by its route. Ihram is entered here.",
-        "ar": "ذو الحليفة (أبيار علي) ميقات أهل المدينة ومن مرّ بطريقها، ومنه يُحرم."
+        "ar": "ذُو الْحُلَيْفَةِ (أَبْيَارُ عَلِيٍّ) مِيقَاتُ أَهْلِ الْمَدِينَةِ وَمَنْ مَرَّ بِطَرِيقِهَا، وَمِنْهُ يُحْرِمُ."
       },
       "image": {
         "file": "assets/images/places/dhul_hulayfah.jpg",
@@ -2826,7 +2994,7 @@
       "lastVerified": "2026-12-09",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -2846,6 +3014,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -2854,30 +3028,30 @@
           "title": {
             "so": "Muhiimadda",
             "en": "Significance",
-            "ar": "المكانة"
+            "ar": "الْمَكَانَةُ"
           },
           "paragraphs": [
             {
               "so": "Nabiga ﷺ wuxuu Dul-Xulayfa miiqaat ahaan ugu xaddiday dadka Madiina (Bukhaari 1524; Muslim 1181). Halkan ayuu Nabiga ﷺ ka xirtay ixraamka Xajkii Sagootinta.",
               "en": "The Prophet ﷺ set Dhul-Hulayfah as the miqat for the people of Madinah (Bukhari 1524; Muslim 1181). The Prophet ﷺ entered ihram here for the Farewell Hajj.",
-              "ar": "وقّت النبي ﷺ لأهل المدينة ذا الحليفة (البخاري 1524، مسلم 1181)، ومنه أحرم النبي ﷺ في حجة الوداع."
+              "ar": "وَقَّتَ النَّبِيُّ ﷺ لِأَهْلِ الْمَدِينَةِ ذَا الْحُلَيْفَةِ (الْبُخَارِيُّ 1524، مُسْلِمٌ 1181)، وَمِنْهُ أَحْرَمَ النَّبِيُّ ﷺ فِي حَجَّةِ الْوَدَاعِ."
             }
           ],
           "bullets": [
             {
               "so": "Ka hor miiqaatka: qubeys, nadaafad iyo labiska ixraamka (ragga).",
               "en": "Before the miqat: bathe, clean yourself and put on the ihram garments (men).",
-              "ar": "قبل الميقات: الاغتسال والتنظف ولبس ثياب الإحرام للرجال."
+              "ar": "قَبْلَ الْمِيقَاتِ: الِاغْتِسَالُ وَالتَّنَظُّفُ وَلُبْسُ ثِيَابِ الْإِحْرَامِ لِلرِّجَالِ."
             },
             {
               "so": "Niyadda iyo talbiyada waxay ka bilaabmaan miiqaatka.",
               "en": "The intention and the Talbiyah begin at the miqat.",
-              "ar": "تبدأ النية والتلبية من الميقات."
+              "ar": "تَبْدَأُ النِّيَّةُ وَالتَّلْبِيَةُ مِنَ الْمِيقَاتِ."
             },
             {
               "so": "Masjidka waxaa ku yaal meelo lagu qubeysto oo lagu labisto.",
               "en": "The mosque has facilities for bathing and changing.",
-              "ar": "في المسجد مرافق للاغتسال وتغيير الملابس."
+              "ar": "فِي الْمَسْجِدِ مَرَافِقُ لِلِاغْتِسَالِ وَتَغْيِيرِ الْمَلَابِسِ."
             }
           ]
         }

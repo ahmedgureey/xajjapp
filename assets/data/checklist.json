@@ -9,7 +9,7 @@
       "title": {
         "so": "Dukumentiyada safarka",
         "en": "Travel documents",
-        "ar": "وثائق السفر"
+        "ar": "وَثَائِقُ السَّفَرِ"
       }
     },
     {
@@ -17,7 +17,7 @@
       "title": {
         "so": "Ixraamka iyo dharka",
         "en": "Ihram and clothing",
-        "ar": "الإحرام والملابس"
+        "ar": "الْإِحْرَامُ وَالْمَلَابِسُ"
       }
     },
     {
@@ -25,7 +25,7 @@
       "title": {
         "so": "Caafimaadka iyo daryeelka shakhsiga",
         "en": "Health and personal care",
-        "ar": "الصحة والعناية الشخصية"
+        "ar": "الصِّحَّةُ وَالْعِنَايَةُ الشَّخْصِيَّةُ"
       }
     },
     {
@@ -33,7 +33,7 @@
       "title": {
         "so": "Qalabka korontada",
         "en": "Electronic devices",
-        "ar": "الأجهزة الإلكترونية"
+        "ar": "الْأَجْهِزَةُ الْإِلِكْتِرُونِيَّةُ"
       }
     },
     {
@@ -41,7 +41,7 @@
       "title": {
         "so": "Cibaadada iyo agabka shakhsiga",
         "en": "Worship and personal essentials",
-        "ar": "العبادة والأغراض الشخصية"
+        "ar": "الْعِبَادَةُ وَالْأَغْرَاضُ الشَّخْصِيَّةُ"
       }
     }
   ],
@@ -53,12 +53,12 @@
       "title": {
         "so": "Baasaboor ansax ah",
         "en": "Valid passport",
-        "ar": "جواز سفر ساري المفعول"
+        "ar": "جَوَازُ سَفَرٍ سَارِي الْمَفْعُولِ"
       },
       "note": {
         "so": "Hubi muddada uu ansax yahay sida ay shuruudaha rasmiga ahi hadda dhigayaan.",
         "en": "Check its validity against the current official requirements.",
-        "ar": "تحقّق من صلاحيته وفق المتطلبات الرسمية الحالية."
+        "ar": "تَحَقَّقْ مِنْ صَلَاحِيَتِهِ وَفْقَ الْمُتَطَلَّبَاتِ الرَّسْمِيَّةِ الْحَالِيَّةِ."
       }
     },
     {
@@ -68,12 +68,12 @@
       "title": {
         "so": "Fiisaha iyo ogolaanshaha, haddii loo baahdo",
         "en": "Visa and permits, where required",
-        "ar": "التأشيرة والتصاريح عند الحاجة"
+        "ar": "التَّأْشِيرَةُ وَالتَّصَارِيحُ عِنْدَ الْحَاجَةِ"
       },
       "note": {
         "so": "Shuruudahan way isbeddelaan. Ka hubi meelaha rasmiga ah ka hor safarka.",
         "en": "These requirements change. Verify them with official sources before you travel.",
-        "ar": "هذه المتطلبات تتغيّر. تحقّق منها من المصادر الرسمية قبل السفر."
+        "ar": "هَذِهِ الْمُتَطَلَّبَاتُ تَتَغَيَّرُ. تَحَقَّقْ مِنْهَا مِنَ الْمَصَادِرِ الرَّسْمِيَّةِ قَبْلَ السَّفَرِ."
       }
     },
     {
@@ -83,7 +83,7 @@
       "title": {
         "so": "Tikidhada duulimaadka",
         "en": "Flight tickets",
-        "ar": "تذاكر الطيران"
+        "ar": "تَذَاكِرُ الطَّيَرَانِ"
       }
     },
     {
@@ -93,7 +93,7 @@
       "title": {
         "so": "Macluumaadka hoyga",
         "en": "Accommodation information",
-        "ar": "معلومات السكن"
+        "ar": "مَعْلُومَاتُ السَّكَنِ"
       }
     },
     {
@@ -103,7 +103,7 @@
       "title": {
         "so": "Macluumaadka xiriirka degdegga",
         "en": "Emergency contact information",
-        "ar": "معلومات الاتصال في الطوارئ"
+        "ar": "مَعْلُومَاتُ الِاتِّصَالِ فِي الطَّوَارِئِ"
       }
     },
     {
@@ -113,7 +113,7 @@
       "title": {
         "so": "Dharka ixraamka ee ragga",
         "en": "Ihram clothing for men",
-        "ar": "ملابس الإحرام للرجال"
+        "ar": "مَلَابِسُ الْإِحْرَامِ لِلرِّجَالِ"
       }
     },
     {
@@ -123,7 +123,7 @@
       "title": {
         "so": "Dhar ku habboon haweenka",
         "en": "Appropriate clothing for women",
-        "ar": "ملابس مناسبة للنساء"
+        "ar": "مَلَابِسُ مُنَاسِبَةٌ لِلنِّسَاءِ"
       }
     },
     {
@@ -133,7 +133,7 @@
       "title": {
         "so": "Kabo raaxo leh",
         "en": "Comfortable footwear",
-        "ar": "حذاء مريح"
+        "ar": "حِذَاءٌ مُرِيحٌ"
       }
     },
     {
@@ -143,7 +143,7 @@
       "title": {
         "so": "Daawooyinkaaga gaarka ah",
         "en": "Personal medication",
-        "ar": "أدويتك الشخصية"
+        "ar": "أَدْوِيَتُكَ الشَّخْصِيَّةُ"
       }
     },
     {
@@ -153,7 +153,7 @@
       "title": {
         "so": "Warqadaha dhakhtarka (rijeeto)",
         "en": "Prescription information",
-        "ar": "الوصفات الطبية"
+        "ar": "الْوَصَفَاتُ الطِّبِّيَّةُ"
       }
     },
     {
@@ -163,12 +163,12 @@
       "title": {
         "so": "Tallaalada loo baahan yahay",
         "en": "Required vaccinations",
-        "ar": "التطعيمات المطلوبة"
+        "ar": "التَّطْعِيمَاتُ الْمَطْلُوبَةُ"
       },
       "note": {
         "so": "Shuruudaha caafimaadku way isbeddelaan. Ka hubi meelaha rasmiga ah ee hadda.",
         "en": "Health requirements change. Check the current official requirements.",
-        "ar": "المتطلبات الصحية تتغيّر. تحقّق من المتطلبات الرسمية الحالية."
+        "ar": "الْمُتَطَلَّبَاتُ الصِّحِّيَّةُ تَتَغَيَّرُ. تَحَقَّقْ مِنَ الْمُتَطَلَّبَاتِ الرَّسْمِيَّةِ الْحَالِيَّةِ."
       }
     },
     {
@@ -178,7 +178,7 @@
       "title": {
         "so": "Agabka nadaafadda shakhsiga",
         "en": "Personal hygiene supplies",
-        "ar": "مستلزمات النظافة الشخصية"
+        "ar": "مُسْتَلْزَمَاتُ النَّظَافَةِ الشَّخْصِيَّةِ"
       }
     },
     {
@@ -188,7 +188,7 @@
       "title": {
         "so": "Taleefanka gacanta",
         "en": "Mobile phone",
-        "ar": "الهاتف المحمول"
+        "ar": "الْهَاتِفُ الْمَحْمُولُ"
       }
     },
     {
@@ -198,7 +198,7 @@
       "title": {
         "so": "Jaajar (charger)",
         "en": "Charger",
-        "ar": "الشاحن"
+        "ar": "الشَّاحِنُ"
       }
     },
     {
@@ -208,7 +208,7 @@
       "title": {
         "so": "Baatari dheeraad ah (power bank)",
         "en": "Power bank",
-        "ar": "بطارية متنقلة"
+        "ar": "بَطَّارِيَّةٌ مُتَنَقِّلَةٌ"
       }
     },
     {
@@ -218,7 +218,7 @@
       "title": {
         "so": "Dhalo biyo",
         "en": "Water bottle",
-        "ar": "قارورة ماء"
+        "ar": "قَارُورَةُ مَاءٍ"
       }
     },
     {
@@ -228,7 +228,7 @@
       "title": {
         "so": "Lacag yar iyo kaarka bangiga",
         "en": "Some cash and a bank card",
-        "ar": "قليل من النقود وبطاقة مصرفية"
+        "ar": "قَلِيلٌ مِنَ النُّقُودِ وَبِطَاقَةٌ مَصْرِفِيَّةٌ"
       }
     },
     {
@@ -238,7 +238,7 @@
       "title": {
         "so": "Dallad ama ilaalin qorraxda",
         "en": "Umbrella or sun protection",
-        "ar": "مظلة أو وقاية من الشمس"
+        "ar": "مِظَلَّةٌ أَوْ وِقَايَةٌ مِنَ الشَّمْسِ"
       }
     }
   ]

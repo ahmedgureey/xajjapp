@@ -25,7 +25,7 @@ void main() {
     await services.settings.setLocale('ar');
     await tester.pumpAndSettle();
 
-    expect(find.text('الرئيسية'), findsWidgets);
+    expect(find.text('الرَّئِيسِيَّةُ'), findsWidgets);
     expect(directionOf(tester, find.byType(NavigationBar)), TextDirection.rtl);
   });
 

@@ -25,13 +25,16 @@ void main() {
 
   test('Arabic plurals use the dual, few and many forms', () {
     final AppLocalizationsAr ar = AppLocalizationsAr();
-    expect(ar.stepCount(1), 'خطوة واحدة');
-    expect(ar.stepCount(2), 'خطوتان');
-    expect(ar.stepCount(3), '3 خطوات'); // few: 3–10
-    expect(ar.stepCount(11), '11 خطوة'); // many: 11–99
-    expect(ar.roundsLeft(2), 'بقي شوطان');
-    expect(ar.roundsLeft(5), 'بقيت 5 أشواط');
+    expect(ar.stepCount(1), 'خُطْوَةٌ وَاحِدَةٌ');
+    expect(ar.stepCount(2), 'خُطْوَتَانِ');
+    expect(ar.stepCount(3), '3 خُطُوَاتٍ'); // few: 3–10
+    expect(ar.stepCount(11), '11 خُطْوَةً'); // many: 11–99
+    expect(ar.roundsLeft(2), 'بَقِيَ شَوْطَانِ');
+    expect(ar.roundsLeft(5), 'بَقِيَتْ 5 أَشْوَاطٍ');
     expect(ar.percentValue(21), '21٪');
-    expect(ar.hajjTypeTitle('ifrad'), 'حج الإفراد');
+    expect(ar.hajjTypeTitle('ifrad'), 'حَجُّ الْإِفْرَادِ');
+    // 11–99 take an accusative singular, 100 and above a genitive one.
+    expect(ar.bookmarksCount(11), '11 عُنْصُرًا مَحْفُوظًا');
+    expect(ar.bookmarksCount(100), '100 عُنْصُرٍ مَحْفُوظٍ');
   });
 }

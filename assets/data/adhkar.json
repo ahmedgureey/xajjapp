@@ -11,7 +11,7 @@
       "title": {
         "so": "Sayyidul-istighfaar",
         "en": "The chief supplication for forgiveness",
-        "ar": "سيد الاستغفار"
+        "ar": "سَيِّدُ الِاسْتِغْفَارِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
@@ -64,7 +64,7 @@
       "context": {
         "so": "Maalintii iyo habeenkii (al-Bukhaari 6306).",
         "en": "By day and by night (al-Bukhari 6306).",
-        "ar": "نهارًا وليلًا (البخاري ٦٣٠٦)."
+        "ar": "نَهَارًا وَلَيْلًا (الْبُخَارِيُّ ٦٣٠٦)."
       },
       "evidenceIds": [
         "h:bukhari:6306"
@@ -72,7 +72,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -80,6 +80,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -91,7 +97,7 @@
       "title": {
         "so": "Bismillaahil-ladii laa yadurru",
         "en": "In the name of Allah, with whose name nothing harms",
-        "ar": "بسم الله الذي لا يضر مع اسمه شيء"
+        "ar": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ"
       },
       "arabic": {
         "text": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
@@ -144,7 +150,7 @@
       "context": {
         "so": "Saddex jeer fiidka iyo saddex jeer subaxa, sida xadiisku sheegay (Abuu Daawuud 5088).",
         "en": "Three times in the evening and three times in the morning, as the hadith states (Abu Dawud 5088).",
-        "ar": "ثلاث مرات مساءً وثلاثًا صباحًا كما في الحديث (أبو داود ٥٠٨٨)."
+        "ar": "ثَلَاثَ مَرَّاتٍ مَسَاءً وَثَلَاثًا صَبَاحًا كَمَا فِي الْحَدِيثِ (أَبُو دَاوُدَ ٥٠٨٨)."
       },
       "evidenceIds": [
         "h:abu_dawud:5088"
@@ -152,7 +158,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -160,6 +166,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -171,7 +183,7 @@
       "title": {
         "so": "Dikriga subaxa",
         "en": "Remembrance of the morning",
-        "ar": "ذكر الصباح"
+        "ar": "ذِكْرُ الصَّبَاحِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
@@ -218,7 +230,7 @@
       "context": {
         "so": "Subaxa (Abuu Daawuud 5068).",
         "en": "In the morning (Abu Dawud 5068).",
-        "ar": "إذا أصبح (أبو داود ٥٠٦٨)."
+        "ar": "إِذَا أَصْبَحَ (أَبُو دَاوُدَ ٥٠٦٨)."
       },
       "evidenceIds": [
         "h:abu_dawud:5068"
@@ -226,7 +238,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -234,6 +246,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -245,7 +263,7 @@
       "title": {
         "so": "Dikriga fiidka",
         "en": "Remembrance of the evening",
-        "ar": "ذكر المساء"
+        "ar": "ذِكْرُ الْمَسَاءِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
@@ -292,7 +310,7 @@
       "context": {
         "so": "Fiidka (Abuu Daawuud 5068).",
         "en": "In the evening (Abu Dawud 5068).",
-        "ar": "إذا أمسى (أبو داود ٥٠٦٨)."
+        "ar": "إِذَا أَمْسَى (أَبُو دَاوُدَ ٥٠٦٨)."
       },
       "evidenceIds": [
         "h:abu_dawud:5068"
@@ -300,7 +318,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -308,6 +326,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -319,7 +343,7 @@
       "title": {
         "so": "Weydiisashada caafimaadka",
         "en": "Asking for well-being",
-        "ar": "سؤال العافية"
+        "ar": "سُؤَالُ الْعَافِيَةِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَاىَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَتِي",
@@ -372,7 +396,7 @@
       "context": {
         "so": "Subax iyo fiid (Abuu Daawuud 5074). Qaybta hore oo kaliya; inta ka dambeysa waxaa ku jira kala duwanaansho riwaayadeed, waxaana go’aamin doona dib-u-eegista.",
         "en": "Morning and evening (Abu Dawud 5074). The first part only; the rest contains a narrators’ variant and is left to the review.",
-        "ar": "صباحًا ومساءً (أبو داود ٥٠٧٤). الجزء الأول فقط، وما بعده فيه اختلاف رواة يُترك للمراجعة."
+        "ar": "صَبَاحًا وَمَسَاءً (أَبُو دَاوُدَ ٥٠٧٤). الْجُزْءُ الْأَوَّلُ فَقَطْ، وَمَا بَعْدَهُ فِيهِ اخْتِلَافُ رُوَاةٍ يُتْرَكُ لِلْمُرَاجَعَةِ."
       },
       "evidenceIds": [
         "h:abu_dawud:5074"
@@ -380,7 +404,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -388,6 +412,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }

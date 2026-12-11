@@ -403,7 +403,7 @@ void main() {
         }),
         initialLocation: AppRoutes.places,
       );
-      expect(find.text('أماكن الزيارة'), findsWidgets);
+      expect(find.text('أَمَاكِنُ الزِّيَارَةِ'), findsWidgets);
       expect(
         directionOf(tester, find.byKey(const ValueKey('screen-P01'))),
         TextDirection.rtl,

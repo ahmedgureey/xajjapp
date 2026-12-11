@@ -211,7 +211,7 @@ void main() {
       expect(directionOf(tester, _screen('S17')), TextDirection.rtl);
       expect(_key('dua-arabic'), findsOneWidget);
       expect(_key('dua-translation'), findsNothing);
-      expect(find.text('دعاء السفر'), findsWidgets);
+      expect(find.text('دُعَاءُ السَّفَرِ'), findsWidgets);
     });
 
     testWidgets('English: translation next to the Arabic', (tester) async {

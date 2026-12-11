@@ -160,9 +160,12 @@ void main() {
         matching: find.byType(SvgPicture),
       );
       expect(directionOf(tester, svg), TextDirection.ltr);
-      expect(directionOf(tester, find.text('الطواف').first), TextDirection.rtl);
+      expect(
+        directionOf(tester, find.text('الطَّوَافُ').first),
+        TextDirection.rtl,
+      );
       await _reveal(tester, _key('illustration-legend-ill_tawaf_top_view'));
-      expect(find.text('الركن اليماني'), findsWidgets);
+      expect(find.text('الرُّكْنُ الْيَمَانِيُّ'), findsWidgets);
     });
 
     testWidgets('English legend', (tester) async {

@@ -19,83 +19,23 @@
       "mistake": {
         "so": "In miiqaatka diyaarad lagu dhaafo iyadoo aan la ixraamin, kadibna Jidda laga ixraamo.",
         "en": "Flying over the miqat without ihram and entering ihram in Jeddah.",
-        "ar": "تجاوز الميقات بالطائرة دون إحرام ثم الإحرام من جدة."
+        "ar": "تَجَاوُزُ الْمِيقَاتِ بِالطَّائِرَةِ دُونَ إِحْرَامٍ ثُمَّ الْإِحْرَامُ مِنْ جُدَّةَ."
       },
       "correct": {
         "so": "Dharka ixraamka xiro duulimaadka ka hor, niyaddana gal ka hor ama marka lagu dhawaaqo in diyaaraddu miiqaatka la siman tahay.",
         "en": "Put on the clothing before the flight and make the intention before or when the plane is announced to be level with the miqat.",
-        "ar": "البس ملابس الإحرام قبل الرحلة وانوِ قبل محاذاة الميقات أو عندها."
+        "ar": "الْبَسْ مَلَابِسَ الْإِحْرَامِ قَبْلَ الرِّحْلَةِ وَانْوِ قَبْلَ مُحَاذَاةِ الْمِيقَاتِ أَوْ عِنْدَهَا."
       },
       "explanation": {
         "so": "Miiqaatku waa xad; qofka cibaado doonaya ixraam la’aan ma dhaafo.",
         "en": "The miqat is a boundary that one intending a rite may not pass without ihram.",
-        "ar": "الميقات حدٌّ لا يتجاوزه مريد النسك إلا محرمًا."
+        "ar": "الْمِيقَاتُ حَدٌّ لَا يَتَجَاوَزُهُ مُرِيدُ النُّسُكِ إِلَّا مُحْرِمًا."
       },
       "evidenceIds": [
         "h:bukhari:1526"
       ],
       "illustrationIds": [
         "ill_miqat_map"
-      ],
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-08",
-            "by": "editor:ai-draft",
-            "change": "AI-drafted for review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-09",
-            "by": "editor:ai-draft",
-            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      }
-    },
-    {
-      "id": "mis_umrah_clothes_only",
-      "category": "ihram",
-      "stepIds": [
-        "umrah_ihram"
-      ],
-      "rites": [
-        "umrah",
-        "tamattu",
-        "qiran",
-        "ifrad"
-      ],
-      "audience": "all",
-      "mistake": {
-        "so": "In loo maleeyo in xirashada dharka ixraamka ay tahay ixraamka laftiisa.",
-        "en": "Thinking that wearing the ihram clothing is the ihram itself.",
-        "ar": "ظن أن لبس ملابس الإحرام هو الإحرام."
-      },
-      "correct": {
-        "so": "Ixraamku waa niyadda gelitaanka Cumrada; dharku waa diyaargarow. Mamnuucaadku waxay bilaabmaan marka niyadda la galo.",
-        "en": "Ihram is the intention of entering Umrah; the clothing is preparation. The prohibitions begin with the intention.",
-        "ar": "الإحرام نية الدخول في النسك، واللباس استعداد، وتبدأ المحظورات بالنية."
-      },
-      "explanation": {
-        "so": "Ixraamku waa niyad; dharku diyaargarow buu yahay.",
-        "en": "Ihram is an intention; the clothing is preparation for it.",
-        "ar": "الإحرام نية، واللباس تهيئة له."
-      },
-      "evidenceIds": [
-        "h:bukhari:1"
-      ],
-      "illustrationIds": [
-        "ill_ihram_men"
       ],
       "review": {
         "status": "draft",
@@ -122,9 +62,81 @@
           },
           {
             "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_clothes_only",
+      "category": "ihram",
+      "stepIds": [
+        "umrah_ihram"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "In loo maleeyo in xirashada dharka ixraamka ay tahay ixraamka laftiisa.",
+        "en": "Thinking that wearing the ihram clothing is the ihram itself.",
+        "ar": "ظَنُّ أَنَّ لُبْسَ مَلَابِسِ الْإِحْرَامِ هُوَ الْإِحْرَامُ."
+      },
+      "correct": {
+        "so": "Ixraamku waa niyadda gelitaanka Cumrada; dharku waa diyaargarow. Mamnuucaadku waxay bilaabmaan marka niyadda la galo.",
+        "en": "Ihram is the intention of entering Umrah; the clothing is preparation. The prohibitions begin with the intention.",
+        "ar": "الْإِحْرَامُ نِيَّةُ الدُّخُولِ فِي النُّسُكِ، وَاللِّبَاسُ اسْتِعْدَادٌ، وَتَبْدَأُ الْمَحْظُورَاتُ بِالنِّيَّةِ."
+      },
+      "explanation": {
+        "so": "Ixraamku waa niyad; dharku diyaargarow buu yahay.",
+        "en": "Ihram is an intention; the clothing is preparation for it.",
+        "ar": "الْإِحْرَامُ نِيَّةٌ، وَاللِّبَاسُ تَهْيِئَةٌ لَهُ."
+      },
+      "evidenceIds": [
+        "h:bukhari:1"
+      ],
+      "illustrationIds": [
+        "ill_ihram_men"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -145,17 +157,17 @@
       "mistake": {
         "so": "In loo maleeyo in haweenku leeyihiin midab ama dhar gaar ah oo ixraamka loo xirto.",
         "en": "Thinking women have a special colour or garment for ihram.",
-        "ar": "ظن أن للمرأة لونًا أو لباسًا خاصًا للإحرام."
+        "ar": "ظَنُّ أَنَّ لِلْمَرْأَةِ لَوْنًا أَوْ لِبَاسًا خَاصًّا لِلْإِحْرَامِ."
       },
       "correct": {
         "so": "Haweenku waxay xirtaan dharkooda caadiga ah ee asturan; waxay ka fogaadaan niqaabka iyo galoofisyada.",
         "en": "Women wear their normal modest clothing; they avoid the face veil (niqab) and gloves.",
-        "ar": "تلبس المرأة ثيابها المعتادة الساترة، وتجتنب النقاب والقفازين."
+        "ar": "تَلْبَسُ الْمَرْأَةُ ثِيَابَهَا الْمُعْتَادَةَ السَّاتِرَةَ، وَتَجْتَنِبُ النِّقَابَ وَالْقُفَّازَيْنِ."
       },
       "explanation": {
         "so": "Haweenka laguma soo rogin midab ama dhar gaar ah; waxa keliya ee laga reebay waa niqaabka iyo galoofisyada.",
         "en": "No colour or garment is prescribed for women; only the niqab and gloves are excluded.",
-        "ar": "لم يُشرع للمرأة لون أو لباس خاص، وإنما مُنعت من النقاب والقفازين."
+        "ar": "لَمْ يُشْرَعْ لِلْمَرْأَةِ لَوْنٌ أَوْ لِبَاسٌ خَاصٌّ، وَإِنَّمَا مُنِعَتْ مِنَ النِّقَابِ وَالْقُفَّازَيْنِ."
       },
       "evidenceIds": [
         "h:bukhari:1838"
@@ -165,7 +177,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -191,6 +203,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -211,7 +229,7 @@
       "mistake": {
         "so": "In wareeg kasta loo qoondeeyo duco gaar ah oo buug laga akhriyo.",
         "en": "Assigning a set supplication to each round, read from a booklet.",
-        "ar": "تخصيص دعاء معيّن لكل شوط يُقرأ من كتيّب."
+        "ar": "تَخْصِيصُ دُعَاءٍ مُعَيَّنٍ لِكُلِّ شَوْطٍ يُقْرَأُ مِنْ كُتَيِّبٍ."
       },
       "correct": {
         "so": "Duco u gaar ah wareeg kasta ma sugna. Alle xus oo ku baryo luqad kasta; inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow waxaa la wariyay ducada “Rabbanaa aatinaa…”.",
@@ -221,133 +239,13 @@
       "explanation": {
         "so": "Dawaafka ducooyin go’an oo wareeg kasta loo qoray lama soo xusin; xusidda Alle iyo duco kasta waa bannaan.",
         "en": "No fixed supplication per round is reported; any remembrance and supplication is allowed.",
-        "ar": "لم يثبت دعاء مخصوص لكل شوط، والذكر والدعاء بما تيسر جائز."
+        "ar": "لَمْ يَثْبُتْ دُعَاءٌ مَخْصُوصٌ لِكُلِّ شَوْطٍ، وَالذِّكْرُ وَالدُّعَاءُ بِمَا تَيَسَّرَ جَائِزٌ."
       },
       "evidenceIds": [
         "h:abu_dawud:1892"
       ],
       "illustrationIds": [
         "ill_tawaf_top_view"
-      ],
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-08",
-            "by": "editor:ai-draft",
-            "change": "AI-drafted for review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-09",
-            "by": "editor:ai-draft",
-            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      }
-    },
-    {
-      "id": "mis_umrah_tawaf_count",
-      "category": "tawaf",
-      "stepIds": [
-        "umrah_tawaf"
-      ],
-      "rites": [
-        "umrah",
-        "tamattu",
-        "qiran",
-        "ifrad"
-      ],
-      "audience": "all",
-      "mistake": {
-        "so": "In wareegga laga bilaabo meel aan ahayn Dhagaxa Madow, ama in shakiga lagu dhiso tirada badan.",
-        "en": "Starting the round somewhere other than the Black Stone, or resolving doubt with the higher number.",
-        "ar": "البدء من غير الحجر الأسود، أو البناء على الأكثر عند الشك."
-      },
-      "correct": {
-        "so": "Wareeg kastaa wuxuu ka bilaabmaa kuna dhammaadaa xariiqda Dhagaxa Madow. Haddii aad shakido, ku dhis tirada aad hubto (tan yar). Tiriyaha dawaafka ayaa ku caawin kara.",
-        "en": "Every round starts and ends at the line of the Black Stone. If in doubt, build on the number you are sure of (the lower). The tawaf counter can help.",
-        "ar": "كل شوط يبدأ وينتهي بمحاذاة الحجر الأسود، وعند الشك يبني على الأقل المتيقَّن، ويمكن الاستعانة بعدّاد الطواف."
-      },
-      "explanation": {
-        "so": "Wareeg kasta xariiqda Dhagaxa Madow ayuu ka bilaabmaa; shakigana waxaa lagu dhisaa yaqiinta.",
-        "en": "Each round begins at the Black Stone line, and doubt is resolved by certainty.",
-        "ar": "يبدأ كل شوط من خط الحجر الأسود، ويُبنى عند الشك على اليقين."
-      },
-      "evidenceIds": [
-        "h:bukhari:401"
-      ],
-      "illustrationIds": [
-        "ill_cm_tawaf_count"
-      ],
-      "review": {
-        "status": "draft",
-        "revision": 3,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-08",
-            "by": "editor:ai-draft",
-            "change": "AI-drafted for review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-09",
-            "by": "editor:ai-draft",
-            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added; evidence h:bukhari:401 linked. Still draft; not reviewed."
-          },
-          {
-            "revision": 3,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
-          }
-        ]
-      }
-    },
-    {
-      "id": "mis_umrah_crowd_stone",
-      "category": "tawaf",
-      "stepIds": [
-        "umrah_tawaf"
-      ],
-      "rites": [
-        "umrah",
-        "tamattu",
-        "qiran",
-        "ifrad"
-      ],
-      "audience": "all",
-      "mistake": {
-        "so": "In dadka la riixo si loo dhunkado Dhagaxa Madow.",
-        "en": "Pushing people to kiss the Black Stone.",
-        "ar": "مزاحمة الناس وإيذاؤهم لتقبيل الحجر الأسود."
-      },
-      "correct": {
-        "so": "Haddii ay adag tahay, meel fog uga fiiq oo takbiir dheh; dadka dhibaato ha u geysan.",
-        "en": "If it is difficult, point to it from a distance and say takbir; avoid harming others.",
-        "ar": "إن شق ذلك فأشر إليه من بعيد وكبّر، واجتنب أذى الناس."
-      },
-      "explanation": {
-        "so": "Dhunkashadu waa sunno, dhibaatada dadkana waa xaaraan; sunnadana fiiqidda ayaa lagu gutaa.",
-        "en": "Kissing is a sunnah while harming people is prohibited; the sunnah is fulfilled by pointing.",
-        "ar": "التقبيل سنة، وإيذاء الناس حرام، وتتحقق السنة بالإشارة."
-      },
-      "evidenceIds": [
-        "h:bukhari:1613"
-      ],
-      "illustrationIds": [
-        "ill_black_stone_yemeni"
       ],
       "review": {
         "status": "draft",
@@ -374,9 +272,147 @@
           },
           {
             "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_tawaf_count",
+      "category": "tawaf",
+      "stepIds": [
+        "umrah_tawaf"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "In wareegga laga bilaabo meel aan ahayn Dhagaxa Madow, ama in shakiga lagu dhiso tirada badan.",
+        "en": "Starting the round somewhere other than the Black Stone, or resolving doubt with the higher number.",
+        "ar": "الْبَدْءُ مِنْ غَيْرِ الْحَجَرِ الْأَسْوَدِ، أَوِ الْبِنَاءُ عَلَى الْأَكْثَرِ عِنْدَ الشَّكِّ."
+      },
+      "correct": {
+        "so": "Wareeg kastaa wuxuu ka bilaabmaa kuna dhammaadaa xariiqda Dhagaxa Madow. Haddii aad shakido, ku dhis tirada aad hubto (tan yar). Tiriyaha dawaafka ayaa ku caawin kara.",
+        "en": "Every round starts and ends at the line of the Black Stone. If in doubt, build on the number you are sure of (the lower). The tawaf counter can help.",
+        "ar": "كُلُّ شَوْطٍ يَبْدَأُ وَيَنْتَهِي بِمُحَاذَاةِ الْحَجَرِ الْأَسْوَدِ، وَعِنْدَ الشَّكِّ يَبْنِي عَلَى الْأَقَلِّ الْمُتَيَقَّنِ، وَيُمْكِنُ الِاسْتِعَانَةُ بِعَدَّادِ الطَّوَافِ."
+      },
+      "explanation": {
+        "so": "Wareeg kasta xariiqda Dhagaxa Madow ayuu ka bilaabmaa; shakigana waxaa lagu dhisaa yaqiinta.",
+        "en": "Each round begins at the Black Stone line, and doubt is resolved by certainty.",
+        "ar": "يَبْدَأُ كُلُّ شَوْطٍ مِنْ خَطِّ الْحَجَرِ الْأَسْوَدِ، وَيُبْنَى عِنْدَ الشَّكِّ عَلَى الْيَقِينِ."
+      },
+      "evidenceIds": [
+        "h:bukhari:401"
+      ],
+      "illustrationIds": [
+        "ill_cm_tawaf_count"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 4,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added; evidence h:bukhari:401 linked. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_crowd_stone",
+      "category": "tawaf",
+      "stepIds": [
+        "umrah_tawaf"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "all",
+      "mistake": {
+        "so": "In dadka la riixo si loo dhunkado Dhagaxa Madow.",
+        "en": "Pushing people to kiss the Black Stone.",
+        "ar": "مُزَاحَمَةُ النَّاسِ وَإِيذَاؤُهُمْ لِتَقْبِيلِ الْحَجَرِ الْأَسْوَدِ."
+      },
+      "correct": {
+        "so": "Haddii ay adag tahay, meel fog uga fiiq oo takbiir dheh; dadka dhibaato ha u geysan.",
+        "en": "If it is difficult, point to it from a distance and say takbir; avoid harming others.",
+        "ar": "إِنْ شَقَّ ذَلِكَ فَأَشِرْ إِلَيْهِ مِنْ بَعِيدٍ وَكَبِّرْ، وَاجْتَنِبْ أَذَى النَّاسِ."
+      },
+      "explanation": {
+        "so": "Dhunkashadu waa sunno, dhibaatada dadkana waa xaaraan; sunnadana fiiqidda ayaa lagu gutaa.",
+        "en": "Kissing is a sunnah while harming people is prohibited; the sunnah is fulfilled by pointing.",
+        "ar": "التَّقْبِيلُ سُنَّةٌ، وَإِيذَاءُ النَّاسِ حَرَامٌ، وَتَتَحَقَّقُ السُّنَّةُ بِالْإِشَارَةِ."
+      },
+      "evidenceIds": [
+        "h:bukhari:1613"
+      ],
+      "illustrationIds": [
+        "ill_black_stone_yemeni"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -398,17 +434,17 @@
       "mistake": {
         "so": "In garabka midig la qaawiyo ixraamka oo dhan ama inta sacyiga lagu jiro.",
         "en": "Uncovering the right shoulder throughout ihram or during sa’i.",
-        "ar": "كشف الكتف الأيمن طوال الإحرام أو في السعي."
+        "ar": "كَشْفُ الْكَتِفِ الْأَيْمَنِ طَوَالَ الْإِحْرَامِ أَوْ فِي السَّعْيِ."
       },
       "correct": {
         "so": "Idtibaacu waa dawaafka oo keliya (ragga); kadib garabka dabool, gaar ahaan salaadda.",
         "en": "Idtiba’ is only during the tawaf (men); cover the shoulder afterwards, especially for prayer.",
-        "ar": "الاضطباع للرجال في الطواف فقط، ثم يُغطّى الكتف بعده، ولا سيما في الصلاة."
+        "ar": "الِاضْطِبَاعُ لِلرِّجَالِ فِي الطَّوَافِ فَقَطْ، ثُمَّ يُغَطَّى الْكَتِفُ بَعْدَهُ، وَلَا سِيَّمَا فِي الصَّلَاةِ."
       },
       "explanation": {
         "so": "Idtibaacu wuxuu ku gaar yahay dawaafka; ixraamka intiisa kale garabka waa la daboolaa.",
         "en": "Idtiba’ belongs to the tawaf; for the rest of ihram the shoulder is covered.",
-        "ar": "الاضطباع خاص بالطواف، ويُغطى الكتف في سائر الإحرام."
+        "ar": "الِاضْطِبَاعُ خَاصٌّ بِالطَّوَافِ، وَيُغَطَّى الْكَتِفُ فِي سَائِرِ الْإِحْرَامِ."
       },
       "evidenceIds": [
         "h:abu_dawud:1883"
@@ -418,7 +454,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -444,6 +480,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -464,17 +506,17 @@
       "mistake": {
         "so": "In Safa ilaa Safa loo tiriyo hal socod (oo 14 socod la sameeyo).",
         "en": "Counting Safa to Safa as one passage (doing 14 passages).",
-        "ar": "عدّ الذهاب والإياب من الصفا إلى الصفا شوطًا واحدًا."
+        "ar": "عَدُّ الذَّهَابِ وَالْإِيَابِ مِنَ الصَّفَا إِلَى الصَّفَا شَوْطًا وَاحِدًا."
       },
       "correct": {
         "so": "Safa ilaa Marwa waa hal socod, Marwa ilaa Safa waa labaad; socodka toddobaad wuxuu ku dhammaadaa Marwa.",
         "en": "Safa to Marwah is one passage and Marwah to Safa the second; the seventh ends at Marwah.",
-        "ar": "من الصفا إلى المروة شوط، ومن المروة إلى الصفا شوط ثانٍ، والسابع ينتهي بالمروة."
+        "ar": "مِنَ الصَّفَا إِلَى الْمَرْوَةِ شَوْطٌ، وَمِنَ الْمَرْوَةِ إِلَى الصَّفَا شَوْطٌ ثَانٍ، وَالسَّابِعُ يَنْتَهِي بِالْمَرْوَةِ."
       },
       "explanation": {
         "so": "Socod kasta hal jiho ayuu yahay; Safa ilaa Marwa waa hal.",
         "en": "Each passage is one way; Safa to Marwah is one.",
-        "ar": "كل شوط في اتجاه واحد، فمن الصفا إلى المروة شوط."
+        "ar": "كُلُّ شَوْطٍ فِي اتِّجَاهٍ وَاحِدٍ، فَمِنَ الصَّفَا إِلَى الْمَرْوَةِ شَوْطٌ."
       },
       "evidenceIds": [
         "q:2:158",
@@ -482,58 +524,6 @@
       ],
       "illustrationIds": [
         "ill_cm_sai_count"
-      ],
-      "review": {
-        "status": "draft",
-        "revision": 2,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-08",
-            "by": "editor:ai-draft",
-            "change": "AI-drafted for review."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-09",
-            "by": "editor:ai-draft",
-            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
-          }
-        ]
-      }
-    },
-    {
-      "id": "mis_umrah_women_run",
-      "category": "sai",
-      "stepIds": [
-        "umrah_sai"
-      ],
-      "rites": [
-        "umrah",
-        "tamattu",
-        "qiran",
-        "ifrad"
-      ],
-      "audience": "women",
-      "mistake": {
-        "so": "Haweenka oo orda inta u dhexeysa calaamadaha cagaaran.",
-        "en": "Women running between the green markers.",
-        "ar": "سعي النساء الشديد بين العلمين الأخضرين."
-      },
-      "correct": {
-        "so": "Orodka fudud ee calaamadaha cagaaran waxaa u gaar ah ragga; haweenku caadi ayay u socdaan.",
-        "en": "The brisk run between the green markers is for men; women walk normally.",
-        "ar": "الإسراع بين العلمين للرجال، والمرأة تمشي."
-      },
-      "explanation": {
-        "so": "Dhaqsashadu waa sunno ragga; haweenku astur darteed caadi ayay u socdaan.",
-        "en": "Hastening is a sunnah for men; women walk normally for modesty.",
-        "ar": "السعي الشديد سنة للرجال، والمرأة تمشي سترًا لها."
-      },
-      "evidenceIds": [],
-      "illustrationIds": [
-        "ill_green_markers"
       ],
       "review": {
         "status": "draft",
@@ -554,18 +544,18 @@
           },
           {
             "revision": 3,
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
     },
     {
-      "id": "mis_umrah_few_hairs",
-      "category": "hair",
+      "id": "mis_umrah_women_run",
+      "category": "sai",
       "stepIds": [
-        "umrah_hair"
+        "umrah_sai"
       ],
       "rites": [
         "umrah",
@@ -573,27 +563,25 @@
         "qiran",
         "ifrad"
       ],
-      "audience": "men",
+      "audience": "women",
       "mistake": {
-        "so": "In timo yar oo madaxa dhinac ka mid ah la jaro, iyadoo loo malaynayo in madhab kastaa aqbalo.",
-        "en": "Cutting a few hairs from one side, assuming every school accepts it.",
-        "ar": "قصّ شعرات من جانب واحد بظن أن كل المذاهب تجيزه."
+        "so": "Haweenka oo orda inta u dhexeysa calaamadaha cagaaran.",
+        "en": "Women running between the green markers.",
+        "ar": "سَعْيُ النِّسَاءِ الشَّدِيدُ بَيْنَ الْعَلَمَيْنِ الْأَخْضَرَيْنِ."
       },
       "correct": {
-        "so": "Culimadu waxay ku kala duwan yihiin inta ugu yar ee timaha la jarayo; waxa ugu badbaado badan waa in madaxa oo dhan laga gaabiyo ama la xiiro.",
-        "en": "Scholars differ on the minimum; the safest is to shorten from the whole head or shave.",
-        "ar": "اختلف العلماء في القدر المجزئ، والأحوط التقصير من جميع الرأس أو الحلق."
+        "so": "Orodka fudud ee calaamadaha cagaaran waxaa u gaar ah ragga; haweenku caadi ayay u socdaan.",
+        "en": "The brisk run between the green markers is for men; women walk normally.",
+        "ar": "الْإِسْرَاعُ بَيْنَ الْعَلَمَيْنِ لِلرِّجَالِ، وَالْمَرْأَةُ تَمْشِي."
       },
       "explanation": {
-        "so": "Khaladku waa in loo malaynayo in madhab kastaa aqbalo; Shaaficiyadu saddex timood way aqbalaan, kuwa kalena ma aqbalaan.",
-        "en": "The mistake is assuming every school accepts it; Shafi’is accept three hairs, the others do not.",
-        "ar": "الخطأ هو ظن أن كل المذاهب تجيزه، فالشافعية يجيزون ثلاث شعرات، ولا يجيزه غيرهم."
+        "so": "Dhaqsashadu waa sunno ragga; haweenku astur darteed caadi ayay u socdaan.",
+        "en": "Hastening is a sunnah for men; women walk normally for modesty.",
+        "ar": "السَّعْيُ الشَّدِيدُ سُنَّةٌ لِلرِّجَالِ، وَالْمَرْأَةُ تَمْشِي سَتْرًا لَهَا."
       },
-      "evidenceIds": [
-        "q:48:27"
-      ],
+      "evidenceIds": [],
       "illustrationIds": [
-        "ill_hair_men"
+        "ill_green_markers"
       ],
       "review": {
         "status": "draft",
@@ -620,9 +608,81 @@
           },
           {
             "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_umrah_few_hairs",
+      "category": "hair",
+      "stepIds": [
+        "umrah_hair"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "men",
+      "mistake": {
+        "so": "In timo yar oo madaxa dhinac ka mid ah la jaro, iyadoo loo malaynayo in madhab kastaa aqbalo.",
+        "en": "Cutting a few hairs from one side, assuming every school accepts it.",
+        "ar": "قَصُّ شَعَرَاتٍ مِنْ جَانِبٍ وَاحِدٍ بِظَنِّ أَنَّ كُلَّ الْمَذَاهِبِ تُجِيزُهُ."
+      },
+      "correct": {
+        "so": "Culimadu waxay ku kala duwan yihiin inta ugu yar ee timaha la jarayo; waxa ugu badbaado badan waa in madaxa oo dhan laga gaabiyo ama la xiiro.",
+        "en": "Scholars differ on the minimum; the safest is to shorten from the whole head or shave.",
+        "ar": "اخْتَلَفَ الْعُلَمَاءُ فِي الْقَدْرِ الْمُجْزِئِ، وَالْأَحْوَطُ التَّقْصِيرُ مِنْ جَمِيعِ الرَّأْسِ أَوِ الْحَلْقُ."
+      },
+      "explanation": {
+        "so": "Khaladku waa in loo malaynayo in madhab kastaa aqbalo; Shaaficiyadu saddex timood way aqbalaan, kuwa kalena ma aqbalaan.",
+        "en": "The mistake is assuming every school accepts it; Shafi’is accept three hairs, the others do not.",
+        "ar": "الْخَطَأُ هُوَ ظَنُّ أَنَّ كُلَّ الْمَذَاهِبِ تُجِيزُهُ، فَالشَّافِعِيَّةُ يُجِيزُونَ ثَلَاثَ شَعَرَاتٍ، وَلَا يُجِيزُهُ غَيْرُهُمْ."
+      },
+      "evidenceIds": [
+        "q:48:27"
+      ],
+      "illustrationIds": [
+        "ill_hair_men"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 5,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted for review."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "Phase 10: category, applicable rites, audience, explanation and illustration added. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -643,17 +703,17 @@
       "mistake": {
         "so": "In ixraamka laga baxo (dhar caadi ah la xirto, cadar la isku mariyo) ka hor timo-jarka.",
         "en": "Leaving ihram (normal clothes, perfume) before cutting the hair.",
-        "ar": "التحلل (لبس المخيط والتطيب) قبل الحلق أو التقصير."
+        "ar": "التَّحَلُّلُ (لُبْسُ الْمَخِيطِ وَالتَّطَيُّبُ) قَبْلَ الْحَلْقِ أَوِ التَّقْصِيرِ."
       },
       "correct": {
         "so": "Marka hore timaha xiir ama gaabi; kadibna ixraamka ka bax. Haddii ay dhacday, weydii culimo.",
         "en": "Shave or shorten first, then leave ihram. If it happened, ask a scholar.",
-        "ar": "احلق أو قصّر أولًا ثم تحلّل، وإن وقع ذلك فاسأل أهل العلم."
+        "ar": "احْلِقْ أَوْ قَصِّرْ أَوَّلًا ثُمَّ تَحَلَّلْ، وَإِنْ وَقَعَ ذَلِكَ فَاسْأَلْ أَهْلَ الْعِلْمِ."
       },
       "explanation": {
         "so": "Xiirashada ama gaabintu waa cibaado; ixraamka lagama baxo inta aan la samayn.",
         "en": "Shaving or shortening is a rite; ihram is not left before it.",
-        "ar": "الحلق أو التقصير نسك لا يُتحلل قبله."
+        "ar": "الْحَلْقُ أَوِ التَّقْصِيرُ نُسُكٌ لَا يُتَحَلَّلُ قَبْلَهُ."
       },
       "evidenceIds": [
         "q:48:27",
@@ -665,7 +725,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -685,6 +745,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -708,17 +774,17 @@
       "mistake": {
         "so": "Miiqaatka oo ixraam la’aan la dhaafo, kadibna hoteelka Makka laga ixraamo.",
         "en": "Passing the miqat without ihram and then entering ihram at a hotel in Makkah.",
-        "ar": "مجاوزة الميقات بلا إحرام ثم الإحرام من الفندق في مكة."
+        "ar": "مُجَاوَزَةُ الْمِيقَاتِ بِلَا إِحْرَامٍ ثُمَّ الْإِحْرَامُ مِنَ الْفُنْدُقِ فِي مَكَّةَ."
       },
       "correct": {
         "so": "Miiqaatka ka ixraam; haddii aad dhaaftay, ku noqo oo halkaas ka ixraam, ama culimo ka weydii dam-ka.",
         "en": "Enter ihram at the miqat; if you passed it, go back and enter ihram there, or ask a scholar about the dam.",
-        "ar": "أحرم من الميقات، فإن جاوزته فارجع إليه وأحرم منه، أو اسأل أهل العلم عن الدم."
+        "ar": "أَحْرِمْ مِنَ الْمِيقَاتِ، فَإِنْ جَاوَزْتَهُ فَارْجِعْ إِلَيْهِ وَأَحْرِمْ مِنْهُ، أَوِ اسْأَلْ أَهْلَ الْعِلْمِ عَنِ الدَّمِ."
       },
       "explanation": {
         "so": "Ka-ixraamidda miiqaatka waa waajib qofka Xajka ama Cumrada doonaya.",
         "en": "Entering ihram at the miqat is obligatory for whoever intends Hajj or Umrah.",
-        "ar": "الإحرام من الميقات واجب على مريد النسك."
+        "ar": "الْإِحْرَامُ مِنَ الْمِيقَاتِ وَاجِبٌ عَلَى مُرِيدِ النُّسُكِ."
       },
       "evidenceIds": [
         "h:bukhari:1526"
@@ -728,7 +794,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -748,6 +814,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -772,17 +844,17 @@
       "mistake": {
         "so": "Ninka ixraamsan oo madaxa ku dabooshay koofiyad ama shukumaan, gaar ahaan xilliga hurdada.",
         "en": "A man in ihram covering his head with a cap or towel, especially while sleeping.",
-        "ar": "تغطية الرجل المحرم رأسه بقلنسوة أو منشفة، ولا سيما عند النوم."
+        "ar": "تَغْطِيَةُ الرَّجُلِ الْمُحْرِمِ رَأْسَهُ بِقَلَنْسُوَةٍ أَوْ مِنْشَفَةٍ، وَلَا سِيَّمَا عِنْدَ النَّوْمِ."
       },
       "correct": {
         "so": "Madaxa qaawan ka dhig; hooska ka hel dallad, teendho ama saqaf.",
         "en": "Keep the head uncovered; take shade from an umbrella, tent or roof.",
-        "ar": "اكشف رأسك، واستظل بمظلة أو خيمة أو سقف."
+        "ar": "اكْشِفْ رَأْسَكَ، وَاسْتَظِلَّ بِمِظَلَّةٍ أَوْ خَيْمَةٍ أَوْ سَقْفٍ."
       },
       "explanation": {
         "so": "In madaxa lagu daboolo wax ku dhegaya waa mamnuuc ragga ixraamsan.",
         "en": "Covering the head with anything in contact is prohibited for men in ihram.",
-        "ar": "تغطية الرأس بملاصق محظور على الرجل المحرم."
+        "ar": "تَغْطِيَةُ الرَّأْسِ بِمُلَاصِقٍ مَحْظُورٌ عَلَى الرَّجُلِ الْمُحْرِمِ."
       },
       "evidenceIds": [
         "h:bukhari:1265",
@@ -791,7 +863,7 @@
       "illustrationIds": [],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -811,6 +883,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -831,74 +909,20 @@
       "mistake": {
         "so": "Talbiyada oo hal mar oo keliya miiqaatka lagu yiraahdo, kadibna gebi ahaanba laga tago.",
         "en": "Saying the talbiyah once at the miqat and then leaving it entirely.",
-        "ar": "التلبية مرة عند الميقات ثم تركها بالكلية."
+        "ar": "التَّلْبِيَةُ مَرَّةً عِنْدَ الْمِيقَاتِ ثُمَّ تَرْكُهَا بِالْكُلِّيَّةِ."
       },
       "correct": {
         "so": "Si badan u celceli ilaa dawaafka (Cumro) ama tuurista Jamrada Caqaba (Xaj).",
         "en": "Repeat it often until the tawaf (Umrah) or the stoning of al-Aqabah (Hajj).",
-        "ar": "أكثر منها حتى الطواف في العمرة أو رمي جمرة العقبة في الحج."
+        "ar": "أَكْثِرْ مِنْهَا حَتَّى الطَّوَافِ فِي الْعُمْرَةِ أَوْ رَمْيِ جَمْرَةِ الْعَقَبَةِ فِي الْحَجِّ."
       },
       "explanation": {
         "so": "Badinta talbiyada waa sunno culimadu isku raaceen; madhabyaduse waxay ku kala duwan yihiin xukunka in gebi ahaanba laga tago.",
         "en": "Repeating the talbiyah often is an agreed sunnah; the ruling on leaving it entirely differs between the schools.",
-        "ar": "الإكثار من التلبية سنة متفق عليها، ويختلف حكم تركها بالكلية بين المذاهب."
+        "ar": "الْإِكْثَارُ مِنَ التَّلْبِيَةِ سُنَّةٌ مُتَّفَقٌ عَلَيْهَا، وَيَخْتَلِفُ حُكْمُ تَرْكِهَا بِالْكُلِّيَّةِ بَيْنَ الْمَذَاهِبِ."
       },
       "evidenceIds": [
         "h:abu_dawud:1814"
-      ],
-      "illustrationIds": [
-        "ill_talbiyah"
-      ],
-      "review": {
-        "status": "draft",
-        "revision": 2,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:ai-draft",
-            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
-          }
-        ]
-      }
-    },
-    {
-      "id": "mis_talbiyah_women_loud",
-      "category": "talbiyah",
-      "stepIds": [
-        "umrah_talbiyah"
-      ],
-      "rites": [
-        "umrah",
-        "tamattu",
-        "qiran",
-        "ifrad"
-      ],
-      "audience": "women",
-      "mistake": {
-        "so": "Haweeney talbiyada cod dheer ku sheegta meel rag shisheeye joogaan.",
-        "en": "A woman saying the talbiyah loudly where unrelated men are present.",
-        "ar": "رفع المرأة صوتها بالتلبية بحضرة الرجال الأجانب."
-      },
-      "correct": {
-        "so": "Cod hoose ku sheeg oo ay iyada iyo kuwa u dhow maqlaan.",
-        "en": "A low voice heard by herself and those near her.",
-        "ar": "تلبّي بصوت تُسمِع به نفسها ومن قرب منها."
-      },
-      "explanation": {
-        "so": "At-Tirmidi wuxuu sheegay in culimadu isku raaceen in haweeneydu aanay codkeeda kor u qaadin.",
-        "en": "Al-Tirmidhi reports scholarly agreement that a woman does not raise her voice.",
-        "ar": "نقل الترمذي إجماع العلماء على ألا ترفع المرأة صوتها."
-      },
-      "evidenceIds": [
-        "h:tirmidhi:927"
       ],
       "illustrationIds": [
         "ill_talbiyah"
@@ -922,9 +946,75 @@
           },
           {
             "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mis_talbiyah_women_loud",
+      "category": "talbiyah",
+      "stepIds": [
+        "umrah_talbiyah"
+      ],
+      "rites": [
+        "umrah",
+        "tamattu",
+        "qiran",
+        "ifrad"
+      ],
+      "audience": "women",
+      "mistake": {
+        "so": "Haweeney talbiyada cod dheer ku sheegta meel rag shisheeye joogaan.",
+        "en": "A woman saying the talbiyah loudly where unrelated men are present.",
+        "ar": "رَفْعُ الْمَرْأَةِ صَوْتَهَا بِالتَّلْبِيَةِ بِحَضْرَةِ الرِّجَالِ الْأَجَانِبِ."
+      },
+      "correct": {
+        "so": "Cod hoose ku sheeg oo ay iyada iyo kuwa u dhow maqlaan.",
+        "en": "A low voice heard by herself and those near her.",
+        "ar": "تُلَبِّي بِصَوْتٍ تُسْمِعُ بِهِ نَفْسَهَا وَمَنْ قَرُبَ مِنْهَا."
+      },
+      "explanation": {
+        "so": "At-Tirmidi wuxuu sheegay in culimadu isku raaceen in haweeneydu aanay codkeeda kor u qaadin.",
+        "en": "Al-Tirmidhi reports scholarly agreement that a woman does not raise her voice.",
+        "ar": "نَقَلَ التِّرْمِذِيُّ إِجْمَاعَ الْعُلَمَاءِ عَلَى أَلَّا تَرْفَعَ الْمَرْأَةُ صَوْتَهَا."
+      },
+      "evidenceIds": [
+        "h:tirmidhi:927"
+      ],
+      "illustrationIds": [
+        "ill_talbiyah"
+      ],
+      "review": {
+        "status": "draft",
+        "revision": 4,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted (Phase 10). Practice, correction, explanation and evidence must be checked by a qualified scholar; a recognised scholarly opinion must not be listed as a mistake. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -951,17 +1041,17 @@
       "mistake": {
         "so": "In dawaafka lagu maro inta u dhexeysa Xijirka iyo Kacbada.",
         "en": "Passing between the Hijr and the Kaaba during tawaf.",
-        "ar": "المرور بين الحِجر والكعبة في الطواف."
+        "ar": "الْمُرُورُ بَيْنَ الْحِجْرِ وَالْكَعْبَةِ فِي الطَّوَافِ."
       },
       "correct": {
         "so": "Xijirka dibeddiisa ka wareeg; wuxuu ka mid yahay Kacbada.",
         "en": "Go round outside the Hijr; it is part of the House.",
-        "ar": "طُف من وراء الحِجر فإنه من البيت."
+        "ar": "طُفْ مِنْ وَرَاءِ الْحِجْرِ فَإِنَّهُ مِنَ الْبَيْتِ."
       },
       "explanation": {
         "so": "Dawaafku waa Kacbada oo dhan, Xijirkuna qayb ka mid ah ayuu yahay.",
         "en": "Tawaf is around the whole House, and the Hijr is part of it.",
-        "ar": "الطواف بالبيت كله، والحِجر منه."
+        "ar": "الطَّوَافُ بِالْبَيْتِ كُلِّهِ، وَالْحِجْرُ مِنْهُ."
       },
       "evidenceIds": [
         "q:22:29"
@@ -971,7 +1061,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -991,6 +1081,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1014,17 +1110,17 @@
       "mistake": {
         "so": "In la dawaafo iyadoo Kacbadu midigtaada ku jirto (jihada saacadda).",
         "en": "Tawaf with the Kaaba on the right (clockwise).",
-        "ar": "الطواف مع جعل الكعبة عن اليمين (باتجاه عقارب الساعة)."
+        "ar": "الطَّوَافُ مَعَ جَعْلِ الْكَعْبَةِ عَنِ الْيَمِينِ (بِاتِّجَاهِ عَقَارِبِ السَّاعَةِ)."
       },
       "correct": {
         "so": "Kacbada bidixdaada ka dhig (ka soo horjeedka jihada saacadda).",
         "en": "Keep the Kaaba on your left, counter-clockwise.",
-        "ar": "اجعل الكعبة عن يسارك، أي عكس اتجاه عقارب الساعة."
+        "ar": "اجْعَلِ الْكَعْبَةَ عَنْ يَسَارِكَ، أَيْ عَكْسَ اتِّجَاهِ عَقَارِبِ السَّاعَةِ."
       },
       "explanation": {
         "so": "Sidaas ayuu Nabigu ﷺ u dawaafay.",
         "en": "This is how the Prophet ﷺ performed tawaf.",
-        "ar": "هكذا طاف النبي ﷺ."
+        "ar": "هَكَذَا طَافَ النَّبِيُّ ﷺ."
       },
       "evidenceIds": [
         "h:muslim:1218"
@@ -1034,7 +1130,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1054,6 +1150,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1075,7 +1177,7 @@
       "mistake": {
         "so": "In loo maleeyo in fuulitaanka Jabal ar-Raxma loo baahan yahay, iyo ciriiri halis ah oo halkaas lagu galo.",
         "en": "Believing that climbing Jabal al-Rahmah is required, and crowding dangerously there.",
-        "ar": "اعتقاد وجوب صعود جبل الرحمة والتزاحم الخطير عليه."
+        "ar": "اعْتِقَادُ وُجُوبِ صُعُودِ جَبَلِ الرَّحْمَةِ وَالتَّزَاحُمُ الْخَطِيرُ عَلَيْهِ."
       },
       "correct": {
         "so": "Carafaad oo dhan waa meel lagu istaago; meel kasta oo xuduuddeeda gudaheeda ah duco ku samee.",
@@ -1085,7 +1187,7 @@
       "explanation": {
         "so": "Nabigu ﷺ wuxuu caddeeyay in Carafaad oo dhan tahay meel lagu istaago.",
         "en": "The Prophet ﷺ made clear that all of Arafah is a place of standing.",
-        "ar": "بيّن النبي ﷺ أن عرفة كلها موقف."
+        "ar": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ عَرَفَةَ كُلَّهَا مَوْقِفٌ."
       },
       "evidenceIds": [
         "h:muslim:1218"
@@ -1095,7 +1197,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1109,6 +1211,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1130,17 +1238,17 @@
       "mistake": {
         "so": "In Carafaad laga baxo qorrax dhaca ka hor, cudurdaar la’aan.",
         "en": "Leaving Arafah before sunset without excuse.",
-        "ar": "الدفع من عرفة قبل غروب الشمس بلا عذر."
+        "ar": "الدَّفْعُ مِنْ عَرَفَةَ قَبْلَ غُرُوبِ الشَّمْسِ بِلَا عُذْرٍ."
       },
       "correct": {
         "so": "Carafaad joog ilaa qorraxdu dhacdo, kadibna u dhaqaaq Muzdalifa.",
         "en": "Stay at Arafah until sunset, then move to Muzdalifah.",
-        "ar": "ابقَ بعرفة حتى الغروب ثم ادفع إلى مزدلفة."
+        "ar": "ابْقَ بِعَرَفَةَ حَتَّى الْغُرُوبِ ثُمَّ ادْفَعْ إِلَى مُزْدَلِفَةَ."
       },
       "explanation": {
         "so": "Joogitaanka ilaa qorrax dhaca: inta badan waa waajib (dam), Shaaficiyada waa sunno; Maalikiyada joogitaan qayb ka mid ah habeenka waa rukun.",
         "en": "Staying until sunset: obligatory for most (a dam), a sunnah for Shafi’is; for Malikis part of the night is a pillar.",
-        "ar": "البقاء إلى الغروب واجب عند الأكثر وفيه دم، وسنة عند الشافعية، وجزء من الليل ركن عند المالكية."
+        "ar": "الْبَقَاءُ إِلَى الْغُرُوبِ وَاجِبٌ عِنْدَ الْأَكْثَرِ وَفِيهِ دَمٌ، وَسُنَّةٌ عِنْدَ الشَّافِعِيَّةِ، وَجُزْءٌ مِنَ اللَّيْلِ رُكْنٌ عِنْدَ الْمَالِكِيَّةِ."
       },
       "evidenceIds": [
         "h:muslim:1218"
@@ -1150,7 +1258,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1164,6 +1272,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1185,12 +1299,12 @@
       "mistake": {
         "so": "In Maqribka jidka lagu tukado waqtigiisa caadiga ah, halkii Muzdalifa lagu jamcin lahaa.",
         "en": "Praying Maghrib on the way at its usual time instead of combining at Muzdalifah.",
-        "ar": "صلاة المغرب في الطريق في وقتها بدل جمعها بمزدلفة."
+        "ar": "صَلَاةُ الْمَغْرِبِ فِي الطَّرِيقِ فِي وَقْتِهَا بَدَلَ جَمْعِهَا بِمُزْدَلِفَةَ."
       },
       "correct": {
         "so": "Maqribka iyo Cishaha Muzdalifa ku jamci, haddii aan laga cabsan in waqtigu dhaafo.",
         "en": "Combine Maghrib and Isha at Muzdalifah, unless you fear the time will run out.",
-        "ar": "اجمع المغرب والعشاء بمزدلفة ما لم تخشَ خروج الوقت."
+        "ar": "اجْمَعِ الْمَغْرِبَ وَالْعِشَاءَ بِمُزْدَلِفَةَ مَا لَمْ تَخْشَ خُرُوجَ الْوَقْتِ."
       },
       "explanation": {
         "so": "Nabigu ﷺ wuxuu yiri “Salaaddu hortaada ayay ku jirtaa”. Xanafiyadu jamcinta waajib bay ka dhigaan, kuwa kalena sunno.",
@@ -1205,7 +1319,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1219,6 +1333,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1243,17 +1363,17 @@
       "mistake": {
         "so": "Habeennada Tashriiqa oo Minaa dibaddeeda lagu seexdo cudurdaar la’aan.",
         "en": "Spending the nights of Tashreeq outside Mina without excuse.",
-        "ar": "المبيت خارج منى ليالي التشريق بلا عذر."
+        "ar": "الْمَبِيتُ خَارِجَ مِنًى لَيَالِيَ التَّشْرِيقِ بِلَا عُذْرٍ."
       },
       "correct": {
         "so": "Habeenkii inta badan Minaa ku joog; qofka cudurdaar lihi fasax ayuu leeyahay.",
         "en": "Spend most of the night in Mina; an excuse brings a concession.",
-        "ar": "بِت معظم الليل بمنى، ولأهل الأعذار رخصة."
+        "ar": "بِتْ مُعْظَمَ اللَّيْلِ بِمِنًى، وَلِأَهْلِ الْأَعْذَارِ رُخْصَةٌ."
       },
       "explanation": {
         "so": "Fasaxii la siiyay al-Cabbaas wuxuu muujinayaa in joogitaanku sharci yahay. Inta badan waa waajib, Xanafiyada waa sunno.",
         "en": "The permission given to al-Abbas shows the stay is legislated. Obligatory for most, a sunnah for Hanafis.",
-        "ar": "الترخيص للعباس يدل على مشروعية المبيت، وهو واجب عند الأكثر وسنة عند الحنفية."
+        "ar": "التَّرْخِيصُ لِلْعَبَّاسِ يَدُلُّ عَلَى مَشْرُوعِيَّةِ الْمَبِيتِ، وَهُوَ وَاجِبٌ عِنْدَ الْأَكْثَرِ وَسُنَّةٌ عِنْدَ الْحَنَفِيَّةِ."
       },
       "evidenceIds": [
         "h:bukhari:1634"
@@ -1263,7 +1383,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1277,6 +1397,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1301,17 +1427,17 @@
       "mistake": {
         "so": "Toddobada quruurux oo mar keliya la wada tuuro.",
         "en": "Throwing all seven pebbles at once.",
-        "ar": "رمي الحصيات السبع دفعة واحدة."
+        "ar": "رَمْيُ الْحَصَيَاتِ السَّبْعِ دَفْعَةً وَاحِدَةً."
       },
       "correct": {
         "so": "Toddoba jeer u tuur si kala gooni ah, mid kastana takbiir dheh.",
         "en": "Seven separate throws, with takbir for each.",
-        "ar": "سبع رميات متفرقة، مع التكبير عند كل حصاة."
+        "ar": "سَبْعُ رَمَيَاتٍ مُتَفَرِّقَةٍ، مَعَ التَّكْبِيرِ عِنْدَ كُلِّ حَصَاةٍ."
       },
       "explanation": {
         "so": "Tuur kasta takbiir ayaa la raacinayay; haddii mar keliya la wada tuuro, waxay u xisaabmaan hal tuur.",
         "en": "Each throw was accompanied by takbir; all at once counts as one throw.",
-        "ar": "كان يكبّر مع كل حصاة، والرمي دفعة واحدة يُحسب رمية واحدة."
+        "ar": "كَانَ يُكَبِّرُ مَعَ كُلِّ حَصَاةٍ، وَالرَّمْيُ دَفْعَةً وَاحِدَةً يُحْسَبُ رَمْيَةً وَاحِدَةً."
       },
       "evidenceIds": [
         "h:muslim:1218",
@@ -1322,7 +1448,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1342,6 +1468,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1363,17 +1495,17 @@
       "mistake": {
         "so": "In la tuuro dhagxaan waaweyn, kabo ama alaab kale, iyadoo cadho iyo qaylo la socoto.",
         "en": "Throwing large stones, shoes or other objects, with anger and shouting.",
-        "ar": "الرمي بالحجارة الكبيرة أو النعال مع الغضب والصياح."
+        "ar": "الرَّمْيُ بِالْحِجَارَةِ الْكَبِيرَةِ أَوِ النِّعَالِ مَعَ الْغَضَبِ وَالصِّيَاحِ."
       },
       "correct": {
         "so": "Tuur quruurux yaryar oo qiyaasta xabbad digir ah, adigoo deggan oo takbiiraya.",
         "en": "Small pebbles about the size of a chickpea, calmly and with takbir.",
-        "ar": "حصى صغار بقدر الحمص بسكينة وتكبير."
+        "ar": "حَصًى صِغَارٌ بِقَدْرِ الْحِمَّصِ بِسَكِينَةٍ وَتَكْبِيرٍ."
       },
       "explanation": {
         "so": "Nabigu ﷺ wuxuu ku tuuray quruurux yaryar.",
         "en": "The Prophet ﷺ threw small pebbles.",
-        "ar": "رمى النبي ﷺ بحصى صغار."
+        "ar": "رَمَى النَّبِيُّ ﷺ بِحَصًى صِغَارٍ."
       },
       "evidenceIds": [
         "h:muslim:1218"
@@ -1383,7 +1515,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1397,6 +1529,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1421,17 +1559,17 @@
       "mistake": {
         "so": "Haweeney madaxa xiirata si ay ixraamka uga baxdo.",
         "en": "A woman shaving her head to leave ihram.",
-        "ar": "حلق المرأة رأسها للتحلل."
+        "ar": "حَلْقُ الْمَرْأَةِ رَأْسَهَا لِلتَّحَلُّلِ."
       },
       "correct": {
         "so": "Darafyada timaha ka gaabi qiyaas fiinta farta.",
         "en": "Shorten from the ends of the hair about a fingertip’s length.",
-        "ar": "تقصّر من أطراف شعرها قدر أنملة."
+        "ar": "تُقَصِّرُ مِنْ أَطْرَافِ شَعْرِهَا قَدْرَ أَنْمُلَةٍ."
       },
       "explanation": {
         "so": "Haweenka waxaa loo sharciyeeyay gaabin, ma aha xiirasho.",
         "en": "Shortening, not shaving, is what is legislated for women.",
-        "ar": "المشروع للمرأة التقصير لا الحلق."
+        "ar": "الْمَشْرُوعُ لِلْمَرْأَةِ التَّقْصِيرُ لَا الْحَلْقُ."
       },
       "evidenceIds": [
         "h:abu_dawud:1985"
@@ -1441,7 +1579,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1455,6 +1593,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }

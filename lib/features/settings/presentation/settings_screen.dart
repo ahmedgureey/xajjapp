@@ -86,9 +86,8 @@ class _GroupLabel extends StatelessWidget {
         header: true,
         child: Text(
           text,
-          style: Theme.of(
-            context,
-          ).textTheme.labelLarge!.copyWith(color: context.palette.textSecondary),
+          style: Theme.of(context).textTheme.labelLarge!
+              .copyWith(color: context.palette.textSecondary),
         ),
       ),
     );
@@ -333,7 +332,9 @@ class _Segment extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: Theme.of(context).textTheme.labelLarge!.copyWith(
                         color: fg,
-                        fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+                        fontWeight: selected
+                            ? FontWeight.w700
+                            : FontWeight.w500,
                       ),
                     ),
                   ],

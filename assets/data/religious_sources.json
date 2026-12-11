@@ -10,7 +10,7 @@
       "title": {
         "so": "Qur'aanka Kariimka ah",
         "en": "The Noble Quran",
-        "ar": "القرآن الكريم"
+        "ar": "الْقُرْآنُ الْكَرِيمُ"
       },
       "author": null,
       "edition": null,
@@ -21,7 +21,7 @@
       "license": null,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -35,6 +35,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -45,11 +51,11 @@
       "title": {
         "so": "Saxiix al-Bukhaari",
         "en": "Sahih al-Bukhari",
-        "ar": "صحيح البخاري"
+        "ar": "صَحِيحُ الْبُخَارِيِّ"
       },
       "author": {
         "en": "Muhammad ibn Isma’il al-Bukhari",
-        "ar": "محمد بن إسماعيل البخاري"
+        "ar": "مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْبُخَارِيُّ"
       },
       "edition": null,
       "numberingSchemes": [
@@ -62,7 +68,7 @@
       "license": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -70,6 +76,12 @@
             "date": "2026-12-08",
             "by": "editor:dev-setup",
             "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -80,11 +92,11 @@
       "title": {
         "so": "Saxiix Muslim",
         "en": "Sahih Muslim",
-        "ar": "صحيح مسلم"
+        "ar": "صَحِيحُ مُسْلِمٍ"
       },
       "author": {
         "en": "Muslim ibn al-Hajjaj al-Naysaburi",
-        "ar": "مسلم بن الحجاج النيسابوري"
+        "ar": "مُسْلِمُ بْنُ الْحَجَّاجِ النَّيْسَابُورِيُّ"
       },
       "edition": null,
       "numberingSchemes": [
@@ -97,7 +109,7 @@
       "license": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -105,6 +117,12 @@
             "date": "2026-12-08",
             "by": "editor:dev-setup",
             "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -115,120 +133,15 @@
       "title": {
         "so": "Sunan Abii Daawuud",
         "en": "Sunan Abi Dawud",
-        "ar": "سنن أبي داود"
+        "ar": "سُنَنُ أَبِي دَاوُدَ"
       },
       "author": {
         "en": "Abu Dawud Sulayman ibn al-Ash’ath al-Sijistani",
-        "ar": "أبو داود سليمان بن الأشعث السجستاني"
+        "ar": "أَبُو دَاوُدَ سُلَيْمَانُ بْنُ الْأَشْعَثِ السِّجِسْتَانِيُّ"
       },
       "edition": null,
       "numberingSchemes": [
         "muhyi_al_din_abd_al_hamid"
-      ],
-      "selectedNumberingScheme": null,
-      "gradingNote": {
-        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
-      },
-      "license": null,
-      "review": {
-        "status": "draft",
-        "revision": 1,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-08",
-            "by": "editor:dev-setup",
-            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
-          }
-        ]
-      }
-    },
-    {
-      "id": "src_tirmidhi",
-      "kind": "hadith_collection",
-      "title": {
-        "so": "Jaamic at-Tirmidi",
-        "en": "Jami’ al-Tirmidhi",
-        "ar": "جامع الترمذي"
-      },
-      "author": {
-        "en": "Abu ‘Isa Muhammad ibn ‘Isa al-Tirmidhi",
-        "ar": "أبو عيسى محمد بن عيسى الترمذي"
-      },
-      "edition": null,
-      "numberingSchemes": [
-        "ahmad_shakir"
-      ],
-      "selectedNumberingScheme": null,
-      "gradingNote": {
-        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
-      },
-      "license": null,
-      "review": {
-        "status": "draft",
-        "revision": 1,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-08",
-            "by": "editor:dev-setup",
-            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
-          }
-        ]
-      }
-    },
-    {
-      "id": "src_nasai",
-      "kind": "hadith_collection",
-      "title": {
-        "so": "Sunan an-Nasaa’i",
-        "en": "Sunan al-Nasa’i",
-        "ar": "سنن النسائي"
-      },
-      "author": {
-        "en": "Abu ‘Abd al-Rahman Ahmad ibn Shu’ayb al-Nasa’i",
-        "ar": "أبو عبد الرحمن أحمد بن شعيب النسائي"
-      },
-      "edition": null,
-      "numberingSchemes": [
-        "abu_ghuddah"
-      ],
-      "selectedNumberingScheme": null,
-      "gradingNote": {
-        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
-      },
-      "license": null,
-      "review": {
-        "status": "draft",
-        "revision": 1,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-08",
-            "by": "editor:dev-setup",
-            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
-          }
-        ]
-      }
-    },
-    {
-      "id": "src_ibn_majah",
-      "kind": "hadith_collection",
-      "title": {
-        "so": "Sunan Ibn Maajah",
-        "en": "Sunan Ibn Majah",
-        "ar": "سنن ابن ماجه"
-      },
-      "author": {
-        "en": "Abu ‘Abd Allah Muhammad ibn Yazid Ibn Majah",
-        "ar": "أبو عبد الله محمد بن يزيد ابن ماجه"
-      },
-      "edition": null,
-      "numberingSchemes": [
-        "fuad_abdulbaqi"
       ],
       "selectedNumberingScheme": null,
       "gradingNote": {
@@ -248,9 +161,138 @@
           },
           {
             "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_tirmidhi",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Jaamic at-Tirmidi",
+        "en": "Jami’ al-Tirmidhi",
+        "ar": "جَامِعُ التِّرْمِذِيِّ"
+      },
+      "author": {
+        "en": "Abu ‘Isa Muhammad ibn ‘Isa al-Tirmidhi",
+        "ar": "أَبُو عِيسَى مُحَمَّدُ بْنُ عِيسَى التِّرْمِذِيُّ"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "ahmad_shakir"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 2,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_nasai",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunan an-Nasaa’i",
+        "en": "Sunan al-Nasa’i",
+        "ar": "سُنَنُ النَّسَائِيِّ"
+      },
+      "author": {
+        "en": "Abu ‘Abd al-Rahman Ahmad ibn Shu’ayb al-Nasa’i",
+        "ar": "أَبُو عَبْدِ الرَّحْمَنِ أَحْمَدُ بْنُ شُعَيْبٍ النَّسَائِيُّ"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "abu_ghuddah"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 2,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "src_ibn_majah",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunan Ibn Maajah",
+        "en": "Sunan Ibn Majah",
+        "ar": "سُنَنُ ابْنِ مَاجَهْ"
+      },
+      "author": {
+        "en": "Abu ‘Abd Allah Muhammad ibn Yazid Ibn Majah",
+        "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ يَزِيدَ ابْنُ مَاجَهْ"
+      },
+      "edition": null,
+      "numberingSchemes": [
+        "fuad_abdulbaqi"
+      ],
+      "selectedNumberingScheme": null,
+      "gradingNote": {
+        "en": "Contains narrations of different grades. Every narration must be graded individually, with the grading scholar recorded, before it can be used as evidence."
+      },
+      "license": null,
+      "review": {
+        "status": "draft",
+        "revision": 3,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-08",
+            "by": "editor:dev-setup",
+            "change": "Source listed; edition and numbering scheme not yet chosen by the board."
+          },
+          {
+            "revision": 2,
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -261,7 +303,7 @@
       "title": {
         "so": "Qoraal uu bixiyay milkiilaha mashruuca",
         "en": "Text supplied by the project owner",
-        "ar": "نص قدّمه صاحب المشروع"
+        "ar": "نَصٌّ قَدَّمَهُ صَاحِبُ الْمَشْرُوعِ"
       },
       "author": null,
       "edition": null,
@@ -270,7 +312,7 @@
       "license": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -278,6 +320,12 @@
             "date": "2026-12-08",
             "by": "editor:dev-setup",
             "change": "Owner supplied the Home verse on 2026-12-08. Must be checked against the chosen Quran text source."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -294,15 +342,15 @@
       "title": {
         "so": "Qoraalka Qur'aanka ee Tanzil (Cuthmaani)",
         "en": "Tanzil Quran Text (Uthmani)",
-        "ar": "نص القرآن من مشروع تنزيل (الرسم العثماني)"
+        "ar": "نَصُّ الْقُرْآنِ مِنْ مَشْرُوعِ تَنْزِيلٍ (الرَّسْمُ الْعُثْمَانِيُّ)"
       },
       "author": {
         "en": "Tanzil Project",
-        "ar": "مشروع تنزيل"
+        "ar": "مَشْرُوعُ تَنْزِيلٍ"
       },
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -316,6 +364,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -330,15 +384,15 @@
       "title": {
         "so": "Badaa’ic as-Sanaa’ic (Xanafi)",
         "en": "Bada’i’ al-Sana’i’ (Hanafi)",
-        "ar": "بدائع الصنائع في ترتيب الشرائع"
+        "ar": "بَدَائِعُ الصَّنَائِعِ فِي تَرْتِيبِ الشَّرَائِعِ"
       },
       "author": {
         "en": "Abu Bakr al-Kasani",
-        "ar": "علاء الدين الكاساني"
+        "ar": "عَلَاءُ الدِّينِ الْكَاسَانِيُّ"
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -346,6 +400,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -360,15 +420,15 @@
       "title": {
         "so": "Ash-Sharx al-Kabiir (Maaliki)",
         "en": "Al-Sharh al-Kabir (Maliki)",
-        "ar": "الشرح الكبير على مختصر خليل"
+        "ar": "الشَّرْحُ الْكَبِيرُ عَلَى مُخْتَصَرِ خَلِيلٍ"
       },
       "author": {
         "en": "Ahmad al-Dardir",
-        "ar": "أحمد الدردير"
+        "ar": "أَحْمَدُ الدَّرْدِيرُ"
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -376,6 +436,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -390,15 +456,15 @@
       "title": {
         "so": "Al-Majmuuc (Shaafici)",
         "en": "Al-Majmu’ Sharh al-Muhadhdhab (Shafi’i)",
-        "ar": "المجموع شرح المهذب"
+        "ar": "الْمَجْمُوعُ شَرْحُ الْمُهَذَّبِ"
       },
       "author": {
         "en": "Yahya ibn Sharaf al-Nawawi",
-        "ar": "يحيى بن شرف النووي"
+        "ar": "يَحْيَى بْنُ شَرَفٍ النَّوَوِيُّ"
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -406,6 +472,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -420,15 +492,15 @@
       "title": {
         "so": "Al-Mughni (Xanbali)",
         "en": "Al-Mughni (Hanbali)",
-        "ar": "المغني"
+        "ar": "الْمُغْنِي"
       },
       "author": {
         "en": "Ibn Qudamah al-Maqdisi",
-        "ar": "ابن قدامة المقدسي"
+        "ar": "ابْنُ قُدَامَةَ الْمَقْدِسِيُّ"
       },
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -436,6 +508,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Listed as the reference work for this school. Volume, page and edition are not recorded yet; each ruling citing it must be checked against the book."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -446,7 +524,7 @@
       "title": {
         "so": "Xogta Hadith API (fawazahmed0)",
         "en": "Hadith API dataset (fawazahmed0)",
-        "ar": "بيانات Hadith API"
+        "ar": "بَيَانَاتُ Hadith API"
       },
       "author": {
         "en": "fawazahmed0/hadith-api (GitHub), retrieved via cdn.jsdelivr.net"
@@ -457,7 +535,7 @@
       "license": "Released by its author for free use (Unlicense); text to be compared with a printed edition.",
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -477,6 +555,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 11: hadith imported from ara-bukhari, ara-abudawud and ara-tirmidhi for duas and adhkar."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -487,7 +571,7 @@
       "title": {
         "so": "Turjumaad qabyo ah (dib-u-eegis sugaysa)",
         "en": "Draft translation (awaiting review)",
-        "ar": "ترجمة مسودة (بانتظار المراجعة)"
+        "ar": "تَرْجَمَةٌ مُسَوَّدَةٌ (بِانْتِظَارِ الْمُرَاجَعَةِ)"
       },
       "author": {
         "en": "Drafted by the development assistant (AI) for review"
@@ -498,7 +582,7 @@
       "license": null,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -506,6 +590,12 @@
             "date": "2026-12-08",
             "by": "editor:ai-draft",
             "change": "Not a published translation. Used only for draft dua meanings until a qualified translator replaces or approves them."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }

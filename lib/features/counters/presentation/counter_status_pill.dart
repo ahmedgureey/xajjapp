@@ -37,10 +37,7 @@ class CounterStatusPill extends StatelessWidget {
             horizontal: AppSpacing.xs,
             vertical: 2,
           ),
-          decoration: BoxDecoration(
-            color: bg,
-            borderRadius: AppRadius.pillAll,
-          ),
+          decoration: BoxDecoration(color: bg, borderRadius: AppRadius.pillAll),
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -52,10 +49,8 @@ class CounterStatusPill extends StatelessWidget {
               const SizedBox(width: AppSpacing.xxs),
               Text(
                 text,
-                style: Theme.of(context).textTheme.labelMedium!.copyWith(
-                  color: fg,
-                  fontWeight: FontWeight.w700,
-                ),
+                style: Theme.of(context).textTheme.labelMedium!
+                    .copyWith(color: fg, fontWeight: FontWeight.w700),
               ),
             ],
           ),

@@ -214,11 +214,11 @@ void main() {
         store: _locale('ar'),
         initialLocation: AppRoutes.step('umrah_tawaf'),
       );
-      final Finder title = find.text('الطواف');
+      final Finder title = find.text('الطَّوَافُ');
       expect(title, findsWidgets);
       expect(directionOf(tester, title.first), TextDirection.rtl);
       await _tap(tester, 'step-next');
-      expect(find.text('السعي'), findsWidgets);
+      expect(find.text('السَّعْيُ'), findsWidgets);
     });
 
     testWidgets('Arabic dua page shows the original wording alone', (

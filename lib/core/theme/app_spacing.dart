@@ -56,6 +56,11 @@ abstract final class AppSizes {
 
   /// Line height multiplier for "enhanced readability".
   static const double readableLineHeight = 1.15;
+
+  /// Minimum line height for UI text when the app language is Arabic.
+  /// Fully diacritized Arabic (marks above and below the letters) needs
+  /// more room than Latin text so marks never touch the next line.
+  static const double arabicMinLineHeight = 1.5;
 }
 
 /// Shadows are subtle and only used in light mode; dark mode relies on borders.

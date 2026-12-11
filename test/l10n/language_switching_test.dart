@@ -28,8 +28,8 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('locale-ar')));
     await tester.pumpAndSettle();
     // Same screen, new language and direction, no restart.
-    expect(find.text('الإعدادات'), findsWidgets);
-    expect(_navLabel('الرئيسية'), findsOneWidget);
+    expect(find.text('الْإِعْدَادَاتُ'), findsWidgets);
+    expect(_navLabel('الرَّئِيسِيَّةُ'), findsOneWidget);
     expect(directionOf(tester, find.byType(ListView)), TextDirection.rtl);
 
     await tester.tap(find.byKey(const ValueKey('locale-en')));
@@ -53,7 +53,7 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await pumpApp(tester, store: store);
 
-    expect(_navLabel('الرئيسية'), findsOneWidget);
+    expect(_navLabel('الرَّئِيسِيَّةُ'), findsOneWidget);
     expect(directionOf(tester, find.byType(NavigationBar)), TextDirection.rtl);
   });
 
@@ -79,11 +79,11 @@ void main() {
     expect(find.text('Soomaali'), findsOneWidget);
     expect(find.text('English'), findsOneWidget);
     expect(find.text('Ingiriisi'), findsOneWidget);
-    expect(find.text('العربية'), findsOneWidget);
+    expect(find.text('الْعَرَبِيَّةُ'), findsOneWidget);
     expect(find.text('Carabi'), findsOneWidget);
 
     // The Arabic name is tagged as Arabic for shaping and screen readers.
-    final Text arabicName = tester.widget(find.text('العربية'));
+    final Text arabicName = tester.widget(find.text('الْعَرَبِيَّةُ'));
     expect(arabicName.locale, const Locale('ar'));
 
     // Exactly one option is selected, and screen readers are told so.

@@ -9,19 +9,19 @@
       "title": {
         "so": "Fidyo — الفدية",
         "en": "Fidya — الفدية",
-        "ar": "الفدية"
+        "ar": "الْفِدْيَةُ"
       },
       "summary": {
         "so": "Fidyada doorashada waxaa la bixiyaa marka mamnuuc raaxo ah (timo, ciddi, cadar, dhar, dabool) la sameeyo.",
         "en": "The fidya of choice is due when a prohibition of comfort (hair, nails, perfume, clothing, covering) is committed.",
-        "ar": "فدية التخيير تجب بارتكاب محظور من محظورات الترفه كالحلق والتقليم والطيب واللبس والتغطية."
+        "ar": "فِدْيَةُ التَّخْيِيرِ تَجِبُ بِارْتِكَابِ مَحْظُورٍ مِنْ مَحْظُورَاتِ التَّرَفُّهِ كَالْحَلْقِ وَالتَّقْلِيمِ وَالطِّيبِ وَاللُّبْسِ وَالتَّغْطِيَةِ."
       },
       "audience": "all",
       "points": [
         {
           "so": "Saddex doorasho: saddex maalmood oo soon, lix masaakiin oo la quudiyo (miskiin kasta nus saac), ama ido la gowraco.",
           "en": "Three choices: fast three days, feed six poor people (half a sa’ each), or sacrifice a sheep.",
-          "ar": "ثلاثة خيارات: صيام ثلاثة أيام، أو إطعام ستة مساكين لكل مسكين نصف صاع، أو ذبح شاة."
+          "ar": "ثَلَاثَةُ خِيَارَاتٍ: صِيَامُ ثَلَاثَةِ أَيَّامٍ، أَوْ إِطْعَامُ سِتَّةِ مَسَاكِينَ لِكُلِّ مِسْكِينٍ نِصْفُ صَاعٍ، أَوْ ذَبْحُ شَاةٍ."
         }
       ],
       "details": [
@@ -30,7 +30,7 @@
           "text": {
             "so": "Sababta: mamnuuc ixraam oo raaxo ah, ula kac ama daruuro.",
             "en": "Cause: an ihram prohibition of comfort, deliberate or by necessity.",
-            "ar": "السبب: ارتكاب محظور من محظورات الترفه عمدًا أو لضرورة."
+            "ar": "السَّبَبُ: ارْتِكَابُ مَحْظُورٍ مِنْ مَحْظُورَاتِ التَّرَفُّهِ عَمْدًا أَوْ لِضَرُورَةٍ."
           }
         },
         {
@@ -38,7 +38,7 @@
           "text": {
             "so": "Illow iyo jahli: eeg “Mamnuucaadka ixraamka”.",
             "en": "Forgetfulness and ignorance: see “Ihram prohibitions”.",
-            "ar": "النسيان والجهل: انظر «محظورات الإحرام»."
+            "ar": "النِّسْيَانُ وَالْجَهْلُ: انْظُرْ «مَحْظُورَاتِ الْإِحْرَامِ»."
           }
         },
         {
@@ -46,7 +46,7 @@
           "text": {
             "so": "Xanafiyada: doorashadu waa daruuro oo kaliya; ula kac daruuro la’aan waa dam (ama sadaqo haddii wax yar).",
             "en": "Hanafis: the choice applies only with necessity; deliberately without need it is a dam (or a charity if minor).",
-            "ar": "الحنفية: التخيير عند العذر فقط، والعامد بلا عذر يتعين عليه الدم أو الصدقة فيما دون ذلك."
+            "ar": "الْحَنَفِيَّةُ: التَّخْيِيرُ عِنْدَ الْعُذْرِ فَقَطْ، وَالْعَامِدُ بِلَا عُذْرٍ يَتَعَيَّنُ عَلَيْهِ الدَّمُ أَوِ الصَّدَقَةُ فِيمَا دُونَ ذَلِكَ."
           }
         }
       ],
@@ -72,7 +72,7 @@
           "note": {
             "so": "Fidyadu waa waajib marka sababteeda dhacdo.",
             "en": "The fidya is obligatory when its cause occurs.",
-            "ar": "تجب الفدية بوجود سببها."
+            "ar": "تَجِبُ الْفِدْيَةُ بِوُجُودِ سَبَبِهَا."
           }
         }
       ],
@@ -80,7 +80,7 @@
         {
           "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
-          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+          "ar": "الْفِدْيَةُ وَالدَّمُ وَالْهَدْيُ لَيْسَتْ شَيْئًا وَاحِدًا، وَلِكُلٍّ سَبَبُهُ وَشُرُوطُهُ وَحُكْمُهُ."
         }
       ],
       "evidenceIds": [
@@ -99,7 +99,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -119,6 +119,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -129,24 +135,24 @@
       "title": {
         "so": "Dam — الدم",
         "en": "Dam — الدم",
-        "ar": "الدم"
+        "ar": "الدَّمُ"
       },
       "summary": {
         "so": "Dam waa xayawaan (ido) la gowraco marka waajib laga tago ama mamnuuc qaarkood la sameeyo.",
         "en": "A dam is an animal (a sheep) slaughtered for leaving an obligation or for some prohibitions.",
-        "ar": "الدم شاة تُذبح لترك واجب أو لارتكاب بعض المحظورات."
+        "ar": "الدَّمُ شَاةٌ تُذْبَحُ لِتَرْكِ وَاجِبٍ أَوْ لِارْتِكَابِ بَعْضِ الْمَحْظُورَاتِ."
       },
       "audience": "all",
       "points": [
         {
           "so": "Xaramka ayaa lagu gowracaa, masaakiinta Xaramka ayaana la siiyaa.",
           "en": "It is slaughtered in the Haram and given to the poor of the Haram.",
-          "ar": "يُذبح في الحرم ويُعطى لفقرائه."
+          "ar": "يُذْبَحُ فِي الْحَرَمِ وَيُعْطَى لِفُقَرَائِهِ."
         },
         {
           "so": "Qofka aan awoodin inuu gowraco wuxuu soomaa toban maalmood (inta badan, qiyaas ahaan).",
           "en": "One who cannot afford it fasts ten days (majority, by analogy).",
-          "ar": "من لم يجد صام عشرة أيام عند الجمهور قياسًا."
+          "ar": "مَنْ لَمْ يَجِدْ صَامَ عَشَرَةَ أَيَّامٍ عِنْدَ الْجُمْهُورِ قِيَاسًا."
         }
       ],
       "details": [
@@ -155,7 +161,7 @@
           "text": {
             "so": "Sababta: ka tagidda waajib (sida miiqaatka, Muzdalifa, tuurista, habeennada Minaa) sida madhab kastaa u tiriyo.",
             "en": "Cause: leaving an obligation (such as the miqat, Muzdalifah, stoning, the nights of Mina) as each school counts them.",
-            "ar": "السبب: ترك واجب كالإحرام من الميقات والمبيت بمزدلفة ومنى والرمي، بحسب عدّ كل مذهب لها."
+            "ar": "السَّبَبُ: تَرْكُ وَاجِبٍ كَالْإِحْرَامِ مِنَ الْمِيقَاتِ وَالْمَبِيتِ بِمُزْدَلِفَةَ وَمِنًى وَالرَّمْيِ، بِحَسَبِ عَدِّ كُلِّ مَذْهَبٍ لَهَا."
           }
         },
         {
@@ -163,7 +169,7 @@
           "text": {
             "so": "Madhab kastaa waajibaadka si ka duwan ayuu u tiriyaa; sidaas darteed in dam waajib yahay iyo in kale way kala duwanaan kartaa.",
             "en": "Each school lists the obligations differently, so whether a dam is due can differ.",
-            "ar": "تختلف المذاهب في عدّ الواجبات، ولذلك يختلف لزوم الدم."
+            "ar": "تَخْتَلِفُ الْمَذَاهِبُ فِي عَدِّ الْوَاجِبَاتِ، وَلِذَلِكَ يَخْتَلِفُ لُزُومُ الدَّمِ."
           }
         }
       ],
@@ -186,7 +192,7 @@
           "note": {
             "so": "Ka tagidda waajib waxaa lagu bixiyaa dam.",
             "en": "Leaving an obligation is made up with a dam.",
-            "ar": "ترك الواجب يُجبر بدم."
+            "ar": "تَرْكُ الْوَاجِبِ يُجْبَرُ بِدَمٍ."
           }
         },
         {
@@ -201,7 +207,7 @@
           "note": {
             "so": "Xanafiyada: ka tagidda waajib cudurdaar la’aan waxay keentaa dam; haddii cudurdaar jiro, marmar waxba kuma waajibaan.",
             "en": "Hanafis: leaving an obligation without excuse requires a dam; with an excuse sometimes nothing is due.",
-            "ar": "الحنفية: ترك الواجب بلا عذر فيه دم، ومع العذر قد يسقط."
+            "ar": "الْحَنَفِيَّةُ: تَرْكُ الْوَاجِبِ بِلَا عُذْرٍ فِيهِ دَمٌ، وَمَعَ الْعُذْرِ قَدْ يَسْقُطُ."
           }
         }
       ],
@@ -209,12 +215,12 @@
         {
           "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
-          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+          "ar": "الْفِدْيَةُ وَالدَّمُ وَالْهَدْيُ لَيْسَتْ شَيْئًا وَاحِدًا، وَلِكُلٍّ سَبَبُهُ وَشُرُوطُهُ وَحُكْمُهُ."
         },
         {
           "so": "Ha isku xukumin dam adigoon culimada weydiin.",
           "en": "Do not assign yourself a dam without asking a scholar.",
-          "ar": "لا تُلزم نفسك بدم دون سؤال عالم."
+          "ar": "لَا تُلْزِمْ نَفْسَكَ بِدَمٍ دُونَ سُؤَالِ عَالِمٍ."
         }
       ],
       "evidenceIds": [
@@ -226,7 +232,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -246,6 +252,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -256,12 +268,12 @@
       "title": {
         "so": "Hadyi — الهدي",
         "en": "Hady — الهدي",
-        "ar": "الهدي"
+        "ar": "الْهَدْيُ"
       },
       "summary": {
         "so": "Hadyiga Tamattuca iyo Qiraanka waa xayawaan la gowraco shukri ahaan; Ifraadkana waa ikhtiyaari.",
         "en": "The hady of Tamattu’ and Qiran is an animal sacrificed in gratitude; in Ifrad it is voluntary.",
-        "ar": "هدي التمتع والقران نسيكة شكر واجبة، وفي الإفراد تطوع."
+        "ar": "هَدْيُ التَّمَتُّعِ وَالْقِرَانِ نَسِيكَةُ شُكْرٍ وَاجِبَةٌ، وَفِي الْإِفْرَادِ تَطَوُّعٌ."
       },
       "audience": "all",
       "points": [
@@ -273,7 +285,7 @@
         {
           "so": "Waqtigiisu waa maalinta 10aad iyo maalmaha Tashriiqa (inta badan).",
           "en": "Its time is the 10th and the days of Tashreeq (majority).",
-          "ar": "وقته يوم النحر وأيام التشريق عند الجمهور."
+          "ar": "وَقْتُهُ يَوْمُ النَّحْرِ وَأَيَّامُ التَّشْرِيقِ عِنْدَ الْجُمْهُورِ."
         }
       ],
       "details": [
@@ -290,7 +302,7 @@
           "text": {
             "so": "Xanafiyada: waa dam shukri, wuu ka cuni karaa. Kuwa kale: waa dam waajib; ka cunistu waa bannaan inta badan.",
             "en": "Hanafis: it is a sacrifice of gratitude and he may eat from it. Others: an obligatory sacrifice; eating from it is allowed for most.",
-            "ar": "الحنفية: دم شكر يأكل منه؛ وغيرهم: دم واجب ويجوز الأكل منه عند الأكثر."
+            "ar": "الْحَنَفِيَّةُ: دَمُ شُكْرٍ يَأْكُلُ مِنْهُ؛ وَغَيْرُهُمْ: دَمٌ وَاجِبٌ وَيَجُوزُ الْأَكْلُ مِنْهُ عِنْدَ الْأَكْثَرِ."
           }
         }
       ],
@@ -316,7 +328,7 @@
           "note": {
             "so": "Hadyigu waa waajib Tamattuca iyo Qiraanka.",
             "en": "The hady is obligatory in Tamattu’ and Qiran.",
-            "ar": "الهدي واجب على المتمتع والقارن."
+            "ar": "الْهَدْيُ وَاجِبٌ عَلَى الْمُتَمَتِّعِ وَالْقَارِنِ."
           }
         }
       ],
@@ -324,7 +336,7 @@
         {
           "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
-          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+          "ar": "الْفِدْيَةُ وَالدَّمُ وَالْهَدْيُ لَيْسَتْ شَيْئًا وَاحِدًا، وَلِكُلٍّ سَبَبُهُ وَشُرُوطُهُ وَحُكْمُهُ."
         }
       ],
       "evidenceIds": [
@@ -346,7 +358,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -366,6 +378,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -376,7 +394,7 @@
       "title": {
         "so": "Jazaa’ga ugaarta",
         "en": "Compensation for hunting (jaza’)",
-        "ar": "جزاء الصيد"
+        "ar": "جَزَاءُ الصَّيْدِ"
       },
       "summary": {
         "so": "Ugaarsiga ixraamka dhexdiisa waxaa lagu magdhabaa xayawaan la mid ah, ama qiimihiisa oo cunto ah, ama soon.",
@@ -413,7 +431,7 @@
           "note": {
             "so": "Jazaa’gu waa waajib.",
             "en": "The compensation is obligatory.",
-            "ar": "الجزاء واجب."
+            "ar": "الْجَزَاءُ وَاجِبٌ."
           }
         }
       ],
@@ -421,7 +439,7 @@
         {
           "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
-          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+          "ar": "الْفِدْيَةُ وَالدَّمُ وَالْهَدْيُ لَيْسَتْ شَيْئًا وَاحِدًا، وَلِكُلٍّ سَبَبُهُ وَشُرُوطُهُ وَحُكْمُهُ."
         }
       ],
       "evidenceIds": [
@@ -439,7 +457,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -453,6 +471,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -463,19 +487,19 @@
       "title": {
         "so": "Kafaarada galmada",
         "en": "Compensation for intercourse",
-        "ar": "كفارة الجماع"
+        "ar": "كَفَّارَةُ الْجِمَاعِ"
       },
       "summary": {
         "so": "Galmada ixraamka dhexdiisa xukun gaar ah ayay leedahay (badana ama ido), iyadoo ku xiran waqtiga ay dhacday.",
         "en": "Intercourse during ihram has its own ruling (a badanah or a sheep), depending on when it happened.",
-        "ar": "للجماع في الإحرام حكم خاص (بدنة أو شاة) بحسب وقته."
+        "ar": "لِلْجِمَاعِ فِي الْإِحْرَامِ حُكْمٌ خَاصٌّ (بَدَنَةٌ أَوْ شَاةٌ) بِحَسَبِ وَقْتِهِ."
       },
       "audience": "all",
       "points": [
         {
           "so": "Faahfaahinta ka eeg “Mamnuucaadka ixraamka — Galmada”.",
           "en": "See “Ihram prohibitions — Sexual relations” for the details.",
-          "ar": "انظر التفصيل في «محظورات الإحرام — الجماع»."
+          "ar": "انْظُرِ التَّفْصِيلَ فِي «مَحْظُورَاتِ الْإِحْرَامِ — الْجِمَاعِ»."
         }
       ],
       "details": [],
@@ -500,7 +524,7 @@
           "note": {
             "so": "Kafaaradu waa waajib; nooceeda madhabyadu way ku kala duwan yihiin.",
             "en": "Compensation is obligatory; its kind differs between the schools.",
-            "ar": "تجب الكفارة ويختلف نوعها بين المذاهب."
+            "ar": "تَجِبُ الْكَفَّارَةُ وَيَخْتَلِفُ نَوْعُهَا بَيْنَ الْمَذَاهِبِ."
           }
         }
       ],
@@ -508,7 +532,7 @@
         {
           "so": "Fidyo, dam iyo hadyi isku mid ma aha; mid kasta sabab, shuruud iyo xukun u gaar ah ayuu leeyahay.",
           "en": "Fidya, dam and hady are not the same; each has its own cause, conditions and ruling.",
-          "ar": "الفدية والدم والهدي ليست شيئًا واحدًا، ولكلٍّ سببه وشروطه وحكمه."
+          "ar": "الْفِدْيَةُ وَالدَّمُ وَالْهَدْيُ لَيْسَتْ شَيْئًا وَاحِدًا، وَلِكُلٍّ سَبَبُهُ وَشُرُوطُهُ وَحُكْمُهُ."
         }
       ],
       "evidenceIds": [
@@ -526,7 +550,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -540,6 +564,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },

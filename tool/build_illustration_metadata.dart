@@ -131,22 +131,26 @@ final Map<String, Map<String, String>> legendText = {
   'blackStone': text(
     'Dhagaxa Madow iyo xariiqda laga bilaabo laguna dhammeeyo',
     'Black Stone and the start and finish line',
-    'الحجر الأسود وخط البداية والنهاية',
+    'الْحَجَرُ الْأَسْوَدُ وَخَطُّ الْبِدَايَةِ وَالنِّهَايَةِ',
   ),
   'hijr': text(
     'Xijir Ismaaciil: dawaafku waa ka baxsan yahay',
     'Hijr Ismail: the tawaf goes outside it',
-    'حِجر إسماعيل: يكون الطواف من خارجه',
+    'حِجْرُ إِسْمَاعِيلَ: يَكُونُ الطَّوَافُ مِنْ خَارِجِهِ',
   ),
-  'yemeni': text('Rukunka Yamaaniga', 'Yemeni Corner', 'الركن اليماني'),
-  'maqam': text('Maqaamka Ibraahim', 'Maqam Ibrahim', 'مقام إبراهيم'),
+  'yemeni': text(
+    'Rukunka Yamaaniga',
+    'Yemeni Corner',
+    'الرُّكْنُ الْيَمَانِيُّ',
+  ),
+  'maqam': text('Maqaamka Ibraahim', 'Maqam Ibrahim', 'مَقَامُ إِبْرَاهِيمَ'),
   'seven': text(
     'Toddoba wareeg oo dhammaystiran',
     'Seven complete rounds',
-    'سبعة أشواط كاملة',
+    'سَبْعَةُ أَشْوَاطٍ كَامِلَةٍ',
   ),
-  'safa': text('Safa', 'Safa', 'الصفا'),
-  'marwah': text('Marwa', 'Marwah', 'المروة'),
+  'safa': text('Safa', 'Safa', 'الصَّفَا'),
+  'marwah': text('Marwa', 'Marwah', 'الْمَرْوَةُ'),
 };
 
 /// Short captions shown under thumbnails and as viewer titles.
@@ -154,151 +158,175 @@ final Map<String, Map<String, String>> titles = {
   'ill_tawaf_top_view': text(
     'Jaantuska dawaafka',
     'Tawaf diagram',
-    'مخطط الطواف',
+    'مُخَطَّطُ الطَّوَافِ',
   ),
   'ill_sai_passages': text(
     'Toddobada socod ee saciga',
     "The seven passages of sa'i",
-    'أشواط السعي السبعة',
+    'أَشْوَاطُ السَّعْيِ السَّبْعَةُ',
   ),
   'ill_jamarat_day10': text(
     'Tuurista 10ka',
     'Stoning on the 10th',
-    'رمي يوم العاشر',
+    'رَمْيُ يَوْمِ الْعَاشِرِ',
   ),
   'ill_jamarat_tashreeq': text(
     'Tuurista maalmaha Tashriiqa',
     'Stoning on the days of Tashreeq',
-    'رمي أيام التشريق',
+    'رَمْيُ أَيَّامِ التَّشْرِيقِ',
   ),
-  'ill_hajj_journey': text('Socodka Xajka', 'The Hajj journey', 'مسار الحج'),
-  'ill_miqat_map': text('Shanta miiqaat', 'The five miqats', 'المواقيت الخمسة'),
+  'ill_hajj_journey': text(
+    'Socodka Xajka',
+    'The Hajj journey',
+    'مَسَارُ الْحَجِّ',
+  ),
+  'ill_miqat_map': text(
+    'Shanta miiqaat',
+    'The five miqats',
+    'الْمَوَاقِيتُ الْخَمْسَةُ',
+  ),
   'ill_umrah_preparation': text(
     'Diyaargarowga Cumrada',
     'Preparing for Umrah',
-    'الاستعداد للعمرة',
+    'الِاسْتِعْدَادُ لِلْعُمْرَةِ',
   ),
   'ill_miqat_crossing': text(
     'Gaaridda miiqaatka',
     'Reaching the miqat',
-    'بلوغ الميقات',
+    'بُلُوغُ الْمِيقَاتِ',
   ),
-  'ill_ihram_men': text('Ixraamka ragga', 'Ihram for men', 'إحرام الرجل'),
+  'ill_ihram_men': text(
+    'Ixraamka ragga',
+    'Ihram for men',
+    'إِحْرَامُ الرَّجُلِ',
+  ),
   'ill_ihram_women': text(
     'Ixraamka haweenka',
     'Ihram for women',
-    'إحرام المرأة',
+    'إِحْرَامُ الْمَرْأَةِ',
   ),
-  'ill_talbiyah': text('Talbiyada', 'Talbiyah', 'التلبية'),
+  'ill_talbiyah': text('Talbiyada', 'Talbiyah', 'التَّلْبِيَةُ'),
   'ill_entering_masjid': text(
     'Gelitaanka masjidka',
     'Entering the mosque',
-    'دخول المسجد',
+    'دُخُولُ الْمَسْجِدِ',
   ),
-  'ill_tawaf_start': text('Bilowga dawaafka', 'Starting tawaf', 'بداية الطواف'),
+  'ill_tawaf_start': text(
+    'Bilowga dawaafka',
+    'Starting tawaf',
+    'بِدَايَةُ الطَّوَافِ',
+  ),
   'ill_tawaf_direction': text(
     'Jihada dawaafka',
     'Direction of tawaf',
-    'اتجاه الطواف',
+    'اتِّجَاهُ الطَّوَافِ',
   ),
   'ill_black_stone_yemeni': text(
     'Dhagaxa Madow iyo Rukunka Yamaaniga',
     'Black Stone and Yemeni Corner',
-    'الحجر الأسود والركن اليماني',
+    'الْحَجَرُ الْأَسْوَدُ وَالرُّكْنُ الْيَمَانِيُّ',
   ),
   'ill_idtiba_ramal': text(
     'Idtibaac iyo ramal',
     "Idtiba' and ramal",
-    'الاضطباع والرمل',
+    'الِاضْطِبَاعُ وَالرَّمَلُ',
   ),
   'ill_prayer_after_tawaf': text(
     'Salaadda dawaafka kadib',
     'Prayer after tawaf',
-    'الصلاة بعد الطواف',
+    'الصَّلَاةُ بَعْدَ الطَّوَافِ',
   ),
-  'ill_zamzam': text('Cabidda Samsam', 'Drinking Zamzam', 'شرب زمزم'),
-  'ill_safa_marwah': text('Safa iyo Marwa', 'Safa and Marwah', 'الصفا والمروة'),
+  'ill_zamzam': text('Cabidda Samsam', 'Drinking Zamzam', 'شُرْبُ زَمْزَمَ'),
+  'ill_safa_marwah': text(
+    'Safa iyo Marwa',
+    'Safa and Marwah',
+    'الصَّفَا وَالْمَرْوَةُ',
+  ),
   'ill_green_markers': text(
     'Calaamadaha cagaaran',
     'The green markers',
-    'العلمان الأخضران',
+    'الْعَلَمَانِ الْأَخْضَرَانِ',
   ),
-  'ill_hair_men': text('Timaha ragga', 'Hair: men', 'شعر الرجل'),
-  'ill_hair_women': text('Timaha haweenka', 'Hair: women', 'شعر المرأة'),
+  'ill_hair_men': text('Timaha ragga', 'Hair: men', 'شَعْرُ الرَّجُلِ'),
+  'ill_hair_women': text(
+    'Timaha haweenka',
+    'Hair: women',
+    'شَعْرُ الْمَرْأَةِ',
+  ),
   'ill_umrah_complete': text(
     'Dhammaystirka Cumrada',
     'Umrah complete',
-    'تمام العمرة',
+    'تَمَامُ الْعُمْرَةِ',
   ),
   'ill_hajj_preparation': text(
     'Diyaargarowga Xajka',
     'Preparing for Hajj',
-    'الاستعداد للحج',
+    'الِاسْتِعْدَادُ لِلْحَجِّ',
   ),
   'ill_ihram_tamattu': text(
     'Ixraamka Tamattuca',
     "Ihram in Tamattu'",
-    'الإحرام في التمتع',
+    'الْإِحْرَامُ فِي التَّمَتُّعِ',
   ),
   'ill_ihram_qiran': text(
     'Ixraamka Qiraanka',
     'Ihram in Qiran',
-    'الإحرام في القران',
+    'الْإِحْرَامُ فِي الْقِرَانِ',
   ),
   'ill_ihram_ifrad': text(
     'Ixraamka Ifraadka',
     'Ihram in Ifrad',
-    'الإحرام في الإفراد',
+    'الْإِحْرَامُ فِي الْإِفْرَادِ',
   ),
   'ill_makkah_stay': text(
     'Joogitaanka Makka',
     'Staying in Makkah',
-    'الإقامة في مكة',
+    'الْإِقَامَةُ فِي مَكَّةَ',
   ),
-  'ill_mina': text('Minaa', 'Mina', 'منى'),
-  'ill_arafah': text('Carafo', 'Arafah', 'عرفة'),
-  'ill_muzdalifah': text('Muzdalifa', 'Muzdalifah', 'مزدلفة'),
-  'ill_pebbles': text('Quruuruxda', 'Pebbles', 'الحصى'),
-  'ill_hady': text('Hadyiga', 'Hady', 'الهدي'),
+  'ill_mina': text('Minaa', 'Mina', 'مِنًى'),
+  'ill_arafah': text('Carafo', 'Arafah', 'عَرَفَةُ'),
+  'ill_muzdalifah': text('Muzdalifa', 'Muzdalifah', 'مُزْدَلِفَةُ'),
+  'ill_pebbles': text('Quruuruxda', 'Pebbles', 'الْحَصَى'),
+  'ill_hady': text('Hadyiga', 'Hady', 'الْهَدْيُ'),
   'ill_farewell_tawaf': text(
     'Dawaafka macsalaamaynta',
     'Farewell tawaf',
-    'طواف الوداع',
+    'طَوَافُ الْوَدَاعِ',
   ),
   'ill_cm_ihram_men': text(
     'Dharka ixraamka ragga: sax iyo khalad',
     'Ihram clothing for men: correct and incorrect',
-    'لباس إحرام الرجل: صحيح وخطأ',
+    'لِبَاسُ إِحْرَامِ الرَّجُلِ: صَحِيحٌ وَخَطَأٌ',
   ),
   'ill_cm_tawaf_direction': text(
     'Jihada dawaafka: sax iyo khalad',
     'Tawaf direction: correct and incorrect',
-    'اتجاه الطواف: صحيح وخطأ',
+    'اتِّجَاهُ الطَّوَافِ: صَحِيحٌ وَخَطَأٌ',
   ),
   'ill_cm_tawaf_route': text(
     'Xijirka: sax iyo khalad',
     'The Hijr: correct and incorrect',
-    'الحِجر: صحيح وخطأ',
+    'الْحِجْرُ: صَحِيحٌ وَخَطَأٌ',
   ),
   'ill_cm_tawaf_count': text(
     'Tirinta dawaafka: sax iyo khalad',
     'Counting tawaf: correct and incorrect',
-    'عدّ الطواف: صحيح وخطأ',
+    'عَدُّ الطَّوَافِ: صَحِيحٌ وَخَطَأٌ',
   ),
   'ill_cm_sai_count': text(
     'Tirinta saciga: sax iyo khalad',
     "Counting sa'i: correct and incorrect",
-    'عدّ السعي: صحيح وخطأ',
+    'عَدُّ السَّعْيِ: صَحِيحٌ وَخَطَأٌ',
   ),
   'ill_cm_jamarat': text(
     'Tuurista: sax iyo khalad',
     'Stoning: correct and incorrect',
-    'الرمي: صحيح وخطأ',
+    'الرَّمْيُ: صَحِيحٌ وَخَطَأٌ',
   ),
   'ill_cm_hair_women': text(
     'Timaha haweenka: sax iyo khalad',
     'Hair for women: correct and incorrect',
-    'شعر المرأة: صحيح وخطأ',
+    'شَعْرُ الْمَرْأَةِ: صَحِيحٌ وَخَطَأٌ',
   ),
 };
 
@@ -378,7 +406,7 @@ void _build() {
     text(
       'Jaantus saciga: Safa ilaa Marwa waa socod 1, ka soo noqoshada Marwa ilaa Safa waa socod 2. Toddobada socod waxay ku dhammaanayaan Marwa. Xariiqda cagaaran waa inta u dhexeysa calaamadaha cagaaran.',
       "Sa'i diagram: Safa to Marwah is passage 1, Marwah back to Safa is passage 2. The seven passages end at Marwah. The green band is the section between the green markers.",
-      'مخطط السعي: من الصفا إلى المروة شوط واحد، والرجوع من المروة إلى الصفا شوط ثانٍ، وتنتهي الأشواط السبعة عند المروة. الشريط الأخضر هو ما بين العلمين الأخضرين.',
+      'مُخَطَّطُ السَّعْيِ: مِنَ الصَّفَا إِلَى الْمَرْوَةِ شَوْطٌ وَاحِدٌ، وَالرُّجُوعُ مِنَ الْمَرْوَةِ إِلَى الصَّفَا شَوْطٌ ثَانٍ، وَتَنْتَهِي الْأَشْوَاطُ السَّبْعَةُ عِنْدَ الْمَرْوَةِ. الشَّرِيطُ الْأَخْضَرُ هُوَ مَا بَيْنَ الْعَلَمَيْنِ الْأَخْضَرَيْنِ.',
     ),
     [
       m(
@@ -386,7 +414,7 @@ void _build() {
         text(
           'Socodka 1: Safa → Marwa (bilow)',
           'Passage 1: Safa → Marwah (start)',
-          'الشوط 1: الصفا ← المروة (البداية)',
+          'الشَّوْطُ 1: الصَّفَا ← الْمَرْوَةُ (الْبِدَايَةُ)',
         ),
       ),
       m(
@@ -394,7 +422,7 @@ void _build() {
         text(
           'Socodka 2: Marwa → Safa',
           'Passage 2: Marwah → Safa',
-          'الشوط 2: المروة ← الصفا',
+          'الشَّوْطُ 2: الْمَرْوَةُ ← الصَّفَا',
         ),
       ),
       m(
@@ -402,7 +430,7 @@ void _build() {
         text(
           'Socodka 7: wuxuu ku dhammaanayaa Marwa',
           'Passage 7 ends at Marwah',
-          'الشوط 7 ينتهي عند المروة',
+          'الشَّوْطُ 7 يَنْتَهِي عِنْدَ الْمَرْوَةِ',
         ),
       ),
     ],
@@ -418,17 +446,17 @@ void _build() {
     text(
       'Maalinta Nafaha (10ka): Jamaraadka Cuqba oo kaliya ayaa la tuuraa, toddoba quruurux.',
       'Day of Sacrifice (10th): only Jamrat al-Aqabah is stoned, with seven pebbles.',
-      'يوم النحر (العاشر): تُرمى جمرة العقبة وحدها بسبع حصيات.',
+      'يَوْمُ النَّحْرِ (الْعَاشِرُ): تُرْمَى جَمْرَةُ الْعَقَبَةِ وَحْدَهَا بِسَبْعِ حَصَيَاتٍ.',
     ),
     [
-      m(1, text('Jamrada yar', 'Small jamrah', 'الجمرة الصغرى')),
-      m(2, text('Jamrada dhexe', 'Middle jamrah', 'الجمرة الوسطى')),
+      m(1, text('Jamrada yar', 'Small jamrah', 'الْجَمْرَةُ الصُّغْرَى')),
+      m(2, text('Jamrada dhexe', 'Middle jamrah', 'الْجَمْرَةُ الْوُسْطَى')),
       m(
         3,
         text(
           'Jamrada Cuqba: 7 quruurux',
           'Jamrat al-Aqabah: 7 pebbles',
-          'جمرة العقبة: سبع حصيات',
+          'جَمْرَةُ الْعَقَبَةِ: سَبْعُ حَصَيَاتٍ',
         ),
       ),
     ],
@@ -443,7 +471,7 @@ void _build() {
     text(
       'Maalmaha Tashriiqa: saddexda jamaraad ayaa la tuuraa sidan u kala horreeya: yar, dhexe, Cuqba; mid kasta toddoba quruurux.',
       'Days of Tashreeq: the three jamarat are stoned in this order: small, middle, Aqabah; seven pebbles each.',
-      'أيام التشريق: تُرمى الجمرات الثلاث بهذا الترتيب: الصغرى ثم الوسطى ثم العقبة، بسبع حصيات لكل جمرة.',
+      'أَيَّامُ التَّشْرِيقِ: تُرْمَى الْجَمَرَاتُ الثَّلَاثُ بِهَذَا التَّرْتِيبِ: الصُّغْرَى ثُمَّ الْوُسْطَى ثُمَّ الْعَقَبَةُ، بِسَبْعِ حَصَيَاتٍ لِكُلِّ جَمْرَةٍ.',
     ),
     [
       m(
@@ -451,16 +479,16 @@ void _build() {
         text(
           'Jamrada yar (marka hore)',
           'Small jamrah (first)',
-          'الجمرة الصغرى (أولًا)',
+          'الْجَمْرَةُ الصُّغْرَى (أَوَّلًا)',
         ),
       ),
-      m(2, text('Jamrada dhexe', 'Middle jamrah', 'الجمرة الوسطى')),
+      m(2, text('Jamrada dhexe', 'Middle jamrah', 'الْجَمْرَةُ الْوُسْطَى')),
       m(
         3,
         text(
           'Jamrada Cuqba (ugu dambeysa)',
           'Jamrat al-Aqabah (last)',
-          'جمرة العقبة (آخرًا)',
+          'جَمْرَةُ الْعَقَبَةِ (آخِرًا)',
         ),
       ),
     ],
@@ -478,10 +506,10 @@ void _build() {
       'ترتيب أماكن الحج (مخطط وليس خريطة): مكة، ثم منى، ثم عرفة، ثم مزدلفة، ثم العودة إلى منى، ثم مكة.',
     ),
     [
-      m(1, text('Makka', 'Makkah', 'مكة')),
-      m(2, text('Minaa', 'Mina', 'منى')),
-      m(3, text('Carafo', 'Arafah', 'عرفة')),
-      m(4, text('Muzdalifa', 'Muzdalifah', 'مزدلفة')),
+      m(1, text('Makka', 'Makkah', 'مَكَّةُ')),
+      m(2, text('Minaa', 'Mina', 'مِنًى')),
+      m(3, text('Carafo', 'Arafah', 'عَرَفَةُ')),
+      m(4, text('Muzdalifa', 'Muzdalifah', 'مُزْدَلِفَةُ')),
     ],
     [...all('prep'), ...all('arafah')],
     [],
@@ -494,7 +522,7 @@ void _build() {
     text(
       'Jihooyinka shanta miiqaat ee ku wareegsan Makka (jaantus, masaafada lama cabbirin).',
       'Directions of the five miqats around Makkah (schematic; distances not to scale).',
-      'اتجاهات المواقيت الخمسة حول مكة (مخطط، والمسافات ليست بمقياس).',
+      'اتِّجَاهَاتُ الْمَوَاقِيتِ الْخَمْسَةِ حَوْلَ مَكَّةَ (مُخَطَّطٌ، وَالْمَسَافَاتُ لَيْسَتْ بِمِقْيَاسٍ).',
     ),
     [
       m(
@@ -502,7 +530,7 @@ void _build() {
         text(
           'Dul-Xulayfa (Madiina)',
           'Dhul-Hulayfah (Madinah)',
-          'ذو الحليفة (المدينة)',
+          'ذُو الْحُلَيْفَةِ (الْمَدِينَةُ)',
         ),
       ),
       m(
@@ -510,19 +538,29 @@ void _build() {
         text(
           'Al-Juxfa (Shaam, Masar, Maghrib)',
           'Al-Juhfah (Syria, Egypt, Maghreb)',
-          'الجحفة (الشام ومصر والمغرب)',
+          'الْجُحْفَةُ (الشَّامُ وَمِصْرُ وَالْمَغْرِبُ)',
         ),
       ),
-      m(3, text('Dhaat Cirq (Ciraaq)', 'Dhat Irq (Iraq)', 'ذات عرق (العراق)')),
+      m(
+        3,
+        text(
+          'Dhaat Cirq (Ciraaq)',
+          'Dhat Irq (Iraq)',
+          'ذَاتُ عِرْقٍ (الْعِرَاقُ)',
+        ),
+      ),
       m(
         4,
         text(
           'Qarn al-Manaazil (Najd)',
           'Qarn al-Manazil (Najd)',
-          'قرن المنازل (نجد)',
+          'قَرْنُ الْمَنَازِلِ (نَجْدٌ)',
         ),
       ),
-      m(5, text('Yalamlam (Yaman)', 'Yalamlam (Yemen)', 'يلملم (اليمن)')),
+      m(
+        5,
+        text('Yalamlam (Yaman)', 'Yalamlam (Yemen)', 'يَلَمْلَمُ (الْيَمَنُ)'),
+      ),
     ],
     miqatSteps,
     [],
@@ -537,20 +575,27 @@ void _build() {
     text(
       'Diyaargarowga Cumrada: boorso safar, labada maro ee ixraamka (ragga), kabo cagta furan ka tagaya, iyo liis waxbarasho.',
       'Preparing for Umrah: travel bag, the two ihram cloths (men), sandals that leave the foot uncovered, and a learning checklist.',
-      'الاستعداد للعمرة: حقيبة السفر، وقطعتا الإحرام (للرجال)، ونعلان يكشفان القدم، وقائمة للتعلّم.',
+      'الِاسْتِعْدَادُ لِلْعُمْرَةِ: حَقِيبَةُ السَّفَرِ، وَقِطْعَتَا الْإِحْرَامِ (لِلرِّجَالِ)، وَنَعْلَانِ يَكْشِفَانِ الْقَدَمَ، وَقَائِمَةٌ لِلتَّعَلُّمِ.',
     ),
     [
-      m(1, text('Boorsada safarka', 'Travel bag', 'حقيبة السفر')),
+      m(1, text('Boorsada safarka', 'Travel bag', 'حَقِيبَةُ السَّفَرِ')),
       m(
         2,
         text(
           'Izaarka iyo ridaa’a (ragga)',
           'Izar and rida (men)',
-          'الإزار والرداء (للرجال)',
+          'الْإِزَارُ وَالرِّدَاءُ (لِلرِّجَالِ)',
         ),
       ),
-      m(3, text('Kabo', 'Sandals', 'النعلان')),
-      m(4, text('Baro tallaabooyinka', 'Learn the steps', 'تعلّم الخطوات')),
+      m(3, text('Kabo', 'Sandals', 'النَّعْلَانِ')),
+      m(
+        4,
+        text(
+          'Baro tallaabooyinka',
+          'Learn the steps',
+          'تَعَلُّمُ الْخُطُوَاتِ',
+        ),
+      ),
     ],
     ['umrah_prep'],
     ['umrah_prep'],
@@ -563,7 +608,7 @@ void _build() {
     text(
       'Diyaarad, baabuur ama markab: waa inaad ixraam ku jirtaa marka aad gaarto xariiqda miiqaatka.',
       'By air, road or sea: be in ihram when you reach the miqat line.',
-      'بالطائرة أو السيارة أو السفينة: كن محرمًا عند بلوغ خط الميقات.',
+      'بِالطَّائِرَةِ أَوِ السَّيَّارَةِ أَوِ السَّفِينَةِ: كُنْ مُحْرِمًا عِنْدَ بُلُوغِ خَطِّ الْمِيقَاتِ.',
     ),
     [
       m(
@@ -571,7 +616,7 @@ void _build() {
         text(
           'Xariiqda miiqaatka (dahabi)',
           'The miqat line (gold)',
-          'خط الميقات (ذهبي)',
+          'خَطُّ الْمِيقَاتِ (ذَهَبِيٌّ)',
         ),
       ),
     ],
@@ -587,7 +632,7 @@ void _build() {
     text(
       'Nin ixraam ku jira: izaar iyo ridaa’, madaxa oo furan, iyo kabo.',
       'A man in ihram: izar and rida, head uncovered, sandals.',
-      'رجل محرم: إزار ورداء، ورأس مكشوف، ونعلان.',
+      'رَجُلٌ مُحْرِمٌ: إِزَارٌ وَرِدَاءٌ، وَرَأْسٌ مَكْشُوفٌ، وَنَعْلَانِ.',
     ),
     [
       m(
@@ -595,12 +640,12 @@ void _build() {
         text(
           'Ridaa’: garbaha ayuu dabolaa',
           'Rida: covers the shoulders',
-          'الرداء: يغطي الكتفين',
+          'الرِّدَاءُ: يُغَطِّي الْكَتِفَيْنِ',
         ),
       ),
-      m(2, text('Izaar', 'Izar', 'الإزار')),
-      m(3, text('Kabo', 'Sandals', 'النعلان')),
-      m(4, text('Madax aan la dabolin', 'Head uncovered', 'رأس مكشوف')),
+      m(2, text('Izaar', 'Izar', 'الْإِزَارُ')),
+      m(3, text('Kabo', 'Sandals', 'النَّعْلَانِ')),
+      m(4, text('Madax aan la dabolin', 'Head uncovered', 'رَأْسٌ مَكْشُوفٌ')),
     ],
     ihramSteps,
     ['umrah_ihram'],
@@ -613,16 +658,16 @@ void _build() {
     text(
       'Haweeney ixraam ku jirta: dharkeeda caadiga ah ee asturan oo dabacsan iyo madax-xidhkeeda; wejiga iyo gacmaha way furan yihiin.',
       'A woman in ihram: her normal modest, loose clothing and head covering; face and hands uncovered.',
-      'امرأة محرمة: ثيابها المعتادة الساترة الواسعة وغطاء رأسها، مع كشف الوجه والكفين.',
+      'امْرَأَةٌ مُحْرِمَةٌ: ثِيَابُهَا الْمُعْتَادَةُ السَّاتِرَةُ الْوَاسِعَةُ وَغِطَاءُ رَأْسِهَا، مَعَ كَشْفِ الْوَجْهِ وَالْكَفَّيْنِ.',
     ),
     [
-      m(1, text('Madax-xidh', 'Head covering', 'غطاء الرأس')),
+      m(1, text('Madax-xidh', 'Head covering', 'غِطَاءُ الرَّأْسِ')),
       m(
         2,
         text(
           'Dhar caadi ah oo asturan',
           'Normal modest clothing',
-          'ثياب معتادة ساترة',
+          'ثِيَابٌ مُعْتَادَةٌ سَاتِرَةٌ',
         ),
       ),
       m(
@@ -630,7 +675,7 @@ void _build() {
         text(
           'Weji furan (niqaab la’aan)',
           'Face uncovered (no niqab)',
-          'وجه مكشوف (بلا نقاب)',
+          'وَجْهٌ مَكْشُوفٌ (بِلَا نِقَابٍ)',
         ),
       ),
     ],
@@ -646,11 +691,11 @@ void _build() {
     text(
       'Talbiyada: ragga codkooda ayay kor u qaadaan, haweenkuna si hoose ayay u yidhaahdaan.',
       'Talbiyah: men raise their voices; women say it quietly.',
-      'التلبية: يرفع الرجال أصواتهم، وتلبي المرأة بصوت منخفض.',
+      'التَّلْبِيَةُ: يَرْفَعُ الرِّجَالُ أَصْوَاتَهُمْ، وَتُلَبِّي الْمَرْأَةُ بِصَوْتٍ مُنْخَفِضٍ.',
     ),
     [
-      m(1, text('Rag: cod dheer', 'Men: aloud', 'الرجال: جهرًا')),
-      m(2, text('Haween: cod hoose', 'Women: quietly', 'النساء: سرًّا')),
+      m(1, text('Rag: cod dheer', 'Men: aloud', 'الرِّجَالُ: جَهْرًا')),
+      m(2, text('Haween: cod hoose', 'Women: quietly', 'النِّسَاءُ: سِرًّا')),
     ],
     ['umrah_talbiyah'],
     ['umrah_talbiyah'],
@@ -663,7 +708,7 @@ void _build() {
     text(
       'Gelitaanka Masjidka Xaramka adigoo lugta midig hormarinaya.',
       'Entering al-Masjid al-Haram with the right foot first.',
-      'دخول المسجد الحرام بتقديم الرجل اليمنى.',
+      'دُخُولُ الْمَسْجِدِ الْحَرَامِ بِتَقْدِيمِ الرِّجْلِ الْيُمْنَى.',
     ),
     [
       m(
@@ -671,7 +716,7 @@ void _build() {
         text(
           'Lugta midig marka hore',
           'Right foot first',
-          'الرجل اليمنى أولًا',
+          'الرِّجْلُ الْيُمْنَى أَوَّلًا',
         ),
       ),
     ],
@@ -686,7 +731,7 @@ void _build() {
     text(
       'Bilowga dawaafka: xariiqda Dhagaxa Madow, Kacbaduna bidixda ha kaa xigto. Gacanta midig u taag dhagaxa, kadib u soco dhanka ka soo horjeeda saacadda.',
       'Start of tawaf: at the Black Stone line with the Kaaba on your left. Raise the right hand towards the stone, then move counter-clockwise.',
-      'بداية الطواف: عند خط الحجر الأسود والكعبة عن يسارك. ارفع يدك اليمنى نحو الحجر ثم سر عكس عقارب الساعة.',
+      'بِدَايَةُ الطَّوَافِ: عِنْدَ خَطِّ الْحَجَرِ الْأَسْوَدِ وَالْكَعْبَةُ عَنْ يَسَارِكَ. ارْفَعْ يَدَكَ الْيُمْنَى نَحْوَ الْحَجَرِ ثُمَّ سِرْ عَكْسَ عَقَارِبِ السَّاعَةِ.',
     ),
     [
       m(1, legendText['blackStone']!),
@@ -695,10 +740,13 @@ void _build() {
         text(
           'Gacanta u taag dhagaxa',
           'Raise the hand towards the stone',
-          'الإشارة إلى الحجر باليد',
+          'الْإِشَارَةُ إِلَى الْحَجَرِ بِالْيَدِ',
         ),
       ),
-      m(3, text('Jihada socodka', 'Direction of walking', 'اتجاه المشي')),
+      m(
+        3,
+        text('Jihada socodka', 'Direction of walking', 'اتِّجَاهُ الْمَشْيِ'),
+      ),
     ],
     arrivalTawaf,
     [],
@@ -711,7 +759,7 @@ void _build() {
     text(
       'Jihada dawaafka oo xagga sare laga eegay: ka soo horjeedka saacadda, Kacbaduna bidixda ka xigto.',
       'Direction of tawaf seen from above: counter-clockwise, with the Kaaba on the left.',
-      'اتجاه الطواف من أعلى: عكس عقارب الساعة والكعبة عن اليسار.',
+      'اتِّجَاهُ الطَّوَافِ مِنْ أَعْلَى: عَكْسُ عَقَارِبِ السَّاعَةِ وَالْكَعْبَةُ عَنِ الْيَسَارِ.',
     ),
     [
       m(
@@ -719,7 +767,7 @@ void _build() {
         text(
           'Ka soo horjeedka saacadda',
           'Counter-clockwise',
-          'عكس عقارب الساعة',
+          'عَكْسُ عَقَارِبِ السَّاعَةِ',
         ),
       ),
     ],
@@ -734,7 +782,7 @@ void _build() {
     text(
       'Dhagaxa Madow: taabo ama dhunko haddii ay fududahay, haddii kale u tilmaan. Rukunka Yamaaniga: taabo haddii ay fududahay.',
       'Black Stone: touch or kiss it if easy, otherwise point to it. Yemeni Corner: touch it if easy.',
-      'الحجر الأسود: استلمه أو قبّله إن تيسّر وإلا فأشر إليه. الركن اليماني: استلمه إن تيسّر.',
+      'الْحَجَرُ الْأَسْوَدُ: اسْتَلِمْهُ أَوْ قَبِّلْهُ إِنْ تَيَسَّرَ وَإِلَّا فَأَشِرْ إِلَيْهِ. الرُّكْنُ الْيَمَانِيُّ: اسْتَلِمْهُ إِنْ تَيَسَّرَ.',
     ),
     [
       m(
@@ -742,7 +790,7 @@ void _build() {
         text(
           'Dhagaxa Madow: taabo, dhunko ama u tilmaan',
           'Black Stone: touch, kiss or point',
-          'الحجر الأسود: استلام أو تقبيل أو إشارة',
+          'الْحَجَرُ الْأَسْوَدُ: اسْتِلَامٌ أَوْ تَقْبِيلٌ أَوْ إِشَارَةٌ',
         ),
       ),
       m(
@@ -750,7 +798,7 @@ void _build() {
         text(
           'Rukunka Yamaaniga: taabo haddii ay fududahay',
           'Yemeni Corner: touch if easy',
-          'الركن اليماني: استلام إن تيسّر',
+          'الرُّكْنُ الْيَمَانِيُّ: اسْتِلَامٌ إِنْ تَيَسَّرَ',
         ),
       ),
     ],
@@ -766,7 +814,7 @@ void _build() {
     text(
       'Ragga oo kaliya: idtibaac (garabka midig oo furan) dawaafkan oo dhan, iyo ramal (socod degdeg ah) saddexda wareeg ee hore.',
       "Men only: idtiba' (right shoulder uncovered) during this tawaf, and ramal (brisk walking) in the first three rounds.",
-      'للرجال فقط: الاضطباع (كشف الكتف الأيمن) في هذا الطواف، والرَّمَل (الإسراع في المشي) في الأشواط الثلاثة الأولى.',
+      'لِلرِّجَالِ فَقَطْ: الِاضْطِبَاعُ (كَشْفُ الْكَتِفِ الْأَيْمَنِ) فِي هَذَا الطَّوَافِ، وَالرَّمَلُ (الْإِسْرَاعُ فِي الْمَشْيِ) فِي الْأَشْوَاطِ الثَّلَاثَةِ الْأُولَى.',
     ),
     [
       m(
@@ -774,7 +822,7 @@ void _build() {
         text(
           'Idtibaac: garabka midig oo furan',
           "Idtiba': right shoulder uncovered",
-          'الاضطباع: كشف الكتف الأيمن',
+          'الِاضْطِبَاعُ: كَشْفُ الْكَتِفِ الْأَيْمَنِ',
         ),
       ),
       m(
@@ -782,7 +830,7 @@ void _build() {
         text(
           'Ramal: saddexda wareeg ee hore (cagaar)',
           'Ramal: first three rounds (green)',
-          'الرَّمَل: الأشواط الثلاثة الأولى (أخضر)',
+          'الرَّمَلُ: الْأَشْوَاطُ الثَّلَاثَةُ الْأُولَى (أَخْضَرُ)',
         ),
       ),
     ],
@@ -798,7 +846,7 @@ void _build() {
     text(
       'Dawaafka kadib: laba rakcadood oo lagu tukado gadaasha Maqaamka Ibraahim haddii ay suurtagal tahay, adigoo Kacbada u jeeda.',
       "After tawaf: two rak'ahs behind Maqam Ibrahim if possible, facing the Kaaba.",
-      'بعد الطواف: ركعتان خلف مقام إبراهيم إن تيسّر، مستقبلًا الكعبة.',
+      'بَعْدَ الطَّوَافِ: رَكْعَتَانِ خَلْفَ مَقَامِ إِبْرَاهِيمَ إِنْ تَيَسَّرَ، مُسْتَقْبِلًا الْكَعْبَةَ.',
     ),
     [
       m(1, legendText['maqam']!),
@@ -807,7 +855,7 @@ void _build() {
         text(
           'Tukadaha oo Maqaamka gadaashiisa jooga',
           'Worshipper behind the Maqam',
-          'المصلي خلف المقام',
+          'الْمُصَلِّي خَلْفَ الْمَقَامِ',
         ),
       ),
     ],
@@ -822,11 +870,11 @@ void _build() {
     text(
       'Cabidda biyaha Samsam dawaafka kadib.',
       'Drinking Zamzam water after tawaf.',
-      'شرب ماء زمزم بعد الطواف.',
+      'شُرْبُ مَاءِ زَمْزَمَ بَعْدَ الطَّوَافِ.',
     ),
     [
-      m(1, text('Biyaha Samsam', 'Zamzam water', 'ماء زمزم')),
-      m(2, text('Cab', 'Drink', 'اشرب')),
+      m(1, text('Biyaha Samsam', 'Zamzam water', 'مَاءُ زَمْزَمَ')),
+      m(2, text('Cab', 'Drink', 'اشْرَبْ')),
     ],
     arrivalTawaf,
     [],
@@ -839,12 +887,15 @@ void _build() {
     text(
       'Safa iyo Marwa: Safa dusheeda Kacbada u jeeso, Alle xus oo baryo, kadib u soco Marwa.',
       'Safa and Marwah: on Safa face the Kaaba, remember Allah and supplicate, then walk to Marwah.',
-      'الصفا والمروة: على الصفا استقبل الكعبة واذكر الله وادعُ، ثم امشِ إلى المروة.',
+      'الصَّفَا وَالْمَرْوَةُ: عَلَى الصَّفَا اسْتَقْبِلِ الْكَعْبَةَ وَاذْكُرِ اللَّهَ وَادْعُ، ثُمَّ امْشِ إِلَى الْمَرْوَةِ.',
     ),
     [
       m(1, legendText['safa']!),
       m(2, legendText['marwah']!),
-      m(3, text('U jeedda Kacbada', 'Face the Kaaba', 'استقبال الكعبة')),
+      m(
+        3,
+        text('U jeedda Kacbada', 'Face the Kaaba', 'اسْتِقْبَالُ الْكَعْبَةِ'),
+      ),
     ],
     saiSteps,
     [],
@@ -857,17 +908,31 @@ void _build() {
     text(
       'Inta u dhexeysa calaamadaha cagaaran: ragga si degdeg ah ayay u socdaan, haweenkuna si caadi ah.',
       'Between the green markers: men walk briskly; women walk normally.',
-      'بين العلمين الأخضرين: يسرع الرجال في المشي، وتمشي المرأة مشيًا عاديًا.',
+      'بَيْنَ الْعَلَمَيْنِ الْأَخْضَرَيْنِ: يُسْرِعُ الرِّجَالُ فِي الْمَشْيِ، وَتَمْشِي الْمَرْأَةُ مَشْيًا عَادِيًّا.',
     ),
     [
-      m(1, text('Calaamadaha cagaaran', 'Green markers', 'العلمان الأخضران')),
-      m(2, text('Rag: socod degdeg ah', 'Men: brisk walk', 'الرجال: إسراع')),
+      m(
+        1,
+        text(
+          'Calaamadaha cagaaran',
+          'Green markers',
+          'الْعَلَمَانِ الْأَخْضَرَانِ',
+        ),
+      ),
+      m(
+        2,
+        text(
+          'Rag: socod degdeg ah',
+          'Men: brisk walk',
+          'الرِّجَالُ: إِسْرَاعٌ',
+        ),
+      ),
       m(
         3,
         text(
           'Haween: socod caadi ah',
           'Women: normal walk',
-          'النساء: مشي عادي',
+          'النِّسَاءُ: مَشْيٌ عَادِيٌّ',
         ),
       ),
     ],
@@ -883,16 +948,19 @@ void _build() {
     text(
       'Ragga: madaxa xiir (waa ka fiican yahay) ama timaha madaxa oo dhan ka gaabi.',
       'Men: shave the head (better) or shorten the hair of the whole head.',
-      'الرجال: حلق الرأس (وهو أفضل) أو تقصير شعر الرأس كله.',
+      'الرِّجَالُ: حَلْقُ الرَّأْسِ (وَهُوَ أَفْضَلُ) أَوْ تَقْصِيرُ شَعْرِ الرَّأْسِ كُلِّهِ.',
     ),
     [
-      m(1, text('Xiirid (ka fiican)', 'Shaving (better)', 'الحلق (أفضل)')),
+      m(
+        1,
+        text('Xiirid (ka fiican)', 'Shaving (better)', 'الْحَلْقُ (أَفْضَلُ)'),
+      ),
       m(
         2,
         text(
           'Gaabin madaxa oo dhan',
           'Shortening the whole head',
-          'تقصير الرأس كله',
+          'تَقْصِيرُ الرَّأْسِ كُلِّهِ',
         ),
       ),
     ],
@@ -907,12 +975,16 @@ void _build() {
     text(
       'Haweenka: timahooda waxay ka gooyaan qiyaas faraha caarad; ma xiiraan.',
       "Women: cut about a fingertip's length from their hair; they do not shave.",
-      'النساء: يقصّرن من شعرهن قدر أنملة، ولا يحلقن.',
+      'النِّسَاءُ: يُقَصِّرْنَ مِنْ شَعْرِهِنَّ قَدْرَ أَنْمُلَةٍ، وَلَا يَحْلِقْنَ.',
     ),
     [
       m(
         1,
-        text('Qiyaas faraha caarad', "About a fingertip's length", 'قدر أنملة'),
+        text(
+          'Qiyaas faraha caarad',
+          "About a fingertip's length",
+          'قَدْرُ أَنْمُلَةٍ',
+        ),
       ),
     ],
     hairSteps,
@@ -926,7 +998,7 @@ void _build() {
     text(
       'Cumradu way dhammaatay marka timaha la gooyo.',
       'Umrah is complete once the hair is cut.',
-      'تتم العمرة بعد الحلق أو التقصير.',
+      'تَتِمُّ الْعُمْرَةُ بَعْدَ الْحَلْقِ أَوِ التَّقْصِيرِ.',
     ),
     [],
     ['umrah_hair'],
@@ -941,16 +1013,16 @@ void _build() {
     text(
       'Diyaargarowga Xajka: boorsada safarka iyo lixda maalmood ee Xajka (8–13 Dul-Xijja); 9ka (Carafo) waa dahab.',
       'Preparing for Hajj: travel bag and the six days of Hajj (8th–13th Dhul-Hijjah); the 9th (Arafah) is gold.',
-      'الاستعداد للحج: حقيبة السفر وأيام الحج الستة (من الثامن إلى الثالث عشر من ذي الحجة)، ويوم عرفة (التاسع) بالذهبي.',
+      'الِاسْتِعْدَادُ لِلْحَجِّ: حَقِيبَةُ السَّفَرِ وَأَيَّامُ الْحَجِّ السِّتَّةُ (مِنَ الثَّامِنِ إِلَى الثَّالِثَ عَشَرَ مِنْ ذِي الْحِجَّةِ)، وَيَوْمُ عَرَفَةَ (التَّاسِعُ) بِالذَّهَبِيِّ.',
     ),
     [
-      m(1, text('Boorsada safarka', 'Travel bag', 'حقيبة السفر')),
+      m(1, text('Boorsada safarka', 'Travel bag', 'حَقِيبَةُ السَّفَرِ')),
       m(
         2,
         text(
           'Maalmaha Xajka; Carafo waa dahab',
           'Days of Hajj; Arafah in gold',
-          'أيام الحج، وعرفة بالذهبي',
+          'أَيَّامُ الْحَجِّ، وَعَرَفَةُ بِالذَّهَبِيِّ',
         ),
       ),
     ],
@@ -965,16 +1037,23 @@ void _build() {
     text(
       'Tamattuc: ixraam Cumro, ka bixid ixraamka ilaa 8da, ixraam cusub oo Xaj; hadyi waa waajib.',
       "Tamattu': ihram for Umrah, out of ihram until the 8th, then a new ihram for Hajj; hady is required.",
-      'التمتع: إحرام بالعمرة، ثم التحلل إلى اليوم الثامن، ثم إحرام جديد بالحج، ويجب الهدي.',
+      'التَّمَتُّعُ: إِحْرَامٌ بِالْعُمْرَةِ، ثُمَّ التَّحَلُّلُ إِلَى الْيَوْمِ الثَّامِنِ، ثُمَّ إِحْرَامٌ جَدِيدٌ بِالْحَجِّ، وَيَجِبُ الْهَدْيُ.',
     ),
     [
-      m(1, text('Ixraamka Cumrada', 'Ihram for Umrah', 'الإحرام بالعمرة')),
+      m(
+        1,
+        text(
+          'Ixraamka Cumrada',
+          'Ihram for Umrah',
+          'الْإِحْرَامُ بِالْعُمْرَةِ',
+        ),
+      ),
       m(
         2,
         text(
           'Ixraam la’aan ilaa 8da',
           'Out of ihram until the 8th',
-          'حلال إلى اليوم الثامن',
+          'حَلَالٌ إِلَى الْيَوْمِ الثَّامِنِ',
         ),
       ),
       m(
@@ -982,10 +1061,10 @@ void _build() {
         text(
           'Ixraamka Xajka ilaa 10ka',
           'Ihram for Hajj until the 10th',
-          'الإحرام بالحج إلى العاشر',
+          'الْإِحْرَامُ بِالْحَجِّ إِلَى الْعَاشِرِ',
         ),
       ),
-      m(4, text('Hadyi', 'Hady', 'الهدي')),
+      m(4, text('Hadyi', 'Hady', 'الْهَدْيُ')),
     ],
     ['tamattu_ihram_umrah', 'tamattu_ihram_hajj'],
     ['tamattu_ihram_umrah', 'tamattu_ihram_hajj'],
@@ -998,7 +1077,7 @@ void _build() {
     text(
       'Qiraan: hal ixraam oo Cumro iyo Xaj isku jira ilaa 10ka; hadyi waa waajib.',
       'Qiran: one ihram for Umrah and Hajj together until the 10th; hady is required.',
-      'القِران: إحرام واحد بالعمرة والحج معًا إلى العاشر، ويجب الهدي.',
+      'الْقِرَانُ: إِحْرَامٌ وَاحِدٌ بِالْعُمْرَةِ وَالْحَجِّ مَعًا إِلَى الْعَاشِرِ، وَيَجِبُ الْهَدْيُ.',
     ),
     [
       m(
@@ -1006,11 +1085,11 @@ void _build() {
         text(
           'Hal ixraam (Cumro iyo Xaj)',
           'One ihram (Umrah and Hajj)',
-          'إحرام واحد (عمرة وحج)',
+          'إِحْرَامٌ وَاحِدٌ (عُمْرَةٌ وَحَجٌّ)',
         ),
       ),
-      m(3, text('Ilaa 10ka', 'Until the 10th', 'إلى العاشر')),
-      m(4, text('Hadyi', 'Hady', 'الهدي')),
+      m(3, text('Ilaa 10ka', 'Until the 10th', 'إِلَى الْعَاشِرِ')),
+      m(4, text('Hadyi', 'Hady', 'الْهَدْيُ')),
     ],
     ['qiran_ihram', 'qiran_remain_ihram'],
     ['qiran_ihram', 'qiran_remain_ihram'],
@@ -1023,7 +1102,7 @@ void _build() {
     text(
       'Ifraad: hal ixraam oo Xaj oo kaliya ilaa 10ka; hadyi waajib ma aha.',
       'Ifrad: one ihram for Hajj only until the 10th; hady is not required.',
-      'الإفراد: إحرام واحد بالحج وحده إلى العاشر، ولا يجب الهدي.',
+      'الْإِفْرَادُ: إِحْرَامٌ وَاحِدٌ بِالْحَجِّ وَحْدَهُ إِلَى الْعَاشِرِ، وَلَا يَجِبُ الْهَدْيُ.',
     ),
     [
       m(
@@ -1031,10 +1110,10 @@ void _build() {
         text(
           'Hal ixraam (Xaj oo kaliya)',
           'One ihram (Hajj only)',
-          'إحرام واحد (حج فقط)',
+          'إِحْرَامٌ وَاحِدٌ (حَجٌّ فَقَطْ)',
         ),
       ),
-      m(3, text('Ilaa 10ka', 'Until the 10th', 'إلى العاشر')),
+      m(3, text('Ilaa 10ka', 'Until the 10th', 'إِلَى الْعَاشِرِ')),
     ],
     ['ifrad_ihram', 'ifrad_remain_ihram'],
     ['ifrad_ihram', 'ifrad_remain_ihram'],
@@ -1047,11 +1126,14 @@ void _build() {
     text(
       'Tamattuc: Cumrada kadib waxaad Makka joogtaa adigoo dhar caadi ah xiran ilaa 8da.',
       "Tamattu': after Umrah you stay in Makkah in ordinary clothes until the 8th.",
-      'التمتع: بعد العمرة تقيم في مكة بلباسك المعتاد إلى اليوم الثامن.',
+      'التَّمَتُّعُ: بَعْدَ الْعُمْرَةِ تُقِيمُ فِي مَكَّةَ بِلِبَاسِكَ الْمُعْتَادِ إِلَى الْيَوْمِ الثَّامِنِ.',
     ),
     [
-      m(1, text('Hoyga Makka', 'Lodging in Makkah', 'السكن في مكة')),
-      m(2, text('Dhar caadi ah', 'Ordinary clothes', 'اللباس المعتاد')),
+      m(1, text('Hoyga Makka', 'Lodging in Makkah', 'السَّكَنُ فِي مَكَّةَ')),
+      m(
+        2,
+        text('Dhar caadi ah', 'Ordinary clothes', 'اللِّبَاسُ الْمُعْتَادُ'),
+      ),
     ],
     ['tamattu_makkah_stay'],
     ['tamattu_makkah_stay'],
@@ -1064,9 +1146,14 @@ void _build() {
     text(
       'Minaa (8da): teendhooyinka; shanta salaadood laga bilaabo Duhur ilaa Subax.',
       'Mina (8th): the tents; the five prayers from Dhuhr to Fajr.',
-      'منى (الثامن): الخيام، والصلوات الخمس من الظهر إلى الفجر.',
+      'مِنًى (الثَّامِنُ): الْخِيَامُ، وَالصَّلَوَاتُ الْخَمْسُ مِنَ الظُّهْرِ إِلَى الْفَجْرِ.',
     ),
-    [m(1, text('Shanta salaadood', 'The five prayers', 'الصلوات الخمس'))],
+    [
+      m(
+        1,
+        text('Shanta salaadood', 'The five prayers', 'الصَّلَوَاتُ الْخَمْسُ'),
+      ),
+    ],
     all('mina8'),
     all('mina8'),
     [],
@@ -1078,12 +1165,12 @@ void _build() {
     text(
       'Carafo (9ka): istaagga iyo ducada laga bilaabo duhurka kadib ilaa qorrax dhaca. Fuulidda Buurta Raxmada waajib ma aha.',
       'Arafah (9th): standing and supplicating from after midday until sunset. Climbing the Mount of Mercy is not required.',
-      'عرفة (التاسع): الوقوف والدعاء من بعد الزوال إلى غروب الشمس، ولا يلزم صعود جبل الرحمة.',
+      'عَرَفَةُ (التَّاسِعُ): الْوُقُوفُ وَالدُّعَاءُ مِنْ بَعْدِ الزَّوَالِ إِلَى غُرُوبِ الشَّمْسِ، وَلَا يَلْزَمُ صُعُودُ جَبَلِ الرَّحْمَةِ.',
     ),
     [
-      m(1, text('Buurta Raxmada', 'Mount of Mercy', 'جبل الرحمة')),
-      m(2, text('Duhurka kadib', 'After midday', 'بعد الزوال')),
-      m(3, text('Qorrax dhac', 'Sunset', 'غروب الشمس')),
+      m(1, text('Buurta Raxmada', 'Mount of Mercy', 'جَبَلُ الرَّحْمَةِ')),
+      m(2, text('Duhurka kadib', 'After midday', 'بَعْدَ الزَّوَالِ')),
+      m(3, text('Qorrax dhac', 'Sunset', 'غُرُوبُ الشَّمْسِ')),
     ],
     all('arafah'),
     all('arafah'),
@@ -1096,12 +1183,19 @@ void _build() {
     text(
       'Muzdalifa (habeenka 10ka): Maqrib iyo Cishaa, nasasho, quruuruxda halkan waa laga soo qaadan karaa.',
       'Muzdalifah (night of the 10th): Maghrib and Isha, rest; pebbles may be picked up here.',
-      'مزدلفة (ليلة العاشر): المغرب والعشاء، والمبيت، ويجوز التقاط الحصى منها.',
+      'مُزْدَلِفَةُ (لَيْلَةَ الْعَاشِرِ): الْمَغْرِبُ وَالْعِشَاءُ، وَالْمَبِيتُ، وَيَجُوزُ الْتِقَاطُ الْحَصَى مِنْهَا.',
     ),
     [
-      m(1, text('Maqrib iyo Cishaa', 'Maghrib and Isha', 'المغرب والعشاء')),
-      m(2, text('Nasasho', 'Rest', 'المبيت')),
-      m(3, text('Quruurux', 'Pebbles', 'الحصى')),
+      m(
+        1,
+        text(
+          'Maqrib iyo Cishaa',
+          'Maghrib and Isha',
+          'الْمَغْرِبُ وَالْعِشَاءُ',
+        ),
+      ),
+      m(2, text('Nasasho', 'Rest', 'الْمَبِيتُ')),
+      m(3, text('Quruurux', 'Pebbles', 'الْحَصَى')),
     ],
     all('muzdalifah'),
     all('muzdalifah'),
@@ -1114,11 +1208,18 @@ void _build() {
     text(
       'Quruuruxda: toddoba jamrad kasta mar kasta, yaryar sida xabbad digir ah, faraha la qabto.',
       'Pebbles: seven for each jamrah each time, small like a chickpea, held between the fingers.',
-      'الحصى: سبع لكل جمرة في كل مرة، صغيرة كحبة الحمّص، تُمسك بين الأصابع.',
+      'الْحَصَى: سَبْعٌ لِكُلِّ جَمْرَةٍ فِي كُلِّ مَرَّةٍ، صَغِيرَةٌ كَحَبَّةِ الْحِمَّصِ، تُمْسَكُ بَيْنَ الْأَصَابِعِ.',
     ),
     [
-      m(1, text('Toddoba quruurux', 'Seven pebbles', 'سبع حصيات')),
-      m(2, text('Cabbirka xabbad digir', 'Chickpea size', 'بحجم حبة الحمّص')),
+      m(1, text('Toddoba quruurux', 'Seven pebbles', 'سَبْعُ حَصَيَاتٍ')),
+      m(
+        2,
+        text(
+          'Cabbirka xabbad digir',
+          'Chickpea size',
+          'بِحَجْمِ حَبَّةِ الْحِمَّصِ',
+        ),
+      ),
     ],
     [...all('muzdalifah'), ...all('aqabah'), ...tashreeq],
     [],
@@ -1131,11 +1232,18 @@ void _build() {
     text(
       'Hadyi: xoolo la gowraco Maalinta Nafaha ama maalmaha Tashriiqa.',
       'Hady: an animal slaughtered on the Day of Sacrifice or the days of Tashreeq.',
-      'الهدي: ذبيحة تُذبح يوم النحر أو أيام التشريق.',
+      'الْهَدْيُ: ذَبِيحَةٌ تُذْبَحُ يَوْمَ النَّحْرِ أَوْ أَيَّامَ التَّشْرِيقِ.',
     ),
     [
-      m(1, text('Xoolaha hadyiga', 'The sacrificial animal', 'الذبيحة')),
-      m(2, text('10ka ilaa 13ka', '10th to 13th', 'من العاشر إلى الثالث عشر')),
+      m(1, text('Xoolaha hadyiga', 'The sacrificial animal', 'الذَّبِيحَةُ')),
+      m(
+        2,
+        text(
+          '10ka ilaa 13ka',
+          '10th to 13th',
+          'مِنَ الْعَاشِرِ إِلَى الثَّالِثَ عَشَرَ',
+        ),
+      ),
     ],
     ['tamattu_hady', 'qiran_hady', 'ifrad_sacrifice'],
     ['tamattu_hady', 'qiran_hady', 'ifrad_sacrifice'],
@@ -1148,9 +1256,9 @@ void _build() {
     text(
       'Dawaafka Macsalaamaynta: waa shaqada ugu dambeysa ka hor intaadan Makka ka bixin.',
       'Farewell tawaf: the last act before leaving Makkah.',
-      'طواف الوداع: آخر ما يفعله الحاج قبل مغادرة مكة.',
+      'طَوَافُ الْوَدَاعِ: آخِرُ مَا يَفْعَلُهُ الْحَاجُّ قَبْلَ مُغَادَرَةِ مَكَّةَ.',
     ),
-    [m(1, text('Ka bixidda Makka', 'Leaving Makkah', 'مغادرة مكة'))],
+    [m(1, text('Ka bixidda Makka', 'Leaving Makkah', 'مُغَادَرَةُ مَكَّةَ'))],
     all('farewell'),
     all('farewell'),
     [],
@@ -1165,15 +1273,15 @@ void _build() {
     text(
       'Ragga: labada maro ee ixraamka (sax) iyo dhar la tolay oo jirka qaabeeya (khalad).',
       'Men: the two ihram cloths (correct) and sewn, body-shaped clothes (incorrect).',
-      'الرجال: قطعتا الإحرام (صحيح)، والمخيط المفصَّل على البدن (خطأ).',
+      'الرِّجَالُ: قِطْعَتَا الْإِحْرَامِ (صَحِيحٌ)، وَالْمَخِيطُ الْمُفَصَّلُ عَلَى الْبَدَنِ (خَطَأٌ).',
     ),
     [
-      ok(text('Izaar iyo ridaa’', 'Izar and rida', 'إزار ورداء')),
+      ok(text('Izaar iyo ridaa’', 'Izar and rida', 'إِزَارٌ وَرِدَاءٌ')),
       bad(
         text(
           'Shaati iyo surwaal la tolay',
           'Sewn shirt and trousers',
-          'قميص وسراويل مخيطة',
+          'قَمِيصٌ وَسَرَاوِيلُ مَخِيطَةٌ',
         ),
       ),
     ],
@@ -1191,11 +1299,23 @@ void _build() {
     text(
       'Dawaaf ka soo horjeeda saacadda oo Kacbadu bidix tahay (sax) iyo dawaaf la socda saacadda (khalad).',
       'Tawaf counter-clockwise with the Kaaba on the left (correct) and clockwise (incorrect).',
-      'الطواف عكس عقارب الساعة والكعبة عن اليسار (صحيح)، ومع عقارب الساعة (خطأ).',
+      'الطَّوَافُ عَكْسَ عَقَارِبِ السَّاعَةِ وَالْكَعْبَةُ عَنِ الْيَسَارِ (صَحِيحٌ)، وَمَعَ عَقَارِبِ السَّاعَةِ (خَطَأٌ).',
     ),
     [
-      ok(text('Kacbada bidixda', 'Kaaba on the left', 'الكعبة عن اليسار')),
-      bad(text('Kacbada midigta', 'Kaaba on the right', 'الكعبة عن اليمين')),
+      ok(
+        text(
+          'Kacbada bidixda',
+          'Kaaba on the left',
+          'الْكَعْبَةُ عَنِ الْيَسَارِ',
+        ),
+      ),
+      bad(
+        text(
+          'Kacbada midigta',
+          'Kaaba on the right',
+          'الْكَعْبَةُ عَنِ الْيَمِينِ',
+        ),
+      ),
     ],
     tawafAll,
     [],
@@ -1208,11 +1328,17 @@ void _build() {
     text(
       'Ka wareegid Xijir Ismaaciil dibeddiisa (sax) iyo marid u dhexeysa Xijirka iyo Kacbada (khalad).',
       'Going round outside Hijr Ismail (correct) and passing between the Hijr and the Kaaba (incorrect).',
-      'الطواف من وراء حِجر إسماعيل (صحيح)، والمرور بين الحِجر والكعبة (خطأ).',
+      'الطَّوَافُ مِنْ وَرَاءِ حِجْرِ إِسْمَاعِيلَ (صَحِيحٌ)، وَالْمُرُورُ بَيْنَ الْحِجْرِ وَالْكَعْبَةِ (خَطَأٌ).',
     ),
     [
-      ok(text('Xijirka dibeddiisa', 'Outside the Hijr', 'من وراء الحِجر')),
-      bad(text('Gudaha Xijirka', 'Inside the Hijr', 'من داخل الحِجر')),
+      ok(
+        text(
+          'Xijirka dibeddiisa',
+          'Outside the Hijr',
+          'مِنْ وَرَاءِ الْحِجْرِ',
+        ),
+      ),
+      bad(text('Gudaha Xijirka', 'Inside the Hijr', 'مِنْ دَاخِلِ الْحِجْرِ')),
     ],
     tawafAll,
     [],
@@ -1225,17 +1351,23 @@ void _build() {
     text(
       'Wareeg kasta wuxuu ka bilaabmaa kuna dhammaadaa xariiqda Dhagaxa Madow (sax); meel kale ka bilaabid (khalad).',
       'Each round starts and ends at the Black Stone line (correct); starting elsewhere (incorrect).',
-      'يبدأ كل شوط وينتهي عند خط الحجر الأسود (صحيح)، والبدء من غيره (خطأ).',
+      'يَبْدَأُ كُلُّ شَوْطٍ وَيَنْتَهِي عِنْدَ خَطِّ الْحَجَرِ الْأَسْوَدِ (صَحِيحٌ)، وَالْبَدْءُ مِنْ غَيْرِهِ (خَطَأٌ).',
     ),
     [
       ok(
         text(
           'Ka bilow Dhagaxa Madow',
           'Start at the Black Stone',
-          'البدء من الحجر الأسود',
+          'الْبَدْءُ مِنَ الْحَجَرِ الْأَسْوَدِ',
         ),
       ),
-      bad(text('Ka bilaabid meel kale', 'Starting elsewhere', 'البدء من غيره')),
+      bad(
+        text(
+          'Ka bilaabid meel kale',
+          'Starting elsewhere',
+          'الْبَدْءُ مِنْ غَيْرِهِ',
+        ),
+      ),
     ],
     tawafAll,
     [],
@@ -1249,18 +1381,22 @@ void _build() {
     text(
       'Safa ilaa Marwa waa hal socod, ka soo noqoshaduna waa mid kale (sax); tegid iyo soo noqosho in hal la tiriyo (khalad).',
       'Safa to Marwah is one passage and the return is another (correct); counting the round trip as one (incorrect).',
-      'من الصفا إلى المروة شوط والرجوع شوط آخر (صحيح)، وعدّ الذهاب والإياب شوطًا واحدًا (خطأ).',
+      'مِنَ الصَّفَا إِلَى الْمَرْوَةِ شَوْطٌ وَالرُّجُوعُ شَوْطٌ آخَرُ (صَحِيحٌ)، وَعَدُّ الذَّهَابِ وَالْإِيَابِ شَوْطًا وَاحِدًا (خَطَأٌ).',
     ),
     [
       ok(
         text(
           'Hal jiho = hal socod',
           'One way = one passage',
-          'الاتجاه الواحد = شوط',
+          'الِاتِّجَاهُ الْوَاحِدُ = شَوْطٌ',
         ),
       ),
       bad(
-        text('Tag iyo soo noqo = hal', 'Round trip = one', 'ذهاب وإياب = شوط'),
+        text(
+          'Tag iyo soo noqo = hal',
+          'Round trip = one',
+          'ذَهَابٌ وَإِيَابٌ = شَوْطٌ',
+        ),
       ),
     ],
     saiSteps,
@@ -1282,10 +1418,10 @@ void _build() {
         text(
           'Toddoba tuur oo kala gooni ah',
           'Seven separate throws',
-          'سبع رميات متفرقة',
+          'سَبْعُ رَمَيَاتٍ مُتَفَرِّقَةٍ',
         ),
       ),
-      bad(text('Mar keliya oo dhammaan', 'All at once', 'دفعة واحدة')),
+      bad(text('Mar keliya oo dhammaan', 'All at once', 'دَفْعَةٌ وَاحِدَةٌ')),
     ],
     [...all('aqabah'), ...tashreeq],
     [],
@@ -1301,8 +1437,8 @@ void _build() {
       'تقصّر المرأة شعرها (صحيح)، ولا تحلق المرأة رأسها (خطأ).',
     ),
     [
-      ok(text('Gaabin', 'Shorten', 'التقصير')),
-      bad(text('Xiirid', 'Shaving', 'الحلق')),
+      ok(text('Gaabin', 'Shorten', 'التَّقْصِيرُ')),
+      bad(text('Xiirid', 'Shaving', 'الْحَلْقُ')),
     ],
     hairSteps,
     [],

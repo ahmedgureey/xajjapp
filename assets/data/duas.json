@@ -8,7 +8,7 @@
       "title": {
         "so": "Ducooyinka safarka",
         "en": "Travel",
-        "ar": "أدعية السفر"
+        "ar": "أَدْعِيَةُ السَّفَرِ"
       }
     },
     {
@@ -16,12 +16,12 @@
       "title": {
         "so": "Miiqaatka iyo ixraamka",
         "en": "Miqat and ihram",
-        "ar": "الميقات والإحرام"
+        "ar": "الْمِيقَاتُ وَالْإِحْرَامُ"
       },
       "note": {
         "so": "Ixraamku duco gaar ah ma leh, talbiyada mooyee.",
         "en": "Ihram has no special supplication besides the talbiyah.",
-        "ar": "ليس للإحرام دعاء خاص غير التلبية."
+        "ar": "لَيْسَ لِلْإِحْرَامِ دُعَاءٌ خَاصٌّ غَيْرُ التَّلْبِيَةِ."
       }
     },
     {
@@ -29,7 +29,7 @@
       "title": {
         "so": "Talbiyada",
         "en": "Talbiyah",
-        "ar": "التلبية"
+        "ar": "التَّلْبِيَةُ"
       }
     },
     {
@@ -37,7 +37,7 @@
       "title": {
         "so": "Gelitaanka masjidka",
         "en": "Entering the mosque",
-        "ar": "دخول المسجد"
+        "ar": "دُخُولُ الْمَسْجِدِ"
       }
     },
     {
@@ -45,12 +45,12 @@
       "title": {
         "so": "Dawaafka",
         "en": "Tawaf",
-        "ar": "الطواف"
+        "ar": "الطَّوَافُ"
       },
       "note": {
         "so": "Wareeg kasta duco gaar ah looma qorin. Dikri iyo duco kasta oo aad doorato waa bannaan.",
         "en": "No supplication is fixed for each round. Any remembrance or supplication you choose is allowed.",
-        "ar": "لا دعاء مخصوص لكل شوط، ويجوز كل ذكر ودعاء."
+        "ar": "لَا دُعَاءَ مَخْصُوصَ لِكُلِّ شَوْطٍ، وَيَجُوزُ كُلُّ ذِكْرٍ وَدُعَاءٍ."
       }
     },
     {
@@ -58,12 +58,12 @@
       "title": {
         "so": "Safa iyo Marwa",
         "en": "Safa and Marwah",
-        "ar": "الصفا والمروة"
+        "ar": "الصَّفَا وَالْمَرْوَةُ"
       },
       "note": {
         "so": "Socod kasta duco gaar ah looma qorin.",
         "en": "No supplication is fixed for each passage.",
-        "ar": "لا دعاء مخصوص لكل شوط."
+        "ar": "لَا دُعَاءَ مَخْصُوصَ لِكُلِّ شَوْطٍ."
       }
     },
     {
@@ -71,7 +71,7 @@
       "title": {
         "so": "Carafo",
         "en": "Arafah",
-        "ar": "عرفة"
+        "ar": "عَرَفَةُ"
       }
     },
     {
@@ -79,7 +79,7 @@
       "title": {
         "so": "Muzdalifa",
         "en": "Muzdalifah",
-        "ar": "مزدلفة"
+        "ar": "مُزْدَلِفَةُ"
       }
     },
     {
@@ -87,7 +87,7 @@
       "title": {
         "so": "Minaa iyo Jamaraadka",
         "en": "Mina and the Jamarat",
-        "ar": "منى والجمرات"
+        "ar": "مِنًى وَالْجَمَرَاتُ"
       }
     },
     {
@@ -95,12 +95,12 @@
       "title": {
         "so": "Ducooyin guud oo sax ah",
         "en": "General authentic supplications",
-        "ar": "أدعية عامة صحيحة"
+        "ar": "أَدْعِيَةٌ عَامَّةٌ صَحِيحَةٌ"
       },
       "note": {
         "so": "Ducooyinkan cibaado gaar ah kuma xirna; waqti kasta waa la dhihi karaa.",
         "en": "These are not tied to a particular rite; they may be said at any time.",
-        "ar": "لا تختص بنسك معين، وتقال في كل وقت."
+        "ar": "لَا تَخْتَصُّ بِنُسُكٍ مُعَيَّنٍ، وَتُقَالُ فِي كُلِّ وَقْتٍ."
       }
     },
     {
@@ -108,7 +108,7 @@
       "title": {
         "so": "Adkaarta subaxa iyo fiidka",
         "en": "Morning and evening adhkar",
-        "ar": "أذكار الصباح والمساء"
+        "ar": "أَذْكَارُ الصَّبَاحِ وَالْمَسَاءِ"
       }
     },
     {
@@ -116,7 +116,7 @@
       "title": {
         "so": "Ka soo noqoshada safarka",
         "en": "Returning from travel",
-        "ar": "الرجوع من السفر"
+        "ar": "الرُّجُوعُ مِنَ السَّفَرِ"
       }
     }
   ],
@@ -128,7 +128,7 @@
       "title": {
         "so": "Talbiyada",
         "en": "The Talbiyah",
-        "ar": "التلبية"
+        "ar": "التَّلْبِيَةُ"
       },
       "arabic": {
         "text": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ",
@@ -180,7 +180,7 @@
       "context": {
         "so": "Ixraamka kadib, si joogto ah ayaa loo celceliyaa; goorta ay dhammaato eeg tallaabada talbiyada. Raggu codkooda kor bay u qaadaan, dumarkuna hoos.",
         "en": "After entering ihram, repeated often; see the talbiyah step for when it ends. Men raise their voices; women keep theirs low.",
-        "ar": "تُقال بعد الإحرام ويُكثَر منها، وانظر خطوة التلبية لمعرفة وقت قطعها. يرفع الرجال أصواتهم بها، وتخفض النساء أصواتهن."
+        "ar": "تُقَالُ بَعْدَ الْإِحْرَامِ وَيُكْثَرُ مِنْهَا، وَانْظُرْ خُطْوَةَ التَّلْبِيَةِ لِمَعْرِفَةِ وَقْتِ قَطْعِهَا. يَرْفَعُ الرِّجَالُ أَصْوَاتَهُمْ بِهَا، وَتَخْفِضُ النِّسَاءُ أَصْوَاتَهُنَّ."
       },
       "evidenceIds": [
         "h:bukhari:1549",
@@ -198,7 +198,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -224,6 +224,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -235,7 +241,7 @@
       "title": {
         "so": "Inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow",
         "en": "Between the Yemeni Corner and the Black Stone",
-        "ar": "بين الركن اليماني والحجر الأسود"
+        "ar": "بَيْنَ الرُّكْنِ الْيَمَانِيِّ وَالْحَجَرِ الْأَسْوَدِ"
       },
       "arabic": {
         "text": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ",
@@ -281,7 +287,7 @@
       "context": {
         "so": "Inta u dhexeysa Rukunka Yamaaniga iyo Dhagaxa Madow (Abuu Daawuud 1892). Wareeg kasta duco gaar ah looma qorin; inta kale dikri iyo duco kasta.",
         "en": "Between the Yemeni Corner and the Black Stone (Abu Dawud 1892). No supplication is fixed for each round; otherwise any remembrance or supplication.",
-        "ar": "بين الركن اليماني والحجر الأسود (أبو داود ١٨٩٢)، ولا دعاء مخصوص لكل شوط، وفيما عدا ذلك يذكر ويدعو بما شاء."
+        "ar": "بَيْنَ الرُّكْنِ الْيَمَانِيِّ وَالْحَجَرِ الْأَسْوَدِ (أَبُو دَاوُدَ ١٨٩٢)، وَلَا دُعَاءَ مَخْصُوصَ لِكُلِّ شَوْطٍ، وَفِيمَا عَدَا ذَلِكَ يَذْكُرُ وَيَدْعُو بِمَا شَاءَ."
       },
       "evidenceIds": [
         "q:2:201",
@@ -301,7 +307,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -321,6 +327,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -332,7 +344,7 @@
       "title": {
         "so": "Markaad u socoto Maqaamka Ibraahim",
         "en": "Going to the Station of Ibrahim",
-        "ar": "عند التوجه إلى مقام إبراهيم"
+        "ar": "عِنْدَ التَّوَجُّهِ إِلَى مَقَامِ إِبْرَاهِيمَ"
       },
       "arabic": {
         "text": "وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى",
@@ -378,7 +390,7 @@
       "context": {
         "so": "Nabigu ﷺ markuu dawaafka dhammeeyay, wuxuu u socday Maqaamka isagoo akhrinaya aayaddan (Muslim 1218 — tixraac).",
         "en": "After tawaf the Prophet ﷺ went to the Station reciting this verse (Muslim 1218 — reference).",
-        "ar": "بعد الطواف تقدّم النبي ﷺ إلى المقام وقرأ هذه الآية (مسلم ١٢١٨ — مرجع)."
+        "ar": "بَعْدَ الطَّوَافِ تَقَدَّمَ النَّبِيُّ ﷺ إِلَى الْمَقَامِ وَقَرَأَ هَذِهِ الْآيَةَ (مُسْلِمٌ ١٢١٨ — مَرْجِعٌ)."
       },
       "evidenceIds": [
         "q:2:125",
@@ -395,7 +407,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -415,6 +427,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -426,7 +444,7 @@
       "title": {
         "so": "Markaad Safa u dhowaato",
         "en": "Approaching Safa",
-        "ar": "عند الدنو من الصفا"
+        "ar": "عِنْدَ الدُّنُوِّ مِنَ الصَّفَا"
       },
       "arabic": {
         "text": "إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ",
@@ -472,7 +490,7 @@
       "context": {
         "so": "Marka Safa loo dhowaado bilowga sacyiga (Abuu Daawuud 1905).",
         "en": "When approaching Safa at the start of sa’i (Abu Dawud 1905).",
-        "ar": "عند الدنو من الصفا أول السعي (أبو داود ١٩٠٥)."
+        "ar": "عِنْدَ الدُّنُوِّ مِنَ الصَّفَا أَوَّلَ السَّعْيِ (أَبُو دَاوُدَ ١٩٠٥)."
       },
       "evidenceIds": [
         "q:2:158",
@@ -490,7 +508,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -510,6 +528,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -521,7 +545,7 @@
       "title": {
         "so": "Ducada ugu fiican maalinta Carafo",
         "en": "The best supplication on the Day of Arafah",
-        "ar": "خير الدعاء دعاء يوم عرفة"
+        "ar": "خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ"
       },
       "arabic": {
         "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
@@ -579,7 +603,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 5,
+        "revision": 6,
         "approvals": [],
         "history": [
           {
@@ -611,6 +635,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 6,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -622,7 +652,7 @@
       "title": {
         "so": "Ducada gelitaanka masjidka",
         "en": "Entering the mosque",
-        "ar": "دعاء دخول المسجد"
+        "ar": "دُعَاءُ دُخُولِ الْمَسْجِدِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
@@ -668,7 +698,7 @@
       "context": {
         "so": "Marka masjid kasta la galo, oo ay ku jirto al-Masjid al-Xaraam, kadib salaanta Nabiga ﷺ (Abuu Daawuud 465).",
         "en": "On entering any mosque, including al-Masjid al-Haram, after greeting the Prophet ﷺ (Abu Dawud 465).",
-        "ar": "عند دخول أي مسجد ومنه المسجد الحرام بعد السلام على النبي ﷺ (أبو داود ٤٦٥)."
+        "ar": "عِنْدَ دُخُولِ أَيِّ مَسْجِدٍ وَمِنْهُ الْمَسْجِدُ الْحَرَامُ بَعْدَ السَّلَامِ عَلَى النَّبِيِّ ﷺ (أَبُو دَاوُدَ ٤٦٥)."
       },
       "evidenceIds": [
         "h:abu_dawud:465"
@@ -678,7 +708,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -692,6 +722,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Phase 11: category mosque, kind, recitation context and related steps added. Still draft; not reviewed."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -703,7 +739,7 @@
       "title": {
         "so": "Ducada safarka",
         "en": "The supplication of travel",
-        "ar": "دعاء السفر"
+        "ar": "دُعَاءُ السَّفَرِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا اللَّهُمَّ اطْوِ لَنَا الْبُعْدَ اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ وَالْمَالِ",
@@ -750,7 +786,7 @@
       "context": {
         "so": "Marka safar loo ambabaxo: Nabigu ﷺ saddex jeer ayuu takbiiri jiray, wuxuuna akhriyi jiray Az-Zukhruf 43:13–14, kadibna ducadan (Abuu Daawuud 2599).",
         "en": "When setting out on a journey: the Prophet ﷺ said takbir three times, recited Az-Zukhruf 43:13–14, then this supplication (Abu Dawud 2599).",
-        "ar": "عند الخروج إلى السفر: كبّر النبي ﷺ ثلاثًا، وقرأ الآيتين ١٣–١٤ من سورة الزخرف، ثم دعا بهذا (أبو داود ٢٥٩٩)."
+        "ar": "عِنْدَ الْخُرُوجِ إِلَى السَّفَرِ: كَبَّرَ النَّبِيُّ ﷺ ثَلَاثًا، وَقَرَأَ الْآيَتَيْنِ ١٣–١٤ مِنْ سُورَةِ الزُّخْرُفِ، ثُمَّ دَعَا بِهَذَا (أَبُو دَاوُدَ ٢٥٩٩)."
       },
       "evidenceIds": [
         "h:abu_dawud:2599",
@@ -765,7 +801,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -785,6 +821,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -796,7 +838,7 @@
       "title": {
         "so": "Sagootinta musaafirka",
         "en": "Bidding farewell to a traveller",
-        "ar": "توديع المسافر"
+        "ar": "تَوْدِيعُ الْمُسَافِرِ"
       },
       "arabic": {
         "text": "أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ",
@@ -843,7 +885,7 @@
       "context": {
         "so": "Waxaa loo yiraahdaa qofka safar u ambabaxaya (Abuu Daawuud 2600).",
         "en": "Said to someone setting out on a journey (Abu Dawud 2600).",
-        "ar": "يقال لمن يريد السفر (أبو داود ٢٦٠٠)."
+        "ar": "يُقَالُ لِمَنْ يُرِيدُ السَّفَرَ (أَبُو دَاوُدَ ٢٦٠٠)."
       },
       "evidenceIds": [
         "h:abu_dawud:2600"
@@ -851,7 +893,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -859,6 +901,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -870,7 +918,7 @@
       "title": {
         "so": "Shardiga ixraamka",
         "en": "The condition in ihram",
-        "ar": "الاشتراط في الإحرام"
+        "ar": "الِاشْتِرَاطُ فِي الْإِحْرَامِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ مَحِلِّي حَيْثُ حَبَسْتَنِي",
@@ -917,7 +965,7 @@
       "context": {
         "so": "Qofka ka cabsi qaba inuu dhammaystiri waayo (cudur iwm.) ayaa dhaha marka uu ixraamayo. Shaaficiyada iyo Xanbaliyada saameyn bay u yeelaan; Xanafiyada iyo Maalikiyada uma yeelaan. Ixraamka laftiisu duco gaar ah ma leh, talbiyada mooyee.",
         "en": "Said on entering ihram by one who fears being unable to complete (illness, etc.). Shafi’is and Hanbalis give it effect; Hanafis and Malikis do not. Ihram itself has no special supplication besides the talbiyah.",
-        "ar": "يقوله عند الإحرام من خاف ألّا يُتمّ نسكه لمرض ونحوه، وله أثر عند الشافعية والحنابلة دون الحنفية والمالكية. وليس للإحرام دعاء خاص غير التلبية."
+        "ar": "يَقُولُهُ عِنْدَ الْإِحْرَامِ مَنْ خَافَ أَلَّا يُتِمَّ نُسُكَهُ لِمَرَضٍ وَنَحْوِهِ، وَلَهُ أَثَرٌ عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ دُونَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ. وَلَيْسَ لِلْإِحْرَامِ دُعَاءٌ خَاصٌّ غَيْرُ التَّلْبِيَةِ."
       },
       "evidenceIds": [
         "h:bukhari:5089"
@@ -930,7 +978,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -950,6 +998,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -961,7 +1015,7 @@
       "title": {
         "so": "Ducada ka bixitaanka masjidka",
         "en": "Leaving the mosque",
-        "ar": "دعاء الخروج من المسجد"
+        "ar": "دُعَاءُ الْخُرُوجِ مِنَ الْمَسْجِدِ"
       },
       "arabic": {
         "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
@@ -1008,7 +1062,7 @@
       "context": {
         "so": "Marka masjid kasta laga baxo (Abuu Daawuud 465).",
         "en": "On leaving any mosque (Abu Dawud 465).",
-        "ar": "عند الخروج من أي مسجد (أبو داود ٤٦٥)."
+        "ar": "عِنْدَ الْخُرُوجِ مِنْ أَيِّ مَسْجِدٍ (أَبُو دَاوُدَ ٤٦٥)."
       },
       "evidenceIds": [
         "h:abu_dawud:465"
@@ -1016,7 +1070,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1024,6 +1078,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1035,7 +1095,7 @@
       "title": {
         "so": "Magan-galka marka masjidka la galo",
         "en": "Seeking refuge on entering the mosque",
-        "ar": "الاستعاذة عند دخول المسجد"
+        "ar": "الِاسْتِعَاذَةُ عِنْدَ دُخُولِ الْمَسْجِدِ"
       },
       "arabic": {
         "text": "أَعُوذُ بِاللَّهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
@@ -1088,7 +1148,7 @@
       "context": {
         "so": "Marka masjid kasta la galo, oo ay ku jirto al-Masjid al-Xaraam (Abuu Daawuud 466).",
         "en": "On entering any mosque, including al-Masjid al-Haram (Abu Dawud 466).",
-        "ar": "عند دخول أي مسجد ومنه المسجد الحرام (أبو داود ٤٦٦)."
+        "ar": "عِنْدَ دُخُولِ أَيِّ مَسْجِدٍ وَمِنْهُ الْمَسْجِدُ الْحَرَامُ (أَبُو دَاوُدَ ٤٦٦)."
       },
       "evidenceIds": [
         "h:abu_dawud:466"
@@ -1098,7 +1158,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1106,6 +1166,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1117,7 +1183,7 @@
       "title": {
         "so": "Dikriga Safa iyo Marwa",
         "en": "Remembrance on Safa and Marwah",
-        "ar": "الذكر على الصفا والمروة"
+        "ar": "الذِّكْرُ عَلَى الصَّفَا وَالْمَرْوَةِ"
       },
       "arabic": {
         "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ",
@@ -1164,7 +1230,7 @@
       "context": {
         "so": "Safa dushiisa, isagoo Kacbada u jeeda: takbiir, kadibna dikrigan, kadibna duco; saddex jeer. Marwana sidoo kale (Abuu Daawuud 1905).",
         "en": "On Safa, facing the House: takbir, then this remembrance, then supplication, three times; likewise on Marwah (Abu Dawud 1905).",
-        "ar": "على الصفا مستقبل البيت: يكبّر ثم يقول هذا ثم يدعو، ثلاث مرات، ويفعل على المروة مثل ذلك (أبو داود ١٩٠٥)."
+        "ar": "عَلَى الصَّفَا مُسْتَقْبِلَ الْبَيْتِ: يُكَبِّرُ ثُمَّ يَقُولُ هَذَا ثُمَّ يَدْعُو، ثَلَاثَ مَرَّاتٍ، وَيَفْعَلُ عَلَى الْمَرْوَةِ مِثْلَ ذَلِكَ (أَبُو دَاوُدَ ١٩٠٥)."
       },
       "evidenceIds": [
         "h:abu_dawud:1905"
@@ -1180,7 +1246,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1188,6 +1254,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1199,7 +1271,7 @@
       "title": {
         "so": "Xusidda Alle ee al-Mashcar al-Xaraam",
         "en": "Remembrance at al-Mash’ar al-Haram",
-        "ar": "الذكر عند المشعر الحرام"
+        "ar": "الذِّكْرُ عِنْدَ الْمَشْعَرِ الْحَرَامِ"
       },
       "arabic": {
         "text": "فَٱذْكُرُوا۟ ٱللَّهَ عِندَ ٱلْمَشْعَرِ ٱلْحَرَامِ",
@@ -1259,7 +1331,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1273,6 +1345,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1284,7 +1362,7 @@
       "title": {
         "so": "Xusidda Alle maalmaha Tashriiqa iyo tuurista",
         "en": "Remembrance in the days of Tashreeq and at the Jamarat",
-        "ar": "الذكر في أيام التشريق وعند الجمرات"
+        "ar": "الذِّكْرُ فِي أَيَّامِ التَّشْرِيقِ وَعِنْدَ الْجَمَرَاتِ"
       },
       "arabic": {
         "text": "وَٱذْكُرُوا۟ ٱللَّهَ فِىٓ أَيَّامٍۢ مَّعْدُودَٰتٍۢ",
@@ -1331,7 +1409,7 @@
       "context": {
         "so": "Quruurux kasta takbiir (al-Bukhaari 1750). Jamrada koowaad iyo tan dhexe kadib, qiblada u jeeso oo duco dheer samee (al-Bukhaari 1751); ducadaas erey go’an lama soo werin.",
         "en": "Takbir with every pebble (al-Bukhari 1750). After the first and middle jamrah, face the qiblah and supplicate at length (al-Bukhari 1751); no fixed wording is reported for that supplication.",
-        "ar": "يكبّر مع كل حصاة (البخاري ١٧٥٠)، ويقف بعد الجمرة الأولى والوسطى مستقبل القبلة يدعو طويلًا (البخاري ١٧٥١)، ولم يرد لذلك الدعاء لفظ محدد."
+        "ar": "يُكَبِّرُ مَعَ كُلِّ حَصَاةٍ (الْبُخَارِيُّ ١٧٥٠)، وَيَقِفُ بَعْدَ الْجَمْرَةِ الْأُولَى وَالْوُسْطَى مُسْتَقْبِلَ الْقِبْلَةِ يَدْعُو طَوِيلًا (الْبُخَارِيُّ ١٧٥١)، وَلَمْ يَرِدْ لِذَلِكَ الدُّعَاءِ لَفْظٌ مُحَدَّدٌ."
       },
       "evidenceIds": [
         "q:2:203",
@@ -1354,7 +1432,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1368,6 +1446,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1379,7 +1463,7 @@
       "title": {
         "so": "Rabbanaa taqabbal minnaa",
         "en": "Our Lord, accept from us",
-        "ar": "ربنا تقبل منا"
+        "ar": "رَبَّنَا تَقَبَّلْ مِنَّا"
       },
       "arabic": {
         "text": "رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
@@ -1426,7 +1510,7 @@
       "context": {
         "so": "Ducadii Ibraahim iyo Ismaaciil markay dhisayeen aasaaska Kacbada. Waqti kasta waa la dhihi karaa; cibaado gaar ah kuma xirna.",
         "en": "The supplication of Ibrahim and Ismail as they raised the foundations of the House. It may be said at any time and is not tied to a rite.",
-        "ar": "دعاء إبراهيم وإسماعيل عند رفع القواعد من البيت، ويقال في كل وقت ولا يختص بنسك."
+        "ar": "دُعَاءُ إِبْرَاهِيمَ وَإِسْمَاعِيلَ عِنْدَ رَفْعِ الْقَوَاعِدِ مِنَ الْبَيْتِ، وَيُقَالُ فِي كُلِّ وَقْتٍ وَلَا يَخْتَصُّ بِنُسُكٍ."
       },
       "evidenceIds": [
         "q:2:127"
@@ -1434,7 +1518,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -1448,6 +1532,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1459,7 +1549,7 @@
       "title": {
         "so": "Rabbanaa laa tu’aakhidnaa",
         "en": "Our Lord, do not take us to task",
-        "ar": "ربنا لا تؤاخذنا"
+        "ar": "رَبَّنَا لَا تُؤَاخِذْنَا"
       },
       "arabic": {
         "text": "رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
@@ -1512,7 +1602,7 @@
       "context": {
         "so": "Dhammaadka Suuradda al-Baqarah; waqti kasta.",
         "en": "The end of Surat al-Baqarah; at any time.",
-        "ar": "خواتيم سورة البقرة، في كل وقت."
+        "ar": "خَوَاتِيمُ سُورَةِ الْبَقَرَةِ، فِي كُلِّ وَقْتٍ."
       },
       "evidenceIds": [
         "q:2:286"
@@ -1520,7 +1610,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1528,6 +1618,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1539,7 +1635,7 @@
       "title": {
         "so": "Rabbanaa laa tuzigh quluubanaa",
         "en": "Our Lord, do not let our hearts deviate",
-        "ar": "ربنا لا تزغ قلوبنا"
+        "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا"
       },
       "arabic": {
         "text": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
@@ -1592,7 +1688,7 @@
       "context": {
         "so": "Waqti kasta.",
         "en": "At any time.",
-        "ar": "في كل وقت."
+        "ar": "فِي كُلِّ وَقْتٍ."
       },
       "evidenceIds": [
         "q:3:8"
@@ -1600,7 +1696,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1608,6 +1704,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1619,7 +1721,7 @@
       "title": {
         "so": "Rabbanaa zalamnaa anfusanaa",
         "en": "Our Lord, we have wronged ourselves",
-        "ar": "ربنا ظلمنا أنفسنا"
+        "ar": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا"
       },
       "arabic": {
         "text": "رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ",
@@ -1666,7 +1768,7 @@
       "context": {
         "so": "Ducadii Aadam iyo Xaawa; waqti kasta.",
         "en": "The supplication of Adam and Hawwa; at any time.",
-        "ar": "دعاء آدم وحواء، في كل وقت."
+        "ar": "دُعَاءُ آدَمَ وَحَوَّاءَ، فِي كُلِّ وَقْتٍ."
       },
       "evidenceIds": [
         "q:7:23"
@@ -1674,7 +1776,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1682,6 +1784,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1693,7 +1801,7 @@
       "title": {
         "so": "Allow, i caawi inaan ku xuso",
         "en": "O Allah, help me to remember You",
-        "ar": "اللهم أعني على ذكرك"
+        "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ"
       },
       "arabic": {
         "text": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
@@ -1746,7 +1854,7 @@
       "context": {
         "so": "Nabigu ﷺ wuxuu Mucaad kula dardaarmay inuu dhaho salaad kasta kadib (Abuu Daawuud 1522).",
         "en": "The Prophet ﷺ advised Mu’adh to say it after every prayer (Abu Dawud 1522).",
-        "ar": "أوصى النبي ﷺ معاذًا أن يقوله دبر كل صلاة (أبو داود ١٥٢٢)."
+        "ar": "أَوْصَى النَّبِيُّ ﷺ مُعَاذًا أَنْ يَقُولَهُ دُبُرَ كُلِّ صَلَاةٍ (أَبُو دَاوُدَ ١٥٢٢)."
       },
       "evidenceIds": [
         "h:abu_dawud:1522"
@@ -1754,7 +1862,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1762,6 +1870,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1773,7 +1887,7 @@
       "title": {
         "so": "Allow, adigu waxaad tahay Cafiye",
         "en": "O Allah, You are Pardoning",
-        "ar": "اللهم إنك عفو"
+        "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ"
       },
       "arabic": {
         "text": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
@@ -1820,7 +1934,7 @@
       "context": {
         "so": "Waxaa Caa’isha loo baray Laylatul-Qadr (at-Tirmidi 3513); waqti kasta waa la dhihi karaa. Darajada xadiiska waa la isku khilaafay (eeg caddeynta).",
         "en": "Taught to Aishah for Laylat al-Qadr (al-Tirmidhi 3513); it may be said at any time. Its grading is disputed (see the evidence).",
-        "ar": "علّمه النبي ﷺ عائشة لليلة القدر (الترمذي ٣٥١٣)، ويقال في كل وقت، وفي درجته خلاف (انظر الدليل)."
+        "ar": "عَلَّمَهُ النَّبِيُّ ﷺ عَائِشَةَ لِلَيْلَةِ الْقَدْرِ (التِّرْمِذِيُّ ٣٥١٣)، وَيُقَالُ فِي كُلِّ وَقْتٍ، وَفِي دَرَجَتِهِ خِلَافٌ (انْظُرِ الدَّلِيلَ)."
       },
       "evidenceIds": [
         "h:tirmidhi:3513"
@@ -1828,7 +1942,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1836,6 +1950,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }
@@ -1847,7 +1967,7 @@
       "title": {
         "so": "Dikriga ka soo noqoshada Xajka ama Cumrada",
         "en": "Remembrance on returning from Hajj or Umrah",
-        "ar": "ذكر الرجوع من الحج أو العمرة"
+        "ar": "ذِكْرُ الرُّجُوعِ مِنَ الْحَجِّ أَوِ الْعُمْرَةِ"
       },
       "arabic": {
         "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، آيِبُونَ تَائِبُونَ عَابِدُونَ سَاجِدُونَ لِرَبِّنَا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ",
@@ -1894,7 +2014,7 @@
       "context": {
         "so": "Marka laga soo noqdo Xaj ama Cumro: meel kasta oo sare saddex takbiir, kadibna dikrigan (al-Bukhaari 1797).",
         "en": "When returning from Hajj or Umrah: on every rise in the land, takbir three times, then this remembrance (al-Bukhari 1797).",
-        "ar": "عند الرجوع من الحج أو العمرة: يكبّر على كل شرف ثلاثًا ثم يقول هذا (البخاري ١٧٩٧)."
+        "ar": "عِنْدَ الرُّجُوعِ مِنَ الْحَجِّ أَوِ الْعُمْرَةِ: يُكَبِّرُ عَلَى كُلِّ شَرَفٍ ثَلَاثًا ثُمَّ يَقُولُ هَذَا (الْبُخَارِيُّ ١٧٩٧)."
       },
       "evidenceIds": [
         "h:bukhari:1797"
@@ -1906,7 +2026,7 @@
       ],
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1914,6 +2034,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "Arabic is an exact excerpt cut by script from the imported text of the first linked record (Phase 11). Title, context, kind and translations are AI-drafted. Diacritics are those of the imported edition; they need independent Arabic review. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       }

@@ -13,7 +13,7 @@ abstract final class AppLocales {
   static const Map<String, String> nativeNames = {
     'so': 'Soomaali',
     'en': 'English',
-    'ar': 'العربية',
+    'ar': 'الْعَرَبِيَّةُ',
   };
 
   static bool isSupported(String code) =>

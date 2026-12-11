@@ -186,7 +186,7 @@ void main() {
       initialLocation: AppRoutes.topic('women_menstruation'),
     );
     expect(_screen('S24b'), findsOneWidget);
-    expect(find.text('الحيض'), findsWidgets);
+    expect(find.text('الْحَيْضُ'), findsWidgets);
     expect(
       Directionality.of(tester.element(_key('topic-tag'))),
       TextDirection.rtl,

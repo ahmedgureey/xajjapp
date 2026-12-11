@@ -9,29 +9,29 @@
       "title": {
         "so": "Dharka ixraamka ragga",
         "en": "Ihram clothing for men",
-        "ar": "لباس الإحرام للرجل"
+        "ar": "لِبَاسُ الْإِحْرَامِ لِلرَّجُلِ"
       },
       "summary": {
         "so": "Raggu waxay xirtaan laba maro oo aan la tolin: izaar (hoosta) iyo ridaa’ (kor), iyo kabo furan.",
         "en": "Men wear two unstitched cloths, an izar (lower) and a rida (upper), with open sandals.",
-        "ar": "يلبس الرجل إزارًا ورداءً غير مخيطين ونعلين."
+        "ar": "يَلْبَسُ الرَّجُلُ إِزَارًا وَرِدَاءً غَيْرَ مَخِيطَيْنِ وَنَعْلَيْنِ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Izaarka ku duub dhexda ilaa jilbaha hoostooda; ridaa’ga garbaha ku dabool.",
           "en": "Wrap the izar from the waist to below the knees; cover the shoulders with the rida.",
-          "ar": "اتّزر بالإزار من السرة إلى ما تحت الركبتين، والتحف بالرداء على الكتفين."
+          "ar": "اتَّزِرْ بِالْإِزَارِ مِنَ السُّرَّةِ إِلَى مَا تَحْتَ الرُّكْبَتَيْنِ، وَالْتَحِفْ بِالرِّدَاءِ عَلَى الْكَتِفَيْنِ."
         },
         {
           "so": "Maryo cad oo nadiif ah ayaa la jecel yahay.",
           "en": "Clean white cloths are recommended.",
-          "ar": "يُستحب أن يكونا أبيضين نظيفين."
+          "ar": "يُسْتَحَبُّ أَنْ يَكُونَا أَبْيَضَيْنِ نَظِيفَيْنِ."
         },
         {
           "so": "Suumanka, saacadda, kaatunka iyo muraayadaha indhaha waa la xiran karaa.",
           "en": "Belts, watches, rings and glasses may be worn.",
-          "ar": "يجوز لبس الحزام والساعة والخاتم والنظارة."
+          "ar": "يَجُوزُ لُبْسُ الْحِزَامِ وَالسَّاعَةِ وَالْخَاتَمِ وَالنَّظَّارَةِ."
         }
       ],
       "details": [],
@@ -57,7 +57,7 @@
           "note": {
             "so": "Ragga waxaa waajib ku ah inay ka fogaadaan dharka loo qaabeeyay jirka ama xubin inta ay ixraamsan yihiin.",
             "en": "Men must avoid clothing shaped to the body or a limb while in ihram.",
-            "ar": "يجب على الرجل اجتناب المخيط المفصَّل على البدن أو العضو ما دام محرمًا."
+            "ar": "يَجِبُ عَلَى الرَّجُلِ اجْتِنَابُ الْمَخِيطِ الْمُفَصَّلِ عَلَى الْبَدَنِ أَوِ الْعُضْوِ مَا دَامَ مُحْرِمًا."
           }
         },
         {
@@ -78,7 +78,7 @@
           "note": {
             "so": "In maryuhu cad yihiin oo nadiif yihiin waa sunno.",
             "en": "White, clean cloths are a sunnah.",
-            "ar": "كون الثوبين أبيضين نظيفين سنة."
+            "ar": "كَوْنُ الثَّوْبَيْنِ أَبْيَضَيْنِ نَظِيفَيْنِ سُنَّةٌ."
           }
         }
       ],
@@ -104,7 +104,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -118,6 +118,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -128,24 +134,24 @@
       "title": {
         "so": "Gelitaanka ixraamka",
         "en": "Entering the state of ihram",
-        "ar": "الدخول في الإحرام"
+        "ar": "الدُّخُولُ فِي الْإِحْرَامِ"
       },
       "summary": {
         "so": "Ixraamku waa niyadda gelitaanka Cumrada ama Xajka, oo miiqaatka ama ka hor la galo; waxaana la raaciyaa talbiyada.",
         "en": "Ihram is the intention of entering Umrah or Hajj, at or before the miqat, followed by the talbiyah.",
-        "ar": "الإحرام نية الدخول في النسك عند الميقات أو قبله، ويُتبع بالتلبية."
+        "ar": "الْإِحْرَامُ نِيَّةُ الدُّخُولِ فِي النُّسُكِ عِنْدَ الْمِيقَاتِ أَوْ قَبْلَهُ، وَيُتْبَعُ بِالتَّلْبِيَةِ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Dharka xiro, kadibna niyadda gal adigoo miiqaatka jooga ama ka hor intaadan dhaafin.",
           "en": "Put on the clothing, then make the intention at the miqat or before passing it.",
-          "ar": "البس ثياب الإحرام ثم انوِ عند الميقات أو قبل مجاوزته."
+          "ar": "الْبَسْ ثِيَابَ الْإِحْرَامِ ثُمَّ انْوِ عِنْدَ الْمِيقَاتِ أَوْ قَبْلَ مُجَاوَزَتِهِ."
         },
         {
           "so": "Mamnuucaadka ixraamku waxay bilaabmaan marka niyadda la galo, ma aha marka dharka la xirto.",
           "en": "The prohibitions begin with the intention, not with putting on the clothing.",
-          "ar": "تبدأ المحظورات بالنية لا بلبس الثياب."
+          "ar": "تَبْدَأُ الْمَحْظُورَاتُ بِالنِّيَّةِ لَا بِلُبْسِ الثِّيَابِ."
         }
       ],
       "details": [],
@@ -168,7 +174,7 @@
           "note": {
             "so": "Ixraamku waa rukun; la’aantiis cibaadadu ma ansaxdo.",
             "en": "Ihram is a pillar; without it the rite is not valid.",
-            "ar": "الإحرام ركن لا يصح النسك بدونه."
+            "ar": "الْإِحْرَامُ رُكْنٌ لَا يَصِحُّ النُّسُكُ بِدُونِهِ."
           }
         },
         {
@@ -185,7 +191,7 @@
           "note": {
             "so": "Xanafiyadu waxay u arkaan shardi; niyadda waa in ay la socotaa talbiyo ama wax la mid ah.",
             "en": "Hanafis hold it to be a condition; the intention must be joined by the talbiyah or its equivalent.",
-            "ar": "هو عند الحنفية شرط، ولا بد من اقتران النية بالتلبية أو ما يقوم مقامها."
+            "ar": "هُوَ عِنْدَ الْحَنَفِيَّةِ شَرْطٌ، وَلَا بُدَّ مِنِ اقْتِرَانِ النِّيَّةِ بِالتَّلْبِيَةِ أَوْ مَا يَقُومُ مَقَامَهَا."
           }
         },
         {
@@ -208,7 +214,7 @@
           "note": {
             "so": "Ka-ixraamidda miiqaatka waa waajib qofka Xajka ama Cumrada doonaya.",
             "en": "Entering ihram at the miqat is obligatory for whoever intends Hajj or Umrah.",
-            "ar": "الإحرام من الميقات واجب على مريد النسك."
+            "ar": "الْإِحْرَامُ مِنَ الْمِيقَاتِ وَاجِبٌ عَلَى مُرِيدِ النُّسُكِ."
           }
         }
       ],
@@ -234,7 +240,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -254,6 +260,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -264,24 +276,24 @@
       "title": {
         "so": "Diyaargarowga la jecel yahay",
         "en": "Recommended preparation",
-        "ar": "ما يُستحب قبل الإحرام"
+        "ar": "مَا يُسْتَحَبُّ قَبْلَ الْإِحْرَامِ"
       },
       "summary": {
         "so": "Ixraamka ka hor waxaa la jecel yahay qubeys, nadaafad iyo cadar jirka la mariyo.",
         "en": "Before ihram it is recommended to bathe, clean oneself and perfume the body.",
-        "ar": "يُستحب قبل الإحرام الاغتسال والتنظف والتطيّب في البدن."
+        "ar": "يُسْتَحَبُّ قَبْلَ الْإِحْرَامِ الِاغْتِسَالُ وَالتَّنَظُّفُ وَالتَّطَيُّبُ فِي الْبَدَنِ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Ixraamka ka hor qubayso, ciddiyaha iyo timahana inta loo baahdo ka jar.",
           "en": "Bathe, and trim nails and hair as needed before ihram.",
-          "ar": "اغتسل وقلّم أظفارك وخذ من شعرك ما تحتاج قبل الإحرام."
+          "ar": "اغْتَسِلْ وَقَلِّمْ أَظْفَارَكَ وَخُذْ مِنْ شَعْرِكَ مَا تَحْتَاجُ قَبْلَ الْإِحْرَامِ."
         },
         {
           "so": "Cadar jirka mari, ha marin maryaha ixraamka.",
           "en": "Perfume the body, not the ihram cloths.",
-          "ar": "تطيّب في بدنك لا في ثياب الإحرام."
+          "ar": "تَطَيَّبْ فِي بَدَنِكَ لَا فِي ثِيَابِ الْإِحْرَامِ."
         }
       ],
       "details": [],
@@ -306,7 +318,7 @@
           "note": {
             "so": "Afarta madhabba qubeyska ixraamka waa sunno.",
             "en": "Bathing for ihram is a sunnah in all four schools.",
-            "ar": "الاغتسال للإحرام سنة عند المذاهب الأربعة."
+            "ar": "الِاغْتِسَالُ لِلْإِحْرَامِ سُنَّةٌ عِنْدَ الْمَذَاهِبِ الْأَرْبَعَةِ."
           }
         },
         {
@@ -327,7 +339,7 @@
           "note": {
             "so": "Cadarka jirka ixraamka ka hor waa sunno, xitaa haddii udgoonkiisu sii jiro.",
             "en": "Perfuming the body before ihram is a sunnah, even if its scent remains.",
-            "ar": "التطيّب في البدن قبل الإحرام سنة ولو بقيت رائحته."
+            "ar": "التَّطَيُّبُ فِي الْبَدَنِ قَبْلَ الْإِحْرَامِ سُنَّةٌ وَلَوْ بَقِيَتْ رَائِحَتُهُ."
           }
         },
         {
@@ -342,7 +354,7 @@
           "note": {
             "so": "Maalikiyadu waxay karaahiyeeyaan cadar udgoonkiisu sii jiro ixraamka kadib.",
             "en": "Malikis dislike perfume whose scent lasts after ihram.",
-            "ar": "يكره المالكية الطيب الذي تبقى رائحته بعد الإحرام."
+            "ar": "يَكْرَهُ الْمَالِكِيَّةُ الطِّيبَ الَّذِي تَبْقَى رَائِحَتُهُ بَعْدَ الْإِحْرَامِ."
           }
         }
       ],
@@ -365,7 +377,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -379,6 +391,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -389,24 +407,24 @@
       "title": {
         "so": "Daboolidda madaxa",
         "en": "Head covering",
-        "ar": "تغطية الرأس"
+        "ar": "تَغْطِيَةُ الرَّأْسِ"
       },
       "summary": {
         "so": "Ninka ixraamsan madaxa kuma daboolo wax ku dhegaya sida koofiyad, cimaamad ama shukumaan.",
         "en": "A man in ihram does not cover his head with anything in contact with it, such as a cap, turban or towel.",
-        "ar": "لا يغطي المحرم رأسه بملاصق كالقلنسوة والعمامة والمنشفة."
+        "ar": "لَا يُغَطِّي الْمُحْرِمُ رَأْسَهُ بِمُلَاصِقٍ كَالْقَلَنْسُوَةِ وَالْعِمَامَةِ وَالْمِنْشَفَةِ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Hooska teendhada, saqafka ama gaariga waa bannaan.",
           "en": "Shade from a tent, roof or vehicle is allowed.",
-          "ar": "الاستظلال بالخيمة والسقف والسيارة جائز."
+          "ar": "الِاسْتِظْلَالُ بِالْخَيْمَةِ وَالسَّقْفِ وَالسَّيَّارَةِ جَائِزٌ."
         },
         {
           "so": "Xitaa marka aad seexanayso madaxa ha daboolin.",
           "en": "Do not cover the head even while sleeping.",
-          "ar": "لا تغطِّ رأسك ولو عند النوم."
+          "ar": "لَا تُغَطِّ رَأْسَكَ وَلَوْ عِنْدَ النَّوْمِ."
         }
       ],
       "details": [],
@@ -432,7 +450,7 @@
           "note": {
             "so": "In ninka ixraamsan madaxa ku daboolo wax ku dhegaya waa xaaraan.",
             "en": "Covering a man’s head with anything in contact is prohibited.",
-            "ar": "تغطية رأس الرجل المحرم بملاصق حرام."
+            "ar": "تَغْطِيَةُ رَأْسِ الرَّجُلِ الْمُحْرِمِ بِمُلَاصِقٍ حَرَامٌ."
           }
         },
         {
@@ -449,7 +467,7 @@
           "note": {
             "so": "Xanafiyada iyo Maalikiyadu waxay sidoo kale u arkaan daboolidda wejiga ninka mid mamnuuc ah.",
             "en": "Hanafis and Malikis also prohibit a man covering his face.",
-            "ar": "يمنع الحنفية والمالكية الرجل من تغطية وجهه أيضًا."
+            "ar": "يَمْنَعُ الْحَنَفِيَّةُ وَالْمَالِكِيَّةُ الرَّجُلَ مِنْ تَغْطِيَةِ وَجْهِهِ أَيْضًا."
           }
         },
         {
@@ -466,7 +484,7 @@
           "note": {
             "so": "Shaaficiyada iyo Xanbaliyada (riwaayad ka mid ah): ninku wejiga wuu dabooli karaa.",
             "en": "Shafi’is and (in one narration) Hanbalis: a man may cover his face.",
-            "ar": "يجوز عند الشافعية وفي رواية عند الحنابلة أن يغطي الرجل وجهه."
+            "ar": "يَجُوزُ عِنْدَ الشَّافِعِيَّةِ وَفِي رِوَايَةٍ عِنْدَ الْحَنَابِلَةِ أَنْ يُغَطِّيَ الرَّجُلُ وَجْهَهُ."
           }
         }
       ],
@@ -489,7 +507,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -509,6 +527,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -519,19 +543,19 @@
       "title": {
         "so": "Dharka iyo kabaha",
         "en": "Clothing and footwear",
-        "ar": "اللباس والنعال"
+        "ar": "اللِّبَاسُ وَالنِّعَالُ"
       },
       "summary": {
         "so": "Raggu ma xirtaan shaati, surwaal, khuf ama sharabaad; waxay xirtaan kabo ay cagta qayb ka mid ahi ka furan tahay.",
         "en": "Men do not wear shirts, trousers, leather socks or socks; they wear sandals that leave part of the foot open.",
-        "ar": "لا يلبس الرجل القميص ولا السراويل ولا الخفين ولا الجوارب، ويلبس النعلين."
+        "ar": "لَا يَلْبَسُ الرَّجُلُ الْقَمِيصَ وَلَا السَّرَاوِيلَ وَلَا الْخُفَّيْنِ وَلَا الْجَوَارِبَ، وَيَلْبَسُ النَّعْلَيْنِ."
       },
       "audience": "men",
       "points": [
         {
           "so": "“La tolay” waxaa loola jeedaa dhar u qaabeysan jirka ama xubin, ma aha dhar kasta oo tolmo ku jirto.",
           "en": "“Sewn” means clothing shaped to the body or a limb, not any stitching at all.",
-          "ar": "المراد بالمخيط ما فُصِّل على البدن أو العضو، لا مجرد وجود خياطة."
+          "ar": "الْمُرَادُ بِالْمَخِيطِ مَا فُصِّلَ عَلَى الْبَدَنِ أَوِ الْعُضْوِ، لَا مُجَرَّدُ وُجُودِ خِيَاطَةٍ."
         },
         {
           "so": "Qofka aan izaar helin surwaal ayuu xiran karaa; qofka aan kabo helin khuf ayuu xiran karaa.",
@@ -545,7 +569,7 @@
           "text": {
             "so": "Xanafiyada: kabuhu waa inay lafta dhexe ee cagta korkeeda qaawan ka tagaan; madhabyada kale: wax aan anqawga daboolin. Xanbaliyada: khufka looma baahna in la gooyo.",
             "en": "Hanafis: the sandal must leave the raised bone on top of the foot uncovered; others: anything that does not cover the ankles. Hanbalis: the leather socks need not be cut.",
-            "ar": "الحنفية: يكشف النعل الكعب الذي في وسط القدم؛ وغيرهم: ما لا يستر الكعبين؛ والحنابلة: لا يلزم قطع الخفين."
+            "ar": "الْحَنَفِيَّةُ: يَكْشِفُ النَّعْلُ الْكَعْبَ الَّذِي فِي وَسَطِ الْقَدَمِ؛ وَغَيْرُهُمْ: مَا لَا يَسْتُرُ الْكَعْبَيْنِ؛ وَالْحَنَابِلَةُ: لَا يَلْزَمُ قَطْعُ الْخُفَّيْنِ."
           }
         }
       ],
@@ -571,7 +595,7 @@
           "note": {
             "so": "Dharka la qaabeeyay iyo khufka (marka kabo la heli karo) waa xaaraan ragga ixraamsan.",
             "en": "Shaped garments, and leather socks when sandals are available, are prohibited for men in ihram.",
-            "ar": "يحرم على الرجل المحرم لبس المخيط، ولبس الخفين مع وجود النعلين."
+            "ar": "يَحْرُمُ عَلَى الرَّجُلِ الْمُحْرِمِ لُبْسُ الْمَخِيطِ، وَلُبْسُ الْخُفَّيْنِ مَعَ وُجُودِ النَّعْلَيْنِ."
           }
         }
       ],
@@ -594,7 +618,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -614,6 +638,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -624,24 +654,24 @@
       "title": {
         "so": "Cadarka",
         "en": "Perfume",
-        "ar": "الطيب"
+        "ar": "الطِّيبُ"
       },
       "summary": {
         "so": "Ixraamka kadib cadar laguma mariyo jirka, dharka ama cuntada.",
         "en": "After entering ihram, perfume is not applied to the body, clothing or food.",
-        "ar": "بعد الإحرام لا يُستعمل الطيب في البدن ولا الثوب ولا الطعام."
+        "ar": "بَعْدَ الْإِحْرَامِ لَا يُسْتَعْمَلُ الطِّيبُ فِي الْبَدَنِ وَلَا الثَّوْبِ وَلَا الطَّعَامِ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Saabuun iyo shaambo udgoon leh ka fogow.",
           "en": "Avoid scented soap and shampoo.",
-          "ar": "تجنّب الصابون والشامبو المعطّرين."
+          "ar": "تَجَنَّبِ الصَّابُونَ وَالشَّامْبُو الْمُعَطَّرَيْنِ."
         },
         {
           "so": "Haddii aad illowdo ama aadan ogeyn, isla markiiba maydh.",
           "en": "If you forgot or did not know, wash it off at once.",
-          "ar": "إن نسيت أو جهلت فاغسله فورًا."
+          "ar": "إِنْ نَسِيتَ أَوْ جَهِلْتَ فَاغْسِلْهُ فَوْرًا."
         }
       ],
       "details": [],
@@ -667,7 +697,7 @@
           "note": {
             "so": "Cadarka ixraamka kadib waa xaaraan rag iyo dumarba.",
             "en": "Perfume after ihram is prohibited for men and women.",
-            "ar": "الطيب بعد الإحرام حرام على الرجال والنساء."
+            "ar": "الطِّيبُ بَعْدَ الْإِحْرَامِ حَرَامٌ عَلَى الرِّجَالِ وَالنِّسَاءِ."
           }
         }
       ],
@@ -689,7 +719,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -697,6 +727,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -707,24 +743,24 @@
       "title": {
         "so": "Talbiyada",
         "en": "The talbiyah",
-        "ar": "التلبية"
+        "ar": "التَّلْبِيَةُ"
       },
       "summary": {
         "so": "Raggu codka ayay kor ugu qaadaan talbiyada, si badanna way u celceliyaan.",
         "en": "Men raise their voices with the talbiyah and repeat it often.",
-        "ar": "يرفع الرجال أصواتهم بالتلبية ويكثرون منها."
+        "ar": "يَرْفَعُ الرِّجَالُ أَصْوَاتَهُمْ بِالتَّلْبِيَةِ وَيُكْثِرُونَ مِنْهَا."
       },
       "audience": "men",
       "points": [
         {
           "so": "Cumrada: talbiyada jooji marka dawaafka la bilaabo.",
           "en": "Umrah: stop the talbiyah when the tawaf begins.",
-          "ar": "في العمرة: يقطع التلبية عند بدء الطواف."
+          "ar": "فِي الْعُمْرَةِ: يَقْطَعُ التَّلْبِيَةَ عِنْدَ بَدْءِ الطَّوَافِ."
         },
         {
           "so": "Xajka: talbiyada jooji marka Jamrada Caqaba la tuuro maalinta 10aad.",
           "en": "Hajj: stop the talbiyah when stoning Jamrat al-Aqabah on the 10th.",
-          "ar": "في الحج: يقطعها عند رمي جمرة العقبة يوم النحر."
+          "ar": "فِي الْحَجِّ: يَقْطَعُهَا عِنْدَ رَمْيِ جَمْرَةِ الْعَقَبَةِ يَوْمَ النَّحْرِ."
         }
       ],
       "details": [],
@@ -745,7 +781,7 @@
           "note": {
             "so": "Talbiyadu waa sunno.",
             "en": "The talbiyah is a sunnah.",
-            "ar": "التلبية سنة."
+            "ar": "التَّلْبِيَةُ سُنَّةٌ."
           }
         },
         {
@@ -760,7 +796,7 @@
           "note": {
             "so": "Maalikiyadu: waa waajib; haddii gebi ahaanba laga tago dam ayaa la bixiyaa.",
             "en": "Malikis: it is obligatory; leaving it entirely requires a dam.",
-            "ar": "عند المالكية واجبة، ومن تركها بالكلية فعليه دم."
+            "ar": "عِنْدَ الْمَالِكِيَّةِ وَاجِبَةٌ، وَمَنْ تَرَكَهَا بِالْكُلِّيَّةِ فَعَلَيْهِ دَمٌ."
           }
         },
         {
@@ -775,7 +811,7 @@
           "note": {
             "so": "Xanafiyadu: talbiyo ama wax la mid ah waa in niyadda la raaciyaa si ixraamku u dhaco.",
             "en": "Hanafis: the talbiyah or its equivalent must accompany the intention for ihram to take effect.",
-            "ar": "عند الحنفية لا بد من التلبية أو ما يقوم مقامها مع النية لانعقاد الإحرام."
+            "ar": "عِنْدَ الْحَنَفِيَّةِ لَا بُدَّ مِنَ التَّلْبِيَةِ أَوْ مَا يَقُومُ مَقَامَهَا مَعَ النِّيَّةِ لِانْعِقَادِ الْإِحْرَامِ."
           }
         }
       ],
@@ -796,7 +832,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -816,6 +852,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -826,24 +868,24 @@
       "title": {
         "so": "Idtibaac iyo ramal",
         "en": "Idtiba’ and ramal",
-        "ar": "الاضطباع والرمل"
+        "ar": "الِاضْطِبَاعُ وَالرَّمَلُ"
       },
       "summary": {
         "so": "Dawaafka uu sacyi ka dambeeyo, raggu garabka midig way qaawiyaan (idtibaac), saddexda wareeg ee horena way dhaqsadaan (ramal).",
         "en": "In the tawaf followed by sa’i, men uncover the right shoulder (idtiba’) and walk briskly in the first three rounds (ramal).",
-        "ar": "في الطواف الذي يعقبه سعي، يضطبع الرجل ويرمل في الأشواط الثلاثة الأولى."
+        "ar": "فِي الطَّوَافِ الَّذِي يَعْقُبُهُ سَعْيٌ، يَضْطَبِعُ الرَّجُلُ وَيَرْمُلُ فِي الْأَشْوَاطِ الثَّلَاثَةِ الْأُولَى."
       },
       "audience": "men",
       "points": [
         {
           "so": "Idtibaacu dawaafka oo kaliya ayuu ku jiraa; garabka dabool marka la tukanayo.",
           "en": "Idtiba’ is only during the tawaf; cover the shoulder for the prayer.",
-          "ar": "الاضطباع في الطواف فقط، ويغطي كتفه للصلاة."
+          "ar": "الِاضْطِبَاعُ فِي الطَّوَافِ فَقَطْ، وَيُغَطِّي كَتِفَهُ لِلصَّلَاةِ."
         },
         {
           "so": "Haddii ciriiri jiro, ramalka ka tag, ha dhibin dadka.",
           "en": "If it is crowded, leave the ramal rather than harm others.",
-          "ar": "إن كان زحام فاترك الرمل ولا تؤذِ الناس."
+          "ar": "إِنْ كَانَ زِحَامٌ فَاتْرُكِ الرَّمَلَ وَلَا تُؤْذِ النَّاسَ."
         }
       ],
       "details": [
@@ -852,7 +894,7 @@
           "text": {
             "so": "Mawqifka Maalikiyada ee idtibaaca halkan laguma qorin; dib-u-eegaha ayaa ka hubinaya al-Sharx al-Kabiir.",
             "en": "The Maliki position on idtiba’ is not stated here; the reviewer is to confirm it from al-Sharh al-Kabir.",
-            "ar": "لم يُذكر هنا قول المالكية في الاضطباع، ويتحقق منه المراجِع في «الشرح الكبير»."
+            "ar": "لَمْ يُذْكَرْ هُنَا قَوْلُ الْمَالِكِيَّةِ فِي الِاضْطِبَاعِ، وَيَتَحَقَّقُ مِنْهُ الْمُرَاجِعُ فِي «الشَّرْحِ الْكَبِيرِ»."
           }
         }
       ],
@@ -877,7 +919,7 @@
           "note": {
             "so": "Ramalku waa sunno ragga, saddexda wareeg ee ugu horreeya dawaafka koowaad.",
             "en": "Ramal is a sunnah for men in the first three rounds of the first tawaf.",
-            "ar": "الرمل سنة للرجال في الأشواط الثلاثة الأولى من الطواف الأول."
+            "ar": "الرَّمَلُ سُنَّةٌ لِلرِّجَالِ فِي الْأَشْوَاطِ الثَّلَاثَةِ الْأُولَى مِنَ الطَّوَافِ الْأَوَّلِ."
           }
         },
         {
@@ -898,7 +940,7 @@
           "note": {
             "so": "Idtibaacu waa sunno dawaafka sacyiga ka horreeya.",
             "en": "Idtiba’ is a sunnah in the tawaf that precedes sa’i.",
-            "ar": "الاضطباع سنة في الطواف الذي بعده سعي."
+            "ar": "الِاضْطِبَاعُ سُنَّةٌ فِي الطَّوَافِ الَّذِي بَعْدَهُ سَعْيٌ."
           }
         }
       ],
@@ -906,7 +948,7 @@
         {
           "so": "Haweenku idtibaac iyo ramal ma sameeyaan.",
           "en": "Women do not do idtiba’ or ramal.",
-          "ar": "لا اضطباع ولا رمل على النساء."
+          "ar": "لَا اضْطِبَاعَ وَلَا رَمَلَ عَلَى النِّسَاءِ."
         }
       ],
       "evidenceIds": [
@@ -928,7 +970,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -948,6 +990,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -958,19 +1006,19 @@
       "title": {
         "so": "Calaamadaha cagaaran ee sacyiga",
         "en": "The green markers in sa’i",
-        "ar": "العلمان الأخضران في السعي"
+        "ar": "الْعَلَمَانِ الْأَخْضَرَانِ فِي السَّعْيِ"
       },
       "summary": {
         "so": "Socod kasta oo sacyiga ah, raggu waxay dhaqsadaan inta u dhexeysa labada calaamadood ee cagaaran.",
         "en": "In every passage of sa’i, men hasten between the two green markers.",
-        "ar": "يسعى الرجل سعيًا شديدًا بين العلمين الأخضرين في كل شوط."
+        "ar": "يَسْعَى الرَّجُلُ سَعْيًا شَدِيدًا بَيْنَ الْعَلَمَيْنِ الْأَخْضَرَيْنِ فِي كُلِّ شَوْطٍ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Calaamadaha ka hor iyo ka dib caadi u soco.",
           "en": "Walk normally before and after the markers.",
-          "ar": "امشِ مشيًا عاديًا قبل العلمين وبعدهما."
+          "ar": "امْشِ مَشْيًا عَادِيًّا قَبْلَ الْعَلَمَيْنِ وَبَعْدَهُمَا."
         }
       ],
       "details": [],
@@ -995,7 +1043,7 @@
           "note": {
             "so": "Dhaqsashada u dhexeysa calaamadaha waa sunno ragga.",
             "en": "Hastening between the markers is a sunnah for men.",
-            "ar": "السعي الشديد بين العلمين سنة للرجال."
+            "ar": "السَّعْيُ الشَّدِيدُ بَيْنَ الْعَلَمَيْنِ سُنَّةٌ لِلرِّجَالِ."
           }
         }
       ],
@@ -1003,7 +1051,7 @@
         {
           "so": "Haweenku caadi ayay u socdaan.",
           "en": "Women walk normally.",
-          "ar": "المرأة تمشي مشيًا عاديًا ولا تُسرع."
+          "ar": "الْمَرْأَةُ تَمْشِي مَشْيًا عَادِيًّا وَلَا تُسْرِعُ."
         }
       ],
       "evidenceIds": [
@@ -1029,7 +1077,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1049,6 +1097,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1059,24 +1113,24 @@
       "title": {
         "so": "Xiirashada ama gaabinta",
         "en": "Shaving or shortening",
-        "ar": "الحلق أو التقصير"
+        "ar": "الْحَلْقُ أَوِ التَّقْصِيرُ"
       },
       "summary": {
         "so": "Raggu madaxa way xiiraan ama way gaabiyaan; xiirashaduna way ka fadli badan tahay.",
         "en": "Men shave or shorten the hair of the head; shaving is more virtuous.",
-        "ar": "يحلق الرجل رأسه أو يقصّر، والحلق أفضل."
+        "ar": "يَحْلِقُ الرَّجُلُ رَأْسَهُ أَوْ يُقَصِّرُ، وَالْحَلْقُ أَفْضَلُ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Marka aad gaabinayso, madaxa oo dhan ka gaabi intii suurtagal ah.",
           "en": "When shortening, shorten from the whole head as far as possible.",
-          "ar": "عند التقصير خذ من جميع الرأس ما أمكن."
+          "ar": "عِنْدَ التَّقْصِيرِ خُذْ مِنْ جَمِيعِ الرَّأْسِ مَا أَمْكَنَ."
         },
         {
           "so": "Tamattuc: Cumrada kadib gaabintu way wanaagsan tahay si xiirashadu Xajka ugu harto.",
           "en": "Tamattu’: shortening after the Umrah is good, so that shaving remains for the Hajj.",
-          "ar": "المتمتع: يحسن التقصير بعد العمرة ليبقى الحلق للحج."
+          "ar": "الْمُتَمَتِّعُ: يَحْسُنُ التَّقْصِيرُ بَعْدَ الْعُمْرَةِ لِيَبْقَى الْحَلْقُ لِلْحَجِّ."
         }
       ],
       "details": [
@@ -1085,7 +1139,7 @@
           "text": {
             "so": "Inta ugu yar: Xanafiyada rubuc madaxa; Maalikiyada iyo Xanbaliyada madaxa oo dhan (ama inta badan); Shaaficiyada saddex timood.",
             "en": "The minimum: Hanafis a quarter of the head; Malikis and Hanbalis the whole (or most of the) head; Shafi’is three hairs.",
-            "ar": "أقل ما يجزئ: ربع الرأس عند الحنفية، وجميعه أو أكثره عند المالكية والحنابلة، وثلاث شعرات عند الشافعية."
+            "ar": "أَقَلُّ مَا يُجْزِئُ: رُبُعُ الرَّأْسِ عِنْدَ الْحَنَفِيَّةِ، وَجَمِيعُهُ أَوْ أَكْثَرُهُ عِنْدَ الْمَالِكِيَّةِ وَالْحَنَابِلَةِ، وَثَلَاثُ شَعَرَاتٍ عِنْدَ الشَّافِعِيَّةِ."
           }
         }
       ],
@@ -1109,7 +1163,7 @@
           "note": {
             "so": "Xiirashada ama gaabintu waa waajib.",
             "en": "Shaving or shortening is obligatory.",
-            "ar": "الحلق أو التقصير واجب."
+            "ar": "الْحَلْقُ أَوِ التَّقْصِيرُ وَاجِبٌ."
           }
         },
         {
@@ -1126,7 +1180,7 @@
           "note": {
             "so": "Shaaficiyada (qawlka la isku halleeyo): waa rukun.",
             "en": "Shafi’is (relied-upon view): it is a pillar.",
-            "ar": "الشافعية (المعتمد): ركن."
+            "ar": "الشَّافِعِيَّةُ (الْمُعْتَمَدُ): رُكْنٌ."
           }
         }
       ],
@@ -1152,7 +1206,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1172,6 +1226,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1182,19 +1242,19 @@
       "title": {
         "so": "Khaladaadka ragga u gaarka ah",
         "en": "Common mistakes specific to men",
-        "ar": "أخطاء خاصة بالرجال"
+        "ar": "أَخْطَاءٌ خَاصَّةٌ بِالرِّجَالِ"
       },
       "summary": {
         "so": "Khaladaad badan oo ragga ku dhaca waxay la xiriiraan dharka, madaxa iyo idtibaaca.",
         "en": "Many mistakes men make concern clothing, the head and idtiba’.",
-        "ar": "كثير من أخطاء الرجال يتعلق باللباس والرأس والاضطباع."
+        "ar": "كَثِيرٌ مِنْ أَخْطَاءِ الرِّجَالِ يَتَعَلَّقُ بِاللِّبَاسِ وَالرَّأْسِ وَالِاضْطِبَاعِ."
       },
       "audience": "men",
       "points": [
         {
           "so": "Hoos ka eeg khalad kasta, saxdiisa iyo caddayntiisa.",
           "en": "See each mistake below with its correction and evidence.",
-          "ar": "انظر كل خطأ مع تصويبه ودليله أدناه."
+          "ar": "انْظُرْ كُلَّ خَطَأٍ مَعَ تَصْوِيبِهِ وَدَلِيلِهِ أَدْنَاهُ."
         }
       ],
       "details": [],
@@ -1222,7 +1282,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 1,
+        "revision": 2,
         "approvals": [],
         "history": [
           {
@@ -1230,6 +1290,12 @@
             "date": "2026-12-09",
             "by": "editor:ai-draft",
             "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },

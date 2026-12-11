@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 /// Bundled font families (declared in pubspec.yaml).
@@ -20,6 +22,7 @@ abstract final class AppTypography {
     required Color primary,
     required Color secondary,
     double lineHeight = 1.0,
+    double minHeight = 0,
   }) {
     TextStyle s(double size, FontWeight weight, double h, Color color) =>
         TextStyle(
@@ -27,7 +30,7 @@ abstract final class AppTypography {
           fontFamilyFallback: AppFonts.fallback,
           fontSize: size,
           fontWeight: weight,
-          height: h * lineHeight,
+          height: math.max(h * lineHeight, minHeight),
           color: color,
           letterSpacing: 0,
         );

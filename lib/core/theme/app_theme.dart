@@ -20,6 +20,7 @@ abstract final class AppTheme {
     bool highContrast = false,
     bool readable = false,
     bool reduceMotion = false,
+    bool arabicScript = false,
   }) {
     final AppPalette base = brightness == Brightness.dark
         ? AppPalette.dark
@@ -28,6 +29,7 @@ abstract final class AppTheme {
       highContrast ? base.highContrast() : base,
       readable: readable,
       reduceMotion: reduceMotion,
+      arabicScript: arabicScript,
     );
   }
 
@@ -43,11 +45,13 @@ abstract final class AppTheme {
     AppPalette p, {
     bool readable = false,
     bool reduceMotion = false,
+    bool arabicScript = false,
   }) {
     final TextTheme text = AppTypography.textTheme(
       primary: p.textPrimary,
       secondary: readable ? p.textPrimary : p.textSecondary,
       lineHeight: readable ? AppSizes.readableLineHeight : 1.0,
+      minHeight: arabicScript ? AppSizes.arabicMinLineHeight : 0,
     );
     final ColorScheme scheme = ColorScheme(
       brightness: p.brightness,

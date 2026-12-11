@@ -172,7 +172,7 @@ void main() {
         store: _locale('ar'),
         initialLocation: AppRoutes.step('tamattu_arafah'),
       );
-      final Finder title = find.text('الوقوف بعرفة');
+      final Finder title = find.text('الْوُقُوفُ بِعَرَفَةَ');
       expect(title, findsOneWidget);
       expect(directionOf(tester, title), TextDirection.rtl);
     });

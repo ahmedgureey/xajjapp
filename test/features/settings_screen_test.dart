@@ -119,23 +119,20 @@ void main() {
       );
     });
 
-    testWidgets('contact rows open WhatsApp and the mail app', (
-      tester,
-    ) async {
+    testWidgets('contact rows open WhatsApp and the mail app', (tester) async {
       const MethodChannel launcher = MethodChannel(
         'plugins.flutter.io/url_launcher',
       );
       final List<String> opened = [];
-      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
-        launcher,
-        (call) async {
-          if (call.method == 'launch') {
-            opened.add((call.arguments as Map)['url'] as String);
-            return true;
-          }
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(launcher, (
+        call,
+      ) async {
+        if (call.method == 'launch') {
+          opened.add((call.arguments as Map)['url'] as String);
           return true;
-        },
-      );
+        }
+        return true;
+      });
       addTearDown(
         () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
           launcher,
@@ -191,7 +188,7 @@ void main() {
       final String id = app.guide.session!.id;
 
       await _tap(tester, 'locale-ar');
-      expect(find.text('الإعدادات'), findsWidgets);
+      expect(find.text('الْإِعْدَادَاتُ'), findsWidgets);
       expect(directionOf(tester, _screen('S28')), TextDirection.rtl);
       expect(_stored(store, StorageKeys.settings)['locale'], 'ar');
       expect(app.guide.session?.id, id);
@@ -348,9 +345,7 @@ void main() {
       expect(find.textContaining('SIL Open Font License 1.1'), findsOneWidget);
     });
 
-    testWidgets('privacy policy lists the facts', (
-      tester,
-    ) async {
+    testWidgets('privacy policy lists the facts', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.privacy);
       for (final String k in [
         'offline',

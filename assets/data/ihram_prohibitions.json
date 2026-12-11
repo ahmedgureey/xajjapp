@@ -9,19 +9,19 @@
       "title": {
         "so": "Jaridda timaha",
         "en": "Cutting hair",
-        "ar": "إزالة الشعر"
+        "ar": "إِزَالَةُ الشَّعْرِ"
       },
       "summary": {
         "so": "Qofka ixraamsan timaha madaxa iyo jirka ma jaro, ma xiiro, kamana saaro.",
         "en": "The muhrim does not cut, shave or remove hair from the head or body.",
-        "ar": "لا يأخذ المحرم من شعر رأسه ولا بدنه."
+        "ar": "لَا يَأْخُذُ الْمُحْرِمُ مِنْ شَعْرِ رَأْسِهِ وَلَا بَدَنِهِ."
       },
       "audience": "all",
       "points": [
         {
           "so": "Timo si aan ula kac ahayn u dhaca (sida marka la maydhanayo) waxba kuma laha.",
           "en": "Hair that falls without intent (as when washing) carries nothing.",
-          "ar": "ما سقط من الشعر بلا قصد، كالذي يسقط عند الغسل، فلا شيء فيه."
+          "ar": "مَا سَقَطَ مِنَ الشَّعْرِ بِلَا قَصْدٍ، كَالَّذِي يَسْقُطُ عِنْدَ الْغُسْلِ، فَلَا شَيْءَ فِيهِ."
         }
       ],
       "details": [
@@ -30,7 +30,7 @@
           "text": {
             "so": "Rag iyo dumarba.",
             "en": "Men and women.",
-            "ar": "الرجال والنساء."
+            "ar": "الرِّجَالُ وَالنِّسَاءُ."
           }
         },
         {
@@ -38,7 +38,7 @@
           "text": {
             "so": "Daruuro sida injir ama cudur; timo isha gala.",
             "en": "Necessity such as lice or illness; a hair growing into the eye.",
-            "ar": "الضرورة كالقمل والمرض، والشعر النابت في العين."
+            "ar": "الضَّرُورَةُ كَالْقَمْلِ وَالْمَرَضِ، وَالشَّعْرُ النَّابِتُ فِي الْعَيْنِ."
           }
         },
         {
@@ -46,7 +46,7 @@
           "text": {
             "so": "Fidyada doorashada: saddex maalmood oo soon, ama lix masaakiin oo la quudiyo, ama ido la gowraco.",
             "en": "The fidya of choice: fasting three days, feeding six poor people, or sacrificing a sheep.",
-            "ar": "فدية التخيير: صيام ثلاثة أيام أو إطعام ستة مساكين أو ذبح شاة."
+            "ar": "فِدْيَةُ التَّخْيِيرِ: صِيَامُ ثَلَاثَةِ أَيَّامٍ أَوْ إِطْعَامُ سِتَّةِ مَسَاكِينَ أَوْ ذَبْحُ شَاةٍ."
           }
         },
         {
@@ -54,7 +54,7 @@
           "text": {
             "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
-            "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
+            "ar": "عَمْدًا بِلَا حَاجَةٍ: إِثْمٌ تَجِبُ مِنْهُ التَّوْبَةُ مَعَ الْفِدْيَةِ."
           }
         },
         {
@@ -62,7 +62,7 @@
           "text": {
             "so": "Inta badan culimada (oo ay ku jiraan Shaaficiyada iyo Xanbaliyada): fidyadu waa waajib xitaa haddii la illoobo ama aan la ogeyn, maxaa yeelay waa wax la baabi’iyay.",
             "en": "Most scholars (including Shafi’is and Hanbalis): the fidya is due even when forgotten or unknown, since it is an act of destruction.",
-            "ar": "جمهور العلماء ومنهم الشافعية والحنابلة: تجب الفدية ولو مع النسيان أو الجهل لأنه إتلاف."
+            "ar": "جُمْهُورُ الْعُلَمَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ وَالْحَنَابِلَةُ: تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ أَوِ الْجَهْلِ لِأَنَّهُ إِتْلَافٌ."
           }
         },
         {
@@ -70,7 +70,7 @@
           "text": {
             "so": "Inta badan culimada (oo ay ku jiraan Shaaficiyada iyo Xanbaliyada): fidyadu waa waajib xitaa haddii la illoobo ama aan la ogeyn, maxaa yeelay waa wax la baabi’iyay.",
             "en": "Most scholars (including Shafi’is and Hanbalis): the fidya is due even when forgotten or unknown, since it is an act of destruction.",
-            "ar": "جمهور العلماء ومنهم الشافعية والحنابلة: تجب الفدية ولو مع النسيان أو الجهل لأنه إتلاف."
+            "ar": "جُمْهُورُ الْعُلَمَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ وَالْحَنَابِلَةُ: تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ أَوِ الْجَهْلِ لِأَنَّهُ إِتْلَافٌ."
           }
         },
         {
@@ -78,7 +78,7 @@
           "text": {
             "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
+            "ar": "عِنْدَ الضَّرُورَةِ كَالْمَرَضِ أَوِ الْحَرِّ أَوِ الْبَرْدِ الشَّدِيدِ يَجُوزُ بِلَا إِثْمٍ، وَتَجِبُ فِدْيَةُ التَّخْيِيرِ."
           }
         },
         {
@@ -86,7 +86,7 @@
           "text": {
             "so": "Inta fidyada keenta: Xanafiyada rubuc madaxa (wixii ka yar sadaqo); Shaaficiyada iyo Xanbaliyada saddex timood; Maalikiyada inta dhibta ka saarta.",
             "en": "The amount that requires the fidya: Hanafis a quarter of the head (less: a charity); Shafi’is and Hanbalis three hairs; Malikis the amount that relieves harm.",
-            "ar": "القدر الموجب للفدية: ربع الرأس عند الحنفية وما دونه صدقة، وثلاث شعرات عند الشافعية والحنابلة، وما يُماط به الأذى عند المالكية."
+            "ar": "الْقَدْرُ الْمُوجِبُ لِلْفِدْيَةِ: رُبُعُ الرَّأْسِ عِنْدَ الْحَنَفِيَّةِ وَمَا دُونَهُ صَدَقَةٌ، وَثَلَاثُ شَعَرَاتٍ عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ، وَمَا يُمَاطُ بِهِ الْأَذَى عِنْدَ الْمَالِكِيَّةِ."
           }
         }
       ],
@@ -112,7 +112,7 @@
           "note": {
             "so": "Ka saaridda timaha ixraamka dhexdiisa waa xaaraan.",
             "en": "Removing hair during ihram is prohibited.",
-            "ar": "إزالة الشعر في الإحرام حرام."
+            "ar": "إِزَالَةُ الشَّعْرِ فِي الْإِحْرَامِ حَرَامٌ."
           }
         }
       ],
@@ -133,7 +133,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -153,6 +153,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -163,19 +169,19 @@
       "title": {
         "so": "Jaridda ciddiyaha",
         "en": "Cutting nails",
-        "ar": "تقليم الأظفار"
+        "ar": "تَقْلِيمُ الْأَظْفَارِ"
       },
       "summary": {
         "so": "Qofka ixraamsan ciddiyaha ma jaro.",
         "en": "The muhrim does not cut his nails.",
-        "ar": "لا يقلّم المحرم أظفاره."
+        "ar": "لَا يُقَلِّمُ الْمُحْرِمُ أَظْفَارَهُ."
       },
       "audience": "all",
       "points": [
         {
           "so": "Cidi jabtay oo dhibaysa waa la saari karaa, wax kuma laha.",
           "en": "A broken nail that hurts may be removed without penalty.",
-          "ar": "الظفر المنكسر المؤذي يجوز إزالته ولا شيء فيه."
+          "ar": "الظُّفْرُ الْمُنْكَسِرُ الْمُؤْذِي يَجُوزُ إِزَالَتُهُ وَلَا شَيْءَ فِيهِ."
         }
       ],
       "details": [
@@ -184,7 +190,7 @@
           "text": {
             "so": "Rag iyo dumarba.",
             "en": "Men and women.",
-            "ar": "الرجال والنساء."
+            "ar": "الرِّجَالُ وَالنِّسَاءُ."
           }
         },
         {
@@ -192,7 +198,7 @@
           "text": {
             "so": "Cidi jabtay.",
             "en": "A broken nail.",
-            "ar": "الظفر المنكسر."
+            "ar": "الظُّفْرُ الْمُنْكَسِرُ."
           }
         },
         {
@@ -200,7 +206,7 @@
           "text": {
             "so": "Culimadu waxay ku qiyaaseen timaha: fidyada doorashada.",
             "en": "Scholars treat it by analogy with hair: the fidya of choice.",
-            "ar": "قاسه العلماء على الشعر ففيه فدية التخيير."
+            "ar": "قَاسَهُ الْعُلَمَاءُ عَلَى الشَّعْرِ فَفِيهِ فِدْيَةُ التَّخْيِيرِ."
           }
         },
         {
@@ -208,7 +214,7 @@
           "text": {
             "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
-            "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
+            "ar": "عَمْدًا بِلَا حَاجَةٍ: إِثْمٌ تَجِبُ مِنْهُ التَّوْبَةُ مَعَ الْفِدْيَةِ."
           }
         },
         {
@@ -216,7 +222,7 @@
           "text": {
             "so": "Inta badan culimada (oo ay ku jiraan Shaaficiyada iyo Xanbaliyada): fidyadu waa waajib xitaa haddii la illoobo ama aan la ogeyn, maxaa yeelay waa wax la baabi’iyay.",
             "en": "Most scholars (including Shafi’is and Hanbalis): the fidya is due even when forgotten or unknown, since it is an act of destruction.",
-            "ar": "جمهور العلماء ومنهم الشافعية والحنابلة: تجب الفدية ولو مع النسيان أو الجهل لأنه إتلاف."
+            "ar": "جُمْهُورُ الْعُلَمَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ وَالْحَنَابِلَةُ: تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ أَوِ الْجَهْلِ لِأَنَّهُ إِتْلَافٌ."
           }
         },
         {
@@ -224,7 +230,7 @@
           "text": {
             "so": "Inta badan culimada (oo ay ku jiraan Shaaficiyada iyo Xanbaliyada): fidyadu waa waajib xitaa haddii la illoobo ama aan la ogeyn, maxaa yeelay waa wax la baabi’iyay.",
             "en": "Most scholars (including Shafi’is and Hanbalis): the fidya is due even when forgotten or unknown, since it is an act of destruction.",
-            "ar": "جمهور العلماء ومنهم الشافعية والحنابلة: تجب الفدية ولو مع النسيان أو الجهل لأنه إتلاف."
+            "ar": "جُمْهُورُ الْعُلَمَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ وَالْحَنَابِلَةُ: تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ أَوِ الْجَهْلِ لِأَنَّهُ إِتْلَافٌ."
           }
         },
         {
@@ -232,7 +238,7 @@
           "text": {
             "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
+            "ar": "عِنْدَ الضَّرُورَةِ كَالْمَرَضِ أَوِ الْحَرِّ أَوِ الْبَرْدِ الشَّدِيدِ يَجُوزُ بِلَا إِثْمٍ، وَتَجِبُ فِدْيَةُ التَّخْيِيرِ."
           }
         },
         {
@@ -240,7 +246,7 @@
           "text": {
             "so": "Xanafiyada: ciddiyaha gacan ama cag oo dhan dam; wixii ka yar sadaqo. Kuwa kale: saddex cidi ama ka badan fidyo.",
             "en": "Hanafis: all the nails of one hand or foot require a dam, fewer a charity. Others: three nails or more require the fidya.",
-            "ar": "الحنفية: أظفار يد أو رجل كاملة فيها دم، وما دونها صدقة؛ وغيرهم: ثلاثة أظفار فأكثر فيها الفدية."
+            "ar": "الْحَنَفِيَّةُ: أَظْفَارُ يَدٍ أَوْ رِجْلٍ كَامِلَةٍ فِيهَا دَمٌ، وَمَا دُونَهَا صَدَقَةٌ؛ وَغَيْرُهُمْ: ثَلَاثَةُ أَظْفَارٍ فَأَكْثَرُ فِيهَا الْفِدْيَةُ."
           }
         }
       ],
@@ -265,7 +271,7 @@
           "note": {
             "so": "Jaridda ciddiyaha ixraamka dhexdiisa waa xaaraan, culimadu way isku raaceen.",
             "en": "Cutting nails during ihram is prohibited by scholarly agreement.",
-            "ar": "تقليم الأظفار في الإحرام حرام بالإجماع."
+            "ar": "تَقْلِيمُ الْأَظْفَارِ فِي الْإِحْرَامِ حَرَامٌ بِالْإِجْمَاعِ."
           }
         }
       ],
@@ -285,7 +291,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -305,6 +311,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -315,19 +327,19 @@
       "title": {
         "so": "Cadarka",
         "en": "Applying perfume",
-        "ar": "التطيّب"
+        "ar": "التَّطَيُّبُ"
       },
       "summary": {
         "so": "Ixraamka kadib cadar laguma mariyo jirka, dharka ama cuntada.",
         "en": "After ihram, no perfume on the body, clothing or food.",
-        "ar": "لا طيب بعد الإحرام في البدن والثوب والطعام."
+        "ar": "لَا طِيبَ بَعْدَ الْإِحْرَامِ فِي الْبَدَنِ وَالثَّوْبِ وَالطَّعَامِ."
       },
       "audience": "all",
       "points": [
         {
           "so": "Udgoonka cadarkii ixraamka ka hor la mariyay wax kuma laha (inta badan).",
           "en": "The lingering scent of perfume applied before ihram carries nothing (majority).",
-          "ar": "بقاء رائحة الطيب الذي قبل الإحرام لا يضر عند الجمهور."
+          "ar": "بَقَاءُ رَائِحَةِ الطِّيبِ الَّذِي قَبْلَ الْإِحْرَامِ لَا يَضُرُّ عِنْدَ الْجُمْهُورِ."
         }
       ],
       "details": [
@@ -336,7 +348,7 @@
           "text": {
             "so": "Rag iyo dumarba.",
             "en": "Men and women.",
-            "ar": "الرجال والنساء."
+            "ar": "الرِّجَالُ وَالنِّسَاءُ."
           }
         },
         {
@@ -344,7 +356,7 @@
           "text": {
             "so": "Cadar ixraamka ka hor jirka la mariyay (Maalikiyadu way karaahiyeeyaan).",
             "en": "Perfume applied to the body before ihram (Malikis dislike it).",
-            "ar": "الطيب في البدن قبل الإحرام، ويكرهه المالكية."
+            "ar": "الطِّيبُ فِي الْبَدَنِ قَبْلَ الْإِحْرَامِ، وَيَكْرَهُهُ الْمَالِكِيَّةُ."
           }
         },
         {
@@ -352,7 +364,7 @@
           "text": {
             "so": "Fidyada doorashada: saddex maalmood oo soon, ama lix masaakiin oo la quudiyo, ama ido la gowraco.",
             "en": "The fidya of choice: fasting three days, feeding six poor people, or sacrificing a sheep.",
-            "ar": "فدية التخيير: صيام ثلاثة أيام أو إطعام ستة مساكين أو ذبح شاة."
+            "ar": "فِدْيَةُ التَّخْيِيرِ: صِيَامُ ثَلَاثَةِ أَيَّامٍ أَوْ إِطْعَامُ سِتَّةِ مَسَاكِينَ أَوْ ذَبْحُ شَاةٍ."
           }
         },
         {
@@ -360,7 +372,7 @@
           "text": {
             "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
-            "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
+            "ar": "عَمْدًا بِلَا حَاجَةٍ: إِثْمٌ تَجِبُ مِنْهُ التَّوْبَةُ مَعَ الْفِدْيَةِ."
           }
         },
         {
@@ -368,7 +380,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -376,7 +388,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -384,7 +396,7 @@
           "text": {
             "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
+            "ar": "عِنْدَ الضَّرُورَةِ كَالْمَرَضِ أَوِ الْحَرِّ أَوِ الْبَرْدِ الشَّدِيدِ يَجُوزُ بِلَا إِثْمٍ، وَتَجِبُ فِدْيَةُ التَّخْيِيرِ."
           }
         },
         {
@@ -392,7 +404,7 @@
           "text": {
             "so": "Xanafiyada: xubin dhan oo la mariyay dam, wixii ka yar sadaqo.",
             "en": "Hanafis: perfuming a whole limb requires a dam, less a charity.",
-            "ar": "الحنفية: تطييب عضو كامل فيه دم، وما دونه صدقة."
+            "ar": "الْحَنَفِيَّةُ: تَطْيِيبُ عُضْوٍ كَامِلٍ فِيهِ دَمٌ، وَمَا دُونَهُ صَدَقَةٌ."
           }
         }
       ],
@@ -418,7 +430,7 @@
           "note": {
             "so": "Cadarka ixraamka kadib waa xaaraan.",
             "en": "Perfume after ihram is prohibited.",
-            "ar": "الطيب بعد الإحرام حرام."
+            "ar": "الطِّيبُ بَعْدَ الْإِحْرَامِ حَرَامٌ."
           }
         }
       ],
@@ -440,7 +452,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -460,6 +472,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -470,12 +488,12 @@
       "title": {
         "so": "Dharka ragga laga reebay",
         "en": "Restricted clothing for men",
-        "ar": "لبس المخيط للرجل"
+        "ar": "لُبْسُ الْمَخِيطِ لِلرَّجُلِ"
       },
       "summary": {
         "so": "Raggu ma xirtaan dhar jirka ama xubin u qaabeysan, sida shaati, surwaal iyo khuf.",
         "en": "Men do not wear clothing shaped to the body or a limb, such as shirts, trousers and leather socks.",
-        "ar": "لا يلبس الرجل المخيط المفصّل كالقميص والسراويل والخفين."
+        "ar": "لَا يَلْبَسُ الرَّجُلُ الْمَخِيطَ الْمُفَصَّلَ كَالْقَمِيصِ وَالسَّرَاوِيلِ وَالْخُفَّيْنِ."
       },
       "audience": "all",
       "points": [],
@@ -485,7 +503,7 @@
           "text": {
             "so": "Ragga oo kaliya.",
             "en": "Men only.",
-            "ar": "الرجال خاصة."
+            "ar": "الرِّجَالُ خَاصَّةً."
           }
         },
         {
@@ -501,7 +519,7 @@
           "text": {
             "so": "Fidyada doorashada: saddex maalmood oo soon, ama lix masaakiin oo la quudiyo, ama ido la gowraco.",
             "en": "The fidya of choice: fasting three days, feeding six poor people, or sacrificing a sheep.",
-            "ar": "فدية التخيير: صيام ثلاثة أيام أو إطعام ستة مساكين أو ذبح شاة."
+            "ar": "فِدْيَةُ التَّخْيِيرِ: صِيَامُ ثَلَاثَةِ أَيَّامٍ أَوْ إِطْعَامُ سِتَّةِ مَسَاكِينَ أَوْ ذَبْحُ شَاةٍ."
           }
         },
         {
@@ -509,7 +527,7 @@
           "text": {
             "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
-            "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
+            "ar": "عَمْدًا بِلَا حَاجَةٍ: إِثْمٌ تَجِبُ مِنْهُ التَّوْبَةُ مَعَ الْفِدْيَةِ."
           }
         },
         {
@@ -517,7 +535,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -525,7 +543,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -533,7 +551,7 @@
           "text": {
             "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
+            "ar": "عِنْدَ الضَّرُورَةِ كَالْمَرَضِ أَوِ الْحَرِّ أَوِ الْبَرْدِ الشَّدِيدِ يَجُوزُ بِلَا إِثْمٍ، وَتَجِبُ فِدْيَةُ التَّخْيِيرِ."
           }
         },
         {
@@ -541,7 +559,7 @@
           "text": {
             "so": "Xanafiyada: maalin dhan ama habeen dhan dam, wixii ka yar sadaqo. Maalikiyada: marka laga faa’iideysto ama muddo dheer la xirto.",
             "en": "Hanafis: a full day or night requires a dam, less a charity. Malikis: when benefit is gained or it lasts long.",
-            "ar": "الحنفية: يوم كامل أو ليلة فيه دم، وما دونه صدقة؛ والمالكية: إذا انتفع به أو طال."
+            "ar": "الْحَنَفِيَّةُ: يَوْمٌ كَامِلٌ أَوْ لَيْلَةٌ فِيهِ دَمٌ، وَمَا دُونَهُ صَدَقَةٌ؛ وَالْمَالِكِيَّةُ: إِذَا انْتَفَعَ بِهِ أَوْ طَالَ."
           }
         }
       ],
@@ -567,7 +585,7 @@
           "note": {
             "so": "Dharka la qaabeeyay waa xaaraan ragga ixraamsan.",
             "en": "Shaped clothing is prohibited for men in ihram.",
-            "ar": "يحرم المخيط على الرجل المحرم."
+            "ar": "يَحْرُمُ الْمَخِيطُ عَلَى الرَّجُلِ الْمُحْرِمِ."
           }
         }
       ],
@@ -591,7 +609,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -611,6 +629,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -621,12 +645,12 @@
       "title": {
         "so": "Daboolidda madaxa ragga",
         "en": "Head covering for men",
-        "ar": "تغطية الرأس للرجل"
+        "ar": "تَغْطِيَةُ الرَّأْسِ لِلرَّجُلِ"
       },
       "summary": {
         "so": "Ninka ixraamsan madaxa kuma daboolo wax ku dhegaya.",
         "en": "A man in ihram does not cover his head with anything in contact with it.",
-        "ar": "لا يغطي الرجل المحرم رأسه بملاصق."
+        "ar": "لَا يُغَطِّي الرَّجُلُ الْمُحْرِمُ رَأْسَهُ بِمُلَاصِقٍ."
       },
       "audience": "all",
       "points": [],
@@ -636,7 +660,7 @@
           "text": {
             "so": "Ragga oo kaliya.",
             "en": "Men only.",
-            "ar": "الرجال خاصة."
+            "ar": "الرِّجَالُ خَاصَّةً."
           }
         },
         {
@@ -644,7 +668,7 @@
           "text": {
             "so": "Hooska teendhada, dalladda ama gaariga.",
             "en": "Shade from a tent, umbrella or vehicle.",
-            "ar": "الاستظلال بالخيمة أو المظلة أو السيارة."
+            "ar": "الِاسْتِظْلَالُ بِالْخَيْمَةِ أَوِ الْمِظَلَّةِ أَوِ السَّيَّارَةِ."
           }
         },
         {
@@ -652,7 +676,7 @@
           "text": {
             "so": "Fidyada doorashada: saddex maalmood oo soon, ama lix masaakiin oo la quudiyo, ama ido la gowraco.",
             "en": "The fidya of choice: fasting three days, feeding six poor people, or sacrificing a sheep.",
-            "ar": "فدية التخيير: صيام ثلاثة أيام أو إطعام ستة مساكين أو ذبح شاة."
+            "ar": "فِدْيَةُ التَّخْيِيرِ: صِيَامُ ثَلَاثَةِ أَيَّامٍ أَوْ إِطْعَامُ سِتَّةِ مَسَاكِينَ أَوْ ذَبْحُ شَاةٍ."
           }
         },
         {
@@ -660,7 +684,7 @@
           "text": {
             "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
-            "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
+            "ar": "عَمْدًا بِلَا حَاجَةٍ: إِثْمٌ تَجِبُ مِنْهُ التَّوْبَةُ مَعَ الْفِدْيَةِ."
           }
         },
         {
@@ -668,7 +692,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -676,7 +700,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -684,7 +708,7 @@
           "text": {
             "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
+            "ar": "عِنْدَ الضَّرُورَةِ كَالْمَرَضِ أَوِ الْحَرِّ أَوِ الْبَرْدِ الشَّدِيدِ يَجُوزُ بِلَا إِثْمٍ، وَتَجِبُ فِدْيَةُ التَّخْيِيرِ."
           }
         },
         {
@@ -692,7 +716,7 @@
           "text": {
             "so": "Xanafiyada iyo Maalikiyada: wejiga ninka sidoo kale lama daboolo. Maalikiyada qaar dalladda way ka reebaan.",
             "en": "Hanafis and Malikis: a man’s face is not covered either. Some Malikis restrict the umbrella.",
-            "ar": "الحنفية والمالكية: لا يغطي الرجل وجهه أيضًا، ومنع بعض المالكية المظلة."
+            "ar": "الْحَنَفِيَّةُ وَالْمَالِكِيَّةُ: لَا يُغَطِّي الرَّجُلُ وَجْهَهُ أَيْضًا، وَمَنَعَ بَعْضُ الْمَالِكِيَّةِ الْمِظَلَّةَ."
           }
         }
       ],
@@ -718,7 +742,7 @@
           "note": {
             "so": "Daboolidda madaxa ragga waa xaaraan.",
             "en": "Covering the head is prohibited for men.",
-            "ar": "تغطية الرأس حرام على الرجل."
+            "ar": "تَغْطِيَةُ الرَّأْسِ حَرَامٌ عَلَى الرَّجُلِ."
           }
         }
       ],
@@ -739,7 +763,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -759,6 +783,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -769,7 +799,7 @@
       "title": {
         "so": "Niqaabka iyo galoofisyada haweenka",
         "en": "Niqab and gloves for women",
-        "ar": "النقاب والقفازان للمرأة"
+        "ar": "النِّقَابُ وَالْقُفَّازَانِ لِلْمَرْأَةِ"
       },
       "summary": {
         "so": "Haweeneyda ixraamsan ma xirato niqaab ama galoofis.",
@@ -784,7 +814,7 @@
           "text": {
             "so": "Haweenka oo kaliya.",
             "en": "Women only.",
-            "ar": "النساء خاصة."
+            "ar": "النِّسَاءُ خَاصَّةً."
           }
         },
         {
@@ -792,7 +822,7 @@
           "text": {
             "so": "Maro madaxa ka soo dhacda oo wejiga daboosha marka rag shisheeye joogaan.",
             "en": "A cloth let down from the head over the face in front of unrelated men.",
-            "ar": "سدل الثوب من فوق الرأس على الوجه بحضرة الرجال الأجانب."
+            "ar": "سَدْلُ الثَّوْبِ مِنْ فَوْقِ الرَّأْسِ عَلَى الْوَجْهِ بِحَضْرَةِ الرِّجَالِ الْأَجَانِبِ."
           }
         },
         {
@@ -800,7 +830,7 @@
           "text": {
             "so": "Fidyada doorashada: saddex maalmood oo soon, ama lix masaakiin oo la quudiyo, ama ido la gowraco.",
             "en": "The fidya of choice: fasting three days, feeding six poor people, or sacrificing a sheep.",
-            "ar": "فدية التخيير: صيام ثلاثة أيام أو إطعام ستة مساكين أو ذبح شاة."
+            "ar": "فِدْيَةُ التَّخْيِيرِ: صِيَامُ ثَلَاثَةِ أَيَّامٍ أَوْ إِطْعَامُ سِتَّةِ مَسَاكِينَ أَوْ ذَبْحُ شَاةٍ."
           }
         },
         {
@@ -808,7 +838,7 @@
           "text": {
             "so": "Si ula kac ah, daruuro la’aan: waa dembi, toobad ayaa waajib ah, fidyaduna waa waajib.",
             "en": "Deliberately without need: it is a sin requiring repentance, and the fidya is due.",
-            "ar": "عمدًا بلا حاجة: إثم تجب منه التوبة مع الفدية."
+            "ar": "عَمْدًا بِلَا حَاجَةٍ: إِثْمٌ تَجِبُ مِنْهُ التَّوْبَةُ مَعَ الْفِدْيَةِ."
           }
         },
         {
@@ -816,7 +846,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -824,7 +854,7 @@
           "text": {
             "so": "Shaaficiyada iyo Xanbaliyada: qofka illoobay ama aan ogeyn fidyo kuma waajibto; isla markiiba ha ka joojiyo. Xanafiyada iyo Maalikiyada: fidyadu waa waajib xitaa haddii la illoobo.",
             "en": "Shafi’is and Hanbalis: one who forgot or did not know owes no fidya, but must stop at once. Hanafis and Malikis: the fidya is due even when forgotten.",
-            "ar": "عند الشافعية والحنابلة لا فدية على الناسي والجاهل، ويجب النزع فورًا؛ وعند الحنفية والمالكية تجب الفدية ولو مع النسيان."
+            "ar": "عِنْدَ الشَّافِعِيَّةِ وَالْحَنَابِلَةِ لَا فِدْيَةَ عَلَى النَّاسِي وَالْجَاهِلِ، وَيَجِبُ النَّزْعُ فَوْرًا؛ وَعِنْدَ الْحَنَفِيَّةِ وَالْمَالِكِيَّةِ تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ."
           }
         },
         {
@@ -832,7 +862,7 @@
           "text": {
             "so": "Daruuro (cudur, kulayl ama qabow daran): waa bannaan, dembi ma laha, laakiin fidyada doorashada ayaa waajib ah.",
             "en": "Necessity (illness, severe heat or cold): it is allowed without sin, but the fidya of choice is due.",
-            "ar": "عند الضرورة كالمرض أو الحر أو البرد الشديد يجوز بلا إثم، وتجب فدية التخيير."
+            "ar": "عِنْدَ الضَّرُورَةِ كَالْمَرَضِ أَوِ الْحَرِّ أَوِ الْبَرْدِ الشَّدِيدِ يَجُوزُ بِلَا إِثْمٍ، وَتَجِبُ فِدْيَةُ التَّخْيِيرِ."
           }
         },
         {
@@ -840,7 +870,7 @@
           "text": {
             "so": "Xanafiyada: galoofisyadu waa bannaan. Xanafiyada: wejiga oo maalin dhan la daboolo waxay keentaa dam.",
             "en": "Hanafis: gloves are permitted. Hanafis: covering the face a full day requires a dam.",
-            "ar": "الحنفية: يجوز القفازان، وتغطية الوجه يومًا كاملًا فيها دم."
+            "ar": "الْحَنَفِيَّةُ: يَجُوزُ الْقُفَّازَانِ، وَتَغْطِيَةُ الْوَجْهِ يَوْمًا كَامِلًا فِيهَا دَمٌ."
           }
         }
       ],
@@ -865,7 +895,7 @@
           "note": {
             "so": "Niqaabku waa xaaraan haweenka ixraamsan.",
             "en": "The niqab is prohibited for a woman in ihram.",
-            "ar": "النقاب حرام على المحرمة."
+            "ar": "النِّقَابُ حَرَامٌ عَلَى الْمُحْرِمَةِ."
           }
         },
         {
@@ -886,7 +916,7 @@
           "note": {
             "so": "Galoofisyadu waa xaaraan.",
             "en": "Gloves are prohibited.",
-            "ar": "القفازان حرام."
+            "ar": "الْقُفَّازَانِ حَرَامٌ."
           }
         },
         {
@@ -901,7 +931,7 @@
           "note": {
             "so": "Galoofisyadu waa bannaan.",
             "en": "Gloves are permitted.",
-            "ar": "القفازان جائزان."
+            "ar": "الْقُفَّازَانِ جَائِزَانِ."
           }
         }
       ],
@@ -924,7 +954,7 @@
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -944,6 +974,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -954,12 +990,12 @@
       "title": {
         "so": "Ugaarsiga xayawaanka berriga",
         "en": "Hunting land animals",
-        "ar": "صيد البر"
+        "ar": "صَيْدُ الْبَرِّ"
       },
       "summary": {
         "so": "Qofka ixraamsan ma ugaarsado xayawaan duurjoog ah oo berri ah, kamana caawiyo, umana tilmaamo.",
         "en": "The muhrim does not hunt wild land animals, help in hunting, or point them out.",
-        "ar": "لا يصيد المحرم صيد البر ولا يعين عليه ولا يدل عليه."
+        "ar": "لَا يَصِيدُ الْمُحْرِمُ صَيْدَ الْبَرِّ وَلَا يُعِينُ عَلَيْهِ وَلَا يَدُلُّ عَلَيْهِ."
       },
       "audience": "all",
       "points": [],
@@ -969,7 +1005,7 @@
           "text": {
             "so": "Rag iyo dumarba; xuduudda Xaramka gudaheeda qof kastaba.",
             "en": "Men and women; and anyone within the boundaries of the Haram.",
-            "ar": "الرجال والنساء، وكل من كان داخل حدود الحرم."
+            "ar": "الرِّجَالُ وَالنِّسَاءُ، وَكُلُّ مَنْ كَانَ دَاخِلَ حُدُودِ الْحَرَمِ."
           }
         },
         {
@@ -977,7 +1013,7 @@
           "text": {
             "so": "Ugaarta badda; xayawaanka waxyeellada leh ee culimadu sheegeen.",
             "en": "Sea game; the harmful animals that scholars list.",
-            "ar": "صيد البحر، والفواسق المؤذية التي ذكرها العلماء."
+            "ar": "صَيْدُ الْبَحْرِ، وَالْفَوَاسِقُ الْمُؤْذِيَةُ الَّتِي ذَكَرَهَا الْعُلَمَاءُ."
           }
         },
         {
@@ -993,7 +1029,7 @@
           "text": {
             "so": "Ula kac: dembi iyo jazaa’.",
             "en": "Deliberately: sin and compensation.",
-            "ar": "عمدًا: الإثم مع الجزاء."
+            "ar": "عَمْدًا: الْإِثْمُ مَعَ الْجَزَاءِ."
           }
         },
         {
@@ -1001,7 +1037,7 @@
           "text": {
             "so": "Inta badan culimada (oo ay ku jiraan Shaaficiyada iyo Xanbaliyada): fidyadu waa waajib xitaa haddii la illoobo ama aan la ogeyn, maxaa yeelay waa wax la baabi’iyay.",
             "en": "Most scholars (including Shafi’is and Hanbalis): the fidya is due even when forgotten or unknown, since it is an act of destruction.",
-            "ar": "جمهور العلماء ومنهم الشافعية والحنابلة: تجب الفدية ولو مع النسيان أو الجهل لأنه إتلاف."
+            "ar": "جُمْهُورُ الْعُلَمَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ وَالْحَنَابِلَةُ: تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ أَوِ الْجَهْلِ لِأَنَّهُ إِتْلَافٌ."
           }
         },
         {
@@ -1009,7 +1045,7 @@
           "text": {
             "so": "Inta badan culimada (oo ay ku jiraan Shaaficiyada iyo Xanbaliyada): fidyadu waa waajib xitaa haddii la illoobo ama aan la ogeyn, maxaa yeelay waa wax la baabi’iyay.",
             "en": "Most scholars (including Shafi’is and Hanbalis): the fidya is due even when forgotten or unknown, since it is an act of destruction.",
-            "ar": "جمهور العلماء ومنهم الشافعية والحنابلة: تجب الفدية ولو مع النسيان أو الجهل لأنه إتلاف."
+            "ar": "جُمْهُورُ الْعُلَمَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ وَالْحَنَابِلَةُ: تَجِبُ الْفِدْيَةُ وَلَوْ مَعَ النِّسْيَانِ أَوِ الْجَهْلِ لِأَنَّهُ إِتْلَافٌ."
           }
         },
         {
@@ -1017,7 +1053,7 @@
           "text": {
             "so": "Xayawaan weeraray oo la dilay is-difaac: jazaa’ ma leh (inta badan). Gaajo daran awgeed ugaar la cunay: waa bannaan, laakiin jazaa’ ayaa waajib ah.",
             "en": "An animal killed in self-defence when it attacks: no compensation (majority). Game eaten out of severe hunger: allowed, but compensation is due.",
-            "ar": "ما قتله دفعًا لصياله فلا جزاء فيه عند الجمهور، وما أكله لمخمصة جاز وعليه الجزاء."
+            "ar": "مَا قَتَلَهُ دَفْعًا لِصِيَالِهِ فَلَا جَزَاءَ فِيهِ عِنْدَ الْجُمْهُورِ، وَمَا أَكَلَهُ لِمَخْمَصَةٍ جَازَ وَعَلَيْهِ الْجَزَاءُ."
           }
         },
         {
@@ -1025,7 +1061,7 @@
           "text": {
             "so": "Inta badan: jazaa’gu waa waajib xitaa haddii ay qalad tahay. Riwaayad Xanbali ah iyo culimo qaar: ula kac oo kaliya, sida aayadda ku xusan.",
             "en": "The majority: compensation is due even by mistake. One Hanbali narration and some scholars: only when deliberate, as the verse states.",
-            "ar": "الجمهور: يجب الجزاء ولو خطأً؛ وفي رواية عن أحمد وقول لبعض العلماء: لا يجب إلا في العمد كما في الآية."
+            "ar": "الْجُمْهُورُ: يَجِبُ الْجَزَاءُ وَلَوْ خَطَأً؛ وَفِي رِوَايَةٍ عَنْ أَحْمَدَ وَقَوْلٍ لِبَعْضِ الْعُلَمَاءِ: لَا يَجِبُ إِلَّا فِي الْعَمْدِ كَمَا فِي الْآيَةِ."
           }
         }
       ],
@@ -1051,7 +1087,7 @@
           "note": {
             "so": "Ugaarsiga berriga ixraamka dhexdiisa waa xaaraan.",
             "en": "Hunting land game during ihram is prohibited.",
-            "ar": "صيد البر في الإحرام حرام."
+            "ar": "صَيْدُ الْبَرِّ فِي الْإِحْرَامِ حَرَامٌ."
           }
         }
       ],
@@ -1060,6 +1096,171 @@
         "q:5:95",
         "q:5:96",
         "h:bukhari:1821"
+      ],
+      "relatedStepIds": [
+        "umrah_ihram",
+        "tamattu_ihram_umrah",
+        "qiran_ihram",
+        "ifrad_ihram",
+        "tamattu_ihram_hajj"
+      ],
+      "illustrationIds": [],
+      "mistakeIds": [],
+      "askScholar": false,
+      "review": {
+        "status": "draft",
+        "revision": 4,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-09",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-10",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          }
+        ]
+      },
+      "order": 7
+    },
+    {
+      "id": "proh_marriage",
+      "title": {
+        "so": "Caqdiga guurka",
+        "en": "Marriage contracts",
+        "ar": "عَقْدُ النِّكَاحِ"
+      },
+      "summary": {
+        "so": "Qofka ixraamsan ma guursado, qof kale uma guursiiyo, mana doonto.",
+        "en": "The muhrim does not marry, marry others off, or propose.",
+        "ar": "لا يَنكح المحرم ولا يُنكح ولا يخطب."
+      },
+      "audience": "all",
+      "points": [],
+      "details": [
+        {
+          "kind": "applies_to",
+          "text": {
+            "so": "Rag iyo dumarba, iyo waliga.",
+            "en": "Men and women, and the guardian.",
+            "ar": "الرِّجَالُ وَالنِّسَاءُ وَالْوَلِيُّ."
+          }
+        },
+        {
+          "kind": "exceptions",
+          "text": {
+            "so": "Celinta xaaska furriin la noqon karo (rajcada): inta badan culimada waa bannaan.",
+            "en": "Taking back a wife after a revocable divorce (raj’ah): permitted by the majority.",
+            "ar": "الرَّجْعَةُ جَائِزَةٌ عِنْدَ الْجُمْهُورِ."
+          }
+        },
+        {
+          "kind": "deliberate",
+          "text": {
+            "so": "Ula kac: waa dembi; inta badan culimada caqdigu ma ansaxo; fidyo ma leh.",
+            "en": "Deliberately: a sin; for the majority the contract is void; no fidya.",
+            "ar": "عَمْدًا: إِثْمٌ، وَالْعَقْدُ بَاطِلٌ عِنْدَ الْجُمْهُورِ، وَلَا فِدْيَةَ."
+          }
+        },
+        {
+          "kind": "forgetful",
+          "text": {
+            "so": "Illow: dembi ma leh, laakiin inta badan culimada caqdigu weli ma ansaxo.",
+            "en": "Forgetfully: no sin, but for the majority the contract is still void.",
+            "ar": "نِسْيَانًا: لَا إِثْمَ، وَالْعَقْدُ بَاطِلٌ عِنْدَ الْجُمْهُورِ."
+          }
+        },
+        {
+          "kind": "ignorance",
+          "text": {
+            "so": "Jahli: dembi ma leh, laakiin inta badan culimada caqdigu weli ma ansaxo.",
+            "en": "Out of ignorance: no sin, but for the majority the contract is still void.",
+            "ar": "جَهْلًا: لَا إِثْمَ، وَالْعَقْدُ بَاطِلٌ عِنْدَ الْجُمْهُورِ."
+          }
+        },
+        {
+          "kind": "necessity",
+          "text": {
+            "so": "Culimadu daruuro u banneysa ma sheegin; caqdiga waa la dib u dhigi karaa ilaa ixraamka laga baxo.",
+            "en": "Scholars mention no necessity that permits it; the contract can wait until ihram ends.",
+            "ar": "لَمْ يَذْكُرِ الْعُلَمَاءُ ضَرُورَةً تُبِيحُهُ، وَيُمْكِنُ تَأْخِيرُ الْعَقْدِ إِلَى مَا بَعْدَ التَّحَلُّلِ."
+          }
+        },
+        {
+          "kind": "consequence",
+          "text": {
+            "so": "Fidyo ma leh; inta badan culimada caqdigu ma ansaxo.",
+            "en": "No fidya; for the majority the contract is void.",
+            "ar": "لَا فِدْيَةَ فِيهِ، وَالْعَقْدُ بَاطِلٌ عِنْدَ الْجُمْهُورِ."
+          }
+        },
+        {
+          "kind": "differences",
+          "text": {
+            "so": "Xanafiyada: caqdigu waa ansax, waxayna daliishadaan riwaayadda Ibn Cabbaas ee guurka Maymuuna.",
+            "en": "Hanafis: the contract is valid, citing the report of Ibn Abbas on the marriage of Maymunah.",
+            "ar": "الْحَنَفِيَّةُ: يَصِحُّ الْعَقْدُ، وَاسْتَدَلُّوا بِرِوَايَةِ ابْنِ عَبَّاسٍ فِي زَوَاجِ مَيْمُونَةَ."
+          }
+        }
+      ],
+      "positions": [
+        {
+          "schools": [
+            "maliki",
+            "shafii",
+            "hanbali"
+          ],
+          "category": "haram",
+          "evidenceIds": [
+            "h:muslim:1409"
+          ],
+          "scholarlySourceIds": [
+            "src_sharh_kabir",
+            "src_majmu",
+            "src_mughni"
+          ],
+          "note": {
+            "so": "Caqdiga guurka ixraamka dhexdiisa waa xaaraan, mana ansaxo.",
+            "en": "A marriage contract during ihram is prohibited and void.",
+            "ar": "عَقْدُ النِّكَاحِ فِي الْإِحْرَامِ حَرَامٌ وَبَاطِلٌ."
+          }
+        },
+        {
+          "schools": [
+            "hanafi"
+          ],
+          "category": "mubah",
+          "evidenceIds": [],
+          "scholarlySourceIds": [
+            "src_badai"
+          ],
+          "note": {
+            "so": "Caqdigu waa ansax.",
+            "en": "The contract is valid.",
+            "ar": "الْعَقْدُ صَحِيحٌ."
+          }
+        }
+      ],
+      "warnings": [],
+      "evidenceIds": [
+        "h:muslim:1409"
       ],
       "relatedStepIds": [
         "umrah_ihram",
@@ -1090,162 +1291,9 @@
           },
           {
             "revision": 3,
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "by": "editor:ai-draft",
-            "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
-          }
-        ]
-      },
-      "order": 7
-    },
-    {
-      "id": "proh_marriage",
-      "title": {
-        "so": "Caqdiga guurka",
-        "en": "Marriage contracts",
-        "ar": "عقد النكاح"
-      },
-      "summary": {
-        "so": "Qofka ixraamsan ma guursado, qof kale uma guursiiyo, mana doonto.",
-        "en": "The muhrim does not marry, marry others off, or propose.",
-        "ar": "لا يَنكح المحرم ولا يُنكح ولا يخطب."
-      },
-      "audience": "all",
-      "points": [],
-      "details": [
-        {
-          "kind": "applies_to",
-          "text": {
-            "so": "Rag iyo dumarba, iyo waliga.",
-            "en": "Men and women, and the guardian.",
-            "ar": "الرجال والنساء والولي."
-          }
-        },
-        {
-          "kind": "exceptions",
-          "text": {
-            "so": "Celinta xaaska furriin la noqon karo (rajcada): inta badan culimada waa bannaan.",
-            "en": "Taking back a wife after a revocable divorce (raj’ah): permitted by the majority.",
-            "ar": "الرجعة جائزة عند الجمهور."
-          }
-        },
-        {
-          "kind": "deliberate",
-          "text": {
-            "so": "Ula kac: waa dembi; inta badan culimada caqdigu ma ansaxo; fidyo ma leh.",
-            "en": "Deliberately: a sin; for the majority the contract is void; no fidya.",
-            "ar": "عمدًا: إثم، والعقد باطل عند الجمهور، ولا فدية."
-          }
-        },
-        {
-          "kind": "forgetful",
-          "text": {
-            "so": "Illow: dembi ma leh, laakiin inta badan culimada caqdigu weli ma ansaxo.",
-            "en": "Forgetfully: no sin, but for the majority the contract is still void.",
-            "ar": "نسيانًا: لا إثم، والعقد باطل عند الجمهور."
-          }
-        },
-        {
-          "kind": "ignorance",
-          "text": {
-            "so": "Jahli: dembi ma leh, laakiin inta badan culimada caqdigu weli ma ansaxo.",
-            "en": "Out of ignorance: no sin, but for the majority the contract is still void.",
-            "ar": "جهلًا: لا إثم، والعقد باطل عند الجمهور."
-          }
-        },
-        {
-          "kind": "necessity",
-          "text": {
-            "so": "Culimadu daruuro u banneysa ma sheegin; caqdiga waa la dib u dhigi karaa ilaa ixraamka laga baxo.",
-            "en": "Scholars mention no necessity that permits it; the contract can wait until ihram ends.",
-            "ar": "لم يذكر العلماء ضرورة تبيحه، ويمكن تأخير العقد إلى ما بعد التحلل."
-          }
-        },
-        {
-          "kind": "consequence",
-          "text": {
-            "so": "Fidyo ma leh; inta badan culimada caqdigu ma ansaxo.",
-            "en": "No fidya; for the majority the contract is void.",
-            "ar": "لا فدية فيه، والعقد باطل عند الجمهور."
-          }
-        },
-        {
-          "kind": "differences",
-          "text": {
-            "so": "Xanafiyada: caqdigu waa ansax, waxayna daliishadaan riwaayadda Ibn Cabbaas ee guurka Maymuuna.",
-            "en": "Hanafis: the contract is valid, citing the report of Ibn Abbas on the marriage of Maymunah.",
-            "ar": "الحنفية: يصح العقد، واستدلوا برواية ابن عباس في زواج ميمونة."
-          }
-        }
-      ],
-      "positions": [
-        {
-          "schools": [
-            "maliki",
-            "shafii",
-            "hanbali"
-          ],
-          "category": "haram",
-          "evidenceIds": [
-            "h:muslim:1409"
-          ],
-          "scholarlySourceIds": [
-            "src_sharh_kabir",
-            "src_majmu",
-            "src_mughni"
-          ],
-          "note": {
-            "so": "Caqdiga guurka ixraamka dhexdiisa waa xaaraan, mana ansaxo.",
-            "en": "A marriage contract during ihram is prohibited and void.",
-            "ar": "عقد النكاح في الإحرام حرام وباطل."
-          }
-        },
-        {
-          "schools": [
-            "hanafi"
-          ],
-          "category": "mubah",
-          "evidenceIds": [],
-          "scholarlySourceIds": [
-            "src_badai"
-          ],
-          "note": {
-            "so": "Caqdigu waa ansax.",
-            "en": "The contract is valid.",
-            "ar": "العقد صحيح."
-          }
-        }
-      ],
-      "warnings": [],
-      "evidenceIds": [
-        "h:muslim:1409"
-      ],
-      "relatedStepIds": [
-        "umrah_ihram",
-        "tamattu_ihram_umrah",
-        "qiran_ihram",
-        "ifrad_ihram",
-        "tamattu_ihram_hajj"
-      ],
-      "illustrationIds": [],
-      "mistakeIds": [],
-      "askScholar": false,
-      "review": {
-        "status": "draft",
-        "revision": 2,
-        "approvals": [],
-        "history": [
-          {
-            "revision": 1,
-            "date": "2026-12-09",
-            "by": "editor:ai-draft",
-            "change": "AI-drafted from general fiqh knowledge (Phase 10). Each point, position and note must be checked against the cited work of its school (volume and page) and its evidence by a qualified scholar of Hajj and Umrah jurisprudence. Not reviewed."
-          },
-          {
-            "revision": 2,
-            "date": "2026-12-10",
-            "by": "editor:ai-draft",
-            "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
@@ -1256,12 +1304,12 @@
       "title": {
         "so": "Galmada iyo waxa la xiriira",
         "en": "Sexual relations and related acts",
-        "ar": "الجماع ومقدماته"
+        "ar": "الْجِمَاعُ وَمُقَدِّمَاتُهُ"
       },
       "summary": {
         "so": "Galmada iyo dhunkashada ama taabashada shahwada leh waa xaaraan ixraamka dhexdiisa.",
         "en": "Intercourse, and kissing or touching with desire, are prohibited during ihram.",
-        "ar": "يحرم الجماع ومقدماته من التقبيل واللمس بشهوة في الإحرام."
+        "ar": "يَحْرُمُ الْجِمَاعُ وَمُقَدِّمَاتُهُ مِنَ التَّقْبِيلِ وَاللَّمْسِ بِشَهْوَةٍ فِي الْإِحْرَامِ."
       },
       "audience": "all",
       "points": [],
@@ -1271,7 +1319,7 @@
           "text": {
             "so": "Rag iyo dumarba.",
             "en": "Men and women.",
-            "ar": "الرجال والنساء."
+            "ar": "الرِّجَالُ وَالنِّسَاءُ."
           }
         },
         {
@@ -1279,7 +1327,7 @@
           "text": {
             "so": "Ka-reebitaan ma jiro. Tahallulka koowaad kadib wax walba waa bannaan galmada mooyee, ilaa Dawaafka Ifaadada.",
             "en": "There is no exception. After the first release everything becomes permitted except intimacy, until the tawaf al-ifadah.",
-            "ar": "لا استثناء؛ وبعد التحلل الأول يحل كل شيء إلا النساء حتى طواف الإفاضة."
+            "ar": "لَا اسْتِثْنَاءَ؛ وَبَعْدَ التَّحَلُّلِ الْأَوَّلِ يَحِلُّ كُلُّ شَيْءٍ إِلَّا النِّسَاءَ حَتَّى طَوَافِ الْإِفَاضَةِ."
           }
         },
         {
@@ -1287,7 +1335,7 @@
           "text": {
             "so": "Galmo ka hor tahallulka koowaad: Xajku wuu fasaxmaa, waa la dhammaystiraa, sannad kale ayaa la soo gutaa, badana ayaana waajib ah (inta badan). Tahallulka koowaad kadib: Xajku waa ansax, kafaaro ayaa waajib ah.",
             "en": "Intercourse before the first release: the Hajj is spoiled, it is completed, made up the following year, and a badanah is due (majority). After the first release: the Hajj is valid and compensation is due.",
-            "ar": "الجماع قبل التحلل الأول يفسد الحج، ويجب إتمامه وقضاؤه وبدنة عند الجمهور؛ وبعده يصح الحج ويجب الجزاء."
+            "ar": "الْجِمَاعُ قَبْلَ التَّحَلُّلِ الْأَوَّلِ يُفْسِدُ الْحَجَّ، وَيَجِبُ إِتْمَامُهُ وَقَضَاؤُهُ وَبَدَنَةٌ عِنْدَ الْجُمْهُورِ؛ وَبَعْدَهُ يَصِحُّ الْحَجُّ وَيَجِبُ الْجَزَاءُ."
           }
         },
         {
@@ -1295,7 +1343,7 @@
           "text": {
             "so": "Ula kac: dembi weyn iyo kafaaro.",
             "en": "Deliberately: a grave sin and compensation.",
-            "ar": "عمدًا: إثم عظيم مع الجزاء."
+            "ar": "عَمْدًا: إِثْمٌ عَظِيمٌ مَعَ الْجَزَاءِ."
           }
         },
         {
@@ -1303,7 +1351,7 @@
           "text": {
             "so": "Xanafiyada, Maalikiyada iyo Xanbaliyada: illowgu wuu la mid yahay ula kac. Shaaficiyada (qawlka cusub): illow ama jahli Xajka ma fasaxo.",
             "en": "Hanafis, Malikis and Hanbalis: forgetting is like deliberate. Shafi’is (new view): forgetting or ignorance does not spoil the Hajj.",
-            "ar": "الحنفية والمالكية والحنابلة: الناسي كالعامد؛ والشافعية في الجديد: لا يفسد بالنسيان أو الجهل."
+            "ar": "الْحَنَفِيَّةُ وَالْمَالِكِيَّةُ وَالْحَنَابِلَةُ: النَّاسِي كَالْعَامِدِ؛ وَالشَّافِعِيَّةُ فِي الْجَدِيدِ: لَا يَفْسُدُ بِالنِّسْيَانِ أَوِ الْجَهْلِ."
           }
         },
         {
@@ -1311,7 +1359,7 @@
           "text": {
             "so": "Xanafiyada, Maalikiyada iyo Xanbaliyada: jahligu wuu la mid yahay ula kac. Shaaficiyada (qawlka cusub): jahli Xajka ma fasaxo.",
             "en": "Hanafis, Malikis and Hanbalis: ignorance is like deliberate. Shafi’is (new view): ignorance does not spoil the Hajj.",
-            "ar": "الحنفية والمالكية والحنابلة: الجاهل كالعامد؛ والشافعية في الجديد: لا يفسد بالجهل."
+            "ar": "الْحَنَفِيَّةُ وَالْمَالِكِيَّةُ وَالْحَنَابِلَةُ: الْجَاهِلُ كَالْعَامِدِ؛ وَالشَّافِعِيَّةُ فِي الْجَدِيدِ: لَا يَفْسُدُ بِالْجَهْلِ."
           }
         },
         {
@@ -1319,7 +1367,7 @@
           "text": {
             "so": "Daruuro galmo u banneysa ma jirto; ixraamka ka bixitaanka ayaa la sugaa.",
             "en": "No necessity permits intercourse during ihram; one waits until leaving ihram.",
-            "ar": "لا ضرورة تبيح الجماع في الإحرام، ويُنتظر التحلل."
+            "ar": "لَا ضَرُورَةَ تُبِيحُ الْجِمَاعَ فِي الْإِحْرَامِ، وَيُنْتَظَرُ التَّحَلُّلُ."
           }
         },
         {
@@ -1327,7 +1375,7 @@
           "text": {
             "so": "Xanafiyada: galmo Carafo ka hor Xajka way fasaxdaa, ido ayaana waajib ah; Carafo kadib ma fasaxdo, laakiin badana ayaa waajib ah. Cumrada: galmo ka hor dhammaystirkeeda way fasaxdaa.",
             "en": "Hanafis: intercourse before Arafah spoils the Hajj with a sheep; after Arafah it does not spoil it but a badanah is due. Umrah: intercourse before completing it spoils it.",
-            "ar": "الحنفية: الجماع قبل الوقوف بعرفة يفسد الحج وفيه شاة، وبعده لا يفسده وفيه بدنة. وفي العمرة: الجماع قبل إتمامها يفسدها."
+            "ar": "الْحَنَفِيَّةُ: الْجِمَاعُ قَبْلَ الْوُقُوفِ بِعَرَفَةَ يُفْسِدُ الْحَجَّ وَفِيهِ شَاةٌ، وَبَعْدَهُ لَا يُفْسِدُهُ وَفِيهِ بَدَنَةٌ. وَفِي الْعُمْرَةِ: الْجِمَاعُ قَبْلَ إِتْمَامِهَا يُفْسِدُهَا."
           }
         }
       ],
@@ -1352,7 +1400,7 @@
           "note": {
             "so": "Galmada ixraamka dhexdiisa waa xaaraan, culimadu way isku raaceen.",
             "en": "Intercourse during ihram is prohibited by scholarly agreement.",
-            "ar": "الجماع في الإحرام حرام بالإجماع."
+            "ar": "الْجِمَاعُ فِي الْإِحْرَامِ حَرَامٌ بِالْإِجْمَاعِ."
           }
         }
       ],
@@ -1372,7 +1420,7 @@
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1392,6 +1440,12 @@
             "date": "2026-12-10",
             "by": "editor:ai-draft",
             "change": "Arabic language edit (spelling, grammar, punctuation, terms); meaning unchanged. Quran, hadith and dua wording not touched."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
           }
         ]
       },
