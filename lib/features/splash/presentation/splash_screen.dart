@@ -15,16 +15,31 @@ import '../../../shared/widgets/widgets.dart';
 ///
 /// Language and theme are already restored before `runApp` (see
 /// `bootstrap`), so the first frame is drawn in the user's language and
-/// theme. No delay is added: right after the first frame the app moves on
-/// to the language screen (first launch) or Home.
+/// theme.
+///
+/// First launch (owner's request): no language picker. The app name shows
+/// for [firstLaunchPause], then the app opens on Home in Somali (the
+/// default; the language can be changed in Settings). A returning user
+/// goes to Home right after the first frame, with no delay.
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
+
+  /// How long the app name stays on screen on the very first launch.
+  static const Duration firstLaunchPause = Duration(milliseconds: 1500);
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
 }
 
 class _SplashScreenState extends State<SplashScreen> {
+  Timer? _timer;
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
   @override
   void initState() {
     super.initState();
@@ -36,8 +51,15 @@ class _SplashScreenState extends State<SplashScreen> {
       // first guide or search opens without a loading frame.
       AssetSvgIcon.precacheHome(context);
       unawaited(services.content.load());
-      final bool onboarded = services.settings.onboarded;
-      context.go(onboarded ? AppRoutes.home : AppRoutes.onboardingLanguage);
+      if (services.settings.onboarded) {
+        context.go(AppRoutes.home);
+        return;
+      }
+      _timer = Timer(SplashScreen.firstLaunchPause, () {
+        if (!mounted) return;
+        unawaited(services.settings.completeOnboarding());
+        context.go(AppRoutes.home);
+      });
     });
   }
 

@@ -119,11 +119,12 @@ void main() {
       'topic-detail-forgetful',
       'topic-detail-ignorance',
       'topic-detail-necessity',
-      'topic-detail-differences',
       'topic-evidence',
     ]) {
       await _reveal(tester, _key(k));
     }
+    // No "scholarly differences" section (owner's request).
+    expect(_key('topic-detail-differences'), findsNothing);
     // The topic can be saved (Phase 15).
     expect(
       find.descendant(

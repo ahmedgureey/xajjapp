@@ -80,15 +80,15 @@ class _DuaPage extends StatelessWidget {
       for (final String id in dua.evidenceIds) ?content.evidence(id),
     ];
 
-    // Neighbours in the category, for previous / next.
-    final List<Dua> siblings = dua.categoryId == null
-        ? const []
-        : content.duasIn(dua.categoryId!);
-    final int at = siblings.indexWhere((d) => d.id == dua.id);
-    final Dua? previous = at > 0 ? siblings[at - 1] : null;
-    final Dua? next = at >= 0 && at < siblings.length - 1
-        ? siblings[at + 1]
-        : null;
+    // Previous / next walk the whole library in category order and wrap
+    // around, so they always work (many categories hold a single dua).
+    final List<Dua> library = [
+      for (final String c in AppRoutes.duaCategories) ...content.duasIn(c),
+    ];
+    final int at = library.indexWhere((d) => d.id == dua.id);
+    final int n = library.length;
+    final Dua? previous = at < 0 || n < 2 ? null : library[(at - 1 + n) % n];
+    final Dua? next = at < 0 || n < 2 ? null : library[(at + 1) % n];
     VoidCallback? go(Dua? d) =>
         d == null ? null : () => context.pushReplacement(AppRoutes.dua(d.id));
 

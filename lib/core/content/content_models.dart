@@ -1154,6 +1154,9 @@ abstract final class IllustrationCategory {
   static const String men = 'men';
   static const String women = 'women';
 
+  /// Pictures of the guidance topic pages (not tied to a guide step).
+  static const String topics = 'topics';
+
   static const Map<String, String> folders = {
     hajj: 'hajj',
     umrah: 'umrah',
@@ -1161,6 +1164,7 @@ abstract final class IllustrationCategory {
     commonMistake: 'common_mistakes',
     men: 'men',
     women: 'women',
+    topics: 'topics',
   };
 }
 

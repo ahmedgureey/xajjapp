@@ -129,18 +129,27 @@ void main() {
       await _reveal(tester, _key('evidence-h:tirmidhi:3513'));
     });
 
-    testWidgets('previous / next move through the category', (tester) async {
+    // Previous / next walk the whole library and wrap around, so they
+    // always work, also in a category with a single dua.
+    testWidgets('previous / next always work', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.dua('dua_masjid_entry'));
-      await _reveal(tester, _key('dua-previous'));
-      final OutlinedButton prev = tester.widget(_key('dua-previous'));
-      expect(prev.onPressed, isNull);
       await _tap(tester, 'dua-next');
       expect(find.text('Ducada ka bixitaanka masjidka'), findsWidgets);
       await _tap(tester, 'dua-next');
       expect(find.text('Magan-galka marka masjidka la galo'), findsWidgets);
-      await _reveal(tester, _key('dua-next'));
-      final OutlinedButton next = tester.widget(_key('dua-next'));
-      expect(next.onPressed, isNull);
+      await _tap(tester, 'dua-previous');
+      expect(find.text('Ducada ka bixitaanka masjidka'), findsWidgets);
+    });
+
+    // Talbiyah is the only dua of its category: both still work.
+    testWidgets('previous / next work in a one-dua category', (tester) async {
+      await pumpApp(tester, initialLocation: AppRoutes.dua('dua_talbiyah'));
+      expect(find.text('Talbiyada'), findsWidgets);
+      for (final String k in ['dua-previous', 'dua-next']) {
+        await _reveal(tester, _key(k));
+        final OutlinedButton b = tester.widget(_key(k));
+        expect(b.onPressed, isNotNull, reason: k);
+      }
     });
 
     testWidgets('copy puts the exact Arabic text on the clipboard', (

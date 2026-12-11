@@ -127,7 +127,7 @@ Corrections applied to religious content in Phase 17: **none**. Every correction
 
 - **Status:** open (not applied)
 - **Items:** `ill_tawaf_top_view`, `ill_sai_passages`, `ill_jamarat_day10`, `ill_jamarat_tashreeq`, `ill_hajj_journey`, `ill_miqat_map`, `ill_umrah_preparation`, `ill_miqat_crossing` … (41 in total; full list in the register)
-- **Finding:** All 41 illustrations are original vectors drafted with AI help (createdBy editor:ai-draft), status draft, never reviewed. The audit checked that the tawaf drawings run counter-clockwise with the Kaaba on the left, and that the sa'i diagram numbers seven passages starting at Safa and ending at Marwah, as the text says. This is not expert verification.
+- **Finding:** All 63 illustrations (41 for the guides, 22 for the topic pages, added 2026-12-11) are original vectors drafted with AI help (createdBy editor:ai-draft), status draft, never reviewed. The audit checked that the tawaf drawings run counter-clockwise with the Kaaba on the left, and that the sa'i diagram numbers seven passages starting at Safa and ending at Marwah, as the text says. This is not expert verification.
 - **Proposed correction:** A reviewer checks each drawing (direction, route, the Hijr, the green markers, the Jamarat order, men's and women's clothing) and records the decision.
 - **Reviewer decision:** none recorded
 

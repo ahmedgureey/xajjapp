@@ -713,7 +713,10 @@ class ContentValidator {
       }
       if (!_imageFile.hasMatch(i.asset)) bad('asset must be svg, webp or png');
       if (i.asset.contains('://')) bad('remote images are not allowed');
-      if (i.stepIds.isEmpty) bad('no stepIds');
+      // Topic pictures belong to topic pages, not to guide steps.
+      if (i.stepIds.isEmpty && i.category != IllustrationCategory.topics) {
+        bad('no stepIds');
+      }
       for (final String s in i.stepIds) {
         _ref(file, i.id, 'stepIds', s, steps.containsKey);
       }

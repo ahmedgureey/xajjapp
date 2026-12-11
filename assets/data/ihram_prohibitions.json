@@ -128,12 +128,14 @@
         "ifrad_ihram",
         "tamattu_ihram_hajj"
       ],
-      "illustrationIds": [],
+      "illustrationIds": [
+        "ill_topic_hair"
+      ],
       "mistakeIds": [],
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -159,6 +161,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Picture added: ill_topic_hair (owner's request). Text unchanged."
           }
         ]
       },
@@ -286,12 +294,14 @@
         "ifrad_ihram",
         "tamattu_ihram_hajj"
       ],
-      "illustrationIds": [],
+      "illustrationIds": [
+        "ill_topic_nails"
+      ],
       "mistakeIds": [],
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -317,6 +327,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Picture added: ill_topic_nails (owner's request). Text unchanged."
           }
         ]
       },
@@ -447,12 +463,14 @@
         "ifrad_ihram",
         "tamattu_ihram_hajj"
       ],
-      "illustrationIds": [],
+      "illustrationIds": [
+        "ill_topic_perfume"
+      ],
       "mistakeIds": [],
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -478,6 +496,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Picture added: ill_topic_perfume (owner's request). Text unchanged."
           }
         ]
       },
@@ -758,12 +782,14 @@
         "ifrad_ihram",
         "tamattu_ihram_hajj"
       ],
-      "illustrationIds": [],
+      "illustrationIds": [
+        "ill_topic_head_covering_men"
+      ],
       "mistakeIds": [],
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -789,6 +815,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Picture added: ill_topic_head_covering_men (owner's request). Text unchanged."
           }
         ]
       },
@@ -1104,12 +1136,14 @@
         "ifrad_ihram",
         "tamattu_ihram_hajj"
       ],
-      "illustrationIds": [],
+      "illustrationIds": [
+        "ill_topic_hunting"
+      ],
       "mistakeIds": [],
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1135,6 +1169,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Picture added: ill_topic_hunting (owner's request). Text unchanged."
           }
         ]
       },
@@ -1269,12 +1309,14 @@
         "ifrad_ihram",
         "tamattu_ihram_hajj"
       ],
-      "illustrationIds": [],
+      "illustrationIds": [
+        "ill_topic_marriage"
+      ],
       "mistakeIds": [],
       "askScholar": false,
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -1294,6 +1336,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Picture added: ill_topic_marriage (owner's request). Text unchanged."
           }
         ]
       },
@@ -1415,12 +1463,14 @@
         "ifrad_ihram",
         "tamattu_ihram_hajj"
       ],
-      "illustrationIds": [],
+      "illustrationIds": [
+        "ill_topic_intimacy"
+      ],
       "mistakeIds": [],
       "askScholar": true,
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1446,6 +1496,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Picture added: ill_topic_intimacy (owner's request). Text unchanged."
           }
         ]
       },

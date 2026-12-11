@@ -347,7 +347,7 @@ void main() {
     testWidgets('acknowledgments read the data; no audio card', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.licences);
       expect(_screen('S30c'), findsOneWidget);
-      expect(find.text('41 sawir'), findsOneWidget);
+      expect(find.text('63 sawir'), findsOneWidget);
       expect(find.byKey(const ValueKey('ack-audio')), findsNothing);
       expect(find.textContaining('SIL Open Font License 1.1'), findsOneWidget);
     });

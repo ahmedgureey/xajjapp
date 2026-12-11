@@ -107,7 +107,8 @@ void main() {
     expect(find.text('Quran, surah 2, verse 1'), findsOneWidget);
   });
 
-  testWidgets('scholarly differences expand to list every position', (
+  // The owner asked for no "scholarly differences" section anywhere.
+  testWidgets('no scholarly differences section, even with a ruling', (
     tester,
   ) async {
     await _pump(
@@ -116,16 +117,8 @@ void main() {
       'h:muslim:1',
       withRuling: true,
     );
-    final Finder section = find.byKey(const ValueKey('evidence-differences'));
-    expect(section, findsOneWidget);
-    expect(find.textContaining('FIXTURE SO CAT wajib'), findsNothing);
-    await tester.tap(find.text('Kala duwanaanshaha culimada'));
-    await tester.pumpAndSettle();
-    expect(
-      find.text('FIXTURE SO SCHOOL hanafi: FIXTURE SO CAT wajib'),
-      findsOneWidget,
-    );
-    expect(find.textContaining('FIXTURE SO CAT rukn'), findsOneWidget);
+    expect(find.byKey(const ValueKey('evidence-differences')), findsNothing);
+    expect(find.text('Kala duwanaanshaha culimada'), findsNothing);
   });
 
   testWidgets('explanation is a separate expandable section', (tester) async {

@@ -34,8 +34,8 @@ class EvidenceView extends StatelessWidget {
   final Evidence evidence;
   final ContentSnapshot content;
 
-  /// The ruling of the step this evidence supports. When it records more
-  /// than one position, the scholarly differences section is shown.
+  /// The ruling of the step this evidence supports. Kept for callers; the
+  /// scholarly differences section was removed at the owner's request.
   final StepRuling? ruling;
 
   @override
@@ -48,7 +48,6 @@ class EvidenceView extends StatelessWidget {
     final ResolvedTranslation? tr = content.translation(e, locale);
     final Explanation? explanation = content.explanation(e);
     final String? explanationText = explanation?.text.pick(locale);
-    final bool showDifferences = ruling != null && ruling!.positions.length > 1;
 
     return Container(
       key: ValueKey('evidence-${e.id}'),
@@ -141,15 +140,6 @@ class EvidenceView extends StatelessWidget {
                 style: t.labelMedium!.copyWith(color: p.goldText),
               ),
             ],
-            if (showDifferences)
-              _Expandable(
-                key: const ValueKey('evidence-differences'),
-                title: l10n.scholarlyDifferences,
-                children: [
-                  for (final RulingPosition pos in ruling!.positions)
-                    RulingPositionLine(position: pos, content: content),
-                ],
-              ),
             if (explanationText != null)
               _Expandable(
                 key: const ValueKey('evidence-explanation'),

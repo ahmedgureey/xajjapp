@@ -3325,6 +3325,1026 @@
           }
         ]
       }
+    },
+    {
+      "id": "ill_topic_perfume",
+      "category": "topics",
+      "title": {
+        "so": "Cadarka ixraamka kadib",
+        "en": "Perfume after ihram",
+        "ar": "الطِّيبُ بَعْدَ الْإِحْرَامِ"
+      },
+      "asset": "assets/images/topics/perfume.svg",
+      "order": 42,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Nin ixraamsan iyo dhalo cadar ah oo calaamad diidmo leh: ixraamka kadib cadar laguma mariyo jirka, dharka ama cuntada.",
+        "en": "A man in ihram and a perfume bottle with a 'not allowed' mark: after ihram, no perfume on the body, clothing or food.",
+        "ar": "رَجُلٌ مُحْرِمٌ وَقَارُورَةُ طِيبٍ عَلَيْهَا عَلَامَةُ الْمَنْعِ: لَا طِيبَ بَعْدَ الْإِحْرَامِ فِي الْبَدَنِ وَلَا الثَّوْبِ وَلَا الطَّعَامِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) proh_perfume, men_perfume (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_hair",
+      "category": "topics",
+      "title": {
+        "so": "Timo goynta",
+        "en": "Cutting hair",
+        "ar": "قَصُّ الشَّعْرِ"
+      },
+      "asset": "assets/images/topics/hair.svg",
+      "order": 43,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Timo, maqas iyo makiinad xiirid oo calaamad diidmo leh: ixraamka timaha lama gooyo, lama xiiro, lama siibo.",
+        "en": "Hair, scissors and a razor with a 'not allowed' mark: no cutting, shaving or removing hair during ihram.",
+        "ar": "شَعْرٌ وَمِقَصٌّ وَمُوسًى عَلَيْهَا عَلَامَةُ الْمَنْعِ: لَا يُقَصُّ الشَّعْرُ وَلَا يُحْلَقُ وَلَا يُزَالُ فِي الْإِحْرَامِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) proh_hair (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_nails",
+      "category": "topics",
+      "title": {
+        "so": "Ciddiyo goynta",
+        "en": "Cutting nails",
+        "ar": "تَقْلِيمُ الْأَظْفَارِ"
+      },
+      "asset": "assets/images/topics/nails.svg",
+      "order": 44,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Gacan iyo ciddiyo-jare oo calaamad diidmo leh: ixraamka ciddiyaha lama gooyo.",
+        "en": "A hand and nail clippers with a 'not allowed' mark: no cutting nails during ihram.",
+        "ar": "يَدٌ وَمِقْلَمَةُ أَظْفَارٍ عَلَيْهَا عَلَامَةُ الْمَنْعِ: لَا تُقَلَّمُ الْأَظْفَارُ فِي الْإِحْرَامِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) proh_nails (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_head_covering_men",
+      "category": "topics",
+      "title": {
+        "so": "Madax-daboolka ragga",
+        "en": "Head covering for men",
+        "ar": "تَغْطِيَةُ رَأْسِ الرَّجُلِ"
+      },
+      "asset": "assets/images/topics/head_covering_men.svg",
+      "order": 45,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Bidix: nin ixraamsan oo madaxiisu furan yahay (sax). Midig: koofiyad madaxa saaran (khalad).",
+        "en": "Left: a man in ihram with his head uncovered (correct). Right: a cap on the head (incorrect).",
+        "ar": "الْأُولَى: رَجُلٌ مُحْرِمٌ مَكْشُوفُ الرَّأْسِ (صَوَابٌ). الثَّانِيَةُ: رَجُلٌ عَلَى رَأْسِهِ قَلَنْسُوَةٌ (خَطَأٌ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Madax furan",
+            "en": "Head uncovered",
+            "ar": "رَأْسٌ مَكْشُوفٌ"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Koofiyad madaxa saaran",
+            "en": "A cap on the head",
+            "ar": "قَلَنْسُوَةٌ عَلَى الرَّأْسِ"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) proh_men_head, men_head_covering (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_hunting",
+      "category": "topics",
+      "title": {
+        "so": "Ugaarsiga",
+        "en": "Hunting",
+        "ar": "الصَّيْدُ"
+      },
+      "asset": "assets/images/topics/hunting.svg",
+      "order": 46,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Cawl calaamad diidmo leh: ixraamka xayawaanka duurjoogta ah ee berriga lama ugaarsado, laguma caawiyo ugaarsigiisa.",
+        "en": "A gazelle with a 'not allowed' mark: no hunting of wild land animals, and no help in hunting them, during ihram.",
+        "ar": "غَزَالٌ عَلَيْهَا عَلَامَةُ الْمَنْعِ: لَا يُصَادُ حَيَوَانُ الْبَرِّ الْوَحْشِيُّ فِي الْإِحْرَامِ، وَلَا يُعَانُ عَلَى صَيْدِهِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) proh_hunting, fid_hunting (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_marriage",
+      "category": "topics",
+      "title": {
+        "so": "Meher-xirka",
+        "en": "Marriage contracts",
+        "ar": "عَقْدُ النِّكَاحِ"
+      },
+      "asset": "assets/images/topics/marriage.svg",
+      "order": 47,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Laba faraanti oo isku xiran oo calaamad diidmo leh: ixraamka meher lama xiro, lagumana doonto.",
+        "en": "Two linked rings with a 'not allowed' mark: no marriage contract or proposal during ihram.",
+        "ar": "خَاتَمَانِ مُتَشَابِكَانِ عَلَيْهَا عَلَامَةُ الْمَنْعِ: لَا يُعْقَدُ النِّكَاحُ وَلَا تُخْطَبُ الْمَرْأَةُ فِي الْإِحْرَامِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) proh_marriage (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_intimacy",
+      "category": "topics",
+      "title": {
+        "so": "Xiriirka lammaanaha",
+        "en": "Marital relations",
+        "ar": "الْجِمَاعُ وَمُقَدِّمَاتُهُ"
+      },
+      "asset": "assets/images/topics/intimacy.svg",
+      "order": 48,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Laba wadne oo calaamad diidmo leh: ixraamka galmada iyo waxyaabaha u horseeda lama samayn karo.",
+        "en": "Two hearts with a 'not allowed' mark: marital relations and their preliminaries are not allowed during ihram.",
+        "ar": "قَلْبَانِ عَلَيْهَا عَلَامَةُ الْمَنْعِ: لَا يَجُوزُ الْجِمَاعُ وَلَا مُقَدِّمَاتُهُ فِي الْإِحْرَامِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) proh_intimacy (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_fidya",
+      "category": "topics",
+      "title": {
+        "so": "Fidyada doorashada",
+        "en": "The fidya of choice",
+        "ar": "فِدْيَةُ التَّخْيِيرِ"
+      },
+      "asset": "assets/images/topics/fidya.svg",
+      "order": 49,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Saddex doorasho midkood: (1) ido la gowraco, (2) lix masaakiin oo la quudiyo, (3) saddex maalmood oo la soomo.",
+        "en": "One of three choices: (1) slaughter a sheep, (2) feed six poor people, (3) fast three days.",
+        "ar": "وَاحِدٌ مِنْ ثَلَاثَةٍ: (١) ذَبْحُ شَاةٍ، (٢) إِطْعَامُ سِتَّةِ مَسَاكِينَ، (٣) صِيَامُ ثَلَاثَةِ أَيَّامٍ."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Ido la gowraco",
+            "en": "Slaughter a sheep",
+            "ar": "ذَبْحُ شَاةٍ"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Lix masaakiin la quudiyo",
+            "en": "Feed six poor people",
+            "ar": "إِطْعَامُ سِتَّةِ مَسَاكِينَ"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Saddex maalmood la soomo",
+            "en": "Fast three days",
+            "ar": "صِيَامُ ثَلَاثَةِ أَيَّامٍ"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) fid_fidya (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_dam",
+      "category": "topics",
+      "title": {
+        "so": "Dhiigga (dam)",
+        "en": "The dam (sacrifice)",
+        "ar": "الدَّمُ"
+      },
+      "asset": "assets/images/topics/dam.svg",
+      "order": 50,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Ido lagu gowraco xarunta Xaramka (sawir guud).",
+        "en": "A sheep slaughtered in the Haram area (schematic).",
+        "ar": "شَاةٌ تُذْبَحُ فِي الْحَرَمِ (رَسْمٌ تَوْضِيحِيٌّ)."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) fid_dam (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_intimacy_compensation",
+      "category": "topics",
+      "title": {
+        "so": "Magdhawga galmada",
+        "en": "Compensation for intercourse",
+        "ar": "كَفَّارَةُ الْجِمَاعِ"
+      },
+      "asset": "assets/images/topics/intimacy_compensation.svg",
+      "order": 51,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Galmada ixraamka dhexdiisa waxaa ku waajibaya xayawaan (geel ama ido), iyadoo ku xiran goorta ay dhacday.",
+        "en": "Intercourse during ihram calls for an animal (a camel or a sheep), depending on when it happened.",
+        "ar": "يَجِبُ بِالْجِمَاعِ فِي الْإِحْرَامِ حَيَوَانٌ (بَدَنَةٌ أَوْ شَاةٌ) بِحَسَبِ وَقْتِ وُقُوعِهِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) fid_intimacy (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_menstruation",
+      "category": "topics",
+      "title": {
+        "so": "Caadada iyo dhiigga dhalmada",
+        "en": "Menstruation and postpartum bleeding",
+        "ar": "الْحَيْضُ وَالنِّفَاسُ"
+      },
+      "asset": "assets/images/topics/menstruation.svg",
+      "order": 52,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Bidix: cibaadooyinka kale (sida Carafo) way gudataa (sax). Midig: dawaafka way sugtaa ilaa ay ka daahirto (khalad inta ka horreysa).",
+        "en": "Left: she performs the other rites, such as Arafah (correct). Right: tawaf waits until she is pure (incorrect before then).",
+        "ar": "الْأُولَى: تُؤَدِّي سَائِرَ الْمَنَاسِكِ كَعَرَفَةَ (صَوَابٌ). الثَّانِيَةُ: تُؤَخِّرُ الطَّوَافَ حَتَّى تَطْهُرَ (خَطَأٌ قَبْلَ ذَلِكَ)."
+      },
+      "legend": [
+        {
+          "kind": "correct",
+          "text": {
+            "so": "Cibaadooyinka kale",
+            "en": "The other rites",
+            "ar": "سَائِرُ الْمَنَاسِكِ"
+          }
+        },
+        {
+          "kind": "incorrect",
+          "text": {
+            "so": "Dawaaf daahirnimo la'aan",
+            "en": "Tawaf before purity",
+            "ar": "الطَّوَافُ قَبْلَ الطُّهْرِ"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_menstruation, sc_postpartum, women_menstruation, women_postpartum (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_purification",
+      "category": "topics",
+      "title": {
+        "so": "Daahirnimada",
+        "en": "Purification",
+        "ar": "الطَّهَارَةُ"
+      },
+      "asset": "assets/images/topics/purification.svg",
+      "order": 53,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Marka dhiiggu joogsado: (1) way maydhataa (qubeys), (2) kadibna dawaafka ayay gudataa.",
+        "en": "When the bleeding stops: (1) she bathes (ghusl), (2) then performs the tawaf.",
+        "ar": "إِذَا انْقَطَعَ الدَّمُ: (١) تَغْتَسِلُ، (٢) ثُمَّ تَطُوفُ."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Qubeys",
+            "en": "Bathe (ghusl)",
+            "ar": "الِاغْتِسَالُ"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Dawaafka",
+            "en": "The tawaf",
+            "ar": "الطَّوَافُ"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) women_purification (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_delayed_rituals",
+      "category": "topics",
+      "title": {
+        "so": "Cibaado dib u dhacday",
+        "en": "Delayed rituals",
+        "ar": "تَأْخِيرُ الْمَنَاسِكِ"
+      },
+      "asset": "assets/images/topics/delayed_rituals.svg",
+      "order": 54,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Saacad u dhaxaysa Kacbada iyo Carafo: dawaafka Cumrada oo caadadu dib u dhigtay.",
+        "en": "A clock between the Kaaba and Arafah: the Umrah tawaf delayed by menstruation.",
+        "ar": "سَاعَةٌ بَيْنَ الْكَعْبَةِ وَعَرَفَةَ: طَوَافُ الْعُمْرَةِ يَتَأَخَّرُ بِسَبَبِ الْحَيْضِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) women_delayed_rituals (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_mahram",
+      "category": "topics",
+      "title": {
+        "so": "Maxramka",
+        "en": "The mahram",
+        "ar": "الْمَحْرَمُ"
+      },
+      "asset": "assets/images/topics/mahram.svg",
+      "order": 55,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Haweeney la safraysa maxram (nin qaraabo ah oo aan guurkeedu u bannaanayn).",
+        "en": "A woman travelling with a mahram (a male relative she may not marry).",
+        "ar": "امْرَأَةٌ تُسَافِرُ مَعَ مَحْرَمٍ (قَرِيبٌ لَا يَحِلُّ لَهُ نِكَاحُهَا)."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) women_mahram (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_wheelchair",
+      "category": "topics",
+      "title": {
+        "so": "Kursiga curyaanka",
+        "en": "Wheelchair",
+        "ar": "الْكُرْسِيُّ الْمُتَحَرِّكُ"
+      },
+      "asset": "assets/images/topics/wheelchair.svg",
+      "order": 56,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Kursi curyaan oo ku jira wadada dawaafka, dhanka saacadda lid ku ah: dawaafka iyo sacyiga kursiga lagu sameeyo waa sax.",
+        "en": "A wheelchair on the tawaf path, counter-clockwise: tawaf and sa'i in a wheelchair are valid.",
+        "ar": "كُرْسِيٌّ مُتَحَرِّكٌ فِي مَسَارِ الطَّوَافِ عَكْسَ عَقَارِبِ السَّاعَةِ: الطَّوَافُ وَالسَّعْيُ عَلَيْهِ صَحِيحَانِ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_wheelchair, sc_disability (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_elderly",
+      "category": "topics",
+      "title": {
+        "so": "Dadka waayeelka ah",
+        "en": "Elderly pilgrims",
+        "ar": "كِبَارُ السِّنِّ"
+      },
+      "asset": "assets/images/topics/elderly.svg",
+      "order": 57,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Xaaji waayeel ah oo ul haysta iyo kursi curyaan: fududeynta ayaa loogu talagalay kuwa u baahan.",
+        "en": "An elderly pilgrim with a walking stick, and a wheelchair: concessions are for those who need them.",
+        "ar": "حَاجٌّ كَبِيرُ السِّنِّ يَتَوَكَّأُ عَلَى عَصًا، وَكُرْسِيٌّ مُتَحَرِّكٌ: الرُّخَصُ لِمَنْ يَحْتَاجُ إِلَيْهَا."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_elderly (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_illness",
+      "category": "topics",
+      "title": {
+        "so": "Jirada",
+        "en": "Illness",
+        "ar": "الْمَرَضُ"
+      },
+      "asset": "assets/images/topics/illness.svg",
+      "order": 58,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Xaaji jiifa iyo calaamadda gargaarka degdegga ah: cibaado kasta inta aad karto u gud.",
+        "en": "A resting pilgrim and a first-aid sign: perform each rite as far as you are able.",
+        "ar": "حَاجٌّ مُسْتَلْقٍ وَعَلَامَةُ الْإِسْعَافِ: أَدِّ كُلَّ نُسُكٍ بِقَدْرِ اسْتِطَاعَتِكَ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_illness (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_forgot_ritual",
+      "category": "topics",
+      "title": {
+        "so": "Cibaado la ilaaway ama laga tagay",
+        "en": "A forgotten or missed rite",
+        "ar": "نُسُكٌ مَنْسِيٌّ أَوْ فَائِتٌ"
+      },
+      "asset": "assets/images/topics/forgot_ritual.svg",
+      "order": 59,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Liis hal cibaado aan la samayn: waxa la sameeyo waxay ku xiran tahay inay rukun, waajib ama sunno tahay.",
+        "en": "A list with one rite not done: what to do depends on whether it is a pillar, an obligation or a sunnah.",
+        "ar": "قَائِمَةٌ فِيهَا نُسُكٌ لَمْ يُؤَدَّ: الْحُكْمُ بِحَسَبِ كَوْنِهِ رُكْنًا أَوْ وَاجِبًا أَوْ سُنَّةً."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_forgot_ritual, sc_missed_ritual (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_interrupted",
+      "category": "topics",
+      "title": {
+        "so": "Dawaaf go'ay",
+        "en": "Interrupted tawaf",
+        "ar": "انْقِطَاعُ الطَّوَافِ"
+      },
+      "asset": "assets/images/topics/interrupted.svg",
+      "order": 60,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "(1) Joogsi salaad ama nasasho awgeed, (2) halkii aad ka joogsatay ka sii wad.",
+        "en": "(1) A pause for prayer or rest, (2) continue from where you stopped.",
+        "ar": "(١) تَوَقُّفٌ لِصَلَاةٍ أَوْ رَاحَةٍ، (٢) أَكْمِلْ مِنْ حَيْثُ تَوَقَّفْتَ."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Joogsi",
+            "en": "Pause",
+            "ar": "التَّوَقُّفُ"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Sii wadid",
+            "en": "Continue",
+            "ar": "الْإِكْمَالُ"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_interrupted (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_missed_arafah",
+      "category": "topics",
+      "title": {
+        "so": "Carafo oo laga waayo",
+        "en": "Missing Arafah",
+        "ar": "فَوَاتُ عَرَفَةَ"
+      },
+      "asset": "assets/images/topics/missed_arafah.svg",
+      "order": 61,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Buurta Carafo marka waagu beryo 10-ka iyo saacad calaamad diidmo leh: qofkii waaberiga kadib yimaada Xajkii waa ka dhaafay.",
+        "en": "Mount Arafah at dawn on the 10th and a clock with a 'not allowed' mark: one who arrives after dawn has missed the Hajj.",
+        "ar": "عَرَفَةُ عِنْدَ فَجْرِ الْيَوْمِ الْعَاشِرِ وَسَاعَةٌ عَلَيْهَا عَلَامَةُ الْمَنْعِ: مَنْ وَصَلَ بَعْدَ الْفَجْرِ فَاتَهُ الْحَجُّ."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_missed_arafah (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_ihsar",
+      "category": "topics",
+      "title": {
+        "so": "Ka hor istaagid (ixsaar)",
+        "en": "Being prevented (ihsar)",
+        "ar": "الْإِحْصَارُ"
+      },
+      "asset": "assets/images/topics/ihsar.svg",
+      "order": 62,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "(1) Waddada waa xiran tahay, (2) hadyi ayaa la gowracaa, (3) timaha ayaa la xiiraa ama la gaabiyaa, ixraamkana waa laga baxaa.",
+        "en": "(1) The way is blocked, (2) a hady is slaughtered, (3) the hair is shaved or shortened and ihram ends.",
+        "ar": "(١) الطَّرِيقُ مَسْدُودٌ، (٢) يُذْبَحُ الْهَدْيُ، (٣) يُحْلَقُ الشَّعْرُ أَوْ يُقَصَّرُ وَيُتَحَلَّلُ مِنَ الْإِحْرَامِ."
+      },
+      "legend": [
+        {
+          "marker": "1",
+          "text": {
+            "so": "Waddo xiran",
+            "en": "Blocked way",
+            "ar": "طَرِيقٌ مَسْدُودٌ"
+          }
+        },
+        {
+          "marker": "2",
+          "text": {
+            "so": "Hadyi",
+            "en": "Hady",
+            "ar": "الْهَدْيُ"
+          }
+        },
+        {
+          "marker": "3",
+          "text": {
+            "so": "Xiirid ama gaabin",
+            "en": "Shave or shorten",
+            "ar": "الْحَلْقُ أَوِ التَّقْصِيرُ"
+          }
+        }
+      ],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_ihsar (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ill_topic_emergency",
+      "category": "topics",
+      "title": {
+        "so": "Xaaladaha degdegga",
+        "en": "Emergencies",
+        "ar": "حَالَاتُ الطَّوَارِئِ"
+      },
+      "asset": "assets/images/topics/emergency.svg",
+      "order": 63,
+      "stepIds": [],
+      "primaryFor": [],
+      "description": {
+        "so": "Calaamadda gargaarka degdegga ah iyo telefoon: marka hore ilaali nafta iyo caafimaadka.",
+        "en": "A first-aid sign and a phone: protect life and health first.",
+        "ar": "عَلَامَةُ الْإِسْعَافِ وَهَاتِفٌ: احْفَظِ النَّفْسَ وَالصِّحَّةَ أَوَّلًا."
+      },
+      "legend": [],
+      "evidenceIds": [],
+      "mistakeIds": [],
+      "source": {
+        "kind": "original_vector",
+        "createdBy": "editor:ai-draft",
+        "generator": "tool/generate_illustrations.dart",
+        "license": "Original artwork made for this project from simple shapes; no third-party, stock or AI-model images.",
+        "rightsHolder": "Hagaha Xajka iyo Cumrada project owner"
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Original vector picture for the topic page(s) sc_emergency (owner's request: no topic without a picture). Pictogram only. Not reviewed."
+          }
+        ]
+      }
     }
   ]
 }

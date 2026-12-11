@@ -167,14 +167,16 @@ class _TopicPage extends StatelessWidget {
             ),
           ),
         ],
+        // The owner asked for no "scholarly differences" section anywhere.
         for (final GuidanceDetail d in g.details)
-          if (d.text.pick(locale) case final String text) ...[
-            SectionHeader(
-              key: ValueKey('topic-detail-${d.kind}'),
-              title: l10n.guidanceDetail(d.kind),
-            ),
-            Text(text, style: t.bodyLarge),
-          ],
+          if (d.kind != 'differences')
+            if (d.text.pick(locale) case final String text) ...[
+              SectionHeader(
+                key: ValueKey('topic-detail-${d.kind}'),
+                title: l10n.guidanceDetail(d.kind),
+              ),
+              Text(text, style: t.bodyLarge),
+            ],
         if (warnings.isNotEmpty) ...[
           SectionHeader(title: l10n.sectionWarnings),
           for (final String w in warnings)

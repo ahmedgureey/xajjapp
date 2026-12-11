@@ -1626,6 +1626,7 @@ Map<String, String> build() {
       panels(headW(70, true), headW(228, false)),
     );
   }
+  _topics(add);
   return out;
 }
 
@@ -1637,4 +1638,627 @@ void main(List<String> args) {
     file.writeAsStringSync(e.value);
   }
   stdout.writeln('${files.length} illustrations written to $root/');
+}
+
+// ------------------------------------------------------------- topics
+// Pictures for the guidance topics (prohibitions, fidya, men, women,
+// special circumstances), added at the owner's request so no topic page
+// shows an empty picture box. Pictograms only: no faces, no Arabic
+// wording, nothing a ruling depends on.
+
+/// A big red "not allowed" cross in the top-right corner.
+String _notAllowed() => cross(const P(292, 28), r: 16);
+
+/// Perfume bottle with a spray of mist.
+String _bottle(P c, {double k = 1}) {
+  P q(double dx, double dy) => P(c.x + dx * k, c.y + dy * k);
+  final StringBuffer b = StringBuffer();
+  b.write(
+    rect(
+      c.x - 16 * k,
+      c.y - 10 * k,
+      32 * k,
+      40 * k,
+      fill: '#F3E6C8',
+      stroke: ink,
+      sw: 2,
+      rx: 8 * k,
+    ),
+  );
+  b.write(
+    rect(
+      c.x - 6 * k,
+      c.y - 20 * k,
+      12 * k,
+      10 * k,
+      fill: gold,
+      stroke: ink,
+      sw: 1.6,
+    ),
+  );
+  b.write(
+    rect(
+      c.x - 9 * k,
+      c.y - 28 * k,
+      18 * k,
+      8 * k,
+      fill: ink,
+      stroke: ink,
+      sw: 1,
+      rx: 2,
+    ),
+  );
+  b.write(
+    rect(
+      c.x - 10 * k,
+      c.y + 2 * k,
+      20 * k,
+      14 * k,
+      fill: white,
+      stroke: goldText,
+      sw: 1.2,
+      rx: 2,
+    ),
+  );
+  for (int i = 0; i < 3; i++) {
+    for (int j = 0; j < 3; j++) {
+      b.write(
+        circle(q(-22 - i * 8.0, -26 + j * 7.0 - i * 2.0), 1.8, fill: muted),
+      );
+    }
+  }
+  return b.toString();
+}
+
+/// A razor (handle and blade).
+String _razor(P c, {double k = 1}) =>
+    rect(
+      c.x - 4 * k,
+      c.y,
+      8 * k,
+      30 * k,
+      fill: dress,
+      stroke: ink,
+      sw: 1.6,
+      rx: 3,
+    ) +
+    rect(
+      c.x - 14 * k,
+      c.y - 8 * k,
+      28 * k,
+      8 * k,
+      fill: '#D9DEE0',
+      stroke: ink,
+      sw: 1.6,
+      rx: 1,
+    );
+
+/// A lock of hair (three wavy strands).
+String _hairLock(P c, {double k = 1}) {
+  final StringBuffer b = StringBuffer();
+  for (int i = -1; i <= 1; i++) {
+    final double x = c.x + i * 8 * k;
+    b.write(
+      path(
+        'M${f(x)} ${f(c.y - 30 * k)}Q${f(x + 8 * k)} ${f(c.y - 15 * k)} '
+        '${f(x)} ${f(c.y)}Q${f(x - 8 * k)} ${f(c.y + 15 * k)} '
+        '${f(x)} ${f(c.y + 30 * k)}',
+        stroke: '#3A2E25',
+        sw: 4 * k,
+      ),
+    );
+  }
+  return b.toString();
+}
+
+/// Nail clippers.
+String _clippers(P c, {double k = 1}) =>
+    path(
+      'M${c + P(-26 * k, -4 * k)}L${c + P(22 * k, -4 * k)}'
+      'Q${c + P(28 * k, 0)} ${c + P(22 * k, 4 * k)}L${c + P(-26 * k, 4 * k)}Z',
+      fill: '#D9DEE0',
+      stroke: ink,
+      sw: 1.6,
+    ) +
+    line(c + P(-24 * k, -6 * k), c + P(16 * k, -16 * k), sw: 3) +
+    circle(c + P(-18 * k, 0), 2.2 * k, fill: ink);
+
+/// Two linked rings.
+String _rings(P c, {double k = 1}) =>
+    circle(c + P(-12 * k, 0), 18 * k, stroke: gold, sw: 5 * k) +
+    circle(c + P(12 * k, 0), 18 * k, stroke: goldText, sw: 5 * k) +
+    poly(
+      [
+        c + P(-12 * k, -24 * k),
+        c + P(-6 * k, -30 * k),
+        c + P(-12 * k, -36 * k),
+        c + P(-18 * k, -30 * k),
+      ],
+      fill: water,
+      stroke: ink,
+      sw: 1.2,
+    );
+
+/// A heart.
+String _heart(P c, {double k = 1, String fill = '#C9605B'}) => path(
+  'M${c + P(0, 14 * k)}C${c + P(-26 * k, -2 * k)} ${c + P(-14 * k, -22 * k)} '
+  '${c + P(0, -10 * k)}C${c + P(14 * k, -22 * k)} ${c + P(26 * k, -2 * k)} '
+  '${c + P(0, 14 * k)}Z',
+  fill: fill,
+  stroke: ink,
+  sw: 1.8,
+);
+
+/// A gazelle standing, facing left.
+String _gazelle(P p, {double k = 1}) {
+  P q(double dx, double dy) => P(p.x + dx * k, p.y + dy * k);
+  const String fur = '#C49A6C';
+  return line(q(-14, -18), q(-16, 0), sw: 2.4 * k) +
+      line(q(-8, -18), q(-6, 0), sw: 2.4 * k) +
+      line(q(12, -18), q(10, 0), sw: 2.4 * k) +
+      line(q(18, -18), q(20, 0), sw: 2.4 * k) +
+      path(
+        'M${q(-20, -30)}Q${q(-20, -18)} ${q(-10, -16)}L${q(18, -16)}'
+        'Q${q(26, -18)} ${q(24, -28)}Q${q(20, -34)} ${q(8, -34)}'
+        'L${q(-12, -34)}Q${q(-20, -34)} ${q(-20, -30)}Z',
+        fill: fur,
+        stroke: ink,
+        sw: 1.6,
+      ) +
+      path('M${q(-14, -32)}L${q(-22, -50)}', stroke: fur, sw: 6 * k) +
+      path(
+        'M${q(-20, -54)}Q${q(-30, -56)} ${q(-32, -50)}Q${q(-28, -46)} '
+        '${q(-20, -48)}Z',
+        fill: fur,
+        stroke: ink,
+        sw: 1.4,
+      ) +
+      path('M${q(-20, -54)}Q${q(-18, -66)} ${q(-12, -70)}', sw: 1.8) +
+      path('M${q(-23, -54)}Q${q(-24, -66)} ${q(-18, -72)}', sw: 1.8) +
+      line(q(24, -28), q(28, -22), sw: 2);
+}
+
+/// A bowl of food (for feeding the poor).
+String _bowl(P c, {double k = 1}) {
+  final StringBuffer b = StringBuffer();
+  for (int i = 0; i < 6; i++) {
+    b.write(
+      circle(
+        c + P((-15 + i * 6.0) * k, -6 * k - (i % 2) * 3 * k),
+        4 * k,
+        fill: '#B8863B',
+        stroke: ink,
+        sw: 1,
+      ),
+    );
+  }
+  b.write(
+    path(
+      'M${c + P(-24 * k, -4 * k)}L${c + P(24 * k, -4 * k)}'
+      'Q${c + P(22 * k, 16 * k)} ${c + P(0, 16 * k)}'
+      'Q${c + P(-22 * k, 16 * k)} ${c + P(-24 * k, -4 * k)}Z',
+      fill: white,
+      stroke: ink,
+      sw: 1.8,
+    ),
+  );
+  return b.toString();
+}
+
+/// A calendar page with [n] marked days.
+String _calendar(P c, int n, {double k = 1}) {
+  final StringBuffer b = StringBuffer();
+  b.write(
+    rect(
+      c.x - 24 * k,
+      c.y - 22 * k,
+      48 * k,
+      46 * k,
+      fill: white,
+      stroke: ink,
+      sw: 1.8,
+      rx: 4,
+    ),
+  );
+  b.write(
+    rect(
+      c.x - 24 * k,
+      c.y - 22 * k,
+      48 * k,
+      12 * k,
+      fill: green,
+      stroke: ink,
+      sw: 1.8,
+      rx: 4,
+    ),
+  );
+  for (int i = 0; i < 6; i++) {
+    final P d = c + P((-14 + (i % 3) * 14.0) * k, (2 + (i ~/ 3) * 12.0) * k);
+    b.write(circle(d, 4 * k, fill: i < n ? goldText : stone, stroke: null));
+  }
+  return b.toString();
+}
+
+/// A wheelchair seen from the side with a seated figure, facing right.
+String _wheelchair(P p, {double k = 1}) {
+  P q(double dx, double dy) => P(p.x + dx * k, p.y + dy * k);
+  return circle(q(-4, -14), 14 * k, fill: 'none', stroke: ink, sw: 2.4) +
+      circle(q(-4, -14), 2 * k, fill: ink) +
+      circle(q(18, -4), 4 * k, fill: 'none', stroke: ink, sw: 2) +
+      path('M${q(-14, -30)}L${q(-10, -46)}', sw: 2.6) +
+      path('M${q(-12, -30)}L${q(10, -30)}L${q(18, -8)}', sw: 2.6) +
+      rect(
+        p.x - 10 * k,
+        p.y - 54 * k,
+        18 * k,
+        24 * k,
+        fill: white,
+        stroke: ink,
+        sw: 1.6,
+        rx: 3,
+      ) +
+      line(q(6, -32), q(16, -22), sw: 2.6 * k) +
+      line(q(16, -22), q(16, -10), sw: 2.6 * k) +
+      line(q(2, -48), q(10, -38), sw: 2.4 * k) +
+      head(q(0, -62), k);
+}
+
+/// A first-aid symbol: white disc with a red crescent.
+String _crescentAid(P c, {double r = 22}) =>
+    circle(c, r, fill: white, stroke: ink, sw: 2) +
+    circle(c + P(-r * 0.08, 0), r * 0.6, fill: red) +
+    circle(c + P(r * 0.18, -r * 0.04), r * 0.5, fill: white);
+
+/// A clock face.
+String _clock(P c, {double r = 16}) =>
+    circle(c, r, fill: white, stroke: ink, sw: 2) +
+    line(c, c + P(0, -r * 0.65), sw: 2.4) +
+    line(c, c + P(r * 0.5, 0), sw: 2.4) +
+    circle(c, 2, fill: ink);
+
+/// A road barrier (striped bar on two posts).
+String _barrier(P c, {double k = 1}) {
+  final StringBuffer b = StringBuffer();
+  b.write(line(c + P(-30 * k, 0), c + P(-30 * k, 30 * k), sw: 3));
+  b.write(line(c + P(30 * k, 0), c + P(30 * k, 30 * k), sw: 3));
+  b.write(
+    rect(
+      c.x - 38 * k,
+      c.y - 10 * k,
+      76 * k,
+      12 * k,
+      fill: white,
+      stroke: ink,
+      sw: 1.8,
+      rx: 2,
+    ),
+  );
+  for (int i = 0; i < 4; i++) {
+    b.write(
+      rect(c.x + (-34 + i * 19.0) * k, c.y - 10 * k, 9 * k, 12 * k, fill: red),
+    );
+  }
+  return b.toString();
+}
+
+/// A phone handset.
+String _phone(P c, {double k = 1}) => path(
+  'M${c + P(-10 * k, -18 * k)}Q${c + P(-18 * k, -10 * k)} '
+  '${c + P(-8 * k, 6 * k)}Q${c + P(4 * k, 20 * k)} ${c + P(16 * k, 14 * k)}'
+  'L${c + P(10 * k, 6 * k)}L${c + P(4 * k, 10 * k)}'
+  'Q${c + P(-4 * k, 4 * k)} ${c + P(-6 * k, -4 * k)}'
+  'L${c + P(-2 * k, -10 * k)}Z',
+  fill: green,
+  stroke: ink,
+  sw: 1.6,
+);
+
+void _topics(void Function(String file, String comment, String body) add) {
+  // Perfume after ihram.
+  add(
+    'topics/perfume.svg',
+    'A man in ihram and a perfume bottle with a red cross: no perfume on '
+        'the body, clothing or food after entering ihram.',
+    ground() +
+        man(const P(100, 160), k: 1.6) +
+        _bottle(const P(210, 100), k: 1.4) +
+        _notAllowed(),
+  );
+  // Cutting hair.
+  add(
+    'topics/hair.svg',
+    'A lock of hair, scissors and a razor with a red cross: no cutting, '
+        'shaving or removing hair during ihram.',
+    ground() +
+        _hairLock(const P(110, 90), k: 1.4) +
+        scissors(const P(185, 70), k: 1.6) +
+        _razor(const P(220, 104), k: 1.2) +
+        _notAllowed(),
+  );
+  // Cutting nails.
+  add(
+    'topics/nails.svg',
+    'An open hand and nail clippers with a red cross: no cutting nails '
+        'during ihram.',
+    ground() +
+        hand(const P(120, 110), k: 3) +
+        _clippers(const P(220, 100), k: 1.4) +
+        _notAllowed(),
+  );
+  // Head covering for men.
+  {
+    String capped(P p) =>
+        man(p, k: 1.6) +
+        path(
+          'M${p + const P(-11, -100)}Q${p + const P(0, -118)} '
+          '${p + const P(11, -100)}Z',
+          fill: white,
+          stroke: ink,
+          sw: 1.8,
+        );
+    add(
+      'topics/head_covering_men.svg',
+      'Men in ihram: head uncovered (correct) vs a cap on the head '
+          '(incorrect).',
+      panels(man(const P(81, 160), k: 1.6), capped(const P(239, 160))),
+    );
+  }
+  // Hunting.
+  add(
+    'topics/hunting.svg',
+    'A gazelle with a red cross: no hunting of wild land animals, no help '
+        'in hunting, during ihram.',
+    ground() +
+        hill(30, 140, 160, 120, fill: sand) +
+        _gazelle(const P(170, 160), k: 1.6) +
+        _notAllowed(),
+  );
+  // Marriage contracts.
+  add(
+    'topics/marriage.svg',
+    'Two linked rings with a red cross: no marriage contract or proposal '
+        'during ihram.',
+    ground() + _rings(const P(160, 96), k: 1.6) + _notAllowed(),
+  );
+  // Intimacy.
+  add(
+    'topics/intimacy.svg',
+    'Two hearts with a red cross: marital relations and their preliminaries '
+        'are not allowed during ihram.',
+    ground() +
+        _heart(const P(140, 96), k: 1.6) +
+        _heart(const P(180, 96), k: 1.6, fill: '#E8A29E') +
+        _notAllowed(),
+  );
+  // Fidya of choice: three options.
+  add(
+    'topics/fidya.svg',
+    'Fidya of choice, one of three: (1) slaughter a sheep, (2) feed six '
+        'poor people, (3) fast three days.',
+    ground() +
+        sheep(const P(60, 120), 1.6) +
+        badge(const P(60, 158), 1) +
+        _bowl(const P(160, 112), k: 1.4) +
+        badge(const P(160, 158), 2) +
+        _calendar(const P(260, 108), 3, k: 1.3) +
+        badge(const P(260, 158), 3),
+  );
+  // Dam.
+  add(
+    'topics/dam.svg',
+    'Dam: a sheep slaughtered in the Haram area (schematic).',
+    ground() +
+        tent(const P(70, 160), 2.2) +
+        sheep(const P(170, 136), 2.2) +
+        kaabaFront(246, 102, 34),
+  );
+  // Compensation for intercourse.
+  add(
+    'topics/intimacy_compensation.svg',
+    'Compensation for marital relations during ihram: an animal '
+        '(a camel or a sheep, depending on when it happened).',
+    ground() +
+        _heart(const P(80, 90), k: 1.4) +
+        cross(const P(104, 66), r: 12) +
+        arrow([const P(124, 100), const P(170, 100)], head: 8) +
+        sheep(const P(230, 130), 2),
+  );
+  // Menstruation and postpartum bleeding.
+  {
+    String rites(double x0) =>
+        hill(x0 + 10, x0 + 140, 150, 96) + woman(P(x0 + 106, 150), k: 1.3);
+    String tawaf(double cx) {
+      final KaabaTop kt = KaabaTop(P(cx, 100), 22);
+      return kt.draw() +
+          arcArrow(kt.c, 44, 20, 160) +
+          arcArrow(kt.c, 44, 200, 340);
+    }
+
+    add(
+      'topics/menstruation.svg',
+      'During menstruation or postpartum bleeding: all other rites (e.g. '
+          'Arafah) are done (correct), tawaf waits until purity (incorrect '
+          'until then).',
+      panels(rites(6), tawaf(239)),
+    );
+  }
+  // Purification, then tawaf.
+  {
+    final StringBuffer b = StringBuffer(ground());
+    for (int i = 0; i < 5; i++) {
+      final P d = P(60 + (i % 3) * 18.0, 30 + (i ~/ 3) * 18.0 + (i % 2) * 6);
+      b.write(
+        path(
+          'M${d + const P(0, -9)}Q${d + const P(7, 1)} ${d + const P(0, 6)}'
+          'Q${d + const P(-7, 1)} ${d + const P(0, -9)}Z',
+          fill: water,
+          stroke: ink,
+          sw: 1.2,
+        ),
+      );
+    }
+    b.write(woman(const P(78, 160), k: 1.2));
+    b.write(badge(const P(40, 150), 1));
+    b.write(arrow([const P(124, 100), const P(186, 100)], head: 8));
+    b.write(kaabaFront(206, 82, 52));
+    b.write(badge(const P(232, 150), 2));
+    add(
+      'topics/purification.svg',
+      'When the bleeding stops: (1) bathe (ghusl), (2) then perform the '
+          'tawaf.',
+      b.toString(),
+    );
+  }
+  // Delayed or incomplete rituals.
+  add(
+    'topics/delayed_rituals.svg',
+    'Waiting: a clock between the Kaaba and Arafah, the Umrah tawaf '
+        'delayed by menstruation.',
+    ground() +
+        kaabaFront(40, 96, 46) +
+        _clock(const P(160, 80), r: 20) +
+        dashed(const P(104, 120), const P(214, 120), c: goldText) +
+        hill(200, 300, 160, 104),
+  );
+  // Mahram.
+  add(
+    'topics/mahram.svg',
+    'A woman travelling with a mahram (a male relative).',
+    ground() +
+        path('M0 150 L320 150', stroke: stone, sw: 3) +
+        man(const P(140, 160), k: 1.5, pose: Pose.walk) +
+        woman(const P(186, 160), k: 1.4, pose: Pose.walk) +
+        arrow([const P(230, 120), const P(290, 120)], head: 8),
+  );
+  // Wheelchair users and pilgrims with disabilities.
+  {
+    final KaabaTop kt = KaabaTop(const P(110, 92), 26);
+    add(
+      'topics/wheelchair.svg',
+      'Tawaf and sa\'i in a wheelchair are valid: a wheelchair on the tawaf '
+          'path, counter-clockwise.',
+      kt.draw() +
+          arcArrow(kt.c, 58, 20, 160) +
+          arcArrow(kt.c, 58, 200, 340) +
+          _wheelchair(const P(250, 160), k: 1.4) +
+          tick(const P(292, 28), r: 16),
+    );
+  }
+  // Elderly pilgrims.
+  {
+    final String stick = line(const P(150, 106), const P(160, 160), sw: 3);
+    add(
+      'topics/elderly.svg',
+      'An elderly pilgrim with a walking stick, and a wheelchair: '
+          'concessions for those who need them.',
+      ground() +
+          man(const P(140, 160), k: 1.4) +
+          stick +
+          _wheelchair(const P(236, 160), k: 1.3),
+    );
+  }
+  // Illness.
+  add(
+    'topics/illness.svg',
+    'Illness: a first-aid sign and a resting pilgrim; do each rite as far '
+        'as you are able.',
+    ground() +
+        rect(60, 130, 140, 14, fill: white, stroke: ink, sw: 1.8, rx: 4) +
+        rect(60, 120, 30, 12, fill: greenFill, stroke: ink, sw: 1.4, rx: 4) +
+        head(const P(80, 112), 1.4) +
+        path('M90 128 L190 128', stroke: white, sw: 1) +
+        line(const P(64, 144), const P(64, 158), sw: 3) +
+        line(const P(196, 144), const P(196, 158), sw: 3) +
+        _crescentAid(const P(252, 84)),
+  );
+  // Forgetting or missing a ritual.
+  {
+    final StringBuffer b = StringBuffer(ground());
+    b.write(rect(90, 22, 140, 130, fill: white, stroke: ink, sw: 2, rx: 8));
+    for (int i = 0; i < 4; i++) {
+      final double y = 46 + i * 28.0;
+      if (i == 2) {
+        b.write(
+          rect(104, y - 8, 16, 16, fill: redFill, stroke: red, sw: 2, rx: 3),
+        );
+      } else {
+        b.write(tick(P(112, y), r: 8));
+      }
+      b.write(line(P(132, y), P(212, y), c: stone, sw: 6));
+    }
+    b.write(_clock(const P(264, 120), r: 18));
+    add(
+      'topics/forgot_ritual.svg',
+      'A checklist with one rite not done: what to do depends on whether it '
+          'is a pillar, an obligation or a sunnah.',
+      b.toString(),
+    );
+  }
+  // Interrupted tawaf or sa'i.
+  {
+    final KaabaTop kt = KaabaTop(const P(140, 92), 28);
+    final StringBuffer b = StringBuffer();
+    b.write(kt.draw());
+    b.write(arcArrow(kt.c, 60, 10, 150));
+    b.write(arcArrow(kt.c, 60, 200, 340));
+    b.write(
+      rect(
+        polar(kt.c, 60, 175).x - 6,
+        polar(kt.c, 60, 175).y - 9,
+        4,
+        18,
+        fill: goldText,
+      ),
+    );
+    b.write(
+      rect(
+        polar(kt.c, 60, 175).x + 2,
+        polar(kt.c, 60, 175).y - 9,
+        4,
+        18,
+        fill: goldText,
+      ),
+    );
+    b.write(badge(polar(kt.c, 78, 175), 1));
+    b.write(badge(polar(kt.c, 78, 210), 2));
+    add(
+      'topics/interrupted.svg',
+      'Interrupted tawaf: (1) a pause for prayer or rest, (2) continue from '
+          'where you stopped.',
+      b.toString(),
+    );
+  }
+  // Missing Arafah.
+  add(
+    'topics/missed_arafah.svg',
+    'Arafah at dawn on the 10th: one who arrives after dawn has missed '
+        'the Hajj.',
+    path('M0 0 L320 0 L320 160 L0 160Z', fill: '#E9EEF2', stroke: null) +
+        ground() +
+        hill(60, 260, 160, 80) +
+        sun(const P(270, 150), 14) +
+        _clock(const P(60, 50), r: 18) +
+        _notAllowed(),
+  );
+  // Ihsar: prevented from completing.
+  add(
+    'topics/ihsar.svg',
+    'Prevented (ihsar): (1) the way is blocked, (2) slaughter a hady, '
+        '(3) shave or shorten and leave ihram.',
+    ground() +
+        _barrier(const P(66, 110), k: 1) +
+        badge(const P(66, 158), 1) +
+        sheep(const P(170, 130), 1.6) +
+        badge(const P(170, 158), 2) +
+        scissors(const P(262, 110), k: 1.6) +
+        badge(const P(262, 158), 3),
+  );
+  // Emergency.
+  add(
+    'topics/emergency.svg',
+    'Emergency: first aid and a phone call; protect life and health first.',
+    ground() +
+        _crescentAid(const P(110, 90), r: 34) +
+        _phone(const P(220, 92), k: 2.2),
+  );
 }

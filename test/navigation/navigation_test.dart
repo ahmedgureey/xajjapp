@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
+import 'package:xajjapp/features/splash/presentation/splash_screen.dart';
 import 'package:xajjapp/navigation/app_router.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 
@@ -143,7 +144,9 @@ void main() {
   });
 
   group('splash', () {
-    testWidgets('first launch goes to the language screen, then Home', (
+    // Owner's request: no language picker on first launch. The app name
+    // shows briefly, then Home opens in Somali.
+    testWidgets('first launch shows the name, then Home in Somali', (
       tester,
     ) async {
       final store = InMemoryPreferencesStore();
@@ -152,18 +155,18 @@ void main() {
         store: store,
         initialLocation: AppRoutes.splash,
       );
-      expect(_screen('S02'), findsOneWidget);
-      expect(find.byTooltip('Dib u noqo'), findsNothing);
+      expect(_screen('S01'), findsOneWidget);
+      expect(find.text('HAGAHA XAJKA'), findsOneWidget);
+      expect(_screen('S02'), findsNothing);
 
-      await tester.tap(find.byKey(const ValueKey('locale-en')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const ValueKey('onboarding-continue')));
+      await tester.pump(SplashScreen.firstLaunchPause);
       await tester.pumpAndSettle();
 
       expect(_screen('S04'), findsOneWidget);
+      expect(_screen('S02'), findsNothing);
       expect(services.settings.onboarded, isTrue);
       expect(store.readJson('settings.v1')?['onboarded'], isTrue);
-      expect(store.readJson('settings.v1')?['locale'], 'en');
+      expect(store.readJson('settings.v1')?['locale'], 'so');
     });
 
     testWidgets('a returning user goes straight to Home', (tester) async {
@@ -187,7 +190,9 @@ void main() {
       );
     });
 
-    testWidgets('the splash adds no delay', (tester) async {
+    testWidgets('the splash adds no delay for a returning user', (
+      tester,
+    ) async {
       await pumpApp(
         tester,
         store: InMemoryPreferencesStore({

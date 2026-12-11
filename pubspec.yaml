@@ -49,6 +49,7 @@ flutter:
     - assets/images/common_mistakes/
     - assets/images/men/
     - assets/images/women/
+    - assets/images/topics/
     - assets/icons/
     - assets/icons/home/
     - assets/licenses/

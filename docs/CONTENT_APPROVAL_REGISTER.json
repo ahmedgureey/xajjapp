@@ -392,7 +392,7 @@
         "ill_cm_jamarat",
         "ill_cm_hair_women"
       ],
-      "summary": "All 41 illustrations are original vectors drafted with AI help (createdBy editor:ai-draft), status draft, never reviewed. The audit checked that the tawaf drawings run counter-clockwise with the Kaaba on the left, and that the sa'i diagram numbers seven passages starting at Safa and ending at Marwah, as the text says. This is not expert verification.",
+      "summary": "All 63 illustrations (41 for the guides, 22 for the topic pages, added 2026-12-11) are original vectors drafted with AI help (createdBy editor:ai-draft), status draft, never reviewed. The audit checked that the tawaf drawings run counter-clockwise with the Kaaba on the left, and that the sa'i diagram numbers seven passages starting at Safa and ending at Marwah, as the text says. This is not expert verification.",
       "proposedCorrection": "A reviewer checks each drawing (direction, route, the Hijr, the green markers, the Jamarat order, men's and women's clothing) and records the decision.",
       "applied": false,
       "foundIn": "Phase 17 audit, 2026-12-09",
@@ -470,9 +470,9 @@
   ],
   "contentVersion": "0.2.0-dev",
   "summary": {
-    "items": 518,
+    "items": 540,
     "byStatus": {
-      "draft": 497,
+      "draft": 519,
       "pending_review": 21
     },
     "reviewersRecorded": 0
@@ -1439,7 +1439,7 @@
       "kind": "guidance",
       "id": "fid_dam",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -1447,7 +1447,7 @@
       "kind": "guidance",
       "id": "fid_fidya",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -1463,7 +1463,7 @@
       "kind": "guidance",
       "id": "fid_hunting",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -1471,7 +1471,7 @@
       "kind": "guidance",
       "id": "fid_intimacy",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3135,7 +3135,7 @@
       "kind": "guidance",
       "id": "proh_hair",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3143,7 +3143,7 @@
       "kind": "guidance",
       "id": "proh_hunting",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3151,7 +3151,7 @@
       "kind": "guidance",
       "id": "proh_intimacy",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3159,7 +3159,7 @@
       "kind": "guidance",
       "id": "proh_marriage",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3175,7 +3175,7 @@
       "kind": "guidance",
       "id": "proh_men_head",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3183,7 +3183,7 @@
       "kind": "guidance",
       "id": "proh_nails",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3191,7 +3191,7 @@
       "kind": "guidance",
       "id": "proh_perfume",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3509,6 +3509,182 @@
     {
       "file": "illustrations.json",
       "kind": "illustration",
+      "id": "ill_topic_dam",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_delayed_rituals",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_elderly",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_emergency",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_fidya",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_forgot_ritual",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_hair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_head_covering_men",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_hunting",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_ihsar",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_illness",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_interrupted",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_intimacy",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_intimacy_compensation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_mahram",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_marriage",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_menstruation",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_missed_arafah",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_nails",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_perfume",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_purification",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
+      "id": "ill_topic_wheelchair",
+      "status": "draft",
+      "revision": 1,
+      "approvals": []
+    },
+    {
+      "file": "illustrations.json",
+      "kind": "illustration",
       "id": "ill_umrah_complete",
       "status": "draft",
       "revision": 2,
@@ -3567,7 +3743,7 @@
       "kind": "guidance",
       "id": "men_head_covering",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3599,7 +3775,7 @@
       "kind": "guidance",
       "id": "men_perfume",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -4375,7 +4551,7 @@
       "kind": "guidance",
       "id": "sc_disability",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4407,7 +4583,7 @@
       "kind": "guidance",
       "id": "sc_elderly",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4415,7 +4591,7 @@
       "kind": "guidance",
       "id": "sc_emergency",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4423,7 +4599,7 @@
       "kind": "guidance",
       "id": "sc_forgot_ritual",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4431,7 +4607,7 @@
       "kind": "guidance",
       "id": "sc_ihsar",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -4439,7 +4615,7 @@
       "kind": "guidance",
       "id": "sc_illness",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -4447,7 +4623,7 @@
       "kind": "guidance",
       "id": "sc_interrupted",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -4455,7 +4631,7 @@
       "kind": "guidance",
       "id": "sc_menstruation",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4471,7 +4647,7 @@
       "kind": "guidance",
       "id": "sc_missed_arafah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4479,7 +4655,7 @@
       "kind": "guidance",
       "id": "sc_missed_ritual",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4487,7 +4663,7 @@
       "kind": "guidance",
       "id": "sc_postpartum",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4503,7 +4679,7 @@
       "kind": "guidance",
       "id": "sc_wheelchair",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -4583,7 +4759,7 @@
       "kind": "guidance",
       "id": "women_delayed_rituals",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -4623,7 +4799,7 @@
       "kind": "guidance",
       "id": "women_mahram",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4631,7 +4807,7 @@
       "kind": "guidance",
       "id": "women_menstruation",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -4647,7 +4823,7 @@
       "kind": "guidance",
       "id": "women_postpartum",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -4655,7 +4831,7 @@
       "kind": "guidance",
       "id": "women_purification",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {

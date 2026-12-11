@@ -1,12 +1,13 @@
 # Illustration Inventory (Phase 09)
 
-Status: **all 41 illustrations are drafts** (`review.status: draft`, no approvals).
+Status: **all 63 illustrations are drafts** (`review.status: draft`, no approvals).
 They show in the development build with a "Draft" label. The production
 channel hides them, so production users still see the placeholder frame.
 
-- Metadata: `assets/data/illustrations.json` (41 records, schemaVersion 1), built by
-  `dart run tool/build_illustration_metadata.dart`. Rebuilding keeps each record's existing `review` block.
-- Assets: `assets/images/{diagrams,umrah,hajj,men,women,common_mistakes}/*.svg`
+- Metadata: `assets/data/illustrations.json` (63 records, schemaVersion 1). The 41 guide
+  pictures are built by `dart run tool/build_illustration_metadata.dart`; rebuilding keeps each
+  record's existing `review` block and keeps the 22 topic pictures (category `topics`) as they are.
+- Assets: `assets/images/{diagrams,umrah,hajj,men,women,common_mistakes,topics}/*.svg`
 - Generator: `tool/generate_illustrations.dart` (run `dart run tool/generate_illustrations.dart`)
 - Format: SVG, 320×180 viewBox (16:9), each under 24 KB, no text except numbers in badges, no links
 - Source: original vector artwork drawn from simple shapes for this project.
@@ -22,11 +23,18 @@ channel hides them, so production users still see the placeholder frame.
 | Men | `men/` | 3 |
 | Women | `women/` | 2 |
 | Correct vs incorrect | `common_mistakes/` | 7 |
-| **Total** | | **41** |
+| Topic pages | `topics/` | 22 |
+| **Total** | | **63** |
 
 Coverage: each of the 61 Umrah and Hajj steps has exactly one illustration at
 the top (`primaryFor`). The step's other illustrations show below it as tiles.
 The tests check this.
+
+Topic pictures (added 2026-12-11, owner's request): every guidance topic page
+(ihram prohibitions, fidya, men, women, special circumstances: 30 pages) links at
+least one picture in `illustrationIds`, so no topic shows the empty placeholder.
+They are pictograms (objects, "not allowed" crosses, correct / incorrect panels,
+numbered badges) with no text. They are not tied to guide steps (`stepIds` empty).
 
 ## Requested items: covered, shared or missing
 

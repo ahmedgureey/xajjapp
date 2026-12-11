@@ -114,10 +114,27 @@ void main() {
     r['review'] = before['review'];
     if (body(before) != body(r)) changed.add(r['id']! as String);
   }
+  // Topic pictures (category "topics") are added to the file directly,
+  // not built here: keep them as they are so a rebuild never drops them.
+  final List<Map<String, Object?>> kept = [
+    for (final Map<String, Object?> r in old.values)
+      if (r['category'] == 'topics') r,
+  ];
+  for (final Map<String, Object?> r in kept) {
+    old.remove(r['id']);
+  }
   file.writeAsStringSync(
-    '${const JsonEncoder.withIndent('  ').convert({'schemaVersion': 1, 'file': 'illustrations', 'contentVersion': '0.2.0-dev', 'records': _records})}\n',
+    '${const JsonEncoder.withIndent('  ').convert({
+      'schemaVersion': 1,
+      'file': 'illustrations',
+      'contentVersion': '0.2.0-dev',
+      'records': [..._records, ...kept],
+    })}\n',
   );
-  stdout.writeln('${_records.length} illustration records written to $_path');
+  stdout.writeln(
+    '${_records.length + kept.length} illustration records written to '
+    '$_path (${kept.length} topic pictures kept)',
+  );
   for (final String id in changed) {
     stdout.writeln('CHANGED $id: update its review (revision, history, draft)');
   }

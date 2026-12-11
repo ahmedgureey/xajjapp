@@ -21,8 +21,9 @@ void main() {
   final List<Illustration> all = b.illustrations.values.toList();
   final String pubspec = File('pubspec.yaml').readAsStringSync();
 
-  test('41 illustrations, every asset bundled and offline', () {
-    expect(all, hasLength(41));
+  test('63 illustrations, every asset bundled and offline', () {
+    // 41 for the guides, 22 for the topic pages (owner's request).
+    expect(all, hasLength(63));
     for (final Illustration i in all) {
       final File f = File(i.asset);
       expect(f.existsSync(), isTrue, reason: i.asset);
@@ -57,6 +58,17 @@ void main() {
           if (i.primaryFor.contains(s.id)) i.id,
       ];
       expect(primary, hasLength(1), reason: s.id);
+    }
+  });
+
+  // Owner's request: no topic page without a picture.
+  test('every guidance topic has a topic picture', () {
+    expect(b.topics, isNotEmpty);
+    for (final GuidanceTopic t in b.topics.values) {
+      expect(t.illustrationIds, isNotEmpty, reason: t.id);
+      for (final String id in t.illustrationIds) {
+        expect(b.illustrations[id], isNotNull, reason: '${t.id} $id');
+      }
     }
   });
 
