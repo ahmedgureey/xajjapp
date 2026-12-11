@@ -205,6 +205,30 @@
   "@screenTawafCounter": {
     "description": "Screen title: Tawaf counter (S19)."
   },
+  "screenDhikrCounter": "Tiriyaha ducooyinka",
+  "@screenDhikrCounter": {
+    "description": "Title of the free dhikr (tasbih) counter."
+  },
+  "dhikrTapToCount": "Taabo si aad u tiriso",
+  "@dhikrTapToCount": {
+    "description": "Hint under the count: tap the screen to add one."
+  },
+  "dhikrStartAgain": "Dib u bilow",
+  "@dhikrStartAgain": {
+    "description": "Button beside the count: set this dhikr back to 0."
+  },
+  "dhikrChoose": "Dooro dikri",
+  "@dhikrChoose": {
+    "description": "Button: open the list of dhikr."
+  },
+  "dhikrPrevious": "Dikrigii hore",
+  "@dhikrPrevious": {
+    "description": "Tooltip: previous dhikr."
+  },
+  "dhikrNext": "Dikriga xiga",
+  "@dhikrNext": {
+    "description": "Tooltip: next dhikr."
+  },
   "screenSaiCounter": "Tiriyaha Sacyiga",
   "@screenSaiCounter": {
     "description": "Screen title: Sa'i counter (S20)."
@@ -513,7 +537,7 @@
   "@guidedChooseRitual": {
     "description": "Guided mode: pick what to perform."
   },
-  "duaCategory": "{category, select, travel{Safarka} miqat_ihram{Miiqaatka iyo ixraamka} talbiyah{Talbiyada} mosque{Gelitaanka masjidka} tawaf{Dawaafka} safa_marwah{Safa iyo Marwa} arafah{Carafo} muzdalifah{Muzdalifa} mina_jamarat{Minaa iyo Jamaraadka} general{Ducooyin guud} morning_evening{Adkaarta subaxa iyo fiidka} return_travel{Ka soo noqoshada safarka} other{Ducooyin}}",
+  "duaCategory": "{category, select, travel{Safarka} miqat_ihram{Miiqaatka iyo ixraamka} talbiyah{Talbiyada} mosque{Gelitaanka masjidka} tawaf{Dawaafka} safa_marwah{Safa iyo Marwa} arafah{Carafo} muzdalifah{Muzdalifa} mina_jamarat{Minaa iyo Jamaraadka} general{Ducooyin guud} morning_evening{Adkaarta subaxa iyo fiidka} return_travel{Ka soo noqoshada safarka} tasbih{Tasbiixda iyo dikriga} other{Ducooyin}}",
   "@duaCategory": {
     "description": "Name of a dua category.",
     "placeholders": {
@@ -625,6 +649,14 @@
   "evidenceTypeHadith": "Xadiis",
   "@evidenceTypeHadith": {
     "description": "Chip on an evidence card: hadith."
+  },
+  "evidenceShowAll": "Akhri xadiiska oo dhan",
+  "@evidenceShowAll": {
+    "description": "Button under a long hadith shown collapsed: show all of it."
+  },
+  "evidenceShowLess": "Soo koob",
+  "@evidenceShowLess": {
+    "description": "Button: collapse the long hadith again."
   },
   "evidenceExcerpt": "Qayb ka mid ah aayadda",
   "@evidenceExcerpt": {

@@ -13,12 +13,16 @@ class ArabicText extends StatelessWidget {
     this.size = 28,
     this.textAlign = TextAlign.center,
     this.color,
+    this.maxLines,
   });
 
   final String text;
   final double size;
   final TextAlign textAlign;
   final Color? color;
+
+  /// Limits the height (long hadith collapsed); the end is shown as "…".
+  final int? maxLines;
 
   @override
   Widget build(BuildContext context) {
@@ -28,6 +32,8 @@ class ArabicText extends StatelessWidget {
         text,
         textAlign: textAlign,
         locale: const Locale('ar'),
+        maxLines: maxLines,
+        overflow: maxLines == null ? null : TextOverflow.ellipsis,
         style: AppTypography.arabic(
           size: size,
           color: color ?? context.palette.textPrimary,

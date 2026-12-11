@@ -92,7 +92,7 @@ class EvidenceView extends StatelessWidget {
               ),
             if (e.arabic != null) ...[
               const SizedBox(height: AppSpacing.sm),
-              ArabicText(e.arabic!, size: 26),
+              _EvidenceArabic(text: e.arabic!),
             ],
             if (e.isExcerpt)
               Text(
@@ -100,26 +100,17 @@ class EvidenceView extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: t.labelSmall!.copyWith(color: p.textSecondary),
               ),
-            if (locale != ContentLocales.ar) ...[
+            // No "translation not yet approved" note: without a reviewed
+            // translation only the Arabic is shown (owner's request).
+            if (locale != ContentLocales.ar && tr != null) ...[
               const SizedBox(height: AppSpacing.sm),
-              if (tr != null)
-                Text(
-                  tr.text,
-                  key: const ValueKey('evidence-translation'),
-                  textAlign: TextAlign.center,
-                  style: t.bodyLarge,
-                )
-              else
-                Text(
-                  l10n.evidenceTranslationPending,
-                  key: const ValueKey('evidence-translation-pending'),
-                  textAlign: TextAlign.center,
-                  style: t.bodyMedium!.copyWith(
-                    color: p.textSecondary,
-                    fontStyle: FontStyle.italic,
-                  ),
-                ),
-              if (tr != null && tr.isFallback) ...[
+              Text(
+                tr.text,
+                key: const ValueKey('evidence-translation'),
+                textAlign: TextAlign.center,
+                style: t.bodyLarge,
+              ),
+              if (tr.isFallback) ...[
                 const SizedBox(height: AppSpacing.xxs),
                 Text(
                   l10n.translationFallback,
@@ -197,6 +188,53 @@ class EvidenceView extends StatelessWidget {
       );
     }
     return e.reference.pick(locale) ?? e.id;
+  }
+}
+
+/// The Arabic wording. A long narration (such as Jabir's account of the
+/// Prophet's ﷺ Hajj) starts collapsed to a few lines, with a button that
+/// shows all of it, so a step page stays usable. The text itself is never
+/// cut or changed.
+class _EvidenceArabic extends StatefulWidget {
+  const _EvidenceArabic({required this.text});
+
+  final String text;
+
+  /// Longer texts start collapsed.
+  static const int longText = 900;
+  static const int collapsedLines = 6;
+
+  @override
+  State<_EvidenceArabic> createState() => _EvidenceArabicState();
+}
+
+class _EvidenceArabicState extends State<_EvidenceArabic> {
+  bool _open = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final bool long = widget.text.length > _EvidenceArabic.longText;
+    if (!long) return ArabicText(widget.text, size: 26);
+    final AppLocalizations l10n = context.l10n;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        ArabicText(
+          widget.text,
+          key: const ValueKey('evidence-arabic-long'),
+          size: 26,
+          maxLines: _open ? null : _EvidenceArabic.collapsedLines,
+        ),
+        Center(
+          child: TextButton.icon(
+            key: const ValueKey('evidence-arabic-toggle'),
+            onPressed: () => setState(() => _open = !_open),
+            icon: Icon(_open ? Icons.expand_less : Icons.expand_more),
+            label: Text(_open ? l10n.evidenceShowLess : l10n.evidenceShowAll),
+          ),
+        ),
+      ],
+    );
   }
 }
 

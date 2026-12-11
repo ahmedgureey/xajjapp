@@ -69,16 +69,18 @@ void main() {
     );
   });
 
-  testWidgets('no translation: "pending" message, never invented text', (
+  testWidgets('no translation: only the Arabic, no note, no invented text', (
     tester,
   ) async {
     final Map<String, Object?> f = fixtureFiles();
     quranRecord(f)['translations'] = <String, Object?>{};
     await _pump(tester, snapshot(f), 'q:2:1');
+    expect(find.text('FIXTURE ARABIC Q'), findsOneWidget);
     expect(
       find.byKey(const ValueKey('evidence-translation-pending')),
-      findsOneWidget,
+      findsNothing,
     );
+    expect(find.text('Turjumaadda macnaha weli lama ansixin.'), findsNothing);
     expect(find.byKey(const ValueKey('evidence-translation')), findsNothing);
   });
 
@@ -144,5 +146,28 @@ void main() {
 
     final ContentSnapshot prod = snapshot(f, PublicationChannel.prod);
     expect(prod.explanation(prod.bundle.evidence['h:muslim:1']!), isNull);
+  });
+
+  testWidgets('a long hadith starts collapsed and opens in full', (
+    tester,
+  ) async {
+    final Map<String, Object?> f = fixtureFiles();
+    final String long = List<String>.filled(200, 'كلمة').join(' ');
+    obj(hadithRecord(f)['arabic'])['text'] = long;
+    await _pump(tester, snapshot(f), 'h:muslim:1');
+    Text arabic() => tester.widget<Text>(
+      find.descendant(
+        of: find.byKey(const ValueKey('evidence-arabic-long')),
+        matching: find.byType(Text),
+      ),
+    );
+    expect(arabic().data, long); // never cut, only limited in height
+    expect(arabic().maxLines, isNotNull);
+    expect(find.text('Akhri xadiiska oo dhan'), findsOneWidget);
+
+    await tester.tap(find.byKey(const ValueKey('evidence-arabic-toggle')));
+    await tester.pumpAndSettle();
+    expect(arabic().maxLines, isNull);
+    expect(find.text('Soo koob'), findsOneWidget);
   });
 }

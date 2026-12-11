@@ -96,6 +96,9 @@ class _SearchScreenState extends State<SearchScreen> {
       page(l10n.screenTools, AppRoutes.tools, {}),
       page(l10n.screenTawafCounter, AppRoutes.tawafCounter, {}),
       page(l10n.screenSaiCounter, AppRoutes.saiCounter, {}),
+      page(l10n.screenDhikrCounter, AppRoutes.dhikrCounter, {
+        SearchCategory.duas,
+      }),
       page(l10n.screenChecklist, AppRoutes.checklist, {}),
       page(l10n.screenProgress, AppRoutes.progress, {}),
       page(l10n.screenAbout, AppRoutes.about, {}),

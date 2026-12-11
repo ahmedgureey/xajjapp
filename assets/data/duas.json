@@ -118,6 +118,19 @@
         "en": "Returning from travel",
         "ar": "الرُّجُوعُ مِنَ السَّفَرِ"
       }
+    },
+    {
+      "id": "tasbih",
+      "title": {
+        "so": "Tasbiixda iyo dikriga",
+        "en": "Tasbih and dhikr",
+        "ar": "التَّسْبِيحُ وَالذِّكْرُ"
+      },
+      "note": {
+        "so": "Dikriyo gaagaaban oo laga soo qaaday xadiisyo sax ah; tiriyaha dikriga ayaa lagu tirin karaa.",
+        "en": "Short dhikr taken from authentic hadith; they can be counted with the dhikr counter.",
+        "ar": "أَذْكَارٌ قَصِيرَةٌ مَأْخُوذَةٌ مِنْ أَحَادِيثَ صَحِيحَةٍ، وَيُمْكِنُ عَدُّهَا بِعَدَّادِ الذِّكْرِ."
+      }
     }
   ],
   "records": [

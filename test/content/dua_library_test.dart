@@ -26,7 +26,7 @@ void main() {
   final List<Dua> all = b.duas.values.toList();
 
   group('library', () {
-    test('the 12 categories, each with at least one dua', () {
+    test('the 13 categories, each with at least one dua', () {
       expect(b.duaCategories.map((c) => c.id), AppRoutes.duaCategories);
       for (final String c in AppRoutes.duaCategories) {
         expect(dev.duasIn(c), isNotEmpty, reason: c);
@@ -40,7 +40,7 @@ void main() {
       for (final Dua d in all) {
         expect(
           d.file,
-          d.categoryId == 'morning_evening'
+          const {'morning_evening', 'tasbih'}.contains(d.categoryId)
               ? ContentFiles.adhkar
               : ContentFiles.duas,
           reason: d.id,
@@ -59,8 +59,10 @@ void main() {
       }
     });
 
+    // The counter dhikr (tasbih) have a transliterated title only: no
+    // context and no translation, at the owner's request.
     test('titles in three languages; Somali and English drafts', () {
-      for (final Dua d in all) {
+      for (final Dua d in all.where((d) => d.categoryId != 'tasbih')) {
         expect(DuaKind.values, contains(d.kind), reason: d.id);
         for (final String l in ['so', 'en', 'ar']) {
           expect(d.title.pick(l), isNotNull, reason: '${d.id} $l');

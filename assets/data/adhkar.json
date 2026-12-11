@@ -421,6 +421,380 @@
           }
         ]
       }
+    },
+    {
+      "id": "dhk_subhanallah",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Subxaanallaah",
+        "en": "SubhanAllah",
+        "ar": "سُبْحَانَ اللَّهِ"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ اللَّهِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:muslim:2695",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:muslim:2695"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:muslim:2695; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_alhamdulillah",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Al-xamdu lillaah",
+        "en": "Alhamdulillah",
+        "ar": "الْحَمْدُ لِلَّهِ"
+      },
+      "arabic": {
+        "text": "الْحَمْدُ لِلَّهِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:6224",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:bukhari:6224"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:bukhari:6224; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_allahu_akbar",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Allaahu akbar",
+        "en": "Allahu akbar",
+        "ar": "اللَّهُ أَكْبَرُ"
+      },
+      "arabic": {
+        "text": "اللَّهُ أَكْبَرُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:muslim:379",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:muslim:379"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:muslim:379; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_la_ilaha_illallah",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Laa ilaaha illallaah",
+        "en": "La ilaha illallah",
+        "ar": "لاَ إِلَهَ إِلاَّ اللَّهُ"
+      },
+      "arabic": {
+        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:6403",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:bukhari:6403"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:bukhari:6403; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_baqiyat",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Subxaanallaah, wal-xamdu lillaah, wa laa ilaaha illallaah, wallaahu akbar",
+        "en": "SubhanAllah, walhamdulillah, wa la ilaha illallah, wallahu akbar",
+        "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:muslim:2695",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:muslim:2695"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:muslim:2695; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_subhanallah_wabihamdih",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Subxaanallaahi wa bixamdihi",
+        "en": "SubhanAllahi wa bihamdihi",
+        "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:6405",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:bukhari:6405"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:bukhari:6405; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_two_words",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Subxaanallaahil-cadiim, subxaanallaahi wa bixamdihi",
+        "en": "SubhanAllahil-azim, subhanAllahi wa bihamdihi",
+        "ar": "سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:6406",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:bukhari:6406"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:bukhari:6406; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_tahlil_full",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Laa ilaaha illallaahu waxdahu laa shariika lahu…",
+        "en": "La ilaha illallahu wahdahu la sharika lahu…",
+        "ar": "لاَ إِلَهَ إِلاَّ اللَّهُ، وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهْوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ"
+      },
+      "arabic": {
+        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ، وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهْوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:6403",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:bukhari:6403"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:bukhari:6403; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_hawqala",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Laa xawla wa laa quwwata illaa billaah",
+        "en": "La hawla wa la quwwata illa billah",
+        "ar": "لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ"
+      },
+      "arabic": {
+        "text": "لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:bukhari:6384",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:bukhari:6384"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:bukhari:6384; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_astaghfirullah",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Astaghfirullaah",
+        "en": "Astaghfirullah",
+        "ar": "أَسْتَغْفِرُ اللَّهَ"
+      },
+      "arabic": {
+        "text": "أَسْتَغْفِرُ اللَّهَ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:muslim:591",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:muslim:591"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:muslim:591; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhk_istighfar_full",
+      "categoryId": "tasbih",
+      "kind": "general",
+      "title": {
+        "so": "Astaghfirullaahal-ladii laa ilaaha illaa huwal-xayyul-qayyuum wa atuubu ilayh",
+        "en": "Astaghfirullahal-ladhi la ilaha illa huwal-hayyul-qayyum wa atubu ilayh",
+        "ar": "أَسْتَغْفِرُ اللَّهَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ"
+      },
+      "arabic": {
+        "text": "أَسْتَغْفِرُ اللَّهَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
+        "sourceId": "src_hadith_api",
+        "evidenceId": "h:abu_dawud:1517",
+        "isExcerpt": true
+      },
+      "translations": {},
+      "evidenceIds": [
+        "h:abu_dawud:1517"
+      ],
+      "relatedStepIds": [],
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "by": "editor:ai-draft",
+            "change": "Dhikr for the dhikr counter (owner's request). Arabic is an exact excerpt cut by script from the imported text of h:abu_dawud:1517; the title is a transliteration (AI-drafted). No translation, at the owner's request. Diacritics are those of the imported edition. Not reviewed."
+          }
+        ]
+      }
     }
   ]
 }

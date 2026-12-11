@@ -29,7 +29,7 @@ class DuaCategoriesScreen extends StatefulWidget {
     'muzdalifah',
     'mina_jamarat',
   ];
-  static const List<String> anyTime = ['general', 'morning_evening'];
+  static const List<String> anyTime = ['general', 'morning_evening', 'tasbih'];
 
   @override
   State<DuaCategoriesScreen> createState() => _DuaCategoriesScreenState();

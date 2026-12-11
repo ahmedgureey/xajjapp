@@ -148,6 +148,24 @@ class AppLocalizationsSo extends AppLocalizations {
   String get screenTawafCounter => 'Tiriyaha Dawaafka';
 
   @override
+  String get screenDhikrCounter => 'Tiriyaha ducooyinka';
+
+  @override
+  String get dhikrTapToCount => 'Taabo si aad u tiriso';
+
+  @override
+  String get dhikrStartAgain => 'Dib u bilow';
+
+  @override
+  String get dhikrChoose => 'Dooro dikri';
+
+  @override
+  String get dhikrPrevious => 'Dikrigii hore';
+
+  @override
+  String get dhikrNext => 'Dikriga xiga';
+
+  @override
   String get screenSaiCounter => 'Tiriyaha Sacyiga';
 
   @override
@@ -400,6 +418,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'general': 'Ducooyin guud',
       'morning_evening': 'Adkaarta subaxa iyo fiidka',
       'return_travel': 'Ka soo noqoshada safarka',
+      'tasbih': 'Tasbiixda iyo dikriga',
       'other': 'Ducooyin',
     });
     return '$_temp0';
@@ -495,6 +514,12 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get evidenceTypeHadith => 'Xadiis';
+
+  @override
+  String get evidenceShowAll => 'Akhri xadiiska oo dhan';
+
+  @override
+  String get evidenceShowLess => 'Soo koob';
 
   @override
   String get evidenceExcerpt => 'Qayb ka mid ah aayadda';

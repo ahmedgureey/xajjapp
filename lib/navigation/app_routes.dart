@@ -45,6 +45,7 @@ abstract final class AppRoutes {
   static const String tools = '/tools'; // S18
   static const String tawafCounter = '/tools/tawaf'; // S19
   static const String saiCounter = '/tools/sai'; // S20
+  static const String dhikrCounter = '/tools/dhikr'; // S19d
   static const String checklist = '/tools/checklist'; // S21
   static const String progress = '/tools/progress'; // S22
   static const String progressSteps = '/tools/progress/steps'; // S22b
@@ -121,5 +122,6 @@ abstract final class AppRoutes {
     'general',
     'morning_evening',
     'return_travel',
+    'tasbih',
   ];
 }

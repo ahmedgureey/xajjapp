@@ -14,10 +14,10 @@ import '../../../shared/widgets/widgets.dart';
 ///
 /// 1. the app name and the search entry;
 /// 2. the big Xaj / Cumro cards (the two guides);
-/// 3. "Tools": checklist (first, at the owner's request) and the Tawaf
-///    and Sa'i counters;
+/// 3. "Tools": checklist (first, at the owner's request), the Tawaf
+///    and Sa'i counters and the offline maps (moved here from Places);
 /// 4. "Guides": continue reading (last step read), duas, places and the
-///    offline maps (moved here from Places, owner's request).
+///    dhikr counter.
 ///
 /// Guided mode and progress are no longer on Home (owner's request); they
 /// stay reachable from Search, the Tools hub and an open guide.
@@ -53,6 +53,12 @@ class HomeScreen extends StatelessWidget {
         iconWidget: const AssetSvgIcon('sai_counter'),
         onTap: () => context.push(AppRoutes.saiCounter),
       ),
+      FeatureItem(
+        key: const ValueKey('home-map'),
+        label: l10n.mapTitle,
+        icon: Icons.map_outlined,
+        onTap: () => context.push(AppRoutes.placesMap()),
+      ),
     ];
     final List<FeatureItem> guides = [
       // Opens the last step read; before any reading, the Umrah guide.
@@ -84,10 +90,10 @@ class HomeScreen extends StatelessWidget {
         onTap: () => context.push(AppRoutes.places),
       ),
       FeatureItem(
-        key: const ValueKey('home-map'),
-        label: l10n.mapTitle,
-        icon: Icons.map_outlined,
-        onTap: () => context.push(AppRoutes.placesMap()),
+        key: const ValueKey('home-dhikr'),
+        label: l10n.screenDhikrCounter,
+        icon: Icons.touch_app_outlined,
+        onTap: () => context.push(AppRoutes.dhikrCounter),
       ),
     ];
     // Both sections share one label size.

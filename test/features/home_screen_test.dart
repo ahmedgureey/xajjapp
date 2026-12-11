@@ -16,6 +16,7 @@ const Map<String, String> _entries = {
   // No reading yet: Continue reading opens the Umrah guide.
   'home-continue-reading': 'screen-S06',
   'home-map': 'screen-P07',
+  'home-dhikr': 'screen-S19d',
   'home-places': 'screen-P01',
   'home-duas': 'screen-S15',
   'home-tawaf': 'screen-S19c',
@@ -109,10 +110,11 @@ void main() {
     expect(x('home-checklist'), lessThan(x('home-tawaf')));
     expect(y('home-sai'), greaterThan(y('home-checklist')));
     expect(x('home-sai'), x('home-checklist'));
+    expect(y('home-map'), y('home-sai'));
     // Guides: two per row.
     expect(y('home-duas'), y('home-continue-reading'));
     expect(y('home-places'), greaterThan(y('home-duas')));
-    expect(y('home-map'), y('home-places'));
+    expect(y('home-dhikr'), y('home-places'));
   });
 
   testWidgets('Home tiles keep a 48 dp touch target and one label size', (

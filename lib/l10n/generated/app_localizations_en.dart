@@ -148,6 +148,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get screenTawafCounter => 'Tawaf counter';
 
   @override
+  String get screenDhikrCounter => 'Dhikr counter';
+
+  @override
+  String get dhikrTapToCount => 'Tap to count';
+
+  @override
+  String get dhikrStartAgain => 'Start again';
+
+  @override
+  String get dhikrChoose => 'Choose a dhikr';
+
+  @override
+  String get dhikrPrevious => 'Previous dhikr';
+
+  @override
+  String get dhikrNext => 'Next dhikr';
+
+  @override
   String get screenSaiCounter => 'Sa\'i counter';
 
   @override
@@ -400,6 +418,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'general': 'General supplications',
       'morning_evening': 'Morning and evening adhkar',
       'return_travel': 'Returning from travel',
+      'tasbih': 'Tasbih and dhikr',
       'other': 'Duas',
       'other': 'Duas',
     });
@@ -496,6 +515,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get evidenceTypeHadith => 'Hadith';
+
+  @override
+  String get evidenceShowAll => 'Read the whole hadith';
+
+  @override
+  String get evidenceShowLess => 'Show less';
 
   @override
   String get evidenceExcerpt => 'Part of the verse';

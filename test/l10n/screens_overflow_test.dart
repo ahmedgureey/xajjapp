@@ -31,6 +31,7 @@ void main() {
     AppRoutes.licences,
     AppRoutes.onboardingLanguage,
     AppRoutes.guides,
+    AppRoutes.dhikrCounter,
     AppRoutes.umrah,
     AppRoutes.hajj,
     '/guides/hajj/tamattu',

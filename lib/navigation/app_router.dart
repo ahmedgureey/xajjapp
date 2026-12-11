@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../core/content/content_models.dart';
 import '../features/bookmarks/presentation/bookmarks_screen.dart';
 import '../features/checklist/presentation/checklist_screen.dart';
+import '../features/counters/presentation/dhikr_counter_screen.dart';
 import '../features/counters/presentation/sai_counter_screen.dart';
 import '../features/counters/presentation/tawaf_counter_screen.dart';
 import '../features/dev/presentation/design_system_screen.dart';
@@ -240,6 +241,7 @@ GoRouter createAppRouter({
               choose: s.uri.queryParameters['choose'] == '1',
             ),
           ),
+          GoRoute(path: 'dhikr', builder: (_, _) => const DhikrCounterScreen()),
           GoRoute(
             path: 'checklist',
             builder: (_, _) => const ChecklistScreen(),

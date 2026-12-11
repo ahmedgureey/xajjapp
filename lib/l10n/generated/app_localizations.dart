@@ -340,6 +340,42 @@ abstract class AppLocalizations {
   /// **'Tiriyaha Dawaafka'**
   String get screenTawafCounter;
 
+  /// Title of the free dhikr (tasbih) counter.
+  ///
+  /// In so, this message translates to:
+  /// **'Tiriyaha ducooyinka'**
+  String get screenDhikrCounter;
+
+  /// Hint under the count: tap the screen to add one.
+  ///
+  /// In so, this message translates to:
+  /// **'Taabo si aad u tiriso'**
+  String get dhikrTapToCount;
+
+  /// Button beside the count: set this dhikr back to 0.
+  ///
+  /// In so, this message translates to:
+  /// **'Dib u bilow'**
+  String get dhikrStartAgain;
+
+  /// Button: open the list of dhikr.
+  ///
+  /// In so, this message translates to:
+  /// **'Dooro dikri'**
+  String get dhikrChoose;
+
+  /// Tooltip: previous dhikr.
+  ///
+  /// In so, this message translates to:
+  /// **'Dikrigii hore'**
+  String get dhikrPrevious;
+
+  /// Tooltip: next dhikr.
+  ///
+  /// In so, this message translates to:
+  /// **'Dikriga xiga'**
+  String get dhikrNext;
+
   /// Screen title: Sa'i counter (S20).
   ///
   /// In so, this message translates to:
@@ -667,7 +703,7 @@ abstract class AppLocalizations {
   /// Name of a dua category.
   ///
   /// In so, this message translates to:
-  /// **'{category, select, travel{Safarka} miqat_ihram{Miiqaatka iyo ixraamka} talbiyah{Talbiyada} mosque{Gelitaanka masjidka} tawaf{Dawaafka} safa_marwah{Safa iyo Marwa} arafah{Carafo} muzdalifah{Muzdalifa} mina_jamarat{Minaa iyo Jamaraadka} general{Ducooyin guud} morning_evening{Adkaarta subaxa iyo fiidka} return_travel{Ka soo noqoshada safarka} other{Ducooyin}}'**
+  /// **'{category, select, travel{Safarka} miqat_ihram{Miiqaatka iyo ixraamka} talbiyah{Talbiyada} mosque{Gelitaanka masjidka} tawaf{Dawaafka} safa_marwah{Safa iyo Marwa} arafah{Carafo} muzdalifah{Muzdalifa} mina_jamarat{Minaa iyo Jamaraadka} general{Ducooyin guud} morning_evening{Adkaarta subaxa iyo fiidka} return_travel{Ka soo noqoshada safarka} tasbih{Tasbiixda iyo dikriga} other{Ducooyin}}'**
   String duaCategory(String category);
 
   /// Title of a sample (layout-only) dua card.
@@ -795,6 +831,18 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Xadiis'**
   String get evidenceTypeHadith;
+
+  /// Button under a long hadith shown collapsed: show all of it.
+  ///
+  /// In so, this message translates to:
+  /// **'Akhri xadiiska oo dhan'**
+  String get evidenceShowAll;
+
+  /// Button: collapse the long hadith again.
+  ///
+  /// In so, this message translates to:
+  /// **'Soo koob'**
+  String get evidenceShowLess;
 
   /// Shown when only part of a verse is quoted.
   ///

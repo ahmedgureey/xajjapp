@@ -87,3 +87,17 @@ The grade is stored and shown with the evidence, but a reviewer must decide whet
 2. Decide on the weak narrations (RCI-004) and the disputed grades (RCI-009).
 3. Confirm the proposed grades for the four ungraded narrations (RCI-008).
 4. Choose a hadith translation source for Somali and English (RCI-007).
+
+## Update 2026-12-11: the 24 reference-only records now carry Arabic
+
+At the owner's request every hadith used as evidence now shows its Arabic wording, and the
+"translation not yet approved" note was removed from the evidence cards (no Somali or English
+translation is shown; none exists).
+
+| Item | Detail |
+|---|---|
+| Records imported | 24 (11 Bukhari / Abu Dawud / al-Tirmidhi, 13 Sahih Muslim). Now 71 of 71 have Arabic. |
+| Source | hadith-api (fawazahmed0, `@1`): the per-number files used before, and the full `ara-muslim` edition. Imported by script, never typed. Invisible direction marks removed; nothing else changed. |
+| Sahih Muslim numbering | The edition's `arabicnumber` field follows Fuad Abd al-Baqi (1907.01, 1907.02 …). The first sub-narration (.01) was used. Exception: 1409.01 is damaged in the dataset (words missing after «أن»), so 1409.03, same wording of the Prophet's ﷺ saying, was used. |
+| Checks | Narrator found in the isnad and topic matches the record's explanation, by reading, for all 24. Re-check of all 71 against the source: 25 exact, 46 continuous excerpt, 0 different. |
+| Status | Still draft. Each record got a new revision and history entry. RCI-003 is partly addressed (numbers mapped through `arabicnumber`) but stays open until a printed Abd al-Baqi edition is compared. |

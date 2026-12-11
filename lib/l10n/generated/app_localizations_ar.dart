@@ -148,6 +148,24 @@ class AppLocalizationsAr extends AppLocalizations {
   String get screenTawafCounter => 'عَدَّادُ الطَّوَافِ';
 
   @override
+  String get screenDhikrCounter => 'عَدَّادُ الذِّكْرِ';
+
+  @override
+  String get dhikrTapToCount => 'اضْغَطْ لِلْعَدِّ';
+
+  @override
+  String get dhikrStartAgain => 'ابْدَأْ مِنْ جَدِيدٍ';
+
+  @override
+  String get dhikrChoose => 'اخْتَرْ ذِكْرًا';
+
+  @override
+  String get dhikrPrevious => 'الذِّكْرُ السَّابِقُ';
+
+  @override
+  String get dhikrNext => 'الذِّكْرُ التَّالِي';
+
+  @override
   String get screenSaiCounter => 'عَدَّادُ السَّعْيِ';
 
   @override
@@ -407,6 +425,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'general': 'أَدْعِيَةٌ عَامَّةٌ',
       'morning_evening': 'أَذْكَارُ الصَّبَاحِ وَالْمَسَاءِ',
       'return_travel': 'الرُّجُوعُ مِنَ السَّفَرِ',
+      'tasbih': 'التَّسْبِيحُ وَالذِّكْرُ',
       'other': 'أَدْعِيَةٌ',
     });
     return '$_temp0';
@@ -506,6 +525,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get evidenceTypeHadith => 'حَدِيثٌ';
+
+  @override
+  String get evidenceShowAll => 'اقْرَأِ الْحَدِيثَ كَامِلًا';
+
+  @override
+  String get evidenceShowLess => 'عَرْضٌ مُخْتَصَرٌ';
 
   @override
   String get evidenceExcerpt => 'جُزْءٌ مِنَ الْآيَةِ';

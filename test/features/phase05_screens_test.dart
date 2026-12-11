@@ -142,7 +142,8 @@ void main() {
       }
 
       // Every category lists draft duas (Phase 11), so no samples are
-      // shown; the last one is still on screen after the loop.
+      // shown.
+      await _reveal(tester, _key('dua-category-return_travel'));
       await _tapKey(tester, 'dua-category-return_travel');
       expect(_screen('S16'), findsOneWidget);
       expect(_key('dua-dua_return'), findsOneWidget);
