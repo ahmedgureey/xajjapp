@@ -58,7 +58,6 @@ class GuideStepPage extends StatelessWidget {
       for (final LocalizedText a in step.actions) ?a.pick(locale),
     ];
     final List<String> warnings = StepRepeats.newWarnings(step, steps, locale);
-    final StepRuling? ruling = content.rulingForStep(step.id);
     final List<Mistake> mistakes = content.mistakesForStep(step.id);
     // Counted steps offer a practice counter: Learning Mode never
     // touches a real counter session (Phase 13).
@@ -217,37 +216,11 @@ class GuideStepPage extends StatelessWidget {
             title: d.title.pick(locale) ?? d.id,
             subtitle: l10n.duaKind(d.kind ?? ''),
             leading: const SvgIconBadge('duas'),
-            onTap: () => context.push(AppRoutes.dua(d.id)),
+            onTap: () => context.push(AppRoutes.dua(d.id, fromStep: true)),
           ),
           const ListGap(),
         ],
-        if (ruling != null) ...[
-          SectionHeader(title: l10n.sectionClassification),
-          AppSurface(
-            key: const ValueKey('step-ruling'),
-            padding: const EdgeInsets.all(AppSpacing.md),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
-                  children: [
-                    if (content.needsLabel(ruling.review))
-                      const ReviewStatusLabel(),
-                    const Spacer(),
-                    BookmarkButton(
-                      key: const ValueKey('ruling-bookmark'),
-                      bookmarkKey: 'ruling:${ruling.id}',
-                      addLabel: l10n.rulingBookmarkLabel,
-                      removeLabel: l10n.rulingBookmarkRemove,
-                    ),
-                  ],
-                ),
-                for (final RulingPosition pos in ruling.positions)
-                  RulingPositionLine(position: pos, content: content),
-              ],
-            ),
-          ),
-        ],
+        // No per-school ruling ("Xukunka") section: owner request.
         EvidenceSection(stepId: step.id, title: l10n.evidenceTitle),
         if (orderNote != null) ...[
           SectionHeader(title: l10n.sectionOrderNote),

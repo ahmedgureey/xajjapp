@@ -296,7 +296,10 @@ GoRouter createAppRouter({
       ),
       GoRoute(
         path: '/dua/:id',
-        builder: (_, s) => DuaDetailScreen(duaId: s.pathParameters['id']!),
+        builder: (_, s) => DuaDetailScreen(
+          duaId: s.pathParameters['id']!,
+          showNavigation: s.uri.queryParameters['from'] != 'step',
+        ),
       ),
       GoRoute(
         path: '/topic/:id',

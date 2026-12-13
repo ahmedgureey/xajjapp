@@ -108,7 +108,6 @@ void main() {
         'step-counter',
         'step-dua-dua_between_corners',
         'step-dua-dua_maqam',
-        'step-ruling',
         'evidence-q:22:29',
         'evidence-h:bukhari:1603',
         'step-mistake-mis_umrah_round_duas',

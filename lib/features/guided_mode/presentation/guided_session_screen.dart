@@ -119,7 +119,6 @@ class _GuidedStepPage extends StatelessWidget {
     final List<Dua> duas = [
       for (final String id in step.duaIds) ?content.dua(id),
     ]..sort((a, b) => (a.isRitual ? 0 : 1).compareTo(b.isRitual ? 0 : 1));
-    final StepRuling? ruling = content.rulingForStep(step.id);
     final List<Evidence> evidence = content.evidenceForStep(step.id);
     final int done = steps
         .where((x) => session.completed.contains(x.id))
@@ -306,7 +305,7 @@ class _GuidedStepPage extends StatelessWidget {
               child: InkWell(
                 key: ValueKey('guided-dua-${d.id}'),
                 borderRadius: AppRadius.lgAll,
-                onTap: () => context.push(AppRoutes.dua(d.id)),
+                onTap: () => context.push(AppRoutes.dua(d.id, fromStep: true)),
                 child: AppSurface(
                   padding: const EdgeInsets.all(AppSpacing.md),
                   child: Column(
@@ -364,14 +363,11 @@ class _GuidedStepPage extends StatelessWidget {
           icon: AppIcons.evidence,
           title: l10n.guidedEvidence,
           children: [
-            if (ruling != null)
-              for (final RulingPosition pos in ruling.positions)
-                RulingPositionLine(position: pos, content: content),
             for (final Evidence e in evidence) ...[
               const SizedBox(height: AppSpacing.sm),
               EvidenceView(evidence: e, content: content),
             ],
-            if (ruling == null && evidence.isEmpty)
+            if (evidence.isEmpty)
               PendingSection(text: l10n.rulingPendingReview),
           ],
         ),

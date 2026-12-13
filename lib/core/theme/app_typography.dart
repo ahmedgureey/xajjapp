@@ -13,6 +13,13 @@ abstract final class AppFonts {
   static const String arabicText = 'Amiri';
 
   static const List<String> fallback = [ui, arabicText];
+
+  /// When the app language is Arabic, interface text uses the phone's own
+  /// Arabic font (Noto Naskh Arabic on Android), like the owner's Janaazo
+  /// app (owner request). Religious Arabic text keeps [arabicText].
+  static String? uiFor({required bool arabic}) => arabic ? null : ui;
+  static List<String>? fallbackFor({required bool arabic}) =>
+      arabic ? null : fallback;
 }
 
 /// Type scale (sizes at 100% text scale). Body text is never below 18
@@ -23,11 +30,12 @@ abstract final class AppTypography {
     required Color secondary,
     double lineHeight = 1.0,
     double minHeight = 0,
+    bool arabicScript = false,
   }) {
     TextStyle s(double size, FontWeight weight, double h, Color color) =>
         TextStyle(
-          fontFamily: AppFonts.ui,
-          fontFamilyFallback: AppFonts.fallback,
+          fontFamily: AppFonts.uiFor(arabic: arabicScript),
+          fontFamilyFallback: AppFonts.fallbackFor(arabic: arabicScript),
           fontSize: size,
           fontWeight: weight,
           height: math.max(h * lineHeight, minHeight),

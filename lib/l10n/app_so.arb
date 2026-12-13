@@ -870,7 +870,7 @@
   "@illustrationIncorrect": {
     "description": "Legend word for the incorrect panel of a comparison."
   },
-  "illustrationDraftNote": "Sawirkan waa qabyo; culimo iyo khubaro weli ma hubin.",
+  "illustrationDraftNote": "Sawir tusaale ah",
   "@illustrationDraftNote": {
     "description": "Note in the full-screen viewer while an illustration is not approved."
   },

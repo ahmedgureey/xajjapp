@@ -1,6 +1,6 @@
 {
   "@@locale": "ar",
-  "appTitle": "HAGAHA XAJKA",
+  "appTitle": "دَلِيلُ الْحَجِّ",
   "settingsTitle": "الْإِعْدَادَاتُ",
   "settingsLanguage": "اللُّغَةُ",
   "themeSystem": "حَسَبَ الْهَاتِفِ",
@@ -160,7 +160,7 @@
   "illustrationEnlarge": "اضْغَطْ لِتَكْبِيرِ الرَّسْمِ",
   "illustrationCorrect": "صَحِيحٌ",
   "illustrationIncorrect": "خَطَأٌ",
-  "illustrationDraftNote": "هَذَا الرَّسْمُ مُسَوَّدَةٌ لَمْ يُرَاجِعْهَا الْعُلَمَاءُ وَالْمُخْتَصُّونَ بَعْدُ.",
+  "illustrationDraftNote": "رَسْمٌ تَوْضِيحِيٌّ",
   "sectionIllustrations": "رُسُومٌ تَعْلِيمِيَّةٌ",
   "guidanceMen": "إِرْشَادَاتُ الرِّجَالِ",
   "guidanceWomen": "إِرْشَادَاتُ النِّسَاءِ",

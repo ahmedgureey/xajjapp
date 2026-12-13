@@ -201,7 +201,7 @@ The full audit trail (all 590 edits with before, after, type and reason) is in t
 
 ## 7. Content needing scholar approval
 
-1. **Talbiyah meaning** (`duas.json` record 0): "Waa ii jooga" (literally "here for me") → "Waan kuu joogaa". Confirm the preferred Somali formula.
+1. **Talbiyah meaning** (`duas.json` record 0): "Waa ii jooga" (literally "here for me") → "Waan kuu joogaa" → (owner, 2026-12-13) "Waan ajiibay baaqaaga". Confirm the preferred Somali formula.
 2. **Bismillah dua meaning** (`duas.json`): "nothing in the earth or the sky harms…". Rewritten so it is not misread as "nothing harms the earth and the sky".
 3. **At-Tirmidhi 927** is cited for two different topics: stoning on someone's behalf (`special_circumstances.json` record 14) and women lowering the voice in talbiyah (`women_guidance.json` record 3). One citation is likely wrong.
 4. Hadith wording "hortaada" (`common_mistakes.json` record 19).

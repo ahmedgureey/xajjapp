@@ -150,11 +150,11 @@
       },
       "translations": {
         "so": {
-          "text": "Waan kuu joogaa, Allow, waan kuu joogaa. Waan kuu joogaa, shariig ma lihid, waan kuu joogaa. Mahadda, nicmada iyo xukunkaba adigaa leh; shariig ma lihid.",
+          "text": "Waan ajiibay baaqaaga, Allow, waan ajiibay baaqaaga. Waan ajiibay baaqaaga, shariig ma lihid, waan ajiibay baaqaaga. Mahadda, nicmada iyo xukunkaba adigaa leh; shariig ma lihid.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 2,
+            "revision": 3,
             "approvals": [],
             "history": [
               {
@@ -168,6 +168,12 @@
                 "date": "2026-12-10",
                 "by": "editor:ai-draft",
                 "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+              },
+              {
+                "revision": 3,
+                "date": "2026-12-13",
+                "by": "editor:ai-draft",
+                "change": "Owner request: \"Waan kuu joogaa\" replaced by \"Waan ajiibay baaqaaga\" for labbayk. Needs language and sharia review."
               }
             ]
           }

@@ -10,7 +10,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appTitle => 'HAGAHA XAJKA';
+  String get appTitle => 'دَلِيلُ الْحَجِّ';
 
   @override
   String get settingsTitle => 'الْإِعْدَادَاتُ';
@@ -690,8 +690,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get illustrationIncorrect => 'خَطَأٌ';
 
   @override
-  String get illustrationDraftNote =>
-      'هَذَا الرَّسْمُ مُسَوَّدَةٌ لَمْ يُرَاجِعْهَا الْعُلَمَاءُ وَالْمُخْتَصُّونَ بَعْدُ.';
+  String get illustrationDraftNote => 'رَسْمٌ تَوْضِيحِيٌّ';
 
   @override
   String get sectionIllustrations => 'رُسُومٌ تَعْلِيمِيَّةٌ';

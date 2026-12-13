@@ -679,8 +679,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get illustrationIncorrect => 'Khalad';
 
   @override
-  String get illustrationDraftNote =>
-      'Sawirkan waa qabyo; culimo iyo khubaro weli ma hubin.';
+  String get illustrationDraftNote => 'Sawir tusaale ah';
 
   @override
   String get sectionIllustrations => 'Sawirro waxbarasho';

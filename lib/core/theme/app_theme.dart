@@ -56,6 +56,7 @@ abstract final class AppTheme {
       secondary: readable ? p.textPrimary : p.textSecondary,
       lineHeight: readable ? AppSizes.readableLineHeight : 1.0,
       minHeight: arabicScript ? AppSizes.arabicMinLineHeight : 0,
+      arabicScript: arabicScript,
     );
     final ColorScheme scheme = ColorScheme(
       brightness: p.brightness,
@@ -102,8 +103,8 @@ abstract final class AppTheme {
       colorScheme: scheme,
       scaffoldBackgroundColor: p.background,
       canvasColor: p.background,
-      fontFamily: AppFonts.ui,
-      fontFamilyFallback: AppFonts.fallback,
+      fontFamily: AppFonts.uiFor(arabic: arabicScript),
+      fontFamilyFallback: AppFonts.fallbackFor(arabic: arabicScript),
       textTheme: text,
       extensions: [p],
       materialTapTargetSize: MaterialTapTargetSize.padded,

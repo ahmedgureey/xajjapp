@@ -76,7 +76,6 @@ void main() {
         'step-actions',
         // Phase 11: takbir with each pebble (dua_tashreeq).
         'step-dua-dua_tashreeq',
-        'step-ruling',
         'evidence-h:muslim:1218',
         'step-order-note',
         'step-next',
@@ -101,20 +100,14 @@ void main() {
       }
     });
 
-    testWidgets('a school difference lists each position', (tester) async {
+    // The owner asked for no per-school ruling ("Xukunka") section.
+    testWidgets('a step has no ruling section', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.step('qiran_farewell'));
-      await _reveal(tester, _key('step-ruling'));
-      expect(
-        find.descendant(
-          of: _key('step-ruling'),
-          matching: find.byType(RulingPositionLine),
-        ),
-        findsNWidgets(2),
-      );
-      expect(
-        find.textContaining('Maalikiyadu: Dawaafka Macsalaamaynta waa sunno.'),
-        findsOneWidget,
-      );
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -4000));
+      await tester.pumpAndSettle();
+      expect(_key('step-ruling'), findsNothing);
+      expect(find.byType(RulingPositionLine), findsNothing);
+      expect(find.text('Xukunka'), findsNothing);
     });
 
     testWidgets('tawaf duas open with their Quran wording', (tester) async {
@@ -126,6 +119,9 @@ void main() {
       await _reveal(tester, _key('step-dua-dua_maqam'));
       await _tap(tester, 'step-dua-dua_maqam');
       expect(_screen('S17'), findsOneWidget);
+      // Opened from a step: only this dua, no previous / next buttons.
+      expect(_key('dua-previous'), findsNothing);
+      expect(_key('dua-next'), findsNothing);
       expect(_key('draft-content'), findsNothing);
       expect(_key('dua-arabic'), findsOneWidget);
       // Phase 11: the evidence is behind an expandable header.

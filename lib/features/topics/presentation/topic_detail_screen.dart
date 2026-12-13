@@ -153,20 +153,7 @@ class _TopicPage extends StatelessWidget {
             items: points,
           ),
         ],
-        if (g.positions.isNotEmpty) ...[
-          SectionHeader(title: l10n.sectionClassification),
-          AppSurface(
-            key: const ValueKey('topic-ruling'),
-            padding: const EdgeInsets.all(AppSpacing.md),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                for (final RulingPosition pos in g.positions)
-                  RulingPositionLine(position: pos, content: content),
-              ],
-            ),
-          ),
-        ],
+        // No per-school ruling ("Xukunka") section: owner request.
         // The owner asked for no "scholarly differences" section anywhere.
         for (final GuidanceDetail d in g.details)
           if (d.kind != 'differences')

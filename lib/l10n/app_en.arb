@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "HAGAHA XAJKA",
+  "appTitle": "HAJJ GUIDE",
   "settingsTitle": "Settings",
   "settingsLanguage": "Language",
   "themeSystem": "Same as phone",
@@ -160,7 +160,7 @@
   "illustrationEnlarge": "Tap to enlarge the illustration",
   "illustrationCorrect": "Correct",
   "illustrationIncorrect": "Incorrect",
-  "illustrationDraftNote": "This illustration is a draft; it has not yet been checked by scholars and experts.",
+  "illustrationDraftNote": "Example picture",
   "sectionIllustrations": "Educational illustrations",
   "guidanceMen": "Guidance for men",
   "guidanceWomen": "Guidance for women",

@@ -141,6 +141,21 @@ void main() {
       expect(find.text('Ducada ka bixitaanka masjidka'), findsWidgets);
     });
 
+    // From a guide step the page shows only that dua.
+    testWidgets('a dua opened from a step has no previous / next', (
+      tester,
+    ) async {
+      await pumpApp(
+        tester,
+        initialLocation: AppRoutes.dua('dua_talbiyah', fromStep: true),
+      );
+      expect(find.text('Talbiyada'), findsWidgets);
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -4000));
+      await tester.pumpAndSettle();
+      expect(_key('dua-previous'), findsNothing);
+      expect(_key('dua-next'), findsNothing);
+    });
+
     // Talbiyah is the only dua of its category: both still work.
     testWidgets('previous / next work in a one-dua category', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.dua('dua_talbiyah'));

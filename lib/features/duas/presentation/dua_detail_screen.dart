@@ -19,9 +19,17 @@ import '../../guides/presentation/mistake_card.dart' show EvidenceExpansion;
 /// said, expandable evidence, bookmark and copy actions. Previous / next
 /// move through the category.
 class DuaDetailScreen extends StatelessWidget {
-  const DuaDetailScreen({super.key, required this.duaId});
+  const DuaDetailScreen({
+    super.key,
+    required this.duaId,
+    this.showNavigation = true,
+  });
 
   final String duaId;
+
+  /// Previous / next buttons. Off when the dua is opened from a guide step:
+  /// there the page shows only the dua that belongs to that step.
+  final bool showNavigation;
 
   // At most 6 digits, so int.parse can never overflow (Phase 19, BUG-011).
   static final RegExp _sample = RegExp(r'^[a-z_]+_sample_(\d{1,6})$');
@@ -36,7 +44,12 @@ class DuaDetailScreen extends StatelessWidget {
         final RegExpMatch? sample = prod ? null : _sample.firstMatch(duaId);
         final Dua? dua = sample != null ? null : content.dua(duaId);
         if (dua == null) return _pending(context, sample, prod: prod);
-        return _DuaPage(key: ValueKey(dua.id), dua: dua, content: content);
+        return _DuaPage(
+          key: ValueKey(dua.id),
+          dua: dua,
+          content: content,
+          showNavigation: showNavigation,
+        );
       },
     );
   }
@@ -61,10 +74,16 @@ class DuaDetailScreen extends StatelessWidget {
 }
 
 class _DuaPage extends StatelessWidget {
-  const _DuaPage({super.key, required this.dua, required this.content});
+  const _DuaPage({
+    super.key,
+    required this.dua,
+    required this.content,
+    required this.showNavigation,
+  });
 
   final Dua dua;
   final ContentSnapshot content;
+  final bool showNavigation;
 
   @override
   Widget build(BuildContext context) {
@@ -205,28 +224,30 @@ class _DuaPage extends StatelessWidget {
             content: content,
           ),
         ],
-        const SizedBox(height: AppSpacing.md),
-        Row(
-          children: [
-            Expanded(
-              child: OutlinedButton.icon(
-                key: const ValueKey('dua-previous'),
-                onPressed: go(previous),
-                icon: const Icon(AppIcons.previous),
-                label: Text(l10n.duaPrevious),
+        if (showNavigation) ...[
+          const SizedBox(height: AppSpacing.md),
+          Row(
+            children: [
+              Expanded(
+                child: OutlinedButton.icon(
+                  key: const ValueKey('dua-previous'),
+                  onPressed: go(previous),
+                  icon: const Icon(AppIcons.previous),
+                  label: Text(l10n.duaPrevious),
+                ),
               ),
-            ),
-            const SizedBox(width: AppSpacing.sm),
-            Expanded(
-              child: OutlinedButton.icon(
-                key: const ValueKey('dua-next'),
-                onPressed: go(next),
-                icon: const Icon(AppIcons.next),
-                label: Text(l10n.duaNext),
+              const SizedBox(width: AppSpacing.sm),
+              Expanded(
+                child: OutlinedButton.icon(
+                  key: const ValueKey('dua-next'),
+                  onPressed: go(next),
+                  icon: const Icon(AppIcons.next),
+                  label: Text(l10n.duaNext),
+                ),
               ),
-            ),
-          ],
-        ),
+            ],
+          ),
+        ],
       ],
     );
   }

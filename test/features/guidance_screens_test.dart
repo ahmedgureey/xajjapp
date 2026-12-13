@@ -107,11 +107,12 @@ void main() {
     await pumpApp(tester, initialLocation: AppRoutes.prohibitions);
     await _tap(tester, 'topic-proh_perfume');
     expect(_screen('S24b'), findsOneWidget);
+    // No per-school ruling ("Xukunka") section (owner request).
+    expect(_key('topic-ruling'), findsNothing);
     expect(find.byType(ReviewStatusLabel), findsWidgets);
     for (final String k in [
       'topic-tag',
       'topic-points',
-      'topic-ruling',
       'topic-detail-applies_to',
       'topic-detail-exceptions',
       'topic-detail-consequence',

@@ -245,17 +245,16 @@ void main() {
       expect(find.text('1 shay oo la kaydiyay'), findsOneWidget);
     });
 
-    testWidgets('step, ruling and evidence pages share one state', (
-      tester,
-    ) async {
+    testWidgets('step bookmark state is shared', (tester) async {
       final AppServices s = await pumpApp(
         tester,
         initialLocation: AppRoutes.step('umrah_tawaf'),
       );
       await tester.tap(_key('step-bookmark'));
       await tester.pumpAndSettle();
-      await _tap(tester, 'ruling-bookmark');
-      expect(s.bookmarks.keys, ['ruling:rul_umrah_tawaf', 'step:umrah_tawaf']);
+      // No ruling section, so no ruling bookmark (owner request).
+      expect(_key('ruling-bookmark'), findsNothing);
+      expect(s.bookmarks.keys, ['step:umrah_tawaf']);
       final IconButton b = tester.widget(
         find.descendant(
           of: _key('step-bookmark'),

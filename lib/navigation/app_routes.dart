@@ -77,7 +77,10 @@ abstract final class AppRoutes {
   // Shared content routes (full screen)
   static String step(String id) => '/step/$id'; // S10
   static String reference(String id) => '/ref/$id'; // S11
-  static String dua(String id) => '/dua/$id'; // S17
+  /// [fromStep]: opened from a guide step, so the page shows only this
+  /// dua, with no previous / next buttons (owner request).
+  static String dua(String id, {bool fromStep = false}) =>
+      fromStep ? '/dua/$id?from=step' : '/dua/$id'; // S17
   static String topic(String id) => '/topic/$id'; // S24b
   static String mistake(String id) => '/mistake/$id'; // S25b
 

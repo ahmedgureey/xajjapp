@@ -1063,7 +1063,7 @@ abstract class AppLocalizations {
   /// Note in the full-screen viewer while an illustration is not approved.
   ///
   /// In so, this message translates to:
-  /// **'Sawirkan waa qabyo; culimo iyo khubaro weli ma hubin.'**
+  /// **'Sawir tusaale ah'**
   String get illustrationDraftNote;
 
   /// Section header for a step's other illustrations.

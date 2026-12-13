@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'HAGAHA XAJKA';
+  String get appTitle => 'HAJJ GUIDE';
 
   @override
   String get settingsTitle => 'Settings';
@@ -678,8 +678,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get illustrationIncorrect => 'Incorrect';
 
   @override
-  String get illustrationDraftNote =>
-      'This illustration is a draft; it has not yet been checked by scholars and experts.';
+  String get illustrationDraftNote => 'Example picture';
 
   @override
   String get sectionIllustrations => 'Educational illustrations';
