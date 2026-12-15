@@ -718,6 +718,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'deliberate': 'If done deliberately',
       'forgetful': 'If done forgetfully',
       'ignorance': 'If done out of ignorance',
+      'forgetful_ignorance': 'If done forgetfully or out of ignorance',
       'necessity': 'In case of necessity',
       'differences': 'Scholarly differences',
       'other': 'Details',
@@ -1803,6 +1804,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get glossaryEmpty => 'No matching term';
+
+  @override
+  String evidenceAlsoIn(String reference) {
+    return 'Also: $reference';
+  }
 
   @override
   String get evidenceHadithPart => 'The relevant part of the hadith';

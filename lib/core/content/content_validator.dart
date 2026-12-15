@@ -351,6 +351,16 @@ class ContentValidator {
           error: strict,
         );
       }
+      for (final String other in e.sameAs) {
+        if (other == e.id || bundle.evidence[other] == null) {
+          _add(
+            IssueCode.hadithRules,
+            e.file,
+            e.id,
+            'sameAs "$other" is not another evidence record',
+          );
+        }
+      }
       // Pieces shown first must be exact parts of the imported wording,
       // for a known step (or "default"): nothing is written by hand.
       for (final MapEntry<String, String> x in e.excerpts.entries) {

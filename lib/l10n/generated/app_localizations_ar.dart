@@ -730,6 +730,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'deliberate': 'إِنْ فُعِلَ عَمْدًا',
       'forgetful': 'إِنْ فُعِلَ نِسْيَانًا',
       'ignorance': 'إِنْ فُعِلَ جَهْلًا',
+      'forgetful_ignorance': 'إِنْ فُعِلَ نِسْيَانًا أَوْ جَهْلًا',
       'necessity': 'عِنْدَ الضَّرُورَةِ',
       'differences': 'الْخِلَافُ الْفِقْهِيُّ',
       'other': 'تَفَاصِيلُ',
@@ -1842,6 +1843,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get glossaryEmpty => 'لَا يُوجَدُ مُصْطَلَحٌ مُطَابِقٌ';
+
+  @override
+  String evidenceAlsoIn(String reference) {
+    return 'وَأَيْضًا: $reference';
+  }
 
   @override
   String get evidenceHadithPart => 'الْجُزْءُ الْمُتَعَلِّقُ مِنَ الْحَدِيثِ';

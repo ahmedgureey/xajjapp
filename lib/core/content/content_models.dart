@@ -365,6 +365,7 @@ class Evidence {
     this.explanation,
     this.usedBy = const [],
     this.excerpts = const {},
+    this.sameAs = const <String>[],
   });
 
   factory Evidence.read(JsonReader r, Map<String, Object?> m) {
@@ -391,6 +392,11 @@ class Evidence {
       sourceId: r.string(m, 'sourceId', id: id, required: true),
       reference: r.text(m, 'reference', id: id),
       relatedStepIds: r.strings(m, 'relatedStepIds', id: id),
+      sameAs: [
+        if (m['sameAs'] case final List<Object?> l)
+          for (final Object? x in l)
+            if (x case final String s) s,
+      ],
       review: Review.read(r, m['review'], id),
       surah: r.integer(m, 'surah', id: id),
       ayahStart: r.integer(m, 'ayahStart', id: id),
@@ -458,6 +464,11 @@ class Evidence {
   /// piece of [arabic] (checked by the validator); the full text stays
   /// one tap away.
   final Map<String, String> excerpts;
+
+  /// Ids of records that report the same hadith in another collection
+  /// (e.g. Bukhari and Muslim). On a page that would show both, only the
+  /// first is shown in full and the other as a reference under it.
+  final List<String> sameAs;
 
   /// The piece to show first for [stepId] (or the default piece).
   String? excerptFor(String? stepId) =>

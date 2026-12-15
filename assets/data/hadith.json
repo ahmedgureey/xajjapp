@@ -506,7 +506,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -532,6 +532,12 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:muslim:1184 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
       },
@@ -542,7 +548,10 @@
         "excerpts": {
           "default": "أَنَّ تَلْبِيَةَ، رَسُولِ اللَّهِ صلى الله عليه وسلم لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ"
         }
-      }
+      },
+      "sameAs": [
+        "h:muslim:1184"
+      ]
     },
     {
       "id": "h:muslim:1184",
@@ -597,7 +606,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -623,6 +632,12 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:bukhari:1549 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
       },
@@ -633,7 +648,10 @@
         "excerpts": {
           "default": "أَنَّ تَلْبِيَةَ، رَسُولِ اللَّهِ صلى الله عليه وسلم \" لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لاَ شَرِيكَ لَكَ \" ."
         }
-      }
+      },
+      "sameAs": [
+        "h:bukhari:1549"
+      ]
     },
     {
       "id": "h:bukhari:1542",
@@ -1017,7 +1035,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1043,6 +1061,12 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:muslim:1227 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
       },
@@ -1056,7 +1080,10 @@
           "tamattu_hady": "فَلَمَّا قَدِمَ النَّبِيُّ صلى الله عليه وسلم مَكَّةَ، قَالَ لِلنَّاسِ \" مَنْ كَانَ مِنْكُمْ أَهْدَى فَإِنَّهُ لاَ يَحِلُّ لِشَىْءٍ حَرُمَ مِنْهُ حَتَّى يَقْضِيَ حَجَّهُ، وَمَنْ لَمْ يَكُنْ مِنْكُمْ أَهْدَى فَلْيَطُفْ بِالْبَيْتِ، وَبِالصَّفَا وَالْمَرْوَةِ، وَلْيُقَصِّرْ، وَلْيَحْلِلْ، ثُمَّ لِيُهِلَّ بِالْحَجِّ، فَمَنْ لَمْ يَجِدْ هَدْيًا فَلْيَصُمْ ثَلاَثَةَ أَيَّامٍ فِي الْحَجِّ وَسَبْعَةً إِذَا رَجَعَ إِلَى أَهْلِهِ \"",
           "qiran_hady": "ثُمَّ لَمْ يَحْلِلْ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى قَضَى حَجَّهُ وَنَحَرَ هَدْيَهُ يَوْمَ النَّحْرِ، وَأَفَاضَ فَطَافَ بِالْبَيْتِ، ثُمَّ حَلَّ مِنْ كُلِّ شَىْءٍ حَرُمَ مِنْهُ، وَفَعَلَ مِثْلَ مَا فَعَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَنْ أَهْدَى وَسَاقَ الْهَدْىَ مِنَ النَّاسِ."
         }
-      }
+      },
+      "sameAs": [
+        "h:muslim:1227"
+      ]
     },
     {
       "id": "h:muslim:1227",
@@ -1111,7 +1138,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1137,6 +1164,12 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:bukhari:1691 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
       },
@@ -1150,7 +1183,10 @@
           "tamattu_hady": "فَلَمَّا قَدِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَكَّةَ قَالَ لِلنَّاسِ \" مَنْ كَانَ مِنْكُمْ أَهْدَى فَإِنَّهُ لاَ يَحِلُّ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى يَقْضِيَ حَجَّهُ وَمَنْ لَمْ يَكُنْ مِنْكُمْ أَهْدَى فَلْيَطُفْ بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ وَلْيُقَصِّرْ وَلْيَحْلِلْ ثُمَّ لْيُهِلَّ بِالْحَجِّ وَلْيُهْدِ فَمَنْ لَمْ يَجِدْ هَدْيًا فَلْيَصُمْ ثَلاَثَةَ أَيَّامٍ فِي الْحَجِّ وَسَبْعَةً إِذَا رَجَعَ إِلَى أَهْلِهِ \"",
           "qiran_hady": "فَلَمَّا قَدِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَكَّةَ قَالَ لِلنَّاسِ \" مَنْ كَانَ مِنْكُمْ أَهْدَى فَإِنَّهُ لاَ يَحِلُّ مِنْ شَىْءٍ حَرُمَ مِنْهُ حَتَّى يَقْضِيَ حَجَّهُ وَمَنْ لَمْ يَكُنْ مِنْكُمْ أَهْدَى فَلْيَطُفْ بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ وَلْيُقَصِّرْ وَلْيَحْلِلْ ثُمَّ لْيُهِلَّ بِالْحَجِّ وَلْيُهْدِ فَمَنْ لَمْ يَجِدْ هَدْيًا فَلْيَصُمْ ثَلاَثَةَ أَيَّامٍ فِي الْحَجِّ وَسَبْعَةً إِذَا رَجَعَ إِلَى أَهْلِهِ \""
         }
-      }
+      },
+      "sameAs": [
+        "h:bukhari:1691"
+      ]
     },
     {
       "id": "h:abu_dawud:1949",
@@ -1827,7 +1863,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -1853,6 +1889,12 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:bukhari:1634 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
       },
@@ -1863,7 +1905,10 @@
         "excerpts": {
           "default": "أَنَّ الْعَبَّاسَ بْنَ عَبْدِ الْمُطَّلِبِ، اسْتَأْذَنَ رَسُولَ اللَّهِ صلى الله عليه وسلم أَنْ يَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ فَأَذِنَ لَهُ ."
         }
-      }
+      },
+      "sameAs": [
+        "h:bukhari:1634"
+      ]
     },
     {
       "id": "h:bukhari:1751",
@@ -2009,7 +2054,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -2035,6 +2080,12 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:muslim:1328 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
       },
@@ -2045,7 +2096,10 @@
         "excerpts": {
           "default": "أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ، إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ."
         }
-      }
+      },
+      "sameAs": [
+        "h:muslim:1328"
+      ]
     },
     {
       "id": "h:muslim:1328",
@@ -2100,7 +2154,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 4,
+        "revision": 5,
         "approvals": [],
         "history": [
           {
@@ -2126,6 +2180,12 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 5,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:bukhari:1755 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
       },
@@ -2136,7 +2196,10 @@
         "excerpts": {
           "default": "أُمِرَ النَّاسُ أَنْ يَكُونَ، آخِرُ عَهْدِهِمْ بِالْبَيْتِ إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْمَرْأَةِ الْحَائِضِ"
         }
-      }
+      },
+      "sameAs": [
+        "h:bukhari:1755"
+      ]
     },
     {
       "id": "h:abu_dawud:1892",
@@ -4661,7 +4724,7 @@
       },
       "review": {
         "status": "draft",
-        "revision": 3,
+        "revision": 4,
         "approvals": [],
         "history": [
           {
@@ -4681,9 +4744,18 @@
             "date": "2026-12-15",
             "by": "editor:ai-draft",
             "change": "Owner request: short piece(s) of the imported Arabic shown first (no chain of narrators; exact parts of the text). Full text one tap away. Needs hadith review."
+          },
+          {
+            "revision": 4,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request: marked as the same hadith as h:muslim:1315 so a page shows its wording once and the other as a reference. Needs hadith review."
           }
         ]
-      }
+      },
+      "sameAs": [
+        "h:muslim:1315"
+      ]
     },
     {
       "id": "h:bukhari:1750",

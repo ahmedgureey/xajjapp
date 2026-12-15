@@ -1123,7 +1123,7 @@ abstract class AppLocalizations {
   /// Label of a labelled detail of a guidance topic.
   ///
   /// In so, this message translates to:
-  /// **'{kind, select, applies_to{Cidda ay khusayso} conditions{Shuruudaha} exceptions{Ka-reebitaannada} consequence{Cawaaqibka iyo magdhawga} deliberate{Haddii ula kac loo sameeyo} forgetful{Haddii illow lagu sameeyo} ignorance{Haddii jahli lagu sameeyo} necessity{Marka daruuro jirto} differences{Kala duwanaanshaha culimada} other{Faahfaahin}}'**
+  /// **'{kind, select, applies_to{Cidda ay khusayso} conditions{Shuruudaha} exceptions{Ka-reebitaannada} consequence{Cawaaqibka iyo magdhawga} deliberate{Haddii ula kac loo sameeyo} forgetful{Haddii illow lagu sameeyo} ignorance{Haddii jahli lagu sameeyo} forgetful_ignorance{Haddii illow ama jahli lagu sameeyo} necessity{Marka daruuro jirto} differences{Kala duwanaanshaha culimada} other{Faahfaahin}}'**
   String guidanceDetail(String kind);
 
   /// Category heading on the common mistakes screen.
@@ -2787,6 +2787,12 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Eray la mid ah lama helin'**
   String get glossaryEmpty;
+
+  /// Reference to the same hadith in another collection, shown under the hadith instead of repeating it.
+  ///
+  /// In so, this message translates to:
+  /// **'Sidoo kale: {reference}'**
+  String evidenceAlsoIn(String reference);
 
   /// Label under the short piece of a long hadith shown first.
   ///

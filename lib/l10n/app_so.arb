@@ -910,7 +910,7 @@
   "@tagGeneralGuidance": {
     "description": "Chip: general guidance."
   },
-  "guidanceDetail": "{kind, select, applies_to{Cidda ay khusayso} conditions{Shuruudaha} exceptions{Ka-reebitaannada} consequence{Cawaaqibka iyo magdhawga} deliberate{Haddii ula kac loo sameeyo} forgetful{Haddii illow lagu sameeyo} ignorance{Haddii jahli lagu sameeyo} necessity{Marka daruuro jirto} differences{Kala duwanaanshaha culimada} other{Faahfaahin}}",
+  "guidanceDetail": "{kind, select, applies_to{Cidda ay khusayso} conditions{Shuruudaha} exceptions{Ka-reebitaannada} consequence{Cawaaqibka iyo magdhawga} deliberate{Haddii ula kac loo sameeyo} forgetful{Haddii illow lagu sameeyo} ignorance{Haddii jahli lagu sameeyo} forgetful_ignorance{Haddii illow ama jahli lagu sameeyo} necessity{Marka daruuro jirto} differences{Kala duwanaanshaha culimada} other{Faahfaahin}}",
   "@guidanceDetail": {
     "description": "Label of a labelled detail of a guidance topic.",
     "placeholders": {
@@ -2318,6 +2318,15 @@
   "glossaryEmpty": "Eray la mid ah lama helin",
   "@glossaryEmpty": {
     "description": "Glossary: no term matches the search."
+  },
+  "evidenceAlsoIn": "Sidoo kale: {reference}",
+  "@evidenceAlsoIn": {
+    "description": "Reference to the same hadith in another collection, shown under the hadith instead of repeating it.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
   },
   "evidenceHadithPart": "Qaybta khuseysa xadiiska",
   "@evidenceHadithPart": {

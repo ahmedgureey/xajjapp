@@ -170,7 +170,7 @@
   "askScholarNote": "This is general guidance. For your own case, ask a scholar qualified in Hajj.",
   "tagAskScholar": "Ask a scholar",
   "tagGeneralGuidance": "General guidance",
-  "guidanceDetail": "{kind, select, applies_to{Who it applies to} conditions{Conditions} exceptions{Exceptions} consequence{Consequence and compensation} deliberate{If done deliberately} forgetful{If done forgetfully} ignorance{If done out of ignorance} necessity{In case of necessity} differences{Scholarly differences} other{Details}}",
+  "guidanceDetail": "{kind, select, applies_to{Who it applies to} conditions{Conditions} exceptions{Exceptions} consequence{Consequence and compensation} deliberate{If done deliberately} forgetful{If done forgetfully} ignorance{If done out of ignorance} forgetful_ignorance{If done forgetfully or out of ignorance} necessity{In case of necessity} differences{Scholarly differences} other{Details}}",
   "mistakeCategory": "{category, select, miqat{Miqat} ihram{Ihram} talbiyah{Talbiyah} tawaf{Tawaf} sai{Sa’i} arafah{Arafah} muzdalifah{Muzdalifah} mina{Mina} jamarat{Jamarat} hair{Hair} other{Other}}",
   "riteName": "{rite, select, umrah{Umrah} tamattu{Tamattu’} qiran{Qiran} ifrad{Ifrad} other{Hajj}}",
   "mistakeAppliesTo": "Applies to: {rites}",
@@ -448,5 +448,6 @@
   "glossaryTitle": "Key terms",
   "glossarySearchHint": "Search a term",
   "glossaryEmpty": "No matching term",
+  "evidenceAlsoIn": "Also: {reference}",
   "evidenceHadithPart": "The relevant part of the hadith"
 }

@@ -27,11 +27,16 @@ class EvidenceView extends StatelessWidget {
     this.ruling,
     this.showBookmark = true,
     this.stepId,
+    this.alsoIn = const <Evidence>[],
   });
 
   /// The step page this is shown on: picks the piece of a long narration
   /// that concerns this step ([Evidence.excerptFor]).
   final String? stepId;
+
+  /// The same hadith in other collections, shown only as references
+  /// ("Sidoo kale: …") so its wording is not repeated on the page.
+  final List<Evidence> alsoIn;
 
   /// S11 has the bookmark in its top bar instead.
   final bool showBookmark;
@@ -131,6 +136,13 @@ class EvidenceView extends StatelessWidget {
               textAlign: TextAlign.center,
               style: t.bodySmall,
             ),
+            for (final Evidence o in alsoIn)
+              Text(
+                l10n.evidenceAlsoIn(_reference(context, o, locale)),
+                key: ValueKey('evidence-also-${o.id}'),
+                textAlign: TextAlign.center,
+                style: t.bodySmall!.copyWith(color: p.textSecondary),
+              ),
             if (e.type == EvidenceType.hadith && e.grade != null) ...[
               const SizedBox(height: AppSpacing.xxs),
               Text(
@@ -346,13 +358,16 @@ class EvidenceSection extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             if (title != null) SectionHeader(title: title!),
-            for (int i = 0; i < items.length; i++) ...[
+            for (final (int i, (Evidence, List<Evidence>) x) in _mergeSame(
+              items,
+            ).indexed) ...[
               if (i > 0) const SizedBox(height: AppSpacing.sm),
               EvidenceView(
-                evidence: items[i],
+                evidence: x.$1,
                 content: content,
                 ruling: ruling,
                 stepId: stepId,
+                alsoIn: x.$2,
               ),
             ],
           ],
@@ -360,4 +375,21 @@ class EvidenceSection extends StatelessWidget {
       },
     );
   }
+}
+
+/// [items] with each hadith that another shown record reports too (its
+/// [Evidence.sameAs]) folded under the first one, as a reference only.
+List<(Evidence, List<Evidence>)> _mergeSame(List<Evidence> items) {
+  final List<(Evidence, List<Evidence>)> out = [];
+  for (final Evidence e in items) {
+    final int at = out.indexWhere(
+      (x) => x.$1.sameAs.contains(e.id) || e.sameAs.contains(x.$1.id),
+    );
+    if (at < 0) {
+      out.add((e, <Evidence>[]));
+    } else {
+      out[at].$2.add(e);
+    }
+  }
+  return out;
 }

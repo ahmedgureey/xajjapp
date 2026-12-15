@@ -155,15 +155,13 @@ class _TopicPage extends StatelessWidget {
         ],
         // No per-school ruling ("Xukunka") section: owner request.
         // The owner asked for no "scholarly differences" section anywhere.
-        for (final GuidanceDetail d in g.details)
-          if (d.kind != 'differences')
-            if (d.text.pick(locale) case final String text) ...[
-              SectionHeader(
-                key: ValueKey('topic-detail-${d.kind}'),
-                title: l10n.guidanceDetail(d.kind),
-              ),
-              Text(text, style: t.bodyLarge),
-            ],
+        for (final (String kind, String text) d in _details(g, locale)) ...[
+          SectionHeader(
+            key: ValueKey('topic-detail-${d.$1}'),
+            title: l10n.guidanceDetail(d.$1),
+          ),
+          Text(d.$2, style: t.bodyLarge),
+        ],
         if (warnings.isNotEmpty) ...[
           SectionHeader(title: l10n.sectionWarnings),
           for (final String w in warnings)
@@ -242,4 +240,25 @@ class _Tag extends StatelessWidget {
       ),
     );
   }
+}
+
+/// The labelled details to show, in order. When "if forgotten" and "if out
+/// of ignorance" say exactly the same thing, they are shown once under one
+/// label (owner request: no sentence repeated on a page).
+List<(String, String)> _details(GuidanceTopic g, String locale) {
+  final List<(String, String)> out = [];
+  for (final GuidanceDetail d in g.details) {
+    if (d.kind == 'differences') continue;
+    final String? text = d.text.pick(locale);
+    if (text == null) continue;
+    if (d.kind == 'ignorance' &&
+        out.isNotEmpty &&
+        out.last.$1 == 'forgetful' &&
+        out.last.$2 == text) {
+      out.last = ('forgetful_ignorance', text);
+      continue;
+    }
+    out.add((d.kind, text));
+  }
+  return out;
 }

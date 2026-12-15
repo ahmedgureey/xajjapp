@@ -719,6 +719,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'deliberate': 'Haddii ula kac loo sameeyo',
       'forgetful': 'Haddii illow lagu sameeyo',
       'ignorance': 'Haddii jahli lagu sameeyo',
+      'forgetful_ignorance': 'Haddii illow ama jahli lagu sameeyo',
       'necessity': 'Marka daruuro jirto',
       'differences': 'Kala duwanaanshaha culimada',
       'other': 'Faahfaahin',
@@ -1802,6 +1803,11 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get glossaryEmpty => 'Eray la mid ah lama helin';
+
+  @override
+  String evidenceAlsoIn(String reference) {
+    return 'Sidoo kale: $reference';
+  }
 
   @override
   String get evidenceHadithPart => 'Qaybta khuseysa xadiiska';

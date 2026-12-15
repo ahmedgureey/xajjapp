@@ -117,8 +117,7 @@ void main() {
       'topic-detail-exceptions',
       'topic-detail-consequence',
       'topic-detail-deliberate',
-      'topic-detail-forgetful',
-      'topic-detail-ignorance',
+      'topic-detail-forgetful_ignorance',
       'topic-detail-necessity',
       'topic-evidence',
     ]) {

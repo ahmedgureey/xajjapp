@@ -170,7 +170,7 @@
   "askScholarNote": "هَذَا إِرْشَادٌ عَامٌّ، فَاسْأَلْ فِي حَالَتِكَ الْخَاصَّةِ عَالِمًا مُتَخَصِّصًا فِي الْمَنَاسِكِ.",
   "tagAskScholar": "اسْأَلْ عَالِمًا",
   "tagGeneralGuidance": "إِرْشَادٌ عَامٌّ",
-  "guidanceDetail": "{kind, select, applies_to{عَلَى مَنْ يَنْطَبِقُ} conditions{الشُّرُوطُ} exceptions{الِاسْتِثْنَاءَاتُ} consequence{الْأَثَرُ وَالْجَزَاءُ} deliberate{إِنْ فُعِلَ عَمْدًا} forgetful{إِنْ فُعِلَ نِسْيَانًا} ignorance{إِنْ فُعِلَ جَهْلًا} necessity{عِنْدَ الضَّرُورَةِ} differences{الْخِلَافُ الْفِقْهِيُّ} other{تَفَاصِيلُ}}",
+  "guidanceDetail": "{kind, select, applies_to{عَلَى مَنْ يَنْطَبِقُ} conditions{الشُّرُوطُ} exceptions{الِاسْتِثْنَاءَاتُ} consequence{الْأَثَرُ وَالْجَزَاءُ} deliberate{إِنْ فُعِلَ عَمْدًا} forgetful{إِنْ فُعِلَ نِسْيَانًا} ignorance{إِنْ فُعِلَ جَهْلًا} forgetful_ignorance{إِنْ فُعِلَ نِسْيَانًا أَوْ جَهْلًا} necessity{عِنْدَ الضَّرُورَةِ} differences{الْخِلَافُ الْفِقْهِيُّ} other{تَفَاصِيلُ}}",
   "mistakeCategory": "{category, select, miqat{الْمِيقَاتُ} ihram{الْإِحْرَامُ} talbiyah{التَّلْبِيَةُ} tawaf{الطَّوَافُ} sai{السَّعْيُ} arafah{عَرَفَةُ} muzdalifah{مُزْدَلِفَةُ} mina{مِنًى} jamarat{الْجَمَرَاتُ} hair{الْحَلْقُ وَالتَّقْصِيرُ} other{أُخْرَى}}",
   "riteName": "{rite, select, umrah{الْعُمْرَةُ} tamattu{التَّمَتُّعُ} qiran{الْقِرَانُ} ifrad{الْإِفْرَادُ} other{الْحَجُّ}}",
   "mistakeAppliesTo": "يَنْطَبِقُ عَلَى: {rites}",
@@ -448,5 +448,6 @@
   "glossaryTitle": "مَعَانِي الْمُصْطَلَحَاتِ",
   "glossarySearchHint": "ابْحَثْ عَنْ مُصْطَلَحٍ",
   "glossaryEmpty": "لَا يُوجَدُ مُصْطَلَحٌ مُطَابِقٌ",
+  "evidenceAlsoIn": "وَأَيْضًا: {reference}",
   "evidenceHadithPart": "الْجُزْءُ الْمُتَعَلِّقُ مِنَ الْحَدِيثِ"
 }
