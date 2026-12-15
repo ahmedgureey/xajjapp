@@ -12,6 +12,7 @@ import '../features/dev/presentation/design_system_screen.dart';
 import '../features/duas/presentation/dua_categories_screen.dart';
 import '../features/duas/presentation/dua_detail_screen.dart';
 import '../features/duas/presentation/dua_list_screen.dart';
+import '../features/glossary/glossary_screen.dart';
 import '../features/guided_mode/presentation/guided_complete_screen.dart';
 import '../features/guided_mode/presentation/guided_mode_screen.dart';
 import '../features/guided_mode/presentation/guided_review_screen.dart';
@@ -194,6 +195,7 @@ GoRouter createAppRouter({
             path: 'special',
             builder: (_, _) => const SpecialCircumstancesScreen(),
           ),
+          GoRoute(path: 'glossary', builder: (_, _) => const GlossaryScreen()),
           GoRoute(
             path: 'mistakes',
             builder: (_, _) => const CommonMistakesScreen(),

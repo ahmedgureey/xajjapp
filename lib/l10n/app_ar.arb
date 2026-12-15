@@ -444,5 +444,8 @@
   "contactWhatsApp": "وَاتْسَابْ",
   "contactEmail": "الْبَرِيدُ الْإِلِكْتِرُونِيُّ",
   "contactCopied": "تَمَّ النَّسْخُ",
-  "contactOpenHint": "انْقُرْ لِلْفَتْحِ"
+  "contactOpenHint": "انْقُرْ لِلْفَتْحِ",
+  "glossaryTitle": "مَعَانِي الْمُصْطَلَحَاتِ",
+  "glossarySearchHint": "ابْحَثْ عَنْ مُصْطَلَحٍ",
+  "glossaryEmpty": "لَا يُوجَدُ مُصْطَلَحٌ مُطَابِقٌ"
 }

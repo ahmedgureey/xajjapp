@@ -38,6 +38,13 @@ class GuideMoreLinks extends StatelessWidget {
         ),
         const ListGap(),
         AppListCard(
+          key: const ValueKey('link-glossary'),
+          leading: const _IconCircle(AppIcons.learn),
+          title: l10n.glossaryTitle,
+          onTap: () => context.push(AppRoutes.glossary),
+        ),
+        const ListGap(),
+        AppListCard(
           key: const ValueKey('link-special'),
           leading: const _IconCircle(AppIcons.special),
           title: l10n.specialCircumstances,

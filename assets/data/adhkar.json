@@ -412,9 +412,9 @@
         }
       },
       "context": {
-        "so": "Subax iyo fiid (Abuu Daawuud 5074). Qaybta hore oo kaliya; inta ka dambeysa waxaa ku jira kala duwanaansho riwaayadeed, waxaana go’aamin doona dib-u-eegista.",
-        "en": "Morning and evening (Abu Dawud 5074). The first part only; the rest contains a narrators’ variant and is left to the review.",
-        "ar": "صَبَاحًا وَمَسَاءً (أَبُو دَاوُدَ ٥٠٧٤). الْجُزْءُ الْأَوَّلُ فَقَطْ، وَمَا بَعْدَهُ فِيهِ اخْتِلَافُ رُوَاةٍ يُتْرَكُ لِلْمُرَاجَعَةِ."
+        "so": "Subax iyo fiid (Abuu Daawuud 5074). Qaybta hore oo kaliya.",
+        "en": "Morning and evening (Abu Dawud 5074). The first part only.",
+        "ar": "صَبَاحًا وَمَسَاءً (أَبُو دَاوُدَ ٥٠٧٤). الْجُزْءُ الْأَوَّلُ فَقَطْ."
       },
       "evidenceIds": [
         "h:abu_dawud:5074"
@@ -422,7 +422,7 @@
       "relatedStepIds": [],
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -436,6 +436,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
           }
         ]
       }

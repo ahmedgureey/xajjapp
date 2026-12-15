@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "file": "glossary",
+  "contentVersion": "0.2.0-dev",
+  "note": "Short explanations of Hajj and Umrah terms. Drafts until reviewed.",
+  "records": [
+    {
+      "id": "term_ixraam",
+      "term": {
+        "so": "Ixraam",
+        "en": "Ihram",
+        "ar": "الإِحْرَامُ"
+      },
+      "meaning": {
+        "so": "Niyadda lagu galo Cumrada ama Xajka. Marka la galo, waxyaabo gaar ah ayaa xaaraan ku noqda qofka ilaa uu ka baxo.",
+        "en": "The intention of entering Umrah or Hajj. Once in it, certain things are forbidden until one leaves it.",
+        "ar": "نِيَّةُ الدُّخُولِ فِي الْعُمْرَةِ أَوِ الْحَجِّ، وَبِهَا تَحْرُمُ أَشْيَاءُ حَتَّى يَتَحَلَّلَ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_miqat",
+      "term": {
+        "so": "Miiqaat",
+        "en": "Miqat",
+        "ar": "الْمِيقَاتُ"
+      },
+      "meaning": {
+        "so": "Meelaha xadka ah ee qofka Xajka ama Cumrada doonaya uusan dhaafin karin isagoo aan ixraamin.",
+        "en": "The boundary points one intending Hajj or Umrah may not pass without ihram.",
+        "ar": "الْأَمَاكِنُ الَّتِي لَا يَتَجَاوَزُهَا مُرِيدُ الْحَجِّ أَوِ الْعُمْرَةِ إِلَّا مُحْرِمًا."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_talbiyah",
+      "term": {
+        "so": "Talbiyada",
+        "en": "Talbiyah",
+        "ar": "التَّلْبِيَةُ"
+      },
+      "meaning": {
+        "so": "Erayada «Labbayk Allaahumma labbayk…» ee la akhriyo ixraamka kadib.",
+        "en": "The words “Labbayk Allahumma labbayk…” said after entering ihram.",
+        "ar": "قَوْلُ: لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ… بَعْدَ الْإِحْرَامِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_tawaf",
+      "term": {
+        "so": "Dawaaf",
+        "en": "Tawaf",
+        "ar": "الطَّوَافُ"
+      },
+      "meaning": {
+        "so": "Toddoba wareeg oo Kacbada lagu wareego, laga bilaabo Dhagaxa Madow.",
+        "en": "Seven circuits around the Kaaba, starting at the Black Stone.",
+        "ar": "سَبْعَةُ أَشْوَاطٍ حَوْلَ الْكَعْبَةِ تَبْدَأُ مِنَ الْحَجَرِ الْأَسْوَدِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_sai",
+      "term": {
+        "so": "Sacyi",
+        "en": "Sa’i",
+        "ar": "السَّعْيُ"
+      },
+      "meaning": {
+        "so": "Toddoba socod oo u dhexeeya Safa iyo Marwa.",
+        "en": "Seven walks between Safa and Marwah.",
+        "ar": "سَبْعَةُ أَشْوَاطٍ بَيْنَ الصَّفَا وَالْمَرْوَةِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_ramal",
+      "term": {
+        "so": "Ramal",
+        "en": "Ramal",
+        "ar": "الرَّمَلُ"
+      },
+      "meaning": {
+        "so": "Socod degdeg ah oo tallaabooyin gaagaaban leh, oo ragga ay ku sameeyaan saddexda wareeg ee hore ee dawaafka koowaad.",
+        "en": "Brisk walking with short steps by men in the first three circuits of the first tawaf.",
+        "ar": "الْإِسْرَاعُ فِي الْمَشْيِ مَعَ تَقَارُبِ الْخُطَى لِلرِّجَالِ فِي الْأَشْوَاطِ الثَّلَاثَةِ الْأُولَى مِنَ الطَّوَافِ الْأَوَّلِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_idtibaa",
+      "term": {
+        "so": "Idtibaac",
+        "en": "Idtiba’",
+        "ar": "الِاضْطِبَاعُ"
+      },
+      "meaning": {
+        "so": "Ninku inuu garabka midig qaawiyo: maradiisa sare inuu hoos marsiiyo kilkilka midig, dusha garabka bidixna saaro, inta dawaafka koowaad socdo.",
+        "en": "A man uncovering his right shoulder, the upper cloth under the right armpit and over the left shoulder, during the first tawaf.",
+        "ar": "أَنْ يَجْعَلَ الرَّجُلُ وَسَطَ الرِّدَاءِ تَحْتَ إِبْطِهِ الْأَيْمَنِ وَطَرَفَيْهِ عَلَى الْأَيْسَرِ فِي الطَّوَافِ الْأَوَّلِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_tarwiyah",
+      "term": {
+        "so": "Maalinta Tarwiyah",
+        "en": "Day of Tarwiyah",
+        "ar": "يَوْمُ التَّرْوِيَةِ"
+      },
+      "meaning": {
+        "so": "Maalinta 8aad ee Dul-Xijjah, marka Xajka la bilaabo oo Mina loo baxo.",
+        "en": "The 8th of Dhul-Hijjah, when Hajj begins and pilgrims go to Mina.",
+        "ar": "الْيَوْمُ الثَّامِنُ مِنْ ذِي الْحِجَّةِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_arafah",
+      "term": {
+        "so": "Carafo (Wuquufka)",
+        "en": "Arafah (standing)",
+        "ar": "الْوُقُوفُ بِعَرَفَةَ"
+      },
+      "meaning": {
+        "so": "Joogitaanka Carafo maalinta 9aad ee Dul-Xijjah. Waa qaybta ugu weyn ee Xajka.",
+        "en": "Being at Arafah on the 9th of Dhul-Hijjah, the greatest part of Hajj.",
+        "ar": "الْبَقَاءُ بِعَرَفَةَ يَوْمَ التَّاسِعِ مِنْ ذِي الْحِجَّةِ، وَهُوَ أَعْظَمُ أَرْكَانِ الْحَجِّ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_muzdalifah",
+      "term": {
+        "so": "Muzdalifa",
+        "en": "Muzdalifah",
+        "ar": "مُزْدَلِفَةُ"
+      },
+      "meaning": {
+        "so": "Meel u dhaxaysa Carafo iyo Mina, halkaas oo xaajigu ku hoydo habeenka 10aad.",
+        "en": "The place between Arafah and Mina where pilgrims spend the night of the 10th.",
+        "ar": "مَوْضِعٌ بَيْنَ عَرَفَةَ وَمِنًى يَبِيتُ فِيهِ الْحَاجُّ لَيْلَةَ الْعَاشِرِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_jamarat",
+      "term": {
+        "so": "Jamaraadka",
+        "en": "Jamarat",
+        "ar": "الْجَمَرَاتُ"
+      },
+      "meaning": {
+        "so": "Saddexda tiir ee Mina lagu tuuro dhagxaanta yaryar.",
+        "en": "The three pillars in Mina where small pebbles are thrown.",
+        "ar": "الْمَوَاضِعُ الثَّلَاثَةُ بِمِنًى الَّتِي تُرْمَى بِالْحَصَى."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_tashriq",
+      "term": {
+        "so": "Maalmaha Tashriiqa",
+        "en": "Days of Tashriq",
+        "ar": "أَيَّامُ التَّشْرِيقِ"
+      },
+      "meaning": {
+        "so": "Maalmaha 11aad, 12aad iyo 13aad ee Dul-Xijjah, oo Mina la joogo, Jamaraadkana la tuuro.",
+        "en": "The 11th, 12th and 13th of Dhul-Hijjah, spent in Mina stoning the Jamarat.",
+        "ar": "الْحَادِي عَشَرَ وَالثَّانِي عَشَرَ وَالثَّالِثَ عَشَرَ مِنْ ذِي الْحِجَّةِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_tawaf_arrival",
+      "term": {
+        "so": "Dawaafka Imaatinka",
+        "en": "Tawaf of Arrival",
+        "ar": "طَوَافُ الْقُدُومِ"
+      },
+      "meaning": {
+        "so": "Dawaafka ugu horreeya ee la sameeyo marka Makka la yimaado.",
+        "en": "The first tawaf done on arriving in Makkah.",
+        "ar": "أَوَّلُ طَوَافٍ عِنْدَ قُدُومِ مَكَّةَ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_tawaf_ifadah",
+      "term": {
+        "so": "Dawaafka Ifaadada",
+        "en": "Tawaf al-Ifadah",
+        "ar": "طَوَافُ الْإِفَاضَةِ"
+      },
+      "meaning": {
+        "so": "Dawaafka Xajka ee aan laga maarmin, oo la sameeyo maalinta 10aad ama ka dib.",
+        "en": "The tawaf of Hajj that cannot be left out, done on the 10th or after.",
+        "ar": "طَوَافُ الْحَجِّ الرُّكْنُ، يَوْمَ الْعَاشِرِ أَوْ بَعْدَهُ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_tawaf_farewell",
+      "term": {
+        "so": "Dawaafka Sagootinta",
+        "en": "Farewell Tawaf",
+        "ar": "طَوَافُ الْوَدَاعِ"
+      },
+      "meaning": {
+        "so": "Dawaafka ugu dambeeya ee la sameeyo ka hor inta aan Makka laga bixin.",
+        "en": "The last tawaf done before leaving Makkah.",
+        "ar": "آخِرُ طَوَافٍ قَبْلَ الْخُرُوجِ مِنْ مَكَّةَ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_halq",
+      "term": {
+        "so": "Timo-xiirid / timo-gaabin",
+        "en": "Shaving / shortening",
+        "ar": "الْحَلْقُ وَالتَّقْصِيرُ"
+      },
+      "meaning": {
+        "so": "Madaxa oo la xiiro ama timaha oo la gaabiyo. Waa ka bixitaanka ixraamka.",
+        "en": "Shaving the head or shortening the hair, to leave ihram.",
+        "ar": "حَلْقُ الرَّأْسِ أَوْ تَقْصِيرُ الشَّعْرِ لِلتَّحَلُّلِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_hady",
+      "term": {
+        "so": "Hadyi",
+        "en": "Hady",
+        "ar": "الْهَدْيُ"
+      },
+      "meaning": {
+        "so": "Xoolo (ido, riyo, lo’ ama geel) loo gowraco Xaramka, sida Xajka Tamattuca iyo Qiraanka.",
+        "en": "An animal sacrificed in the Haram, as in Hajj Tamattu’ and Qiran.",
+        "ar": "مَا يُذْبَحُ فِي الْحَرَمِ مِنَ الْأَنْعَامِ، كَهَدْيِ التَّمَتُّعِ وَالْقِرَانِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_dam",
+      "term": {
+        "so": "Dam",
+        "en": "Dam",
+        "ar": "الدَّمُ"
+      },
+      "meaning": {
+        "so": "Neef la gowraco si loo buuxiyo waajib laga tagay ama khalad ixraamka lagu sameeyey.",
+        "en": "An animal sacrificed to make up for a missed obligation or an ihram violation.",
+        "ar": "ذَبِيحَةٌ تَجِبُ لِتَرْكِ وَاجِبٍ أَوْ فِعْلِ مَحْظُورٍ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_fidyah",
+      "term": {
+        "so": "Fidya",
+        "en": "Fidyah",
+        "ar": "الْفِدْيَةُ"
+      },
+      "meaning": {
+        "so": "Magdhow la bixiyo marka mid ka mid ah waxyaabaha ixraamka laga reebay la sameeyo: neef la gowraco, sadaqo ama soon.",
+        "en": "Compensation for doing something forbidden in ihram: a sacrifice, charity or fasting.",
+        "ar": "مَا يَجِبُ بِفِعْلِ مَحْظُورٍ مِنْ مَحْظُورَاتِ الْإِحْرَامِ: ذَبْحٌ أَوْ صَدَقَةٌ أَوْ صِيَامٌ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_ihsar",
+      "term": {
+        "so": "Ixsaar",
+        "en": "Ihsar",
+        "ar": "الْإِحْصَارُ"
+      },
+      "meaning": {
+        "so": "Marka qofka ixraamay laga celiyo inuu dhammaystiro Xajka ama Cumrada, sida cadow ama cudur.",
+        "en": "When a person in ihram is prevented from completing Hajj or Umrah, e.g. by an enemy or illness.",
+        "ar": "مَنْعُ الْمُحْرِمِ مِنْ إِتْمَامِ نُسُكِهِ بِعَدُوٍّ أَوْ مَرَضٍ وَنَحْوِهِمَا."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_rukn",
+      "term": {
+        "so": "Rukun",
+        "en": "Pillar (rukn)",
+        "ar": "الرُّكْنُ"
+      },
+      "meaning": {
+        "so": "Qayb aan cibaadadu ku ansaxayn haddii laga tago. Wax kale kuma beddeli karo.",
+        "en": "A part without which the rite is not valid; nothing can replace it.",
+        "ar": "مَا لَا يَصِحُّ النُّسُكُ إِلَّا بِهِ، وَلَا يُجْبَرُ بِشَيْءٍ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_wajib",
+      "term": {
+        "so": "Waajib",
+        "en": "Obligation (wajib)",
+        "ar": "الْوَاجِبُ"
+      },
+      "meaning": {
+        "so": "Qayb looga baahan yahay cibaadada. Haddii laga tago, waxaa la bixiyaa dam, cibaadaduna way ansaxdaa.",
+        "en": "A required part; if left out, a dam is due and the rite remains valid.",
+        "ar": "مَا يَلْزَمُ فِعْلُهُ، وَمَنْ تَرَكَهُ فَعَلَيْهِ دَمٌ وَنُسُكُهُ صَحِيحٌ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_sunnah",
+      "term": {
+        "so": "Sunno",
+        "en": "Sunnah",
+        "ar": "السُّنَّةُ"
+      },
+      "meaning": {
+        "so": "Wax la jecel yahay oo ajar leh. Haddii laga tago wax lagu ma leh.",
+        "en": "A recommended act that brings reward; nothing is due if it is left out.",
+        "ar": "مَا يُثَابُ فَاعِلُهُ وَلَا شَيْءَ عَلَى تَارِكِهِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_umrah",
+      "term": {
+        "so": "Cumro",
+        "en": "Umrah",
+        "ar": "الْعُمْرَةُ"
+      },
+      "meaning": {
+        "so": "Ixraam, dawaaf, sacyi iyo timo-xiirid ama timo-gaabin. Waqti kasta waa la samayn karaa.",
+        "en": "Ihram, tawaf, sa’i and shaving or shortening; it can be done at any time.",
+        "ar": "إِحْرَامٌ وَطَوَافٌ وَسَعْيٌ وَحَلْقٌ أَوْ تَقْصِيرٌ، وَتَصِحُّ فِي كُلِّ وَقْتٍ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_tamattu",
+      "term": {
+        "so": "Tamattuc",
+        "en": "Tamattu’",
+        "ar": "التَّمَتُّعُ"
+      },
+      "meaning": {
+        "so": "Cumro la sameeyo bilaha Xajka, ixraamka laga baxo, kadib Xaj loo ixraamo isla sannadkaas.",
+        "en": "Umrah in the Hajj months, leaving ihram, then a new ihram for Hajj the same year.",
+        "ar": "الْعُمْرَةُ فِي أَشْهُرِ الْحَجِّ ثُمَّ التَّحَلُّلُ ثُمَّ الْإِحْرَامُ بِالْحَجِّ فِي عَامِهِ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_qiran",
+      "term": {
+        "so": "Qiraan",
+        "en": "Qiran",
+        "ar": "الْقِرَانُ"
+      },
+      "meaning": {
+        "so": "Cumrada iyo Xajka oo hal ixraam lagu wada galo.",
+        "en": "Entering Umrah and Hajj together with one ihram.",
+        "ar": "الْإِحْرَامُ بِالْعُمْرَةِ وَالْحَجِّ مَعًا."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "term_ifrad",
+      "term": {
+        "so": "Ifraad",
+        "en": "Ifrad",
+        "ar": "الْإِفْرَادُ"
+      },
+      "meaning": {
+        "so": "Xaj keliya oo loo ixraamo, Cumro la’aan.",
+        "en": "Ihram for Hajj alone, without Umrah.",
+        "ar": "الْإِحْرَامُ بِالْحَجِّ وَحْدَهُ."
+      },
+      "review": {
+        "status": "draft",
+        "revision": 1,
+        "approvals": [],
+        "history": [
+          {
+            "revision": 1,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "AI-drafted short term explanation (owner request). Needs language and sharia review."
+          }
+        ]
+      }
+    }
+  ]
+}

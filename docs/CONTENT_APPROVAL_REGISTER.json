@@ -483,7 +483,7 @@
       "kind": "dua",
       "id": "adh_afiyah",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2695,7 +2695,7 @@
       "kind": "step",
       "id": "ifrad_aqabah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2711,7 +2711,7 @@
       "kind": "step",
       "id": "ifrad_day12",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2719,7 +2719,7 @@
       "kind": "step",
       "id": "ifrad_day13",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2735,7 +2735,7 @@
       "kind": "step",
       "id": "ifrad_hair10",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2743,7 +2743,7 @@
       "kind": "step",
       "id": "ifrad_ifadah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2759,7 +2759,7 @@
       "kind": "step",
       "id": "ifrad_mina11",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2775,7 +2775,7 @@
       "kind": "step",
       "id": "ifrad_muzdalifah",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -2807,7 +2807,7 @@
       "kind": "step",
       "id": "ifrad_sacrifice",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2815,7 +2815,7 @@
       "kind": "step",
       "id": "ifrad_sai_early",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2823,7 +2823,7 @@
       "kind": "step",
       "id": "ifrad_sai_late",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2839,7 +2839,7 @@
       "kind": "step",
       "id": "qiran_aqabah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2855,7 +2855,7 @@
       "kind": "step",
       "id": "qiran_day12",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2863,7 +2863,7 @@
       "kind": "step",
       "id": "qiran_day13",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2879,7 +2879,7 @@
       "kind": "step",
       "id": "qiran_hady",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2887,7 +2887,7 @@
       "kind": "step",
       "id": "qiran_hair10",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2895,7 +2895,7 @@
       "kind": "step",
       "id": "qiran_ifadah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2911,7 +2911,7 @@
       "kind": "step",
       "id": "qiran_mina11",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2927,7 +2927,7 @@
       "kind": "step",
       "id": "qiran_muzdalifah",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -2959,7 +2959,7 @@
       "kind": "step",
       "id": "qiran_sai_early",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2967,7 +2967,7 @@
       "kind": "step",
       "id": "qiran_sai_late",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -2983,7 +2983,7 @@
       "kind": "step",
       "id": "tamattu_aqabah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -2999,7 +2999,7 @@
       "kind": "step",
       "id": "tamattu_day12",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3007,7 +3007,7 @@
       "kind": "step",
       "id": "tamattu_day13",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3023,7 +3023,7 @@
       "kind": "step",
       "id": "tamattu_hady",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3031,7 +3031,7 @@
       "kind": "step",
       "id": "tamattu_hair10",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3039,7 +3039,7 @@
       "kind": "step",
       "id": "tamattu_ifadah",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3071,7 +3071,7 @@
       "kind": "step",
       "id": "tamattu_mina11",
       "status": "draft",
-      "revision": 3,
+      "revision": 4,
       "approvals": []
     },
     {
@@ -3087,7 +3087,7 @@
       "kind": "step",
       "id": "tamattu_muzdalifah",
       "status": "draft",
-      "revision": 4,
+      "revision": 5,
       "approvals": []
     },
     {
@@ -3991,7 +3991,7 @@
       "kind": "source",
       "id": "src_draft_translation",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {

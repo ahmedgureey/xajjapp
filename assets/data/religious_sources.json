@@ -569,9 +569,9 @@
       "id": "src_draft_translation",
       "kind": "translation",
       "title": {
-        "so": "Turjumaad qabyo ah (dib-u-eegis sugaysa)",
-        "en": "Draft translation (awaiting review)",
-        "ar": "تَرْجَمَةٌ مُسَوَّدَةٌ (بِانْتِظَارِ الْمُرَاجَعَةِ)"
+        "so": "Turjumaad qabyo ah",
+        "en": "Draft translation",
+        "ar": "تَرْجَمَةٌ مُسَوَّدَةٌ"
       },
       "author": {
         "en": "Drafted by the development assistant (AI) for review"
@@ -582,7 +582,7 @@
       "license": null,
       "review": {
         "status": "draft",
-        "revision": 2,
+        "revision": 3,
         "approvals": [],
         "history": [
           {
@@ -596,6 +596,12 @@
             "date": "2026-12-11",
             "by": "editor:ai-draft",
             "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+          },
+          {
+            "revision": 3,
+            "date": "2026-12-15",
+            "by": "editor:ai-draft",
+            "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
           }
         ]
       }

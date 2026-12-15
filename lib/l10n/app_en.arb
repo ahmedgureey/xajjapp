@@ -444,5 +444,8 @@
   "contactWhatsApp": "WhatsApp",
   "contactEmail": "Email",
   "contactCopied": "Copied",
-  "contactOpenHint": "Tap to open"
+  "contactOpenHint": "Tap to open",
+  "glossaryTitle": "Key terms",
+  "glossarySearchHint": "Search a term",
+  "glossaryEmpty": "No matching term"
 }

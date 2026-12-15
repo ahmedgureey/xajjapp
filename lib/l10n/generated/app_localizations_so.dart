@@ -1793,4 +1793,13 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get contactOpenHint => 'Riix si aad u furto';
+
+  @override
+  String get glossaryTitle => 'Macnaha ereyada';
+
+  @override
+  String get glossarySearchHint => 'Raadi eray';
+
+  @override
+  String get glossaryEmpty => 'Eray la mid ah lama helin';
 }

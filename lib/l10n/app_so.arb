@@ -2306,5 +2306,17 @@
   "contactOpenHint": "Riix si aad u furto",
   "@contactOpenHint": {
     "description": "Screen-reader hint on a contact row."
+  },
+  "glossaryTitle": "Macnaha ereyada",
+  "@glossaryTitle": {
+    "description": "Glossary screen title and its link."
+  },
+  "glossarySearchHint": "Raadi eray",
+  "@glossarySearchHint": {
+    "description": "Glossary search field hint."
+  },
+  "glossaryEmpty": "Eray la mid ah lama helin",
+  "@glossaryEmpty": {
+    "description": "Glossary: no term matches the search."
   }
 }

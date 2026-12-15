@@ -1794,4 +1794,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get contactOpenHint => 'Tap to open';
+
+  @override
+  String get glossaryTitle => 'Key terms';
+
+  @override
+  String get glossarySearchHint => 'Search a term';
+
+  @override
+  String get glossaryEmpty => 'No matching term';
 }

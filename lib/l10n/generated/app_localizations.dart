@@ -2769,6 +2769,24 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Riix si aad u furto'**
   String get contactOpenHint;
+
+  /// Glossary screen title and its link.
+  ///
+  /// In so, this message translates to:
+  /// **'Macnaha ereyada'**
+  String get glossaryTitle;
+
+  /// Glossary search field hint.
+  ///
+  /// In so, this message translates to:
+  /// **'Raadi eray'**
+  String get glossarySearchHint;
+
+  /// Glossary: no term matches the search.
+  ///
+  /// In so, this message translates to:
+  /// **'Eray la mid ah lama helin'**
+  String get glossaryEmpty;
 }
 
 class _AppLocalizationsDelegate

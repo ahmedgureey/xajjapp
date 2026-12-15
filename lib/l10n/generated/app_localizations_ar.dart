@@ -1833,4 +1833,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get contactOpenHint => 'انْقُرْ لِلْفَتْحِ';
+
+  @override
+  String get glossaryTitle => 'مَعَانِي الْمُصْطَلَحَاتِ';
+
+  @override
+  String get glossarySearchHint => 'ابْحَثْ عَنْ مُصْطَلَحٍ';
+
+  @override
+  String get glossaryEmpty => 'لَا يُوجَدُ مُصْطَلَحٌ مُطَابِقٌ';
 }

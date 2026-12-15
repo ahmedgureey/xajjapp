@@ -508,9 +508,9 @@
           }
         ],
         "orderNote": {
-          "so": "Sacyiga Xajka waxaa la samayn karaa Dawaafka Imaatinka kadib, ama waxaa dib loogu dhigi karaa Dawaafka Ifaadada kadib. Dib-u-eegis ayaa sugaysa.",
-          "en": "The Sa’i of Hajj may be done after the Tawaf of Arrival or delayed until after Tawaf al-Ifadah. Awaiting review.",
-          "ar": "يَجُوزُ أَنْ يَكُونَ سَعْيُ الْحَجِّ بَعْدَ طَوَافِ الْقُدُومِ أَوْ بَعْدَ طَوَافِ الْإِفَاضَةِ، وَهَذَا بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Sacyiga Xajka waxaa la samayn karaa Dawaafka Imaatinka kadib, ama waxaa dib loogu dhigi karaa Dawaafka Ifaadada kadib.",
+          "en": "The Sa’i of Hajj may be done after the Tawaf of Arrival or delayed until after Tawaf al-Ifadah.",
+          "ar": "يَجُوزُ أَنْ يَكُونَ سَعْيُ الْحَجِّ بَعْدَ طَوَافِ الْقُدُومِ أَوْ بَعْدَ طَوَافِ الْإِفَاضَةِ."
         },
         "rulingId": "rul_ifrad_sai_early",
         "evidenceIds": [
@@ -523,7 +523,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -543,6 +543,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -841,9 +847,9 @@
           }
         ],
         "orderNote": {
-          "so": "Waqtiga laga dhaqaaqo Muzdalifa, gaar ahaan dadka tabarta yar, waa arrin culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
-          "en": "When one may leave Muzdalifah, especially the weak, is discussed by scholars; awaiting review.",
-          "ar": "وَقْتُ الدَّفْعِ مِنْ مُزْدَلِفَةَ، لَا سِيَّمَا لِلضَّعَفَةِ، مِمَّا بَحَثَهُ الْعُلَمَاءُ، وَهُوَ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Waqtiga laga dhaqaaqo Muzdalifa, gaar ahaan dadka tabarta yar, waa arrin culimadu ka hadleen.",
+          "en": "When one may leave Muzdalifah, especially the weak, is discussed by scholars.",
+          "ar": "وَقْتُ الدَّفْعِ مِنْ مُزْدَلِفَةَ، لَا سِيَّمَا لِلضَّعَفَةِ، مِمَّا بَحَثَهُ الْعُلَمَاءُ."
         },
         "rulingId": "rul_ifrad_muzdalifah",
         "evidenceIds": [
@@ -857,7 +863,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 4,
+          "revision": 5,
           "approvals": [],
           "history": [
             {
@@ -883,6 +889,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 5,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -937,9 +949,9 @@
           }
         ],
         "orderNote": {
-          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
-          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
-          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا، وَالتَّفْصِيلُ وَالدَّلِيلُ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary.",
+          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا."
         },
         "rulingId": "rul_ifrad_aqabah",
         "evidenceIds": [
@@ -951,7 +963,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -971,6 +983,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -993,18 +1011,18 @@
         "instructions": [
           {
             "text": {
-              "so": "Xukunka gowracidda ee Xajka Ifraadka waxaa la sharxi doonaa dib-u-eegista culimada kadib.",
-              "en": "The ruling on sacrifice for Hajj Ifrad will be explained after scholarly review.",
-              "ar": "سَيُبَيَّنُ حُكْمُ الذَّبْحِ فِي حَجِّ الْإِفْرَادِ بَعْدَ مُرَاجَعَةِ الْعُلَمَاءِ."
+              "so": "Xukunka gowracidda ee Xajka Ifraadka wax ka weydii culimada.",
+              "en": "Ask scholars about the ruling on sacrifice for Hajj Ifrad.",
+              "ar": "اسْأَلِ الْعُلَمَاءَ عَنْ حُكْمِ الذَّبْحِ فِي حَجِّ الْإِفْرَادِ."
             }
           }
         ],
         "actions": [],
         "warnings": [],
         "orderNote": {
-          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
-          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
-          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا، وَالتَّفْصِيلُ وَالدَّلِيلُ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary.",
+          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا."
         },
         "rulingId": "rul_ifrad_sacrifice",
         "evidenceIds": [
@@ -1013,7 +1031,7 @@
         "duaIds": [],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -1033,6 +1051,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -1072,9 +1096,9 @@
         ],
         "warnings": [],
         "orderNote": {
-          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
-          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
-          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا، وَالتَّفْصِيلُ وَالدَّلِيلُ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary.",
+          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا."
         },
         "rulingId": "rul_ifrad_hair10",
         "evidenceIds": [
@@ -1087,7 +1111,7 @@
         "duaIds": [],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -1107,6 +1131,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -1168,9 +1198,9 @@
           }
         ],
         "orderNote": {
-          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo. Faahfaahinta iyo daliilka waxaa sugaya dib-u-eegis.",
-          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary. The details and evidence await review.",
-          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا، وَالتَّفْصِيلُ وَالدَّلِيلُ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Maalinta 10aad: tuurista, gowracidda, timo-xiiridda iyo dawaafka – culimadu waxay sheegeen in tartiibkooda la beddeli karo.",
+          "en": "On the 10th: stoning, sacrifice, shaving and tawaf – scholars explain that their order may vary.",
+          "ar": "يَوْمُ النَّحْرِ: الرَّمْيُ وَالنَّحْرُ وَالْحَلْقُ وَالطَّوَافُ – ذَكَرَ الْعُلَمَاءُ جَوَازَ التَّقْدِيمِ وَالتَّأْخِيرِ فِيهَا."
         },
         "rulingId": "rul_ifrad_ifadah",
         "evidenceIds": [
@@ -1183,7 +1213,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -1203,6 +1233,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -1262,9 +1298,9 @@
           }
         ],
         "orderNote": {
-          "so": "Sacyiga Xajka waxaa la samayn karaa Dawaafka Imaatinka kadib, ama waxaa dib loogu dhigi karaa Dawaafka Ifaadada kadib. Dib-u-eegis ayaa sugaysa.",
-          "en": "The Sa’i of Hajj may be done after the Tawaf of Arrival or delayed until after Tawaf al-Ifadah. Awaiting review.",
-          "ar": "يَجُوزُ أَنْ يَكُونَ سَعْيُ الْحَجِّ بَعْدَ طَوَافِ الْقُدُومِ أَوْ بَعْدَ طَوَافِ الْإِفَاضَةِ، وَهَذَا بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Sacyiga Xajka waxaa la samayn karaa Dawaafka Imaatinka kadib, ama waxaa dib loogu dhigi karaa Dawaafka Ifaadada kadib.",
+          "en": "The Sa’i of Hajj may be done after the Tawaf of Arrival or delayed until after Tawaf al-Ifadah.",
+          "ar": "يَجُوزُ أَنْ يَكُونَ سَعْيُ الْحَجِّ بَعْدَ طَوَافِ الْقُدُومِ أَوْ بَعْدَ طَوَافِ الْإِفَاضَةِ."
         },
         "rulingId": "rul_ifrad_sai_late",
         "evidenceIds": [
@@ -1277,7 +1313,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -1297,6 +1333,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -1358,9 +1400,9 @@
           }
         ],
         "orderNote": {
-          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
-          "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
-          "ar": "أَوْقَاتُ الرَّمْيِ وَالْإِنَابَةُ فِيهِ لِلْعَاجِزِ مِمَّا بَحَثَهُ الْعُلَمَاءُ، وَهُوَ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen.",
+          "en": "Stoning times and delegating for those unable are discussed by scholars.",
+          "ar": "أَوْقَاتُ الرَّمْيِ وَالْإِنَابَةُ فِيهِ لِلْعَاجِزِ مِمَّا بَحَثَهُ الْعُلَمَاءُ."
         },
         "rulingId": "rul_ifrad_mina11",
         "evidenceIds": [
@@ -1374,7 +1416,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -1394,6 +1436,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -1448,9 +1496,9 @@
           }
         ],
         "orderNote": {
-          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
-          "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
-          "ar": "أَوْقَاتُ الرَّمْيِ وَالْإِنَابَةُ فِيهِ لِلْعَاجِزِ مِمَّا بَحَثَهُ الْعُلَمَاءُ، وَهُوَ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen.",
+          "en": "Stoning times and delegating for those unable are discussed by scholars.",
+          "ar": "أَوْقَاتُ الرَّمْيِ وَالْإِنَابَةُ فِيهِ لِلْعَاجِزِ مِمَّا بَحَثَهُ الْعُلَمَاءُ."
         },
         "rulingId": "rul_ifrad_day12",
         "evidenceIds": [
@@ -1464,7 +1512,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -1484,6 +1532,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
@@ -1543,9 +1597,9 @@
           }
         ],
         "orderNote": {
-          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen; dib-u-eegis ayaa sugaysa.",
-          "en": "Stoning times and delegating for those unable are discussed by scholars; awaiting review.",
-          "ar": "أَوْقَاتُ الرَّمْيِ وَالْإِنَابَةُ فِيهِ لِلْعَاجِزِ مِمَّا بَحَثَهُ الْعُلَمَاءُ، وَهُوَ بِانْتِظَارِ الْمُرَاجَعَةِ."
+          "so": "Waqtiyada tuurista iyo wakiilashada dadka aan awoodin waa arrimo culimadu ka hadleen.",
+          "en": "Stoning times and delegating for those unable are discussed by scholars.",
+          "ar": "أَوْقَاتُ الرَّمْيِ وَالْإِنَابَةُ فِيهِ لِلْعَاجِزِ مِمَّا بَحَثَهُ الْعُلَمَاءُ."
         },
         "rulingId": "rul_ifrad_day13",
         "evidenceIds": [
@@ -1557,7 +1611,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 3,
+          "revision": 4,
           "approvals": [],
           "history": [
             {
@@ -1577,6 +1631,12 @@
               "date": "2026-12-11",
               "by": "editor:ai-draft",
               "change": "Arabic language edit: full diacritics (tashkeel) and i‘rab added; spelling and grammar fixes as listed in docs/ARABIC_LANGUAGE_AUDIT.md. Meaning unchanged. AI edit; needs a qualified Arabic reviewer."
+            },
+            {
+              "revision": 4,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): \"awaiting review\" wording removed from the text users see. Needs language and sharia review."
             }
           ]
         }
