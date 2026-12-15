@@ -365,7 +365,7 @@ class _GuidedStepPage extends StatelessWidget {
           children: [
             for (final Evidence e in evidence) ...[
               const SizedBox(height: AppSpacing.sm),
-              EvidenceView(evidence: e, content: content),
+              EvidenceView(evidence: e, content: content, stepId: step.id),
             ],
             if (evidence.isEmpty)
               PendingSection(text: l10n.rulingPendingReview),

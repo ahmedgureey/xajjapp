@@ -2787,6 +2787,12 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Eray la mid ah lama helin'**
   String get glossaryEmpty;
+
+  /// Label under the short piece of a long hadith shown first.
+  ///
+  /// In so, this message translates to:
+  /// **'Qaybta khuseysa xadiiska'**
+  String get evidenceHadithPart;
 }
 
 class _AppLocalizationsDelegate

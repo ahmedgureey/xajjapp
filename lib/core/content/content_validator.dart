@@ -351,6 +351,27 @@ class ContentValidator {
           error: strict,
         );
       }
+      // Pieces shown first must be exact parts of the imported wording,
+      // for a known step (or "default"): nothing is written by hand.
+      for (final MapEntry<String, String> x in e.excerpts.entries) {
+        final String? text = e.arabic;
+        if (text == null || x.value.trim().isEmpty || !text.contains(x.value)) {
+          _add(
+            IssueCode.hadithRules,
+            e.file,
+            e.id,
+            'excerpt "${x.key}" is not an exact part of the Arabic text',
+          );
+        }
+        if (x.key != 'default' && !bundle.steps.containsKey(x.key)) {
+          _add(
+            IssueCode.hadithRules,
+            e.file,
+            e.id,
+            'excerpt "${x.key}" names an unknown step',
+          );
+        }
+      }
       switch (e.type) {
         case EvidenceType.quran:
           _quran(e);

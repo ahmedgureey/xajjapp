@@ -447,5 +447,6 @@
   "contactOpenHint": "Tap to open",
   "glossaryTitle": "Key terms",
   "glossarySearchHint": "Search a term",
-  "glossaryEmpty": "No matching term"
+  "glossaryEmpty": "No matching term",
+  "evidenceHadithPart": "The relevant part of the hadith"
 }

@@ -1803,4 +1803,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get glossaryEmpty => 'No matching term';
+
+  @override
+  String get evidenceHadithPart => 'The relevant part of the hadith';
 }

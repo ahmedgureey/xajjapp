@@ -2318,5 +2318,9 @@
   "glossaryEmpty": "Eray la mid ah lama helin",
   "@glossaryEmpty": {
     "description": "Glossary: no term matches the search."
+  },
+  "evidenceHadithPart": "Qaybta khuseysa xadiiska",
+  "@evidenceHadithPart": {
+    "description": "Label under the short piece of a long hadith shown first."
   }
 }

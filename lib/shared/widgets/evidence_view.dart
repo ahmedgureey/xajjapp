@@ -26,7 +26,12 @@ class EvidenceView extends StatelessWidget {
     required this.content,
     this.ruling,
     this.showBookmark = true,
+    this.stepId,
   });
+
+  /// The step page this is shown on: picks the piece of a long narration
+  /// that concerns this step ([Evidence.excerptFor]).
+  final String? stepId;
 
   /// S11 has the bookmark in its top bar instead.
   final bool showBookmark;
@@ -91,7 +96,7 @@ class EvidenceView extends StatelessWidget {
               ),
             if (e.arabic != null) ...[
               const SizedBox(height: AppSpacing.sm),
-              _EvidenceArabic(text: e.arabic!),
+              _EvidenceArabic(text: e.arabic!, excerpt: e.excerptFor(stepId)),
             ],
             if (e.isExcerpt)
               Text(
@@ -181,14 +186,17 @@ class EvidenceView extends StatelessWidget {
   }
 }
 
-/// The Arabic wording. A long narration (such as Jabir's account of the
-/// Prophet's ﷺ Hajj) starts collapsed to a few lines, with a button that
-/// shows all of it, so a step page stays usable. The text itself is never
-/// cut or changed.
+/// The Arabic wording. When the record has a piece for this page
+/// ([Evidence.excerptFor]: the part that concerns it, without the chain of
+/// narrators), that piece is shown first, labelled, with a button that
+/// shows the whole narration (owner request). Otherwise a long narration
+/// starts collapsed to a few lines. The text itself is never changed: the
+/// piece is an exact part of it.
 class _EvidenceArabic extends StatefulWidget {
-  const _EvidenceArabic({required this.text});
+  const _EvidenceArabic({required this.text, this.excerpt});
 
   final String text;
+  final String? excerpt;
 
   /// Longer texts start collapsed.
   static const int longText = 900;
@@ -203,9 +211,40 @@ class _EvidenceArabicState extends State<_EvidenceArabic> {
 
   @override
   Widget build(BuildContext context) {
+    final AppLocalizations l10n = context.l10n;
+    final String? piece = widget.excerpt;
+    if (piece != null && piece.trim().isNotEmpty && piece != widget.text) {
+      final AppPalette p = context.palette;
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          ArabicText(
+            _open ? widget.text : piece,
+            key: ValueKey(
+              _open ? 'evidence-arabic-full' : 'evidence-arabic-excerpt',
+            ),
+            size: 26,
+          ),
+          if (!_open)
+            Text(
+              l10n.evidenceHadithPart,
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.labelSmall!
+                  .copyWith(color: p.textSecondary),
+            ),
+          Center(
+            child: TextButton.icon(
+              key: const ValueKey('evidence-arabic-toggle'),
+              onPressed: () => setState(() => _open = !_open),
+              icon: Icon(_open ? Icons.expand_less : Icons.expand_more),
+              label: Text(_open ? l10n.evidenceShowLess : l10n.evidenceShowAll),
+            ),
+          ),
+        ],
+      );
+    }
     final bool long = widget.text.length > _EvidenceArabic.longText;
     if (!long) return ArabicText(widget.text, size: 26);
-    final AppLocalizations l10n = context.l10n;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -358,6 +397,7 @@ class EvidenceSection extends StatelessWidget {
                 evidence: items[i],
                 content: content,
                 ruling: ruling,
+                stepId: stepId,
               ),
             ],
           ],

@@ -1842,4 +1842,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get glossaryEmpty => 'لَا يُوجَدُ مُصْطَلَحٌ مُطَابِقٌ';
+
+  @override
+  String get evidenceHadithPart => 'الْجُزْءُ الْمُتَعَلِّقُ مِنَ الْحَدِيثِ';
 }

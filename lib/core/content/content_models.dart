@@ -364,6 +364,7 @@ class Evidence {
     this.gradingSourceId,
     this.explanation,
     this.usedBy = const [],
+    this.excerpts = const {},
   });
 
   factory Evidence.read(JsonReader r, Map<String, Object?> m) {
@@ -403,6 +404,11 @@ class Evidence {
       gradingSourceId: r.string(grading, 'sourceId', id: id),
       explanation: Explanation.read(r, m['explanation'], id),
       usedBy: r.strings(m, 'usedBy', id: id),
+      excerpts: {
+        if (arabic['excerpts'] case final Map<String, Object?> x)
+          for (final MapEntry<String, Object?> e in x.entries)
+            if (e.value case final String s) e.key: s,
+      },
     );
   }
 
@@ -445,6 +451,17 @@ class Evidence {
 
   /// Other bundled files that show the same text (kept in sync by C12).
   final List<String> usedBy;
+
+  /// Short pieces of [arabic] to show first (owner request): the part of
+  /// a long narration that concerns the page, without the chain of
+  /// narrators. Keys are step ids, or `default`. Each value is an exact
+  /// piece of [arabic] (checked by the validator); the full text stays
+  /// one tap away.
+  final Map<String, String> excerpts;
+
+  /// The piece to show first for [stepId] (or the default piece).
+  String? excerptFor(String? stepId) =>
+      (stepId == null ? null : excerpts[stepId]) ?? excerpts['default'];
 }
 
 // ----------------------------------------------------------------- sources
