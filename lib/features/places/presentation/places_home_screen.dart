@@ -32,7 +32,10 @@ class _PlacesHomeScreenState extends State<PlacesHomeScreen> {
         final List<Place> results = searching
             ? [
                 for (final Place p in data.places)
-                  if (placeMatches(p, _query)) p,
+                  if (placeMatches(p, _query) ||
+                      (placeTextVisible(p, content.policy) &&
+                          textMatchesAll(p.summary.values.values, _query)))
+                    p,
               ]
             : const [];
         return AppScrollPage(
@@ -56,7 +59,7 @@ class _PlacesHomeScreenState extends State<PlacesHomeScreen> {
                   ),
                 ),
               for (final Place p in results) ...[
-                PlaceCard(place: p, content: content, fix: null),
+                PlaceCard(place: p, content: content, fix: null, query: _query),
                 const ListGap(),
               ],
             ] else ...[

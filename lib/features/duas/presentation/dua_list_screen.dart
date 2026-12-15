@@ -8,6 +8,7 @@ import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../../search/presentation/query_text.dart';
 
 /// S16 Duas of one category. Duas from the content files are listed with
 /// their review label. A category with none yet shows sample cards (dev
@@ -74,10 +75,48 @@ class DuaListScreen extends StatelessWidget {
 /// A dua in a list: title, kind, the opening of the Arabic text (two
 /// lines, right-to-left).
 class DuaCard extends StatelessWidget {
-  const DuaCard({super.key, required this.dua, required this.content});
+  const DuaCard({
+    super.key,
+    required this.dua,
+    required this.content,
+    this.query = '',
+  });
 
   final Dua dua;
   final ContentSnapshot content;
+
+  /// Search words to highlight (dua search); empty: none.
+  final String query;
+
+  /// When the search word is not in the title or the Arabic text, the
+  /// first other text of the dua that has it (meaning, when to say it,
+  /// linked hadith or verse), so the user sees why the dua was found.
+  String? _otherMatch(String locale) {
+    if (query.trim().isEmpty) return null;
+    if (hasQueryMatch(dua.title.pick(locale) ?? '', query) ||
+        hasQueryMatch(dua.arabic ?? '', query)) {
+      return null;
+    }
+    const List<String> all = ['so', 'en', 'ar'];
+    final List<String> order = [locale, ...all.where((l) => l != locale)];
+    final Iterable<String> texts = [
+      for (final String l in order) ?content.duaTranslation(dua, l)?.text,
+      for (final String l in order) ?dua.context[l],
+      for (final String l in order) ?dua.title[l],
+      for (final String id in {?dua.arabicEvidenceId, ...dua.evidenceIds})
+        if (content.evidence(id) case final Evidence e) ...[
+          for (final String l in order) ?content.translation(e, l)?.text,
+          ?e.arabic,
+          for (final String l in order) ?e.reference[l],
+          for (final String l in order) ?e.narrator[l],
+          for (final String l in order) ?content.explanation(e)?.text[l],
+        ],
+    ];
+    for (final String t in texts) {
+      if (hasQueryMatch(t, query)) return t;
+    }
+    return null;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -100,8 +139,9 @@ class DuaCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    QueryText(
                       dua.title.pick(locale) ?? dua.id,
+                      query: query,
                       style: t.titleMedium,
                     ),
                     Text(
@@ -116,16 +156,25 @@ class DuaCard extends StatelessWidget {
           ),
           if (arabic != null && arabic.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.sm),
-            Directionality(
+            QueryText(
+              arabic,
+              key: ValueKey('dua-preview-${dua.id}'),
+              query: query,
+              maxLines: 2,
+              focus: true,
               textDirection: TextDirection.rtl,
-              child: Text(
-                arabic,
-                key: ValueKey('dua-preview-${dua.id}'),
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                locale: const Locale('ar'),
-                style: AppTypography.arabic(size: 20, color: p.primaryText),
-              ),
+              style: AppTypography.arabic(size: 20, color: p.primaryText),
+            ),
+          ],
+          if (_otherMatch(locale) case final String match) ...[
+            const SizedBox(height: AppSpacing.sm),
+            QueryText(
+              match,
+              key: ValueKey('dua-match-${dua.id}'),
+              query: query,
+              maxLines: 3,
+              focus: true,
+              style: t.bodyMedium!.copyWith(color: p.textSecondary),
             ),
           ],
         ],

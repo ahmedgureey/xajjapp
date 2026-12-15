@@ -45,9 +45,10 @@ class _DuaCategoriesScreenState extends State<DuaCategoriesScreen> {
   /// meaning, reference, narrator, explanation). Arabic is compared
   /// without vowel marks, so "لبيك" finds "لَبَّيْكَ" (owner request).
   static bool _matches(Dua d, ContentSnapshot content, String query) {
-    final List<String> words = normalizeForSearch(
-      query,
-    ).split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
+    final List<String> words = normalizeForSearch(query)
+        .split(RegExp(r'\s+'))
+        .where((w) => w.isNotEmpty)
+        .toList();
     if (words.isEmpty) return false;
     final List<String> texts = [
       ...d.title.values.values,
@@ -129,7 +130,7 @@ class _DuaCategoriesScreenState extends State<DuaCategoriesScreen> {
                   ),
                 ),
               for (final Dua d in results) ...[
-                DuaCard(dua: d, content: content),
+                DuaCard(dua: d, content: content, query: _query),
                 const ListGap(),
               ],
             ] else ...[

@@ -8,6 +8,7 @@ import '../../core/theme/design_tokens.dart';
 import '../../l10n/l10n.dart';
 import '../../shared/widgets/widgets.dart';
 import '../places/places_search.dart' show normalizeForSearch;
+import '../search/presentation/query_text.dart';
 
 /// One Hajj / Umrah term with a short explanation
 /// (`assets/data/glossary.json`).
@@ -115,7 +116,7 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
                   ),
                 ),
               for (final GlossaryTerm t in shown) ...[
-                _TermCard(term: t, locale: locale),
+                _TermCard(term: t, locale: locale, query: _query),
                 const ListGap(),
               ],
             ],
@@ -127,10 +128,15 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
 }
 
 class _TermCard extends StatelessWidget {
-  const _TermCard({required this.term, required this.locale});
+  const _TermCard({
+    required this.term,
+    required this.locale,
+    required this.query,
+  });
 
   final GlossaryTerm term;
   final String locale;
+  final String query;
 
   @override
   Widget build(BuildContext context) {
@@ -141,9 +147,17 @@ class _TermCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(term.term.pick(locale) ?? '', style: t.titleMedium),
+          QueryText(
+            term.term.pick(locale) ?? '',
+            query: query,
+            style: t.titleMedium,
+          ),
           const SizedBox(height: AppSpacing.xs),
-          Text(term.meaning.pick(locale) ?? '', style: t.bodyMedium),
+          QueryText(
+            term.meaning.pick(locale) ?? '',
+            query: query,
+            style: t.bodyMedium,
+          ),
         ],
       ),
     );

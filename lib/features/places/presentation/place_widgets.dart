@@ -9,6 +9,7 @@ import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
+import '../../search/presentation/query_text.dart';
 import '../geo.dart';
 import '../location_service.dart';
 import '../places_models.dart';
@@ -220,11 +221,15 @@ class PlaceCard extends StatelessWidget {
     required this.place,
     required this.content,
     required this.fix,
+    this.query = '',
   });
 
   final Place place;
   final ContentSnapshot content;
   final LocationFix? fix;
+
+  /// Search words to highlight (places search); empty: none.
+  final String query;
 
   @override
   Widget build(BuildContext context) {
@@ -261,10 +266,15 @@ class PlaceCard extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(place.name(locale), style: t.titleMedium),
+                  QueryText(
+                    place.name(locale),
+                    query: query,
+                    style: t.titleMedium,
+                  ),
                   if (locale != 'ar')
-                    Text(
+                    QueryText(
                       place.arabicName,
+                      query: query,
                       textDirection: TextDirection.rtl,
                       style: t.bodyMedium!.copyWith(color: p.textSecondary),
                     ),
@@ -275,10 +285,11 @@ class PlaceCard extends StatelessWidget {
                   ),
                   if (summary != null) ...[
                     const SizedBox(height: AppSpacing.xxs),
-                    Text(
+                    QueryText(
                       summary,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
+                      query: query,
+                      maxLines: query.trim().isEmpty ? 2 : 3,
+                      focus: true,
                       style: t.bodyMedium,
                     ),
                   ],

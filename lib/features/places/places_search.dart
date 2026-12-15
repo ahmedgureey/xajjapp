@@ -31,3 +31,14 @@ bool placeMatches(Place place, String query) {
     (n) => normalizeForSearch(n).contains(q),
   );
 }
+
+/// True when every word of [query] is somewhere in [texts] (any order).
+bool textMatchesAll(Iterable<String> texts, String query) {
+  final List<String> words = normalizeForSearch(query)
+      .split(RegExp(r'\s+'))
+      .where((w) => w.isNotEmpty)
+      .toList();
+  if (words.isEmpty) return false;
+  final String all = normalizeForSearch(texts.join(' '));
+  return words.every(all.contains);
+}
