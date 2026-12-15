@@ -867,11 +867,11 @@
       },
       "translations": {
         "so": {
-          "text": "Alle ayaan u dhiibayaa diintaada, ammaanadaada iyo dhammaadka camalkaaga.",
+          "text": "Alle ayaan kugu amaansaday diintaada, ammaanadaada iyo dhammaadka camalkaaga.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -879,6 +879,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-15",
+                "by": "editor:ai-draft",
+                "change": "Owner request (2026-12-15): Somali wording changed (galabeesanay / Maqal badane, Aqoon badan / ku weydiisanayaa / kugu amaansaday). Needs language and sharia review."
               }
             ]
           }
@@ -1044,11 +1050,11 @@
       },
       "translations": {
         "so": {
-          "text": "Allow, waxaan kaa baryayaa fadligaaga.",
+          "text": "Allow, waxaan ku weydiisanayaa fadligaaga.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -1056,6 +1062,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-15",
+                "by": "editor:ai-draft",
+                "change": "Owner request (2026-12-15): Somali wording changed (galabeesanay / Maqal badane, Aqoon badan / ku weydiisanayaa / kugu amaansaday). Needs language and sharia review."
               }
             ]
           }
@@ -1492,11 +1504,11 @@
       },
       "translations": {
         "so": {
-          "text": "Rabbiyow, naga aqbal; adiga ayaa ah Maqle, Ogaal.",
+          "text": "Rabbiyow, naga aqbal; adiga ayaa ah Maqal badane, Aqoon badan.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -1504,6 +1516,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-15",
+                "by": "editor:ai-draft",
+                "change": "Owner request (2026-12-15): Somali wording changed (galabeesanay / Maqal badane, Aqoon badan / ku weydiisanayaa / kugu amaansaday). Needs language and sharia review."
               }
             ]
           }

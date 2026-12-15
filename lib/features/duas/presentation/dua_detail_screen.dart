@@ -171,13 +171,7 @@ class _DuaPage extends StatelessWidget {
           key: const ValueKey('dua-kind'),
           style: t.labelLarge!.copyWith(color: p.goldText),
         ),
-        if (!dua.isRitual) ...[
-          const SizedBox(height: AppSpacing.xs),
-          InfoNote(
-            key: const ValueKey('dua-general-note'),
-            text: l10n.duaGeneralNote,
-          ),
-        ],
+        // No "general dua" note: removed at the owner's request.
         if (dua.arabic != null) ...[
           SectionHeader(title: l10n.arabicTextLabel),
           AppSurface(

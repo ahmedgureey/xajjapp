@@ -107,11 +107,11 @@
       },
       "translations": {
         "so": {
-          "text": "Magaca Alle, kan magaciisa la jiro aanay waxba oo dhulka ama samada ku jira waxyeelayn; isaguna waa Maqle, Ogaal.",
+          "text": "Magaca Alle, kan magaciisa la jiro aanay waxba oo dhulka ama samada ku jira waxyeelayn; isaguna waa Maqal badane, Aqoon badan.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 2,
+            "revision": 3,
             "approvals": [],
             "history": [
               {
@@ -125,6 +125,12 @@
                 "date": "2026-12-10",
                 "by": "editor:ai-draft",
                 "change": "Somali language edit (spelling, grammar, terms); meaning unchanged."
+              },
+              {
+                "revision": 3,
+                "date": "2026-12-15",
+                "by": "editor:ai-draft",
+                "change": "Owner request (2026-12-15): Somali wording changed (galabeesanay / Maqal badane, Aqoon badan / ku weydiisanayaa / kugu amaansaday). Needs language and sharia review."
               }
             ]
           }
@@ -193,11 +199,11 @@
       },
       "translations": {
         "so": {
-          "text": "Allow, adiga ayaan kugu waabariisannay, adiga ayaan kugu fiidnay, adiga ayaan kugu noolnahay, adiga ayaan kugu dhimanaynaa, xaggaagana waa soo bixidda.",
+          "text": "Allow, adiga ayaan kugu waabariisannay, adiga ayaan kugu galabeesanay, adiga ayaan kugu noolnahay, adiga ayaan kugu dhimanaynaa, xaggaagana waa soo bixidda.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -205,6 +211,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-15",
+                "by": "editor:ai-draft",
+                "change": "Owner request (2026-12-15): Somali wording changed (galabeesanay / Maqal badane, Aqoon badan / ku weydiisanayaa / kugu amaansaday). Needs language and sharia review."
               }
             ]
           }
@@ -273,11 +285,11 @@
       },
       "translations": {
         "so": {
-          "text": "Allow, adiga ayaan kugu fiidnay, adiga ayaan kugu noolnahay, adiga ayaan kugu dhimanaynaa, xaggaagana waa soo bixidda.",
+          "text": "Allow, adiga ayaan kugu galabeesanay, adiga ayaan kugu noolnahay, adiga ayaan kugu dhimanaynaa, xaggaagana waa soo bixidda.",
           "sourceId": "src_draft_translation",
           "review": {
             "status": "draft",
-            "revision": 1,
+            "revision": 2,
             "approvals": [],
             "history": [
               {
@@ -285,6 +297,12 @@
                 "date": "2026-12-09",
                 "by": "editor:ai-draft",
                 "change": "AI-drafted Somali meaning for review (Phase 11)."
+              },
+              {
+                "revision": 2,
+                "date": "2026-12-15",
+                "by": "editor:ai-draft",
+                "change": "Owner request (2026-12-15): Somali wording changed (galabeesanay / Maqal badane, Aqoon badan / ku weydiisanayaa / kugu amaansaday). Needs language and sharia review."
               }
             ]
           }

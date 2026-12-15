@@ -6,6 +6,14 @@ import 'review_status_label.dart';
 
 /// Arabic religious text: always right-to-left with the Arabic text font,
 /// whatever the UI language (REQUIREMENTS NFR-L10N-04).
+/// Display-only spelling fixes so imported text is drawn as in the Madinah
+/// mushaf (owner request). The stored text is not changed. Tanzil writes
+/// Ibrahim (al-Baqarah) with a low small yeh (U+06E6); the mushaf draws it
+/// as a high small yeh after a tatweel (U+0640 U+06E7): same letters,
+/// same reading.
+String mushafForm(String text) =>
+    text.replaceAll('إِبْرَٰهِۦم', 'إِبْرَٰهِـۧم');
+
 class ArabicText extends StatelessWidget {
   const ArabicText(
     this.text, {
@@ -29,7 +37,7 @@ class ArabicText extends StatelessWidget {
     return Directionality(
       textDirection: TextDirection.rtl,
       child: Text(
-        text,
+        mushafForm(text),
         textAlign: textAlign,
         locale: const Locale('ar'),
         maxLines: maxLines,

@@ -4827,7 +4827,7 @@
       "relatedStepIds": [],
       "explanation": {
         "text": {
-          "so": "Ibn Cumar wuxuu qof u sagootiyay sidii Nabigu ﷺ u sagootin jiray: “Alle ayaan u dhiibayaa diintaada…”.",
+          "so": "Ibn Cumar wuxuu qof u sagootiyay sidii Nabigu ﷺ u sagootin jiray: “Alle ayaan kugu amaansaday diintaada…”.",
           "en": "Ibn Umar bade someone farewell as the Prophet ﷺ used to: “I entrust to Allah your religion…”.",
           "ar": "ودّع ابن عمر رجلًا كما كان النبي ﷺ يودّع: أستودع الله دينك…"
         },
@@ -4836,7 +4836,7 @@
         ],
         "review": {
           "status": "draft",
-          "revision": 1,
+          "revision": 2,
           "approvals": [],
           "history": [
             {
@@ -4844,6 +4844,12 @@
               "date": "2026-12-09",
               "by": "editor:ai-draft",
               "change": "Short description of the topic, not the wording. AI-drafted (Phase 11)."
+            },
+            {
+              "revision": 2,
+              "date": "2026-12-15",
+              "by": "editor:ai-draft",
+              "change": "Owner request (2026-12-15): Somali wording changed (galabeesanay / Maqal badane, Aqoon badan / ku weydiisanayaa / kugu amaansaday). Needs language and sharia review."
             }
           ]
         }

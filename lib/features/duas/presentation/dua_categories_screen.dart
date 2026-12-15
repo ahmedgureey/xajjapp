@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/content/content_models.dart';
+import '../../../core/content/content_repository.dart' show ContentSnapshot;
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
@@ -38,12 +39,34 @@ class DuaCategoriesScreen extends StatefulWidget {
 class _DuaCategoriesScreenState extends State<DuaCategoriesScreen> {
   String _query = '';
 
-  static bool _matches(Dua d, String query) {
-    final String q = normalizeForSearch(query.trim());
-    return [
+  /// True when every word of [query] is found somewhere in the dua: its
+  /// title (any language), the Arabic text, the meaning in Somali, English
+  /// or Arabic, when it is said, and the linked hadith or verse (Arabic,
+  /// meaning, reference, narrator, explanation). Arabic is compared
+  /// without vowel marks, so "لبيك" finds "لَبَّيْكَ" (owner request).
+  static bool _matches(Dua d, ContentSnapshot content, String query) {
+    final List<String> words = normalizeForSearch(
+      query,
+    ).split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
+    if (words.isEmpty) return false;
+    final List<String> texts = [
       ...d.title.values.values,
       ?d.arabic,
-    ].any((t) => normalizeForSearch(t).contains(q));
+      for (final String l in const ['so', 'en', 'ar'])
+        ?content.duaTranslation(d, l)?.text,
+      ...d.context.values.values,
+      for (final String id in {?d.arabicEvidenceId, ...d.evidenceIds})
+        if (content.evidence(id) case final Evidence e) ...[
+          ?e.arabic,
+          for (final String l in const ['so', 'en', 'ar'])
+            ?content.translation(e, l)?.text,
+          ...e.reference.values.values,
+          ...e.narrator.values.values,
+          ...?content.explanation(e)?.text.values.values,
+        ],
+    ];
+    final String all = normalizeForSearch(texts.join(' '));
+    return words.every(all.contains);
   }
 
   @override
@@ -59,7 +82,7 @@ class _DuaCategoriesScreenState extends State<DuaCategoriesScreen> {
         final List<Dua> results = searching
             ? [
                 for (final Dua d in all)
-                  if (_matches(d, _query)) d,
+                  if (_matches(d, content, _query)) d,
               ]
             : const [];
 

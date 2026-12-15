@@ -99,6 +99,23 @@ void main() {
       expect(_key('dua-search-empty'), findsOneWidget);
     });
 
+    testWidgets('search finds Arabic without vowels, meanings and words', (
+      tester,
+    ) async {
+      await pumpApp(tester, initialLocation: AppRoutes.duas);
+      Future<void> search(String q) async {
+        await tester.enterText(find.byType(TextField), q);
+        await tester.pumpAndSettle();
+      }
+
+      await search('لبيك اللهم'); // Arabic, no vowel marks
+      expect(_key('dua-dua_talbiyah'), findsOneWidget);
+      await search('baaqaaga ajiibay'); // Somali meaning, any word order
+      expect(_key('dua-dua_talbiyah'), findsOneWidget);
+      await search('galabeesanay'); // Somali meaning of a dhikr
+      expect(_key('dua-search-empty'), findsNothing);
+    });
+
     testWidgets('detail: kind, context, evidence; no audio, no steps', (
       tester,
     ) async {
@@ -118,11 +135,11 @@ void main() {
       expect(find.text('Weli cod lama hayo'), findsNothing);
     });
 
-    testWidgets('a general dua says it is not required by any rite', (
+    testWidgets('a general dua has no "general dua" note', (
       tester,
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.dua('dua_afw'));
-      expect(_key('dua-general-note'), findsOneWidget);
+      expect(_key('dua-general-note'), findsNothing);
       expect(_key('dua-step-umrah_sai'), findsNothing);
       // Expandable evidence, with its disputed grading listed.
       await _tap(tester, 'dua-evidence');

@@ -639,7 +639,7 @@
       "id": "adh_bismillah/so",
       "locale": "so",
       "status": "draft",
-      "revision": 2,
+      "revision": 3,
       "approvals": []
     },
     {
@@ -657,7 +657,7 @@
       "id": "adh_evening/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -675,7 +675,7 @@
       "id": "adh_morning/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1143,7 +1143,7 @@
       "id": "dua_farewell_traveller/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1269,7 +1269,7 @@
       "id": "dua_masjid_exit/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -1377,7 +1377,7 @@
       "id": "dua_taqabbal/so",
       "locale": "so",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {
@@ -2215,7 +2215,7 @@
       "kind": "explanation",
       "id": "h:abu_dawud:2600/explanation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "approvals": []
     },
     {

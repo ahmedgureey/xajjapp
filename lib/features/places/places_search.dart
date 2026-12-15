@@ -4,7 +4,17 @@ import 'places_models.dart';
 /// so "Qubaa", "quba" and "قُباء" all match.
 String normalizeForSearch(String s) => s
     .toLowerCase()
-    .replaceAll(RegExp('[ً-ٰٟـ]'), '')
+    // Vowel marks, Quranic marks and tatweel.
+    .replaceAll(
+      RegExp(
+        '[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u08D3-\u08FF\u0640]',
+      ),
+      '',
+    )
+    .replaceAll('ؤ', 'و')
+    .replaceAll('ئ', 'ي')
+    // Punctuation (Arabic and Latin) counts as a space.
+    .replaceAll(RegExp(r'[.,;:!?"“”«»()\[\]،؛؟…]'), ' ')
     .replaceAll(RegExp('[أإآٱ]'), 'ا')
     .replaceAll('ة', 'ه')
     .replaceAll('ى', 'ي')
