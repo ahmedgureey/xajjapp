@@ -188,79 +188,34 @@ class EvidenceView extends StatelessWidget {
 
 /// The Arabic wording. When the record has a piece for this page
 /// ([Evidence.excerptFor]: the part that concerns it, without the chain of
-/// narrators), that piece is shown first, labelled, with a button that
-/// shows the whole narration (owner request). Otherwise a long narration
-/// starts collapsed to a few lines. The text itself is never changed: the
-/// piece is an exact part of it.
-class _EvidenceArabic extends StatefulWidget {
+/// narrators), only that piece is shown, labelled (owner request: no
+/// "read the whole hadith" button). Otherwise the whole text is shown. The
+/// text itself is never changed: the piece is an exact part of it.
+class _EvidenceArabic extends StatelessWidget {
   const _EvidenceArabic({required this.text, this.excerpt});
 
   final String text;
   final String? excerpt;
 
-  /// Longer texts start collapsed.
-  static const int longText = 900;
-  static const int collapsedLines = 6;
-
-  @override
-  State<_EvidenceArabic> createState() => _EvidenceArabicState();
-}
-
-class _EvidenceArabicState extends State<_EvidenceArabic> {
-  bool _open = false;
-
   @override
   Widget build(BuildContext context) {
-    final AppLocalizations l10n = context.l10n;
-    final String? piece = widget.excerpt;
-    if (piece != null && piece.trim().isNotEmpty && piece != widget.text) {
-      final AppPalette p = context.palette;
-      return Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          ArabicText(
-            _open ? widget.text : piece,
-            key: ValueKey(
-              _open ? 'evidence-arabic-full' : 'evidence-arabic-excerpt',
-            ),
-            size: 26,
-          ),
-          if (!_open)
-            Text(
-              l10n.evidenceHadithPart,
-              textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.labelSmall!
-                  .copyWith(color: p.textSecondary),
-            ),
-          Center(
-            child: TextButton.icon(
-              key: const ValueKey('evidence-arabic-toggle'),
-              onPressed: () => setState(() => _open = !_open),
-              icon: Icon(_open ? Icons.expand_less : Icons.expand_more),
-              label: Text(_open ? l10n.evidenceShowLess : l10n.evidenceShowAll),
-            ),
-          ),
-        ],
-      );
+    final String? piece = excerpt;
+    if (piece == null || piece.trim().isEmpty || piece == text) {
+      return ArabicText(text, size: 26);
     }
-    final bool long = widget.text.length > _EvidenceArabic.longText;
-    if (!long) return ArabicText(widget.text, size: 26);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         ArabicText(
-          widget.text,
-          key: const ValueKey('evidence-arabic-long'),
+          piece,
+          key: const ValueKey('evidence-arabic-excerpt'),
           size: 26,
-          maxLines: _open ? null : _EvidenceArabic.collapsedLines,
         ),
-        Center(
-          child: TextButton.icon(
-            key: const ValueKey('evidence-arabic-toggle'),
-            onPressed: () => setState(() => _open = !_open),
-            icon: Icon(_open ? Icons.expand_less : Icons.expand_more),
-            label: Text(_open ? l10n.evidenceShowLess : l10n.evidenceShowAll),
-          ),
+        Text(
+          context.l10n.evidenceHadithPart,
+          textAlign: TextAlign.center,
+          style: Theme.of(context).textTheme.labelSmall!
+              .copyWith(color: context.palette.textSecondary),
         ),
       ],
     );

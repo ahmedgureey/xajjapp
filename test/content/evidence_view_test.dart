@@ -141,26 +141,14 @@ void main() {
     expect(prod.explanation(prod.bundle.evidence['h:muslim:1']!), isNull);
   });
 
-  testWidgets('a long hadith starts collapsed and opens in full', (
+  testWidgets('a long hadith is shown in full, with no show-all button', (
     tester,
   ) async {
     final Map<String, Object?> f = fixtureFiles();
     final String long = List<String>.filled(200, 'كلمة').join(' ');
     obj(hadithRecord(f)['arabic'])['text'] = long;
     await _pump(tester, snapshot(f), 'h:muslim:1');
-    Text arabic() => tester.widget<Text>(
-      find.descendant(
-        of: find.byKey(const ValueKey('evidence-arabic-long')),
-        matching: find.byType(Text),
-      ),
-    );
-    expect(arabic().data, long); // never cut, only limited in height
-    expect(arabic().maxLines, isNotNull);
-    expect(find.text('Akhri xadiiska oo dhan'), findsOneWidget);
-
-    await tester.tap(find.byKey(const ValueKey('evidence-arabic-toggle')));
-    await tester.pumpAndSettle();
-    expect(arabic().maxLines, isNull);
-    expect(find.text('Soo koob'), findsOneWidget);
+    expect(find.text(long), findsOneWidget); // never cut
+    expect(find.text('Akhri xadiiska oo dhan'), findsNothing);
   });
 }

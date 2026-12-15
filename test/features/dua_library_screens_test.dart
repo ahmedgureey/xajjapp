@@ -135,9 +135,7 @@ void main() {
       expect(find.text('Weli cod lama hayo'), findsNothing);
     });
 
-    testWidgets('a general dua has no "general dua" note', (
-      tester,
-    ) async {
+    testWidgets('a general dua has no "general dua" note', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.dua('dua_afw'));
       expect(_key('dua-general-note'), findsNothing);
       expect(_key('dua-step-umrah_sai'), findsNothing);
