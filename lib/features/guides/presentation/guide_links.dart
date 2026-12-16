@@ -31,13 +31,6 @@ class GuideMoreLinks extends StatelessWidget {
         ),
         const ListGap(),
         AppListCard(
-          key: const ValueKey('link-mistakes'),
-          leading: const SvgIconBadge('mistakes'),
-          title: l10n.commonMistakes,
-          onTap: () => context.push(AppRoutes.mistakes),
-        ),
-        const ListGap(),
-        AppListCard(
           key: const ValueKey('link-glossary'),
           leading: const _IconCircle(AppIcons.learn),
           title: l10n.glossaryTitle,

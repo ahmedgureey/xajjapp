@@ -107,7 +107,6 @@ void main() {
       await pumpApp(tester, initialLocation: AppRoutes.hajj);
       for (final (String link, String screen) in [
         ('link-audience', 'S23'),
-        ('link-mistakes', 'S25'),
         ('link-special', 'S24'),
       ]) {
         await _tapKey(tester, link);

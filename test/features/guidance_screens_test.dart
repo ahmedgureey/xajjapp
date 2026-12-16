@@ -158,42 +158,6 @@ void main() {
     expect(_key('topic-ask-scholar'), findsNothing);
   });
 
-  testWidgets('common mistakes are grouped in the ten categories', (
-    tester,
-  ) async {
-    await pumpApp(tester, initialLocation: AppRoutes.mistakes);
-    expect(_screen('S25'), findsOneWidget);
-    for (final String c in [
-      'miqat',
-      'ihram',
-      'talbiyah',
-      'tawaf',
-      'sai',
-      'arafah',
-      'muzdalifah',
-      'mina',
-      'jamarat',
-      'hair',
-    ]) {
-      await _reveal(tester, _key('mistakes-$c'));
-    }
-    final Finder card = _key('mistake-mis_hair_women_shave');
-    await _reveal(tester, card);
-    expect(
-      find.descendant(of: card, matching: find.byType(ReviewStatusLabel)),
-      findsWidgets,
-    );
-    expect(
-      find.descendant(
-        of: card,
-        matching: find.byKey(
-          const ValueKey('illustration-tile-ill_cm_hair_women'),
-        ),
-      ),
-      findsOneWidget,
-    );
-  });
-
   testWidgets('women’s topic in Arabic, dark: right to left', (tester) async {
     await pumpApp(
       tester,
@@ -233,9 +197,6 @@ void main() {
     await _pumpProd(tester, AppRoutes.prohibitions);
     expect(_key('guidance-pending'), findsNothing);
     expect(_key('topic-proh_perfume'), findsNothing);
-    await tester.pumpWidget(const SizedBox.shrink());
-    await _pumpProd(tester, AppRoutes.mistakes);
-    expect(_key('mistakes-pending'), findsNothing);
     await tester.pumpWidget(const SizedBox.shrink());
     await _pumpProd(tester, AppRoutes.topic('men_perfume'));
     expect(_key('topic-unavailable'), findsOneWidget);

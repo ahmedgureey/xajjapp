@@ -76,13 +76,6 @@ class GuidedCompleteScreen extends StatelessWidget {
               ],
               const SizedBox(height: AppSpacing.md),
               AppListCard(
-                key: const ValueKey('guided-complete-mistakes'),
-                leading: const SvgIconBadge('mistakes'),
-                title: l10n.commonMistakes,
-                onTap: () => context.push(AppRoutes.mistakes),
-              ),
-              const ListGap(),
-              AppListCard(
                 key: const ValueKey('guided-complete-special'),
                 leading: const Icon(AppIcons.special),
                 title: l10n.specialCircumstances,

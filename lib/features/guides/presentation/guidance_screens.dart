@@ -6,7 +6,6 @@ import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
-import 'mistake_card.dart';
 
 /// S23 Guidance for men and women: links to the two lists, plus the
 /// prohibitions and fidya lists that concern both.
@@ -101,44 +100,6 @@ class SpecialCircumstancesScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) =>
       const GuidanceListScreen(section: GuidanceSection.special);
-}
-
-/// S25 Common mistakes, grouped by category (miqat … hair). Each card
-/// pairs the incorrect and the correct practice with the explanation,
-/// rites, illustration and evidence.
-class CommonMistakesScreen extends StatelessWidget {
-  const CommonMistakesScreen({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final AppLocalizations l10n = context.l10n;
-    return ContentBuilder(
-      builder: (context, content) {
-        final List<Widget> groups = [
-          for (final String c in MistakeCategory.all)
-            if (content.mistakes(category: c) case final List<Mistake> ms
-                when ms.isNotEmpty) ...[
-              SectionHeader(
-                key: ValueKey('mistakes-$c'),
-                title: l10n.mistakeCategory(c),
-              ),
-              for (final Mistake m in ms) ...[
-                MistakeCard(mistake: m, content: content),
-                const ListGap(),
-              ],
-            ],
-        ];
-        return AppScrollPage(
-          screenId: 'S25',
-          title: l10n.commonMistakes,
-          children: [
-            InfoNote(text: l10n.mistakesIntro),
-            if (groups.isNotEmpty) ...groups,
-          ],
-        );
-      },
-    );
-  }
 }
 
 /// S11b Evidence list for a rite (verses and hadith), from the content

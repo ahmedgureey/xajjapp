@@ -75,14 +75,11 @@ void main() {
         expect(tester.widget<TimelineStepTile>(tile).number, i + 1);
       }
       // Guidance links (Phase 10 screens) stay at the end.
-      for (final String link in [
-        'link-audience',
-        'link-mistakes',
-        'link-special',
-      ]) {
+      for (final String link in ['link-audience', 'link-special']) {
         await _reveal(tester, _key(link));
       }
-      // The evidence link was removed (owner's request).
+      // The evidence and mistakes links were removed (owner's request).
+      expect(_key('link-mistakes'), findsNothing);
       expect(_key('link-evidence'), findsNothing);
     });
 
@@ -187,10 +184,6 @@ void main() {
       for (final String id in AppRoutes.umrahSteps) {
         await _reveal(tester, _key('complete-step-$id'));
       }
-      await _tap(tester, 'complete-mistakes');
-      expect(_screen('S25'), findsOneWidget);
-      await tester.tap(find.byTooltip('Dib u noqo'));
-      await tester.pumpAndSettle();
       await _tap(tester, 'complete-back');
       expect(_screen('S05'), findsOneWidget);
     });

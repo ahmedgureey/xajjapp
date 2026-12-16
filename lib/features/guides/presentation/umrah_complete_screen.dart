@@ -57,13 +57,6 @@ class UmrahCompleteScreen extends StatelessWidget {
         InfoNote(text: l10n.umrahCompleteDoubt),
         const SizedBox(height: AppSpacing.md),
         AppListCard(
-          key: const ValueKey('complete-mistakes'),
-          leading: const SvgIconBadge('mistakes', size: 40),
-          title: l10n.commonMistakes,
-          onTap: () => context.push(AppRoutes.mistakes),
-        ),
-        const ListGap(),
-        AppListCard(
           key: const ValueKey('complete-special'),
           leading: const Icon(AppIcons.special),
           title: l10n.specialCircumstances,

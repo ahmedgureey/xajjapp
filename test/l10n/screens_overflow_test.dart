@@ -70,7 +70,6 @@ void main() {
     '/guided/hajj_ifrad/complete',
     AppRoutes.audience,
     AppRoutes.special,
-    AppRoutes.mistakes,
     AppRoutes.menGuidance,
     AppRoutes.womenGuidance,
     AppRoutes.prohibitions,

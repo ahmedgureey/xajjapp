@@ -197,10 +197,6 @@ GoRouter createAppRouter({
           ),
           GoRoute(path: 'glossary', builder: (_, _) => const GlossaryScreen()),
           GoRoute(
-            path: 'mistakes',
-            builder: (_, _) => const CommonMistakesScreen(),
-          ),
-          GoRoute(
             path: 'evidence/:ritual',
             redirect: _only('ritual', AppRoutes.evidenceRituals),
             builder: (_, s) =>
