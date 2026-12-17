@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../../core/theme/design_tokens.dart';
@@ -40,8 +42,49 @@ class FeatureTile extends StatelessWidget {
   });
 
   /// Upright tile with a smaller icon circle and less padding (Home's
-  /// one-screen layout).
+  /// one-screen layout). Its label breaks into two balanced lines.
   final bool dense;
+
+  /// [text] split into two lines of about the same width, at the space
+  /// that keeps the longer line shortest ("Goobaha / la booqdo", not
+  /// "Goobaha la / booqdo"), when it does not fit on one line of
+  /// [maxWidth]. Unchanged when it fits, has one word, or a balanced
+  /// line would still be too wide.
+  static String balancedLabel(
+    BuildContext context,
+    String text,
+    TextStyle style,
+    double maxWidth,
+  ) {
+    final List<String> words = text.split(' ');
+    if (words.length < 2) return text;
+    final TextScaler scaler = MediaQuery.textScalerOf(context);
+    final TextDirection direction = Directionality.of(context);
+    double measure(String s) {
+      final TextPainter p = TextPainter(
+        text: TextSpan(text: s, style: style),
+        textDirection: direction,
+        textScaler: scaler,
+      )..layout();
+      final double w = p.width;
+      p.dispose();
+      return w;
+    }
+
+    if (measure(text) <= maxWidth) return text;
+    String best = text;
+    double bestWidth = double.infinity;
+    for (int i = 1; i < words.length; i++) {
+      final String a = words.sublist(0, i).join(' ');
+      final String b = words.sublist(i).join(' ');
+      final double w = math.max(measure(a), measure(b));
+      if (w < bestWidth) {
+        bestWidth = w;
+        best = '$a\n$b';
+      }
+    }
+    return bestWidth <= maxWidth ? best : text;
+  }
 
   /// Tile width set by [FeatureGrid]; lets long words shrink to fit.
   final double? width;
@@ -91,15 +134,23 @@ class FeatureTile extends StatelessWidget {
       ),
     );
     final TextStyle style = labelStyle(context);
+    final double? labelWidth = width == null
+        ? null
+        : horizontal
+        ? rowLabelWidth(width!)
+        : width! - 2 * AppSpacing.xs;
     final Widget label = WordSafeText(
-      item.label,
+      dense && labelWidth != null
+          ? balancedLabel(
+              context,
+              item.label,
+              style,
+              labelWidth / (labelScale ?? 1),
+            )
+          : item.label,
       style: style,
       textAlign: horizontal ? TextAlign.start : TextAlign.center,
-      maxWidth: width == null
-          ? null
-          : horizontal
-          ? rowLabelWidth(width!)
-          : width! - 2 * AppSpacing.xs,
+      maxWidth: labelWidth,
       factor: labelScale,
     );
 
