@@ -79,7 +79,7 @@ void main() {
   // (checklist first, owner's request) and "Guides", three tiles each, two
   // per row on a phone as before (the third tile starts a second row). Guided mode and progress left Home (owner's
   // request).
-  testWidgets('Home sections: Tools then Guides, two per row on a phone', (
+  testWidgets('Home sections: Tools two per row, Guides in one row', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(390, 844);
@@ -110,16 +110,14 @@ void main() {
     expect(y('home-sai'), greaterThan(y('home-checklist')));
     expect(x('home-sai'), x('home-checklist'));
     expect(y('home-map'), y('home-sai'));
-    // Guides: one grouped list, one row each (below the fold).
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('home-dhikr')),
-      200,
-    );
+    // Guides: one row of three. (That Home fits one phone screen is
+    // checked in a browser: the test font is wider than the real one.)
     expect(y('home-sai'), lessThan(y('home-section-guides')));
     expect(y('home-section-guides'), lessThan(y('home-duas')));
-    expect(y('home-places'), greaterThan(y('home-duas')));
-    expect(y('home-dhikr'), greaterThan(y('home-places')));
-    expect(x('home-dhikr'), x('home-duas'));
+    expect(y('home-places'), y('home-duas'));
+    expect(y('home-dhikr'), y('home-duas'));
+    expect(x('home-duas'), lessThan(x('home-places')));
+    expect(x('home-places'), lessThan(x('home-dhikr')));
   });
 
   testWidgets('Home tiles keep a 48 dp touch target and one label size', (
@@ -177,7 +175,7 @@ void main() {
         .getCenter(find.byKey(const ValueKey('home-umrah')))
         .dx;
     expect(hajj, greaterThan(umrah));
-    expect(find.text('أَهْلًا بِكَ'), findsOneWidget);
+    expect(find.text('دَلِيلُ الْحَجِّ'), findsOneWidget);
     await tester.scrollUntilVisible(
       find.byKey(const ValueKey('home-places')),
       200,

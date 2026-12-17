@@ -317,9 +317,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get modeGuided => 'وَضْعُ الْأَدَاءِ';
 
   @override
-  String get homeWelcome => 'أَهْلًا بِكَ';
-
-  @override
   String get homeContinueStart => 'ابْدَأْ بِدَلِيلِ الْعُمْرَةِ';
 
   @override

@@ -19,7 +19,10 @@ import '../../../shared/widgets/widgets.dart';
 ///    (or offers the Umrah guide before any reading);
 /// 4. "Tools": checklist (first, at the owner's request), the Tawaf
 ///    and Sa'i counters and the offline maps, two per row;
-/// 5. "Guides": duas, places and the dhikr counter as one grouped list.
+/// 5. "Guides": duas, places and the dhikr counter in one row.
+///
+/// Everything fits on one phone screen without scrolling (owner's
+/// request); the list still scrolls when large text needs more room.
 ///
 /// Guided mode and progress are no longer on Home (owner's request); they
 /// stay reachable from Search, the Tools hub and an open guide.
@@ -96,13 +99,13 @@ class HomeScreen extends StatelessWidget {
               key: const ValueKey('home-screen'),
               padding: const EdgeInsetsDirectional.fromSTEB(
                 AppSpacing.screen,
-                AppSpacing.sm,
+                AppSpacing.xs,
                 AppSpacing.screen,
-                AppSpacing.xl,
+                AppSpacing.md,
               ),
               children: [
                 const _HomeHeader(),
-                const SizedBox(height: AppSpacing.lg),
+                const SizedBox(height: AppSpacing.sm),
                 IntrinsicHeight(
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -142,7 +145,7 @@ class HomeScreen extends StatelessWidget {
                   key: const ValueKey('home-section-guides'),
                   title: l10n.homeSectionGuides,
                 ),
-                _GuideList(items: guides),
+                _TileRow(items: guides),
               ],
             ),
           ),
@@ -177,7 +180,7 @@ class _RitualCard extends StatelessWidget {
   final VoidCallback onTap;
 
   /// Height of the artwork band at 100% text (the label band grows).
-  static const double artHeight = 112;
+  static const double artHeight = 76;
 
   @override
   Widget build(BuildContext context) {
@@ -204,9 +207,9 @@ class _RitualCard extends StatelessWidget {
                 child: SvgPicture.asset(
                   AssetPaths.homeImage(scene),
                   fit: BoxFit.cover,
-                  // The subject (Kaaba, Jabal al-Rahmah) is in the lower
-                  // part of each scene.
-                  alignment: Alignment.bottomCenter,
+                  // Centred crop: keeps Jabal al-Rahmah's peak and the
+                  // whole Kaaba in view at the shorter artwork height.
+                  alignment: Alignment.center,
                   excludeFromSemantics: true,
                 ),
               ),
@@ -215,43 +218,45 @@ class _RitualCard extends StatelessWidget {
                   padding: const EdgeInsets.fromLTRB(
                     AppSpacing.md,
                     AppSpacing.sm,
-                    AppSpacing.md,
-                    AppSpacing.md,
+                    AppSpacing.sm,
+                    AppSpacing.sm,
                   ),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
-                        label,
-                        style: t.headlineSmall!.copyWith(
-                          color: fg,
-                          fontWeight: FontWeight.w700,
-                        ),
+                      // Title and arrow on one line, to keep the card short.
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              label,
+                              style: t.headlineSmall!.copyWith(
+                                color: fg,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                          Container(
+                            width: 30,
+                            height: 30,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: fg.withValues(alpha: 0.12),
+                            ),
+                            child: Icon(
+                              Icons.arrow_forward_rounded,
+                              size: AppSizes.iconSm,
+                              color: fg,
+                              textDirection: Directionality.of(context),
+                            ),
+                          ),
+                        ],
                       ),
-                      const SizedBox(height: AppSpacing.xxs),
+                      const SizedBox(height: 2),
                       Text(
                         hint,
                         style: t.bodyMedium!.copyWith(
                           color: fg.withValues(alpha: 0.85),
-                        ),
-                      ),
-                      const Spacer(),
-                      const SizedBox(height: AppSpacing.sm),
-                      Align(
-                        alignment: AlignmentDirectional.centerEnd,
-                        child: Container(
-                          width: 32,
-                          height: 32,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            color: fg.withValues(alpha: 0.12),
-                          ),
-                          child: Icon(
-                            Icons.arrow_forward_rounded,
-                            size: AppSizes.iconSm,
-                            color: fg,
-                            textDirection: Directionality.of(context),
-                          ),
                         ),
                       ),
                     ],
@@ -266,9 +271,9 @@ class _RitualCard extends StatelessWidget {
   }
 }
 
-/// Top of Home: the app mark (Kaaba in a green circle), the app name as a
-/// small gold overline and a welcome line. No banner: the Xaj / Cumro
-/// artwork right below carries the imagery.
+/// Top of Home, one line: the app mark (Kaaba in a green circle) and the
+/// app name. Kept short (owner's request) so more of Home fits on the
+/// first screen; the Xaj / Cumro artwork right below carries the imagery.
 class _HomeHeader extends StatelessWidget {
   const _HomeHeader();
 
@@ -277,43 +282,29 @@ class _HomeHeader extends StatelessWidget {
     final AppPalette p = context.palette;
     final TextTheme t = Theme.of(context).textTheme;
     return Padding(
-      padding: const EdgeInsetsDirectional.only(top: AppSpacing.sm),
+      padding: const EdgeInsetsDirectional.only(top: AppSpacing.xs),
       child: Row(
         children: [
           Container(
-            width: 52,
-            height: 52,
+            width: 40,
+            height: 40,
             alignment: Alignment.center,
             decoration: BoxDecoration(shape: BoxShape.circle, color: p.primary),
-            child: KaabaIcon(size: 30, bandColor: p.goldContainer),
+            child: KaabaIcon(size: 24, bandColor: p.goldContainer),
           ),
           const SizedBox(width: AppSpacing.sm),
           Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Semantics(
-                  header: true,
-                  child: Text(
-                    context.l10n.appTitle,
-                    key: const ValueKey('home-title'),
-                    style: t.labelMedium!.copyWith(
-                      color: p.goldText,
-                      letterSpacing: 1.2,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
+            child: Semantics(
+              header: true,
+              child: Text(
+                context.l10n.appTitle,
+                key: const ValueKey('home-title'),
+                style: t.titleLarge!.copyWith(
+                  color: p.textPrimary,
+                  letterSpacing: 0.6,
+                  fontWeight: FontWeight.w700,
                 ),
-                const SizedBox(height: 2),
-                Text(
-                  context.l10n.homeWelcome,
-                  key: const ValueKey('home-welcome'),
-                  style: t.headlineSmall!.copyWith(
-                    color: p.textPrimary,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ],
+              ),
             ),
           ),
         ],
@@ -354,7 +345,10 @@ class _ContinueCard extends StatelessWidget {
               found == null ? AppRoutes.umrah : AppRoutes.step(found.$2.id),
             ),
             radius: AppRadius.xlAll,
-            padding: const EdgeInsets.all(AppSpacing.md),
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.md,
+              vertical: AppSpacing.sm,
+            ),
             child: Semantics(
               label: subtitle,
               excludeSemantics: true,
@@ -410,80 +404,52 @@ class _ContinueCard extends StatelessWidget {
   }
 }
 
-/// The Guides section as one grouped card: icon, label, chevron per row,
-/// with dividers (same pattern as the links on the guide screens).
-class _GuideList extends StatelessWidget {
-  const _GuideList({required this.items});
+/// The Guides section as one row of three upright tiles (icon above the
+/// label), so the whole of Home fits on one phone screen. All three
+/// labels share one size; a long word shrinks rather than breaks.
+class _TileRow extends StatelessWidget {
+  const _TileRow({required this.items});
 
   final List<FeatureItem> items;
 
   @override
   Widget build(BuildContext context) {
-    final AppPalette p = context.palette;
-    return AppSurface(
-      padding: EdgeInsets.zero,
-      radius: AppRadius.xlAll,
-      child: Column(
-        children: [
-          for (int i = 0; i < items.length; i++) ...[
-            if (i > 0)
-              Divider(
-                height: 1,
-                thickness: 1,
-                indent: AppSpacing.md + 44 + AppSpacing.md,
-                color: p.border,
-              ),
-            Semantics(
-              key: items[i].key,
-              button: true,
-              label: items[i].label,
-              excludeSemantics: true,
-              child: InkWell(
-                onTap: items[i].onTap,
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(
-                    minHeight: AppSizes.listItemMinHeight,
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: AppSpacing.md,
-                      vertical: AppSpacing.sm,
-                    ),
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 44,
-                          height: 44,
-                          alignment: Alignment.center,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            color: p.primaryContainer,
-                          ),
-                          child:
-                              items[i].iconWidget ??
-                              Icon(
-                                items[i].icon,
-                                size: AppSizes.iconMd,
-                                color: p.featureIcon,
-                              ),
-                        ),
-                        const SizedBox(width: AppSpacing.md),
-                        Expanded(
-                          child: Text(
-                            items[i].label,
-                            style: Theme.of(context).textTheme.titleMedium,
-                          ),
-                        ),
-                        Icon(AppIcons.chevron, color: p.textSecondary),
-                      ],
-                    ),
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        const double gap = FeatureGrid.gap;
+        final double width =
+            (constraints.maxWidth - gap * (items.length - 1)) / items.length;
+        final TextStyle style = FeatureTile.labelStyle(context);
+        double scale = 1;
+        for (final FeatureItem i in items) {
+          final double f = WordSafeText.fitFactor(
+            context,
+            i.label,
+            style,
+            width - 2 * AppSpacing.xs,
+          );
+          if (f < scale) scale = f;
+        }
+        return IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (int j = 0; j < items.length; j++) ...[
+                if (j > 0) const SizedBox(width: gap),
+                Expanded(
+                  child: FeatureTile(
+                    key: items[j].key,
+                    item: items[j],
+                    width: width,
+                    labelScale: scale,
+                    dense: true,
                   ),
                 ),
-              ),
-            ),
-          ],
-        ],
-      ),
+              ],
+            ],
+          ),
+        );
+      },
     );
   }
 }

@@ -36,7 +36,12 @@ class FeatureTile extends StatelessWidget {
     this.horizontal = false,
     this.width,
     this.labelScale,
+    this.dense = false,
   });
+
+  /// Upright tile with a smaller icon circle and less padding (Home's
+  /// one-screen layout).
+  final bool dense;
 
   /// Tile width set by [FeatureGrid]; lets long words shrink to fit.
   final double? width;
@@ -68,7 +73,9 @@ class FeatureTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
-    final double circle = horizontal ? rowIconCircle : iconCircle;
+    final double circle = horizontal || dense
+        ? rowIconCircle + (dense ? 4 : 0)
+        : iconCircle;
     final Widget icon = ExcludeSemantics(
       child: Container(
         width: circle,
@@ -123,9 +130,9 @@ class FeatureTile extends StatelessWidget {
       onTap: item.onTap,
       semanticLabel: item.label,
       radius: AppRadius.lgAll,
-      padding: const EdgeInsets.symmetric(
+      padding: EdgeInsets.symmetric(
         horizontal: AppSpacing.xs,
-        vertical: AppSpacing.sm,
+        vertical: dense ? AppSpacing.xs + 2 : AppSpacing.sm,
       ),
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,

@@ -429,10 +429,6 @@
   "@modeGuided": {
     "description": "Guided mode name."
   },
-  "homeWelcome": "Ku soo dhowow",
-  "@homeWelcome": {
-    "description": "Welcome line under the app name at the top of Home."
-  },
   "homeContinueStart": "Ka bilow Hagaha Cumrada",
   "@homeContinueStart": {
     "description": "Subtitle of the Continue reading card on Home before any step has been read."
