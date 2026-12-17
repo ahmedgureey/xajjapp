@@ -35,6 +35,7 @@ class UmrahOverviewScreen extends StatelessWidget {
               steps: steps,
               content: content,
               timelineTitle: l10n.sectionSteps,
+              gold: true,
             );
           },
         ),

@@ -39,7 +39,11 @@ class GuideTimelineBody extends StatelessWidget {
     required this.steps,
     required this.content,
     required this.timelineTitle,
+    this.gold = false,
   });
+
+  /// Gold intro card (Umrah, like its home tile) instead of green (Hajj).
+  final bool gold;
 
   final Guide guide;
   final List<GuideStep> steps;
@@ -59,7 +63,6 @@ class GuideTimelineBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = context.l10n;
-    final TextTheme t = Theme.of(context).textTheme;
     final String locale = Localizations.localeOf(context).languageCode;
     final String? intro = guide.intro.pick(locale);
     final String? intention = guide.intention.pick(locale);
@@ -120,24 +123,183 @@ class GuideTimelineBody extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (content.needsLabel(guide.review)) const DraftContentNotice(),
-        if (intro != null) ...[
-          SectionHeader(title: l10n.sectionMeaning),
-          Text(intro, key: const ValueKey('guide-intro'), style: t.bodyLarge),
-        ],
-        if (intention != null) ...[
-          SectionHeader(title: l10n.sectionIntention),
-          Text(intention, style: t.bodyLarge),
-        ],
-        SectionHeader(title: timelineTitle),
-        Padding(
-          padding: const EdgeInsets.only(bottom: AppSpacing.sm),
-          child: Text(
-            l10n.stepCount(steps.length),
-            style: t.bodyMedium!.copyWith(color: context.palette.textSecondary),
-          ),
+        if (intro != null || intention != null)
+          _GuideIntroCard(intro: intro, intention: intention, gold: gold),
+        _TimelineHeader(
+          title: timelineTitle,
+          count: l10n.stepCount(steps.length),
         ),
         ...timeline,
       ],
+    );
+  }
+}
+
+/// Meaning and intention in one card: the meaning with the Kaaba mark,
+/// then the intention set off below a divider with its own icon, so the
+/// two read as one short introduction instead of two loose paragraphs.
+class _GuideIntroCard extends StatelessWidget {
+  const _GuideIntroCard({
+    required this.intro,
+    required this.intention,
+    required this.gold,
+  });
+
+  final String? intro;
+  final String? intention;
+  final bool gold;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    final AppLocalizations l10n = context.l10n;
+    final Color bg = gold ? p.goldContainer : p.primaryContainer;
+    final Color fg = gold ? p.onGoldContainer : p.onPrimaryContainer;
+    final Color accent = gold ? p.goldText : p.primaryText;
+
+    Widget label(String text) => Text(
+      text.toUpperCase(),
+      style: t.labelMedium!.copyWith(color: accent, letterSpacing: 0.6),
+    );
+
+    return Padding(
+      padding: const EdgeInsets.only(top: AppSpacing.xs),
+      child: AppSurface(
+        key: const ValueKey('guide-intro-card'),
+        color: bg,
+        borderColor: accent.withValues(alpha: 0.25),
+        radius: AppRadius.xlAll,
+        padding: const EdgeInsets.all(AppSpacing.lg),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (intro != null)
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Container(
+                    width: 48,
+                    height: 48,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: p.surface,
+                    ),
+                    child: KaabaIcon(size: AppSizes.iconLg, bandColor: p.gold),
+                  ),
+                  const SizedBox(width: AppSpacing.md),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Semantics(
+                          header: true,
+                          child: label(l10n.sectionMeaning),
+                        ),
+                        const SizedBox(height: AppSpacing.xxs),
+                        Text(
+                          intro!,
+                          key: const ValueKey('guide-intro'),
+                          style: t.bodyLarge!.copyWith(color: fg),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            if (intro != null && intention != null)
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
+                child: Divider(
+                  height: 1,
+                  thickness: 1,
+                  color: accent.withValues(alpha: 0.2),
+                ),
+              ),
+            if (intention != null)
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  SizedBox(
+                    width: 48,
+                    child: Icon(
+                      Icons.favorite_rounded,
+                      size: AppSizes.iconMd,
+                      color: accent,
+                    ),
+                  ),
+                  const SizedBox(width: AppSpacing.md),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Semantics(
+                          header: true,
+                          child: label(l10n.sectionIntention),
+                        ),
+                        const SizedBox(height: AppSpacing.xxs),
+                        Text(
+                          intention!,
+                          key: const ValueKey('guide-intention'),
+                          style: t.bodyLarge!.copyWith(color: fg),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Timeline heading with the step count as a pill at its end.
+class _TimelineHeader extends StatelessWidget {
+  const _TimelineHeader({required this.title, required this.count});
+
+  final String title;
+  final String count;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(
+        top: AppSpacing.xl,
+        bottom: AppSpacing.sm,
+      ),
+      // Wrap, not Row: with large text the count moves under the title
+      // instead of overflowing.
+      child: Wrap(
+        alignment: WrapAlignment.spaceBetween,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: AppSpacing.sm,
+        runSpacing: AppSpacing.xs,
+        children: [
+          Semantics(header: true, child: Text(title, style: t.titleLarge)),
+          DecoratedBox(
+            decoration: BoxDecoration(
+              color: p.surfaceMuted,
+              borderRadius: BorderRadius.circular(AppRadius.pill),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.sm,
+                vertical: AppSpacing.xxs,
+              ),
+              child: Text(
+                count,
+                key: const ValueKey('guide-step-count'),
+                style: t.labelMedium!.copyWith(color: p.textSecondary),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

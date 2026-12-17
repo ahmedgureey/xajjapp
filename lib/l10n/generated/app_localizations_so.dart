@@ -579,6 +579,10 @@ class AppLocalizationsSo extends AppLocalizations {
   String get hajjCompareTitle => 'Isbarbardhigga noocyada Xajka';
 
   @override
+  String get hajjHeroBody =>
+      'Dooro nooca Xajka aad gudanayso si aad u aragto tallaabooyinkiisa.';
+
+  @override
   String get hajjCompareHint =>
       'Niyadda, ixraamka, dawaafka, sacyiga iyo hadyiga';
 

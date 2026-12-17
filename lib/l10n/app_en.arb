@@ -136,6 +136,7 @@
   "rulingPositionLine": "{schools}: {category}",
   "explanationTitle": "Explanation",
   "hajjCompareTitle": "Compare the Hajj types",
+  "hajjHeroBody": "Choose the type of Hajj you are performing to see its steps.",
   "hajjCompareHint": "Intention, ihram, tawaf, sa’i and hady",
   "comparisonRow": "{row, select, intention{Intention} ihram{Ihram} umrah{Umrah} tawaf{Tawaf} sai{Sa’i} hady{Hady} sequence{Order of the rites} other{Other}}",
   "hajjTypeShort": "{type, select, tamattu{Umrah before Hajj} qiran{Hajj and Umrah in one ihram} ifrad{Hajj only} other{Hajj}}",

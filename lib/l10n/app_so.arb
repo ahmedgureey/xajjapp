@@ -751,6 +751,10 @@
   "@hajjCompareTitle": {
     "description": "Hajj comparison screen title and link."
   },
+  "hajjHeroBody": "Dooro nooca Xajka aad gudanayso si aad u aragto tallaabooyinkiisa.",
+  "@hajjHeroBody": {
+    "description": "One sentence in the header card of the Hajj guide: choose your Hajj type to see its steps."
+  },
   "hajjCompareHint": "Niyadda, ixraamka, dawaafka, sacyiga iyo hadyiga",
   "@hajjCompareHint": {
     "description": "Subtitle of the comparison link."

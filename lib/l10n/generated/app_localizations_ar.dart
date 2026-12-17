@@ -590,6 +590,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get hajjCompareTitle => 'مُقَارَنَةُ أَنْوَاعِ الْحَجِّ';
 
   @override
+  String get hajjHeroBody =>
+      'اخْتَرْ نَوْعَ الْحَجِّ الَّذِي تُؤَدِّيهِ لِتَرَى خُطُوَاتِهِ.';
+
+  @override
   String get hajjCompareHint =>
       'النِّيَّةُ وَالْإِحْرَامُ وَالطَّوَافُ وَالسَّعْيُ وَالْهَدْيُ';
 

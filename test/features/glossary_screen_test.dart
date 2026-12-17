@@ -33,6 +33,11 @@ void main() {
 
     testWidgets('the Hajj screen links to it', (tester) async {
       await pumpApp(tester, initialLocation: AppRoutes.hajj);
+      // The links sit below the fold; scroll until they are built.
+      for (int i = 0; i < 20 && _key('link-glossary').evaluate().isEmpty; i++) {
+        await tester.drag(find.byType(Scrollable).first, const Offset(0, -300));
+        await tester.pumpAndSettle();
+      }
       await tester.ensureVisible(_key('link-glossary'));
       await tester.pumpAndSettle();
       await tester.tap(_key('link-glossary'));

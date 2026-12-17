@@ -136,6 +136,7 @@
   "rulingPositionLine": "{schools}: {category}",
   "explanationTitle": "الشَّرْحُ",
   "hajjCompareTitle": "مُقَارَنَةُ أَنْوَاعِ الْحَجِّ",
+  "hajjHeroBody": "اخْتَرْ نَوْعَ الْحَجِّ الَّذِي تُؤَدِّيهِ لِتَرَى خُطُوَاتِهِ.",
   "hajjCompareHint": "النِّيَّةُ وَالْإِحْرَامُ وَالطَّوَافُ وَالسَّعْيُ وَالْهَدْيُ",
   "comparisonRow": "{row, select, intention{النِّيَّةُ} ihram{الْإِحْرَامُ} umrah{الْعُمْرَةُ} tawaf{الطَّوَافُ} sai{السَّعْيُ} hady{الْهَدْيُ} sequence{تَرْتِيبُ الْمَنَاسِكِ} other{أُخْرَى}}",
   "hajjTypeShort": "{type, select, tamattu{عُمْرَةٌ ثُمَّ حَجٌّ} qiran{حَجٌّ وَعُمْرَةٌ بِإِحْرَامٍ وَاحِدٍ} ifrad{حَجٌّ فَقَطْ} other{حَجٌّ}}",

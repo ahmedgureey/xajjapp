@@ -580,6 +580,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hajjCompareTitle => 'Compare the Hajj types';
 
   @override
+  String get hajjHeroBody =>
+      'Choose the type of Hajj you are performing to see its steps.';
+
+  @override
   String get hajjCompareHint => 'Intention, ihram, tawaf, sa’i and hady';
 
   @override

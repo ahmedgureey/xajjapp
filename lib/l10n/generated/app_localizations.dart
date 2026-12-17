@@ -916,6 +916,12 @@ abstract class AppLocalizations {
   /// **'Isbarbardhigga noocyada Xajka'**
   String get hajjCompareTitle;
 
+  /// One sentence in the header card of the Hajj guide: choose your Hajj type to see its steps.
+  ///
+  /// In so, this message translates to:
+  /// **'Dooro nooca Xajka aad gudanayso si aad u aragto tallaabooyinkiisa.'**
+  String get hajjHeroBody;
+
   /// Subtitle of the comparison link.
   ///
   /// In so, this message translates to:
