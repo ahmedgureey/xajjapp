@@ -311,6 +311,12 @@ class AppLocalizationsSo extends AppLocalizations {
   String get modeGuided => 'Habka gudashada';
 
   @override
+  String get homeWelcome => 'Ku soo dhowow';
+
+  @override
+  String get homeContinueStart => 'Ka bilow Hagaha Cumrada';
+
+  @override
   String get homeSectionGuides => 'Hagayaasha';
 
   @override

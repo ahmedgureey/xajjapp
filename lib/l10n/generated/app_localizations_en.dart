@@ -311,6 +311,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get modeGuided => 'Guided mode';
 
   @override
+  String get homeWelcome => 'Welcome';
+
+  @override
+  String get homeContinueStart => 'Start with the Umrah guide';
+
+  @override
   String get homeSectionGuides => 'Guides';
 
   @override

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/content/content_models.dart';
 import '../../../core/data/asset_paths.dart';
 import '../../../core/state/app_scope.dart';
 import '../../../core/state/guide_session_controller.dart';
@@ -10,14 +11,15 @@ import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
 
-/// S04 Home (Home refinement, after Phase 06):
+/// S04 Home (UI refresh):
 ///
-/// 1. the app name and the search entry;
+/// 1. a header with the app mark, the app name and a welcome line;
 /// 2. the big Xaj / Cumro cards (the two guides);
-/// 3. "Tools": checklist (first, at the owner's request), the Tawaf
-///    and Sa'i counters and the offline maps (moved here from Places);
-/// 4. "Guides": continue reading (last step read), duas, places and the
-///    dhikr counter.
+/// 3. a wide "Continue reading" card that names the last step read
+///    (or offers the Umrah guide before any reading);
+/// 4. "Tools": checklist (first, at the owner's request), the Tawaf
+///    and Sa'i counters and the offline maps, two per row;
+/// 5. "Guides": duas, places and the dhikr counter as one grouped list.
 ///
 /// Guided mode and progress are no longer on Home (owner's request); they
 /// stay reachable from Search, the Tools hub and an open guide.
@@ -61,22 +63,6 @@ class HomeScreen extends StatelessWidget {
       ),
     ];
     final List<FeatureItem> guides = [
-      // Opens the last step read; before any reading, the Umrah guide.
-      FeatureItem(
-        key: const ValueKey('home-continue-reading'),
-        label: l10n.learningContinue,
-        iconWidget: const AssetSvgIcon('guide'),
-        onTap: () {
-          final LearningPosition? learning = AppScope.of(context)
-              .guide
-              .learning;
-          context.push(
-            learning == null
-                ? AppRoutes.umrah
-                : AppRoutes.step(learning.stepId),
-          );
-        },
-      ),
       FeatureItem(
         key: const ValueKey('home-duas'),
         label: l10n.screenDuas,
@@ -95,10 +81,6 @@ class HomeScreen extends StatelessWidget {
         icon: Icons.touch_app_outlined,
         onTap: () => context.push(AppRoutes.dhikrCounter),
       ),
-    ];
-    // Both sections share one label size.
-    final List<String> labels = [
-      for (final FeatureItem i in [...tools, ...guides]) i.label,
     ];
 
     return Scaffold(
@@ -120,7 +102,7 @@ class HomeScreen extends StatelessWidget {
               ),
               children: [
                 const _HomeHeader(),
-                const SizedBox(height: AppSpacing.sm),
+                const SizedBox(height: AppSpacing.lg),
                 IntrinsicHeight(
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -149,26 +131,18 @@ class HomeScreen extends StatelessWidget {
                     ],
                   ),
                 ),
+                const SizedBox(height: AppSpacing.sm),
+                const _ContinueCard(),
                 SectionHeader(
                   key: const ValueKey('home-section-tools'),
                   title: l10n.screenTools,
                 ),
-                FeatureGrid(
-                  items: tools,
-                  compact: true,
-                  evenRows: false,
-                  fitLabels: labels,
-                ),
+                FeatureGrid(items: tools, compact: true, evenRows: false),
                 SectionHeader(
                   key: const ValueKey('home-section-guides'),
                   title: l10n.homeSectionGuides,
                 ),
-                FeatureGrid(
-                  items: guides,
-                  compact: true,
-                  evenRows: false,
-                  fitLabels: labels,
-                ),
+                _GuideList(items: guides),
               ],
             ),
           ),
@@ -245,7 +219,6 @@ class _RitualCard extends StatelessWidget {
                     AppSpacing.md,
                   ),
                   child: Column(
-                    mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
@@ -256,7 +229,31 @@ class _RitualCard extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: AppSpacing.xxs),
-                      Text(hint, style: t.bodyMedium!.copyWith(color: fg)),
+                      Text(
+                        hint,
+                        style: t.bodyMedium!.copyWith(
+                          color: fg.withValues(alpha: 0.85),
+                        ),
+                      ),
+                      const Spacer(),
+                      const SizedBox(height: AppSpacing.sm),
+                      Align(
+                        alignment: AlignmentDirectional.centerEnd,
+                        child: Container(
+                          width: 32,
+                          height: 32,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: fg.withValues(alpha: 0.12),
+                          ),
+                          child: Icon(
+                            Icons.arrow_forward_rounded,
+                            size: AppSizes.iconSm,
+                            color: fg,
+                            textDirection: Directionality.of(context),
+                          ),
+                        ),
+                      ),
                     ],
                   ),
                 ),
@@ -269,23 +266,223 @@ class _RitualCard extends StatelessWidget {
   }
 }
 
-/// App name at the top of Home (Home refinement): tells the pilgrim where
-/// they are without a banner. No icon: the Xaj / Cumro artwork right below
-/// already carries the imagery.
+/// Top of Home: the app mark (Kaaba in a green circle), the app name as a
+/// small gold overline and a welcome line. No banner: the Xaj / Cumro
+/// artwork right below carries the imagery.
 class _HomeHeader extends StatelessWidget {
   const _HomeHeader();
 
   @override
   Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
     return Padding(
-      padding: const EdgeInsetsDirectional.only(top: AppSpacing.xs),
-      child: Semantics(
-        header: true,
-        child: Text(
-          context.l10n.appTitle,
-          key: const ValueKey('home-title'),
-          style: Theme.of(context).textTheme.titleLarge,
-        ),
+      padding: const EdgeInsetsDirectional.only(top: AppSpacing.sm),
+      child: Row(
+        children: [
+          Container(
+            width: 52,
+            height: 52,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(shape: BoxShape.circle, color: p.primary),
+            child: KaabaIcon(size: 30, bandColor: p.goldContainer),
+          ),
+          const SizedBox(width: AppSpacing.sm),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Semantics(
+                  header: true,
+                  child: Text(
+                    context.l10n.appTitle,
+                    key: const ValueKey('home-title'),
+                    style: t.labelMedium!.copyWith(
+                      color: p.goldText,
+                      letterSpacing: 1.2,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  context.l10n.homeWelcome,
+                  key: const ValueKey('home-welcome'),
+                  style: t.headlineSmall!.copyWith(
+                    color: p.textPrimary,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Wide card under the Xaj / Cumro cards: opens the last step read and
+/// names it ("Cumrada · Dawaafka"); before any reading it offers the
+/// Umrah guide.
+class _ContinueCard extends StatelessWidget {
+  const _ContinueCard();
+
+  @override
+  Widget build(BuildContext context) {
+    final GuideSessionController guide = AppScope.of(context).guide;
+    return ListenableBuilder(
+      listenable: guide,
+      builder: (context, _) => ContentBuilder(
+        builder: (context, content) {
+          final AppLocalizations l10n = context.l10n;
+          final AppPalette p = context.palette;
+          final TextTheme t = Theme.of(context).textTheme;
+          final String locale = Localizations.localeOf(context).languageCode;
+          final LearningPosition? learning = guide.learning;
+          final (String, GuideStep)? found = learning == null
+              ? null
+              : content.step(learning.stepId);
+          final String subtitle = found == null
+              ? l10n.homeContinueStart
+              : '${l10n.ritualName(found.$1)} · '
+                    '${found.$2.title.pick(locale) ?? found.$2.id}';
+          return AppSurface(
+            key: const ValueKey('home-continue-reading'),
+            semanticLabel: l10n.learningContinue,
+            onTap: () => context.push(
+              found == null ? AppRoutes.umrah : AppRoutes.step(found.$2.id),
+            ),
+            radius: AppRadius.xlAll,
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Semantics(
+              label: subtitle,
+              excludeSemantics: true,
+              child: Row(
+                children: [
+                  Container(
+                    width: 48,
+                    height: 48,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      color: p.goldContainer,
+                      borderRadius: AppRadius.lgAll,
+                    ),
+                    child: const AssetSvgIcon('guide'),
+                  ),
+                  const SizedBox(width: AppSpacing.md),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(l10n.learningContinue, style: t.titleMedium),
+                        const SizedBox(height: 2),
+                        Text(
+                          subtitle,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: t.bodyMedium!.copyWith(color: p.textSecondary),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: AppSpacing.xs),
+                  Container(
+                    width: 36,
+                    height: 36,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: p.primary,
+                    ),
+                    child: Icon(
+                      Icons.play_arrow_rounded,
+                      color: p.onPrimary,
+                      textDirection: Directionality.of(context),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// The Guides section as one grouped card: icon, label, chevron per row,
+/// with dividers (same pattern as the links on the guide screens).
+class _GuideList extends StatelessWidget {
+  const _GuideList({required this.items});
+
+  final List<FeatureItem> items;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    return AppSurface(
+      padding: EdgeInsets.zero,
+      radius: AppRadius.xlAll,
+      child: Column(
+        children: [
+          for (int i = 0; i < items.length; i++) ...[
+            if (i > 0)
+              Divider(
+                height: 1,
+                thickness: 1,
+                indent: AppSpacing.md + 44 + AppSpacing.md,
+                color: p.border,
+              ),
+            Semantics(
+              key: items[i].key,
+              button: true,
+              label: items[i].label,
+              excludeSemantics: true,
+              child: InkWell(
+                onTap: items[i].onTap,
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minHeight: AppSizes.listItemMinHeight,
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppSpacing.md,
+                      vertical: AppSpacing.sm,
+                    ),
+                    child: Row(
+                      children: [
+                        Container(
+                          width: 44,
+                          height: 44,
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: p.primaryContainer,
+                          ),
+                          child:
+                              items[i].iconWidget ??
+                              Icon(
+                                items[i].icon,
+                                size: AppSizes.iconMd,
+                                color: p.featureIcon,
+                              ),
+                        ),
+                        const SizedBox(width: AppSpacing.md),
+                        Expanded(
+                          child: Text(
+                            items[i].label,
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
+                        ),
+                        Icon(AppIcons.chevron, color: p.textSecondary),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ],
       ),
     );
   }

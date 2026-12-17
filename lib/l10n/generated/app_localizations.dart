@@ -580,6 +580,18 @@ abstract class AppLocalizations {
   /// **'Habka gudashada'**
   String get modeGuided;
 
+  /// Welcome line under the app name at the top of Home.
+  ///
+  /// In so, this message translates to:
+  /// **'Ku soo dhowow'**
+  String get homeWelcome;
+
+  /// Subtitle of the Continue reading card on Home before any step has been read.
+  ///
+  /// In so, this message translates to:
+  /// **'Ka bilow Hagaha Cumrada'**
+  String get homeContinueStart;
+
   /// Home section heading over Guided mode, Learning mode, Duas and Places (Home refinement). Short.
   ///
   /// In so, this message translates to:

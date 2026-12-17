@@ -93,14 +93,13 @@ void main() {
 
     double y(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dy;
     double x(String key) => tester.getTopLeft(find.byKey(ValueKey(key))).dx;
-    // Order: title < cards < Tools < Guides. No search field on Home
+    // Order: title < cards < continue < Tools < Guides. No search field on Home
     // (the Search tab is in the bottom bar).
     expect(find.byKey(const ValueKey('home-search')), findsNothing);
     expect(y('home-title'), lessThan(y('home-hajj')));
-    expect(y('home-hajj'), lessThan(y('home-section-tools')));
+    expect(y('home-hajj'), lessThan(y('home-continue-reading')));
+    expect(y('home-continue-reading'), lessThan(y('home-section-tools')));
     expect(y('home-section-tools'), lessThan(y('home-checklist')));
-    expect(y('home-sai'), lessThan(y('home-section-guides')));
-    expect(y('home-section-guides'), lessThan(y('home-continue-reading')));
     expect(find.byKey(const ValueKey('home-mode-learning')), findsNothing);
     expect(find.byKey(const ValueKey('home-progress')), findsNothing);
     expect(find.byKey(const ValueKey('home-mode-guided')), findsNothing);
@@ -111,10 +110,16 @@ void main() {
     expect(y('home-sai'), greaterThan(y('home-checklist')));
     expect(x('home-sai'), x('home-checklist'));
     expect(y('home-map'), y('home-sai'));
-    // Guides: two per row.
-    expect(y('home-duas'), y('home-continue-reading'));
+    // Guides: one grouped list, one row each (below the fold).
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('home-dhikr')),
+      200,
+    );
+    expect(y('home-sai'), lessThan(y('home-section-guides')));
+    expect(y('home-section-guides'), lessThan(y('home-duas')));
     expect(y('home-places'), greaterThan(y('home-duas')));
-    expect(y('home-dhikr'), y('home-places'));
+    expect(y('home-dhikr'), greaterThan(y('home-places')));
+    expect(x('home-dhikr'), x('home-duas'));
   });
 
   testWidgets('Home tiles keep a 48 dp touch target and one label size', (
@@ -172,6 +177,7 @@ void main() {
         .getCenter(find.byKey(const ValueKey('home-umrah')))
         .dx;
     expect(hajj, greaterThan(umrah));
+    expect(find.text('أَهْلًا بِكَ'), findsOneWidget);
     await tester.scrollUntilVisible(
       find.byKey(const ValueKey('home-places')),
       200,
