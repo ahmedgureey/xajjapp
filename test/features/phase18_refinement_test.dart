@@ -49,8 +49,6 @@ void main() {
     addTearDown(() => tester.binding.setSurfaceSize(null));
     await pumpApp(tester);
     final Finder grid = find.byType(FeatureGrid);
-    await tester.scrollUntilVisible(grid.last, 200);
-    await tester.pumpAndSettle();
     final Set<double?> sizes = {
       for (final Text t in tester.widgetList<Text>(
         find.descendant(of: grid, matching: find.byType(Text)),

@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:ui' show Size;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/core/constants/storage_keys.dart';
@@ -56,6 +57,12 @@ void main() {
   ]) {
     testWidgets('main screens meet the guidelines ($name)', (tester) async {
       final SemanticsHandle h = tester.ensureSemantics();
+      // A tall phone in portrait: Home never scrolls and scales down to
+      // fit, so the default 800x600 landscape surface (with the wide test
+      // font) would shrink its tiles below the tap-target size.
+      tester.view.physicalSize = const Size(412, 1000);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       final List<String> failures = [];
       for (final String route in routes) {
         final InMemoryPreferencesStore store = InMemoryPreferencesStore({

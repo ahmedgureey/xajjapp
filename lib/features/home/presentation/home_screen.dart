@@ -21,8 +21,9 @@ import '../../../shared/widgets/widgets.dart';
 ///    and Sa'i counters and the offline maps, two per row;
 /// 5. "Guides": duas, places and the dhikr counter in one row.
 ///
-/// Everything fits on one phone screen without scrolling (owner's
-/// request); the list still scrolls when large text needs more room.
+/// Home never scrolls (owner's request): everything fits on one screen,
+/// and on a small phone or with large text the whole page is scaled
+/// down to fit instead.
 ///
 /// Guided mode and progress are no longer on Home (owner's request); they
 /// stay reachable from Search, the Tools hub and an open guide.
@@ -95,58 +96,81 @@ class HomeScreen extends StatelessWidget {
             constraints: const BoxConstraints(
               maxWidth: AppSizes.maxContentWidth,
             ),
-            child: ListView(
-              key: const ValueKey('home-screen'),
-              padding: const EdgeInsetsDirectional.fromSTEB(
-                AppSpacing.screen,
-                AppSpacing.xs,
-                AppSpacing.screen,
-                AppSpacing.md,
-              ),
-              children: [
-                const _HomeHeader(),
-                const SizedBox(height: AppSpacing.sm),
-                IntrinsicHeight(
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Expanded(
-                        child: _RitualCard(
-                          key: const ValueKey('home-hajj'),
-                          label: l10n.homeCardHajj,
-                          hint: l10n.homeCardHajjHint,
-                          scene: 'hajj_scene',
-                          gold: false,
-                          onTap: () => context.push(AppRoutes.hajj),
-                        ),
+            // Never scrolls (owner's request): the content is laid out at
+            // the screen's width and, when it is taller than the screen
+            // (small phone, large text), scaled down to fit.
+            child: LayoutBuilder(
+              builder: (context, box) => SizedBox(
+                key: const ValueKey('home-screen'),
+                height: box.maxHeight,
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.topCenter,
+                  child: SizedBox(
+                    width: box.maxWidth,
+                    child: Padding(
+                      padding: const EdgeInsetsDirectional.fromSTEB(
+                        AppSpacing.screen,
+                        AppSpacing.xs,
+                        AppSpacing.screen,
+                        AppSpacing.md,
                       ),
-                      const SizedBox(width: AppSpacing.sm),
-                      Expanded(
-                        child: _RitualCard(
-                          key: const ValueKey('home-umrah'),
-                          label: l10n.homeCardUmrah,
-                          hint: l10n.homeCardUmrahHint,
-                          scene: 'umrah_scene',
-                          gold: true,
-                          onTap: () => context.push(AppRoutes.umrah),
-                        ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const _HomeHeader(),
+                          const SizedBox(height: AppSpacing.sm),
+                          IntrinsicHeight(
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                Expanded(
+                                  child: _RitualCard(
+                                    key: const ValueKey('home-hajj'),
+                                    label: l10n.homeCardHajj,
+                                    hint: l10n.homeCardHajjHint,
+                                    scene: 'hajj_scene',
+                                    gold: false,
+                                    onTap: () => context.push(AppRoutes.hajj),
+                                  ),
+                                ),
+                                const SizedBox(width: AppSpacing.sm),
+                                Expanded(
+                                  child: _RitualCard(
+                                    key: const ValueKey('home-umrah'),
+                                    label: l10n.homeCardUmrah,
+                                    hint: l10n.homeCardUmrahHint,
+                                    scene: 'umrah_scene',
+                                    gold: true,
+                                    onTap: () => context.push(AppRoutes.umrah),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: AppSpacing.sm),
+                          const _ContinueCard(),
+                          SectionHeader(
+                            key: const ValueKey('home-section-tools'),
+                            title: l10n.screenTools,
+                          ),
+                          FeatureGrid(
+                            items: tools,
+                            compact: true,
+                            evenRows: false,
+                          ),
+                          SectionHeader(
+                            key: const ValueKey('home-section-guides'),
+                            title: l10n.homeSectionGuides,
+                          ),
+                          _TileRow(items: guides),
+                        ],
                       ),
-                    ],
+                    ),
                   ),
                 ),
-                const SizedBox(height: AppSpacing.sm),
-                const _ContinueCard(),
-                SectionHeader(
-                  key: const ValueKey('home-section-tools'),
-                  title: l10n.screenTools,
-                ),
-                FeatureGrid(items: tools, compact: true, evenRows: false),
-                SectionHeader(
-                  key: const ValueKey('home-section-guides'),
-                  title: l10n.homeSectionGuides,
-                ),
-                _TileRow(items: guides),
-              ],
+              ),
             ),
           ),
         ),

@@ -41,9 +41,6 @@ void main() {
     await pumpApp(tester);
     for (final MapEntry<String, String> e in _entries.entries) {
       final Finder entry = find.byKey(ValueKey(e.key));
-      await tester.scrollUntilVisible(entry, 200);
-      await tester.ensureVisible(entry);
-      await tester.pumpAndSettle();
       await tester.tap(entry);
       await tester.pumpAndSettle();
       expect(find.byKey(ValueKey(e.value)), findsOneWidget, reason: e.key);
@@ -118,6 +115,14 @@ void main() {
     expect(y('home-dhikr'), y('home-duas'));
     expect(x('home-duas'), lessThan(x('home-places')));
     expect(x('home-places'), lessThan(x('home-dhikr')));
+    // Home never scrolls (owner's request): no scrollable inside it.
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('home-screen')),
+        matching: find.byType(Scrollable),
+      ),
+      findsNothing,
+    );
   });
 
   testWidgets('Home tiles keep a 48 dp touch target and one label size', (
@@ -126,7 +131,6 @@ void main() {
     await pumpApp(tester);
     for (final String k in _entries.keys) {
       final Finder f = find.byKey(ValueKey(k));
-      await tester.scrollUntilVisible(f, 200);
       final Size s = tester.getSize(f);
       expect(s.height, greaterThanOrEqualTo(48), reason: k);
       expect(s.width, greaterThanOrEqualTo(48), reason: k);
@@ -176,10 +180,6 @@ void main() {
         .dx;
     expect(hajj, greaterThan(umrah));
     expect(find.text('دَلِيلُ الْحَجِّ'), findsOneWidget);
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('home-places')),
-      200,
-    );
     expect(find.byType(FeatureTile), findsWidgets);
   });
 }
