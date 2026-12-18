@@ -174,10 +174,10 @@ class GuideStepPage extends StatelessWidget {
           ),
         if (instructions.isNotEmpty || actions.isNotEmpty) ...[
           SectionHeader(title: l10n.howToDoIt),
-          for (final String i in instructions)
-            Padding(
-              padding: const EdgeInsets.only(bottom: AppSpacing.xs),
-              child: Text(i, style: t.bodyLarge),
+          if (instructions.isNotEmpty)
+            _NumberedCard(
+              key: const ValueKey('step-instructions'),
+              items: instructions,
             ),
           if (actions.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.xs),
@@ -207,7 +207,7 @@ class GuideStepPage extends StatelessWidget {
         // end of the page, so they are seen before the long sections.
         if (warnings.isNotEmpty) ...[
           SectionHeader(title: l10n.sectionWarnings),
-          for (final String w in warnings) _Warning(text: w),
+          _WarningCard(items: warnings),
         ],
         if (duas.isNotEmpty) SectionHeader(title: l10n.sectionDuas),
         for (final Dua d in duas) ...[
@@ -324,25 +324,94 @@ class _LearningModeNote extends StatelessWidget {
   }
 }
 
-class _Warning extends StatelessWidget {
-  const _Warning({required this.text});
+/// The warnings of a step in one soft red card, each with its icon.
+class _WarningCard extends StatelessWidget {
+  const _WarningCard({required this.items});
 
-  final String text;
+  final List<String> items;
 
   @override
   Widget build(BuildContext context) {
     final AppPalette p = context.palette;
+    return AppSurface(
+      color: p.errorContainer,
+      borderColor: p.error.withValues(alpha: 0.3),
+      padding: const EdgeInsets.all(AppSpacing.md),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final (int i, String w) in items.indexed)
+            Padding(
+              padding: EdgeInsets.only(top: i == 0 ? 0 : AppSpacing.sm),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(AppIcons.warning, color: p.error, size: AppSizes.iconMd),
+                  const SizedBox(width: AppSpacing.sm),
+                  Expanded(
+                    child: Text(
+                      w,
+                      style: Theme.of(context).textTheme.bodyLarge,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+/// "How to do it" paragraphs as numbered lines in one card, so the order
+/// is clear at a glance.
+class _NumberedCard extends StatelessWidget {
+  const _NumberedCard({super.key, required this.items});
+
+  final List<String> items;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
     return Padding(
       padding: const EdgeInsets.only(bottom: AppSpacing.xs),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Icon(AppIcons.warning, color: p.error, size: AppSizes.iconMd),
-          const SizedBox(width: AppSpacing.xs),
-          Expanded(
-            child: Text(text, style: Theme.of(context).textTheme.bodyLarge),
-          ),
-        ],
+      child: AppSurface(
+        padding: const EdgeInsets.all(AppSpacing.md),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            for (final (int i, String text) in items.indexed)
+              Padding(
+                padding: EdgeInsets.only(top: i == 0 ? 0 : AppSpacing.md),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    ExcludeSemantics(
+                      child: Container(
+                        width: 26,
+                        height: 26,
+                        margin: const EdgeInsets.only(top: 2),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: p.primaryContainer,
+                        ),
+                        child: Text(
+                          '${i + 1}',
+                          style: t.labelMedium!.copyWith(
+                            color: p.onPrimaryContainer,
+                          ),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: AppSpacing.sm),
+                    Expanded(child: Text(text, style: t.bodyLarge)),
+                  ],
+                ),
+              ),
+          ],
+        ),
       ),
     );
   }

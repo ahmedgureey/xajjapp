@@ -117,7 +117,17 @@ class _TopicPage extends StatelessWidget {
         ),
         if (summary != null) ...[
           const SizedBox(height: AppSpacing.sm),
-          Text(summary, style: t.titleMedium),
+          // The summary stands out as the one-line answer.
+          AppSurface(
+            key: const ValueKey('topic-summary'),
+            color: p.primaryContainer,
+            borderColor: p.primaryContainer,
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Text(
+              summary,
+              style: t.titleMedium!.copyWith(color: p.onPrimaryContainer),
+            ),
+          ),
         ],
         const SizedBox(height: AppSpacing.md),
         if (illustrations.isEmpty)
@@ -155,27 +165,47 @@ class _TopicPage extends StatelessWidget {
         ],
         // No per-school ruling ("Xukunka") section: owner request.
         // The owner asked for no "scholarly differences" section anywhere.
-        for (final (String kind, String text) d in _details(g, locale)) ...[
-          SectionHeader(
-            key: ValueKey('topic-detail-${d.$1}'),
-            title: l10n.guidanceDetail(d.$1),
-          ),
-          Text(d.$2, style: t.bodyLarge),
+        if (_details(g, locale) case final List<(String, String)> details
+            when details.isNotEmpty) ...[
+          const SizedBox(height: AppSpacing.lg),
+          for (final (String kind, String text) d in details) ...[
+            _DetailCard(
+              key: ValueKey('topic-detail-${d.$1}'),
+              kind: d.$1,
+              title: l10n.guidanceDetail(d.$1),
+              text: d.$2,
+            ),
+            const ListGap(),
+          ],
         ],
         if (warnings.isNotEmpty) ...[
           SectionHeader(title: l10n.sectionWarnings),
-          for (final String w in warnings)
-            Padding(
-              padding: const EdgeInsets.only(bottom: AppSpacing.xs),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Icon(AppIcons.warning, color: p.error, size: AppSizes.iconMd),
-                  const SizedBox(width: AppSpacing.xs),
-                  Expanded(child: Text(w, style: t.bodyLarge)),
-                ],
-              ),
+          AppSurface(
+            color: p.errorContainer,
+            borderColor: p.error.withValues(alpha: 0.3),
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (final (int i, String w) in warnings.indexed)
+                  Padding(
+                    padding: EdgeInsets.only(top: i == 0 ? 0 : AppSpacing.sm),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Icon(
+                          AppIcons.warning,
+                          color: p.error,
+                          size: AppSizes.iconMd,
+                        ),
+                        const SizedBox(width: AppSpacing.sm),
+                        Expanded(child: Text(w, style: t.bodyLarge)),
+                      ],
+                    ),
+                  ),
+              ],
             ),
+          ),
         ],
         if (g.askScholar) ...[
           const SizedBox(height: AppSpacing.sm),
@@ -201,17 +231,89 @@ class _TopicPage extends StatelessWidget {
         ],
         if (steps.isNotEmpty) ...[
           SectionHeader(title: l10n.relatedStepsTitle),
-          for (final GuideStep s in steps) ...[
-            AppListCard(
-              key: ValueKey('topic-step-${s.id}'),
-              title: s.title.pick(locale) ?? s.id,
-              subtitle: l10n.ritualName(_ritualOf(s.id)),
-              onTap: () => context.push(AppRoutes.step(s.id)),
-            ),
-            const ListGap(),
-          ],
+          LinkGroup(
+            items: [
+              for (final GuideStep s in steps)
+                LinkGroupItem(
+                  key: ValueKey('topic-step-${s.id}'),
+                  icon: Icons.format_list_numbered_rounded,
+                  title: s.title.pick(locale) ?? s.id,
+                  subtitle: l10n.ritualName(_ritualOf(s.id)),
+                  onTap: () => context.push(AppRoutes.step(s.id)),
+                ),
+            ],
+          ),
         ],
       ],
+    );
+  }
+}
+
+/// One detail of a topic (who it applies to, exceptions, …) as a card:
+/// an icon for its kind, the heading, then the text.
+class _DetailCard extends StatelessWidget {
+  const _DetailCard({
+    super.key,
+    required this.kind,
+    required this.title,
+    required this.text,
+  });
+
+  final String kind;
+  final String title;
+  final String text;
+
+  static IconData _icon(String kind) => switch (kind) {
+    'applies_to' => Icons.people_outline_rounded,
+    'conditions' => Icons.rule_rounded,
+    'exceptions' => Icons.do_not_disturb_on_outlined,
+    'consequence' => Icons.balance_rounded,
+    'deliberate' => Icons.report_gmailerrorred_rounded,
+    'forgetful' ||
+    'ignorance' ||
+    'forgetful_ignorance' => Icons.help_outline_rounded,
+    'necessity' => Icons.medical_services_outlined,
+    _ => Icons.info_outline_rounded,
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    return AppSurface(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 36,
+                height: 36,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: p.primaryContainer,
+                ),
+                child: Icon(
+                  _icon(kind),
+                  size: AppSizes.iconSm,
+                  color: p.onPrimaryContainer,
+                ),
+              ),
+              const SizedBox(width: AppSpacing.sm),
+              Expanded(
+                child: Semantics(
+                  header: true,
+                  child: Text(title, style: t.titleMedium),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: AppSpacing.xs),
+          Text(text, style: t.bodyLarge),
+        ],
+      ),
     );
   }
 }
