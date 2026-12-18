@@ -314,6 +314,25 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeContinueStart => 'Start with the Umrah guide';
 
   @override
+  String pageHeroBody(String page) {
+    String _temp0 = intl.Intl.selectLogic(page, {
+      'tools': 'Counters and tools to help you while performing the rites.',
+      'audience': 'Guidance for men and women, ihram prohibitions and fidya.',
+      'men': 'What applies to men in particular.',
+      'women': 'What applies to women in particular.',
+      'prohibitions': 'What may not be done while in ihram.',
+      'special': 'What to do when a special situation arises.',
+      'fidya': 'When and how fidya, dam and hady are given.',
+      'duas': 'Duas and remembrance for each stage of Umrah and Hajj.',
+      'places': 'Sites in Makkah and Madinah, and the map.',
+      'glossary': 'Hajj and Umrah terms explained simply.',
+      'checklist': 'Tick off what you have prepared before you travel.',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
   String get homeSectionGuides => 'Guides';
 
   @override

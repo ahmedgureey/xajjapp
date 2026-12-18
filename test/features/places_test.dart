@@ -235,6 +235,10 @@ void main() {
     testWidgets('Home entry opens Places, city card opens the list', (
       tester,
     ) async {
+      // Tall surface: the intro card pushes the list down.
+      tester.view.physicalSize = const Size(800, 1600);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       await pumpApp(tester);
       final Finder entry = find.byKey(const ValueKey('home-places'));
       await tester.tap(entry);

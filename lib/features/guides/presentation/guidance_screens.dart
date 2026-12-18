@@ -30,16 +30,19 @@ class AudienceGuidanceScreen extends StatelessWidget {
       screenId: 'S23',
       title: l10n.guidanceMenWomen,
       children: [
-        for (final (String id, IconData icon, String title, String route)
-            in links) ...[
-          AppListCard(
-            key: ValueKey('audience-$id'),
-            leading: Icon(icon),
-            title: title,
-            onTap: () => context.push(route),
-          ),
-          const ListGap(),
-        ],
+        PageHero(icon: AppIcons.audience, text: l10n.pageHeroBody('audience')),
+        LinkGroup(
+          items: [
+            for (final (String id, IconData icon, String title, String route)
+                in links)
+              LinkGroupItem(
+                key: ValueKey('audience-$id'),
+                icon: icon,
+                title: title,
+                onTap: () => context.push(route),
+              ),
+          ],
+        ),
       ],
     );
   }
@@ -74,6 +77,16 @@ class GuidanceListScreen extends StatelessWidget {
           screenId: screenId,
           title: title,
           children: [
+            PageHero(
+              icon: switch (section) {
+                GuidanceSection.men ||
+                GuidanceSection.women => AppIcons.audience,
+                GuidanceSection.prohibitions => AppIcons.warning,
+                GuidanceSection.special => AppIcons.special,
+                GuidanceSection.fidya => AppIcons.info,
+              },
+              text: l10n.pageHeroBody(section.name),
+            ),
             for (final GuidanceTopic t in topics) ...[
               AppListCard(
                 key: ValueKey('topic-${t.id}'),

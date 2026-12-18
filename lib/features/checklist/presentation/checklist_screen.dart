@@ -113,7 +113,13 @@ class _ChecklistScreenState extends State<ChecklistScreen> {
     return AppScrollPage(
       screenId: 'S21',
       title: l10n.screenChecklist,
-      children: [...sections],
+      children: [
+        PageHero(
+          icon: AppIcons.checklist,
+          text: l10n.pageHeroBody('checklist'),
+        ),
+        ...sections,
+      ],
     );
   }
 

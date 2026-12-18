@@ -95,6 +95,12 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
             screenId: 'S26',
             title: l10n.glossaryTitle,
             children: [
+              // The intro card gives way to results while searching.
+              if (_query.trim().isEmpty)
+                PageHero(
+                  icon: AppIcons.learn,
+                  text: l10n.pageHeroBody('glossary'),
+                ),
               AppSearchField(
                 key: const ValueKey('glossary-search'),
                 hint: l10n.glossarySearchHint,

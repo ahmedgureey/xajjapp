@@ -52,6 +52,10 @@ Future<void> _tap(WidgetTester tester, String key) async {
 void main() {
   group('library screens', () {
     testWidgets('categories show counts; tawaf lists its note', (tester) async {
+      // Tall surface: the intro card pushes the list down.
+      tester.view.physicalSize = const Size(800, 1600);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       await pumpApp(tester, initialLocation: AppRoutes.duas);
       expect(_screen('S15'), findsOneWidget);
       expect(_key('draft-content'), findsNothing);
@@ -68,6 +72,10 @@ void main() {
     testWidgets('stages are numbered in order; search finds a dua', (
       tester,
     ) async {
+      // Tall surface: the intro card pushes the list down.
+      tester.view.physicalSize = const Size(800, 1600);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       await pumpApp(tester, initialLocation: AppRoutes.duas);
       expect(_key('dua-search'), findsOneWidget);
       // Stage 1 is miqat and ihram, stage 5 is tawaf.

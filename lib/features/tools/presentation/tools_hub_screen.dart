@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
 import '../../../shared/widgets/widgets.dart';
@@ -29,16 +30,19 @@ class ToolsHubScreen extends StatelessWidget {
       screenId: 'S18',
       title: l10n.screenTools,
       children: [
-        for (final (String id, String icon, String title, String route)
-            in entries) ...[
-          AppListCard(
-            key: ValueKey('tools-$id'),
-            leading: SvgIconBadge(icon),
-            title: title,
-            onTap: () => context.push(route),
-          ),
-          const ListGap(),
-        ],
+        PageHero(icon: AppIcons.tools, text: l10n.pageHeroBody('tools')),
+        LinkGroup(
+          items: [
+            for (final (String id, String icon, String title, String route)
+                in entries)
+              LinkGroupItem(
+                key: ValueKey('tools-$id'),
+                leading: SvgIconBadge(icon),
+                title: title,
+                onTap: () => context.push(route),
+              ),
+          ],
+        ),
       ],
     );
   }

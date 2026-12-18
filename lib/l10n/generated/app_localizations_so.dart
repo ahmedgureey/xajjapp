@@ -314,6 +314,26 @@ class AppLocalizationsSo extends AppLocalizations {
   String get homeContinueStart => 'Ka bilow Hagaha Cumrada';
 
   @override
+  String pageHeroBody(String page) {
+    String _temp0 = intl.Intl.selectLogic(page, {
+      'tools': 'Tiriyeyaal iyo qalab kaa caawiya inta aad cibaadada gudanayso.',
+      'audience':
+          'Tilmaamaha ragga iyo dumarka, mamnuucaadka ixraamka iyo fidyada.',
+      'men': 'Waxyaabaha si gaar ah ugu khuseeya ragga.',
+      'women': 'Waxyaabaha si gaar ah ugu khuseeya dumarka.',
+      'prohibitions': 'Waxa aan la sameyn karin inta aad ixraamka ku jirto.',
+      'special': 'Waxa la sameeyo marka xaalad gaar ah ay dhacdo.',
+      'fidya': 'Goorta iyo sida fidyada, damka iyo hadyiga loo bixiyo.',
+      'duas': 'Ducooyinka iyo adkaarta marxalad kasta oo Cumrada iyo Xajka.',
+      'places': 'Goobaha Makka iyo Madiina, iyo khariidadda.',
+      'glossary': 'Ereyada Xajka iyo Cumrada oo si fudud loo sharxay.',
+      'checklist': 'Calaamadee waxa aad diyaarisay ka hor safarka.',
+      'other': '',
+    });
+    return '$_temp0';
+  }
+
+  @override
   String get homeSectionGuides => 'Hagayaasha';
 
   @override

@@ -433,6 +433,15 @@
   "@homeContinueStart": {
     "description": "Subtitle of the Continue reading card on Home before any step has been read."
   },
+  "pageHeroBody": "{page, select, tools{Tiriyeyaal iyo qalab kaa caawiya inta aad cibaadada gudanayso.} audience{Tilmaamaha ragga iyo dumarka, mamnuucaadka ixraamka iyo fidyada.} men{Waxyaabaha si gaar ah ugu khuseeya ragga.} women{Waxyaabaha si gaar ah ugu khuseeya dumarka.} prohibitions{Waxa aan la sameyn karin inta aad ixraamka ku jirto.} special{Waxa la sameeyo marka xaalad gaar ah ay dhacdo.} fidya{Goorta iyo sida fidyada, damka iyo hadyiga loo bixiyo.} duas{Ducooyinka iyo adkaarta marxalad kasta oo Cumrada iyo Xajka.} places{Goobaha Makka iyo Madiina, iyo khariidadda.} glossary{Ereyada Xajka iyo Cumrada oo si fudud loo sharxay.} checklist{Calaamadee waxa aad diyaarisay ka hor safarka.} other{}}",
+  "@pageHeroBody": {
+    "description": "One sentence in the green intro card at the top of a hub or list screen, saying what the screen is for.",
+    "placeholders": {
+      "page": {
+        "type": "String"
+      }
+    }
+  },
   "homeSectionGuides": "Hagayaasha",
   "@homeSectionGuides": {
     "description": "Home section heading over Guided mode, Learning mode, Duas and Places (Home refinement). Short."

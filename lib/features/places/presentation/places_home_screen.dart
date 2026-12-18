@@ -42,6 +42,12 @@ class _PlacesHomeScreenState extends State<PlacesHomeScreen> {
           screenId: 'P01',
           title: l10n.placesTitle,
           children: [
+            // The intro card gives way to results while searching.
+            if (!searching)
+              PageHero(
+                icon: AppIcons.location,
+                text: l10n.pageHeroBody('places'),
+              ),
             AppSearchField(
               key: const ValueKey('places-search'),
               hint: l10n.placesSearchHint,

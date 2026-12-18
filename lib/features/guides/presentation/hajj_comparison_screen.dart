@@ -44,19 +44,30 @@ class HajjComparisonScreen extends StatelessWidget {
           },
         ),
         SectionHeader(title: l10n.chooseHajjType),
-        for (final String type in AppRoutes.hajjTypes) ...[
-          AppListCard(
-            key: ValueKey('compare-open-$type'),
-            leading: KaabaIcon(
-              size: AppSizes.iconLg,
-              bandColor: context.palette.gold,
-            ),
-            title: l10n.openGuideOf(l10n.hajjTypeTitle(type)),
-            subtitle: l10n.hajjTypeShort(type),
-            onTap: () => context.push(AppRoutes.hajjType(type)),
-          ),
-          const ListGap(),
-        ],
+        LinkGroup(
+          items: [
+            for (final String type in AppRoutes.hajjTypes)
+              LinkGroupItem(
+                key: ValueKey('compare-open-$type'),
+                leading: Container(
+                  width: 44,
+                  height: 44,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: context.palette.primaryContainer,
+                  ),
+                  child: KaabaIcon(
+                    size: AppSizes.iconMd,
+                    bandColor: context.palette.gold,
+                  ),
+                ),
+                title: l10n.openGuideOf(l10n.hajjTypeTitle(type)),
+                subtitle: l10n.hajjTypeShort(type),
+                onTap: () => context.push(AppRoutes.hajjType(type)),
+              ),
+          ],
+        ),
       ],
     );
   }
@@ -77,8 +88,8 @@ class _Comparison extends StatelessWidget {
       children: [
         if (guides.values.any((g) => content.needsLabel(g.review)))
           const DraftContentNotice(),
-        for (final String row in Guide.comparisonRows) ...[
-          SectionHeader(title: l10n.comparisonRow(row)),
+        for (final (int i, String row) in Guide.comparisonRows.indexed) ...[
+          _RowHeader(number: i + 1, title: l10n.comparisonRow(row)),
           AppSurface(
             key: ValueKey('compare-row-$row'),
             padding: const EdgeInsets.all(AppSpacing.md),
@@ -119,11 +130,35 @@ class _Cell extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          l10n.hajjTypeTitle(type),
-          style: t.labelLarge!.copyWith(color: p.goldText),
+        // Each type keeps one colour on every row, so the eye can follow
+        // it down the page.
+        DecoratedBox(
+          decoration: BoxDecoration(
+            color: switch (type) {
+              'tamattu' => p.primaryContainer,
+              'qiran' => p.goldContainer,
+              _ => p.surfaceMuted,
+            },
+            borderRadius: BorderRadius.circular(AppRadius.pill),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.sm,
+              vertical: 2,
+            ),
+            child: Text(
+              l10n.hajjTypeTitle(type),
+              style: t.labelLarge!.copyWith(
+                color: switch (type) {
+                  'tamattu' => p.onPrimaryContainer,
+                  'qiran' => p.onGoldContainer,
+                  _ => p.textPrimary,
+                },
+              ),
+            ),
+          ),
         ),
-        const SizedBox(height: AppSpacing.xxs),
+        const SizedBox(height: AppSpacing.xs),
         if (text != null)
           Text(text!, style: t.bodyLarge)
         else
@@ -145,6 +180,52 @@ class _Cell extends StatelessWidget {
             ],
           ),
       ],
+    );
+  }
+}
+
+/// Heading of one comparison row, with its number in a green circle.
+class _RowHeader extends StatelessWidget {
+  const _RowHeader({required this.number, required this.title});
+
+  final int number;
+  final String title;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppPalette p = context.palette;
+    final TextTheme t = Theme.of(context).textTheme;
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(
+        top: AppSpacing.lg,
+        bottom: AppSpacing.xs,
+      ),
+      child: Row(
+        children: [
+          ExcludeSemantics(
+            child: Container(
+              width: 28,
+              height: 28,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: p.primary,
+              ),
+              child: Text(
+                '$number',
+                style: t.labelMedium!.copyWith(color: p.onPrimary),
+              ),
+            ),
+          ),
+          const SizedBox(width: AppSpacing.sm),
+          Expanded(
+            child: Semantics(
+              header: true,
+              child: Text(title, style: t.titleLarge),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

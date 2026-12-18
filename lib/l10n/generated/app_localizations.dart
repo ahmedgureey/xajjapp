@@ -586,6 +586,12 @@ abstract class AppLocalizations {
   /// **'Ka bilow Hagaha Cumrada'**
   String get homeContinueStart;
 
+  /// One sentence in the green intro card at the top of a hub or list screen, saying what the screen is for.
+  ///
+  /// In so, this message translates to:
+  /// **'{page, select, tools{Tiriyeyaal iyo qalab kaa caawiya inta aad cibaadada gudanayso.} audience{Tilmaamaha ragga iyo dumarka, mamnuucaadka ixraamka iyo fidyada.} men{Waxyaabaha si gaar ah ugu khuseeya ragga.} women{Waxyaabaha si gaar ah ugu khuseeya dumarka.} prohibitions{Waxa aan la sameyn karin inta aad ixraamka ku jirto.} special{Waxa la sameeyo marka xaalad gaar ah ay dhacdo.} fidya{Goorta iyo sida fidyada, damka iyo hadyiga loo bixiyo.} duas{Ducooyinka iyo adkaarta marxalad kasta oo Cumrada iyo Xajka.} places{Goobaha Makka iyo Madiina, iyo khariidadda.} glossary{Ereyada Xajka iyo Cumrada oo si fudud loo sharxay.} checklist{Calaamadee waxa aad diyaarisay ka hor safarka.} other{}}'**
+  String pageHeroBody(String page);
+
   /// Home section heading over Guided mode, Learning mode, Duas and Places (Home refinement). Short.
   ///
   /// In so, this message translates to:

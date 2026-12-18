@@ -108,6 +108,9 @@ class _DuaCategoriesScreenState extends State<DuaCategoriesScreen> {
           screenId: 'S15',
           title: l10n.screenDuas,
           children: [
+            // The intro card gives way to results while searching.
+            if (_query.trim().isEmpty)
+              PageHero(icon: AppIcons.duas, text: l10n.pageHeroBody('duas')),
             AppSearchField(
               key: const ValueKey('dua-search'),
               hint: l10n.duaSearchHint,

@@ -26,6 +26,7 @@ export 'info_note.dart';
 export 'instruction_card.dart';
 export 'kaaba_icon.dart';
 export 'language_selector.dart';
+export 'page_hero.dart';
 export 'pending_notice.dart';
 export 'progress_widgets.dart';
 export 'review_status_label.dart';
