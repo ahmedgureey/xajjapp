@@ -302,12 +302,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get modeLearning => 'More guidance';
-
-  @override
-  String get modeLearningHint => 'Continue reading where you stopped';
-
-  @override
   String get modeGuided => 'Guided mode';
 
   @override
@@ -316,7 +310,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String pageHeroBody(String page) {
     String _temp0 = intl.Intl.selectLogic(page, {
-      'tools': 'Counters and tools to help you while performing the rites.',
       'audience': 'Guidance for men and women, ihram prohibitions and fidya.',
       'men': 'What applies to men in particular.',
       'women': 'What applies to women in particular.',
@@ -690,9 +683,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get umrahCompleteDoubt =>
       'If you are unsure about a step, missed one, or made a mistake, ask a qualified scholar. Guidance on mistakes and special circumstances is linked here.';
-
-  @override
-  String get backToGuides => 'Back to guides';
 
   @override
   String get illustrationEnlarge => 'Tap to enlarge the illustration';

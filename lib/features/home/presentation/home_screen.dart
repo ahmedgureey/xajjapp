@@ -26,12 +26,12 @@ import '../../../shared/widgets/widgets.dart';
 /// down to fit instead.
 ///
 /// Guided mode and progress are no longer on Home (owner's request); they
-/// stay reachable from Search, the Tools hub and an open guide.
+/// stay reachable from Search and an open guide.
 ///
 /// The old single "Quick access" grid of nine equal tiles mixed tools,
 /// modes and resources, and its "Tools" tile only repeated four entries
-/// already on Home; it is gone (the Tools hub is still reachable from
-/// Search). The verse header, "Continue" and "Choose a mode" stay removed
+/// already on Home; it is gone, and so is the Tools hub itself. The verse
+/// header, "Continue" and "Choose a mode" stay removed
 /// (owner's request after Phase 20). Every entry opens a real route.
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});

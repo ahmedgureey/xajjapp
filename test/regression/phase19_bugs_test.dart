@@ -142,14 +142,9 @@ void main() {
   });
 
   group('BUG-003 top-level screens keep Back to Home', () {
-    testWidgets('Umrah complete -> back to guides -> Back -> Home', (
-      tester,
-    ) async {
+    testWidgets('Umrah complete -> back -> Home', (tester) async {
       await _pump(tester, AppRoutes.umrahComplete, {});
       await tester.tap(_key('complete-back'));
-      await tester.pumpAndSettle();
-      expect(_screen('S05'), findsOneWidget);
-      await tester.tap(find.byTooltip('Dib u noqo'));
       await tester.pumpAndSettle();
       expect(_screen('S04'), findsOneWidget);
     });

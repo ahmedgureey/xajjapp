@@ -10,6 +10,7 @@ import 'content_models.dart';
 import 'content_policy.dart';
 import 'content_types.dart';
 import 'content_validator.dart';
+import 'merged_topics.dart';
 
 PublicationChannel publicationChannelOf(ContentChannel c) => switch (c) {
   ContentChannel.dev => PublicationChannel.dev,
@@ -175,8 +176,18 @@ class ContentSnapshot {
     return list;
   }
 
-  /// A visible guidance topic, or null.
-  GuidanceTopic? topic(String id) {
+  /// A visible guidance topic, or null. A topic merged into a fuller one
+  /// gives that one, as long as it is visible too.
+  GuidanceTopic? topic(String id) =>
+      _visibleTopic(mergedTopics[id]) ?? _visibleTopic(id);
+
+  /// The visible topics merged into the topic [id].
+  List<GuidanceTopic> topicsMergedInto(String id) => [
+    for (final MapEntry<String, String> e in mergedTopics.entries)
+      if (e.value == id) ?_visibleTopic(e.key),
+  ];
+
+  GuidanceTopic? _visibleTopic(String? id) {
     final GuidanceTopic? t = bundle.topics[id];
     return t != null && isVisible(t.id, t.review) ? t : null;
   }

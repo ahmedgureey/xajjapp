@@ -147,7 +147,7 @@ void main() {
     expect(sizes, hasLength(1), reason: '$sizes');
   });
 
-  testWidgets('the Tools hub is still reachable from Search', (tester) async {
+  testWidgets('My progress is still reachable from Search', (tester) async {
     await pumpApp(tester);
     await tester.tap(
       find.descendant(
@@ -156,12 +156,18 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    await tester.enterText(find.byType(TextField).first, 'Qalabka');
+    await tester.enterText(find.byType(TextField).first, 'Horumarkayga');
     await tester.pumpAndSettle();
-    final Finder hit = find.byKey(const ValueKey('search-result-page:/tools'));
+    expect(
+      find.byKey(const ValueKey('search-result-page:/tools')),
+      findsNothing,
+    );
+    final Finder hit = find.byKey(
+      const ValueKey('search-result-page:/tools/progress'),
+    );
     await tester.tap(hit);
     await tester.pumpAndSettle();
-    expect(find.byKey(const ValueKey('screen-S18')), findsOneWidget);
+    expect(find.byKey(const ValueKey('screen-S22')), findsOneWidget);
   });
 
   testWidgets('Home mirrors in Arabic and labels are translated', (

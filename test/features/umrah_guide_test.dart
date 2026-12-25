@@ -174,7 +174,7 @@ void main() {
   });
 
   group('Umrah completion', () {
-    testWidgets('finish opens the completion screen; back to guides', (
+    testWidgets('finish opens the completion screen; back to Home', (
       tester,
     ) async {
       await pumpApp(tester, initialLocation: AppRoutes.step('umrah_hair'));
@@ -185,7 +185,7 @@ void main() {
         await _reveal(tester, _key('complete-step-$id'));
       }
       await _tap(tester, 'complete-back');
-      expect(_screen('S05'), findsOneWidget);
+      expect(_screen('S04'), findsOneWidget);
     });
   });
 

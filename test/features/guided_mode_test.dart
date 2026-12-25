@@ -467,9 +467,9 @@ void main() {
     expect(_key('guided-complete'), findsNothing);
     expect(s.guide.learning!.stepId, 'umrah_sai');
     expect(s.store.readJson('progress.v1'), isNull);
-    GoRouter.of(tester.element(_screen('S10'))).go(AppRoutes.guides);
+    GoRouter.of(tester.element(_screen('S10'))).go(AppRoutes.home);
     await tester.pumpAndSettle();
-    await _tap(tester, 'guides-continue');
+    await _tap(tester, 'home-continue-reading');
     expect(_screen('S10'), findsOneWidget);
     GoRouter.of(tester.element(_screen('S10').last)).go(AppRoutes.home);
     await tester.pumpAndSettle();
@@ -477,13 +477,12 @@ void main() {
     expect(_key('home-continue'), findsNothing);
   });
 
-  testWidgets('guided mode links to the learning hub', (tester) async {
+  testWidgets('guided mode has no link to the removed guides hub', (
+    tester,
+  ) async {
     await pumpApp(tester, initialLocation: AppRoutes.guidedMode);
-    await _tap(tester, 'guided-to-learning');
-    expect(_screen('S05'), findsOneWidget);
-    // Guided mode and the two guides are on Home, not listed again here.
-    expect(_key('guides-to-guided'), findsNothing);
-    expect(_key('guides-umrah'), findsNothing);
+    expect(_screen('S13a'), findsOneWidget);
+    expect(_key('guided-to-learning'), findsNothing);
   });
 
   testWidgets('unknown ritual in the route is not found', (tester) async {

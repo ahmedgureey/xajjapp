@@ -65,14 +65,6 @@ class GuidedModeScreen extends StatelessWidget {
                 ),
                 const ListGap(),
               ],
-              const SizedBox(height: AppSpacing.sm),
-              AppListCard(
-                key: const ValueKey('guided-to-learning'),
-                leading: const SvgIconBadge('guide'),
-                title: l10n.modeLearning,
-                description: l10n.modeLearningHint,
-                onTap: () => context.push(AppRoutes.guides),
-              ),
             ],
           );
         },

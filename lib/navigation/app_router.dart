@@ -18,7 +18,6 @@ import '../features/guided_mode/presentation/guided_mode_screen.dart';
 import '../features/guided_mode/presentation/guided_review_screen.dart';
 import '../features/guided_mode/presentation/guided_session_screen.dart';
 import '../features/guides/presentation/guidance_screens.dart';
-import '../features/guides/presentation/guides_hub_screen.dart';
 import '../features/guides/presentation/hajj_comparison_screen.dart';
 import '../features/guides/presentation/hajj_overview_screen.dart';
 import '../features/guides/presentation/hajj_types_screen.dart';
@@ -42,7 +41,6 @@ import '../features/settings/presentation/info_screens.dart';
 import '../features/settings/presentation/privacy_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
 import '../features/splash/presentation/splash_screen.dart';
-import '../features/tools/presentation/tools_hub_screen.dart';
 import '../features/topics/presentation/topic_detail_screen.dart';
 import '../shared/widgets/not_found_screen.dart';
 import 'app_routes.dart';
@@ -72,6 +70,134 @@ GoRouter createAppRouter({
     debugLabel: 'root',
   );
 
+  // Children of Home, so a screen opened directly (a link, or a reload on
+  // the web) still has Back to Home. Each one names [rootKey], as
+  // go_router does not pass it down, so all open above the tab bar.
+  final List<RouteBase> underHome = [
+    GoRoute(
+      parentNavigatorKey: rootKey,
+      path: 'guides', // AppRoutes.guides
+      redirect: _toHome(AppRoutes.guides),
+      routes: [
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'umrah',
+          builder: (_, _) => const UmrahOverviewScreen(),
+          routes: [
+            GoRoute(
+              parentNavigatorKey: rootKey,
+              path: 'complete',
+              builder: (_, _) => const UmrahCompleteScreen(),
+            ),
+          ],
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'hajj',
+          builder: (_, _) => const HajjTypesScreen(),
+          routes: [
+            // Before ':type', which only accepts the three type names.
+            GoRoute(
+              parentNavigatorKey: rootKey,
+              path: 'compare',
+              builder: (_, _) => const HajjComparisonScreen(),
+            ),
+            GoRoute(
+              parentNavigatorKey: rootKey,
+              path: ':type',
+              redirect: _only('type', AppRoutes.hajjTypes),
+              builder: (_, state) =>
+                  HajjOverviewScreen(type: state.pathParameters['type']!),
+            ),
+          ],
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'audience',
+          builder: (_, _) => const AudienceGuidanceScreen(),
+        ),
+        for (final (String path, GuidanceSection section) in const [
+          ('men', GuidanceSection.men),
+          ('women', GuidanceSection.women),
+          ('prohibitions', GuidanceSection.prohibitions),
+          ('fidya', GuidanceSection.fidya),
+        ])
+          GoRoute(
+            parentNavigatorKey: rootKey,
+            path: path,
+            builder: (_, _) => GuidanceListScreen(section: section),
+          ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'special',
+          builder: (_, _) => const SpecialCircumstancesScreen(),
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'glossary',
+          builder: (_, _) => const GlossaryScreen(),
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'evidence/:ritual',
+          redirect: _only('ritual', AppRoutes.evidenceRituals),
+          builder: (_, s) =>
+              EvidenceListScreen(ritual: s.pathParameters['ritual']!),
+        ),
+      ],
+    ),
+    GoRoute(
+      parentNavigatorKey: rootKey,
+      path: 'tools', // AppRoutes.tools
+      redirect: _toHome(AppRoutes.tools),
+      routes: [
+        // Query: step=<stepId> | ritual=<ritual> | practice=1 | choose=1.
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'tawaf',
+          builder: (_, s) => TawafCounterScreen(
+            stepId: s.uri.queryParameters['step'],
+            ritual: _ritualParam(s),
+            practice: s.uri.queryParameters['practice'] == '1',
+            choose: s.uri.queryParameters['choose'] == '1',
+          ),
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'sai',
+          builder: (_, s) => SaiCounterScreen(
+            stepId: s.uri.queryParameters['step'],
+            ritual: _ritualParam(s),
+            practice: s.uri.queryParameters['practice'] == '1',
+            choose: s.uri.queryParameters['choose'] == '1',
+          ),
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'dhikr',
+          builder: (_, _) => const DhikrCounterScreen(),
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'checklist',
+          builder: (_, _) => const ChecklistScreen(),
+        ),
+        GoRoute(
+          parentNavigatorKey: rootKey,
+          path: 'progress',
+          builder: (_, _) => const ProgressScreen(),
+          routes: [
+            GoRoute(
+              parentNavigatorKey: rootKey,
+              path: 'steps',
+              builder: (_, _) => const ProgressStepsScreen(),
+            ),
+          ],
+        ),
+      ],
+    ),
+  ];
+
   return GoRouter(
     navigatorKey: rootKey,
     initialLocation: initialLocation,
@@ -85,6 +211,7 @@ GoRouter createAppRouter({
               GoRoute(
                 path: AppRoutes.home,
                 builder: (_, _) => const HomeScreen(),
+                routes: underHome,
               ),
             ],
           ),
@@ -147,64 +274,6 @@ GoRouter createAppRouter({
         builder: (_, _) => const LanguageScreen(),
       ),
       GoRoute(
-        path: AppRoutes.guides,
-        builder: (_, _) => const GuidesHubScreen(),
-        routes: [
-          GoRoute(
-            path: 'umrah',
-            builder: (_, _) => const UmrahOverviewScreen(),
-            routes: [
-              GoRoute(
-                path: 'complete',
-                builder: (_, _) => const UmrahCompleteScreen(),
-              ),
-            ],
-          ),
-          GoRoute(
-            path: 'hajj',
-            builder: (_, _) => const HajjTypesScreen(),
-            routes: [
-              // Before ':type', which only accepts the three type names.
-              GoRoute(
-                path: 'compare',
-                builder: (_, _) => const HajjComparisonScreen(),
-              ),
-              GoRoute(
-                path: ':type',
-                redirect: _only('type', AppRoutes.hajjTypes),
-                builder: (_, state) =>
-                    HajjOverviewScreen(type: state.pathParameters['type']!),
-              ),
-            ],
-          ),
-          GoRoute(
-            path: 'audience',
-            builder: (_, _) => const AudienceGuidanceScreen(),
-          ),
-          for (final (String path, GuidanceSection section) in const [
-            ('men', GuidanceSection.men),
-            ('women', GuidanceSection.women),
-            ('prohibitions', GuidanceSection.prohibitions),
-            ('fidya', GuidanceSection.fidya),
-          ])
-            GoRoute(
-              path: path,
-              builder: (_, _) => GuidanceListScreen(section: section),
-            ),
-          GoRoute(
-            path: 'special',
-            builder: (_, _) => const SpecialCircumstancesScreen(),
-          ),
-          GoRoute(path: 'glossary', builder: (_, _) => const GlossaryScreen()),
-          GoRoute(
-            path: 'evidence/:ritual',
-            redirect: _only('ritual', AppRoutes.evidenceRituals),
-            builder: (_, s) =>
-                EvidenceListScreen(ritual: s.pathParameters['ritual']!),
-          ),
-        ],
-      ),
-      GoRoute(
         path: AppRoutes.duas,
         builder: (_, _) => const DuaCategoriesScreen(),
         routes: [
@@ -213,46 +282,6 @@ GoRouter createAppRouter({
             redirect: _only('category', AppRoutes.duaCategories),
             builder: (_, s) =>
                 DuaListScreen(category: s.pathParameters['category']!),
-          ),
-        ],
-      ),
-      GoRoute(
-        path: AppRoutes.tools,
-        builder: (_, _) => const ToolsHubScreen(),
-        routes: [
-          // Query: step=<stepId> | ritual=<ritual> | practice=1 | choose=1.
-          GoRoute(
-            path: 'tawaf',
-            builder: (_, s) => TawafCounterScreen(
-              stepId: s.uri.queryParameters['step'],
-              ritual: _ritualParam(s),
-              practice: s.uri.queryParameters['practice'] == '1',
-              choose: s.uri.queryParameters['choose'] == '1',
-            ),
-          ),
-          GoRoute(
-            path: 'sai',
-            builder: (_, s) => SaiCounterScreen(
-              stepId: s.uri.queryParameters['step'],
-              ritual: _ritualParam(s),
-              practice: s.uri.queryParameters['practice'] == '1',
-              choose: s.uri.queryParameters['choose'] == '1',
-            ),
-          ),
-          GoRoute(path: 'dhikr', builder: (_, _) => const DhikrCounterScreen()),
-          GoRoute(
-            path: 'checklist',
-            builder: (_, _) => const ChecklistScreen(),
-          ),
-          GoRoute(
-            path: 'progress',
-            builder: (_, _) => const ProgressScreen(),
-            routes: [
-              GoRoute(
-                path: 'steps',
-                builder: (_, _) => const ProgressStepsScreen(),
-              ),
-            ],
           ),
         ],
       ),
@@ -341,3 +370,9 @@ GoRouter createAppRouter({
     ],
   );
 }
+
+/// The Guides and Tools hubs were removed (owner's request: they repeated
+/// Home). Their paths stay as parents of the other routes; opened on
+/// their own they lead to Home.
+GoRouterRedirect _toHome(String path) =>
+    (_, state) => state.uri.path == path ? AppRoutes.home : null;

@@ -68,8 +68,17 @@ class _TopicPage extends StatelessWidget {
     final List<String> points = [
       for (final LocalizedText x in g.points) ?x.pick(locale),
     ];
-    final List<String> warnings = [
-      for (final LocalizedText x in g.warnings) ?x.pick(locale),
+    final List<GuidanceTopic> merged = content.topicsMergedInto(g.id);
+    // A set: the same warning is not shown twice.
+    final Set<String> warnings = {
+      for (final GuidanceTopic m in [g, ...merged])
+        for (final LocalizedText x in m.warnings) ?x.pick(locale),
+    };
+    // The compensation is not part of the prohibition's own summary, so it
+    // keeps a card. The other merged summaries only repeat this page.
+    final List<GuidanceTopic> mergedRulings = [
+      for (final GuidanceTopic m in merged)
+        if (m.section == GuidanceSection.fidya) m,
     ];
     final List<Illustration> illustrations = [
       for (final String id in g.illustrationIds) ?content.illustration(id),
@@ -178,6 +187,16 @@ class _TopicPage extends StatelessWidget {
             const ListGap(),
           ],
         ],
+        for (final GuidanceTopic m in mergedRulings)
+          if (m.summary.pick(locale) case final String text) ...[
+            _DetailCard(
+              key: ValueKey('topic-merged-${m.id}'),
+              kind: 'consequence',
+              title: m.title.pick(locale) ?? m.id,
+              text: text,
+            ),
+            const ListGap(),
+          ],
         if (warnings.isNotEmpty) ...[
           SectionHeader(title: l10n.sectionWarnings),
           AppSurface(

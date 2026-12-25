@@ -118,7 +118,7 @@ Full-screen routes
 | S03 | Profile (optional) | `/onboarding/profile` | Man / Woman / Show both; planned Hajj type or "Not sure"; Skip | choice cards | FR-GEN-01 |
 | S03b | Welcome | `/onboarding/welcome` | 3 short points: offline, Learning vs Guided, text size; "Start" | — | FR-ONB-01 |
 | S04 | Home | `/` | Continue card, 6 shortcut tiles, search | NavTile, Continue card | FR-NAV-02/03 |
-| S05 | Guides hub | `/guides` | Umrah, Hajj, Men & women, Special circumstances, Common mistakes, Glossary | NavTile | FR-NAV |
+| S05 | Guides hub | `/guides` | **Removed** (owner's request: it only repeated Home's "Continue reading"). The path redirects to Home. | — | FR-NAV |
 | S06 | Umrah overview | `/guides/umrah` | Short intro, ordered list of steps with ruling badges and done state, "Start guided" | StepCard, BigActionButton | FR-UMR-01 |
 | S07 | Hajj types | `/guides/hajj` | 3 cards (Tamattu', Qiraan, Ifraad), each with a one-line summary; "Compare" and "Which is for me?" | NavTile | FR-HAJ-01/02 |
 | S07b | Compare types | `/guides/hajj/compare` | Side-by-side table, in rows (mobile friendly, not a wide grid) | comparison rows | FR-HAJ-02 |
@@ -136,7 +136,7 @@ Full-screen routes
 | S15 | Dua categories | `/duas` | Situations (ihram, Tawaf, Safa–Marwa, Arafah, …) | NavTile | FR-DUA-01 |
 | S16 | Dua list | `/duas/c/:category` | Dua cards with origin tag (ma'thur / general) and audio icon | DuaCard (compact) | FR-DUA-02/03 |
 | S17 | Dua detail | `/dua/:id` | Large Arabic, transliteration, translation, when, how many times, source, audio player, repeat | DuaCard, AudioPlayerBar | FR-DUA-02/04 |
-| S18 | Tools hub | `/tools` | Tawaf counter, Sa'i counter, Checklist, My progress, Emergency info | NavTile | — |
+| S18 | Tools hub | `/tools` | **Removed** (owner's request: it repeated Home). The path redirects to Home; My progress is opened from Search. | — | — |
 | S19 | Tawaf counter | `/tools/tawaf?step=<id>` · `?practice=1` · `?ritual=<id>` · `?choose=1` | Tawaf/Sa'i tabs, session line with Change, ring "3 / 7", large +, −, Undo, Reset (confirmed), Black Stone start/end, ill_tawaf_top_view, unsure-of-count link, explicit "mark step" in a guide. No per-circuit dua. S19c chooses the step when none is known | CounterRing | FR-CNT |
 | S20 | Sa'i counter | `/tools/sai` (same query) | As S19 plus the direction: "Passage 3: Safa → Marwah", position, Safa–Marwah track (never mirrored), 7 passage chips, ill_sai_passages. S20c chooses the step | CounterRing, SaiTrack | FR-CNT-02 |
 | S21 | Travel checklist | `/tools/checklist` | Progress ring and "n of N ready", official-requirements and practical-vs-religious notes, link to Ihram prohibitions, category filter chips, hide completed, checkbox rows (official / Ihram tags), add / edit / delete own items (dialog), reset with confirmation (Phase 14) | CheckboxListTile, ProgressRing | FR-PRG-03 |
@@ -310,7 +310,7 @@ Updated in Phase 03 for the 4-tab navigation (S27 More hub removed) and in Phase
 /search                     S26        (tab 2)  ✓
 /bookmarks                  S27b       (tab 3)  ✓
 /settings                   S28        (tab 4)  ✓
-/guides                     S05  ✓
+/guides                     → Home (S05 removed)
 /guides/umrah               S06  ✓
 /guides/hajj                S07  ✓
 /guides/hajj/compare        S07b
@@ -330,7 +330,7 @@ Updated in Phase 03 for the 4-tab navigation (S27 More hub removed) and in Phase
 /duas                       S15  ✓
 /duas/c/:category           S16  ✓
 /dua/:id                    S17  ✓
-/tools                      S18  ✓
+/tools                      → Home (S18 removed)
 /tools/tawaf                S19        (full screen)  ✓
 /tools/sai                  S20        (full screen)  ✓
 /tools/checklist            S21  ✓

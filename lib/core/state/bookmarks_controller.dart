@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 
 import '../constants/storage_keys.dart';
+import '../content/merged_topics.dart';
 import '../storage/preferences_store.dart';
 import 'safe_storage.dart';
 
@@ -106,7 +107,7 @@ class BookmarksController extends ChangeNotifier {
       final Object? id = raw['id'];
       final DateTime? at = DateTime.tryParse('${raw['addedAt']}');
       if (id is! String || at == null) continue;
-      final Bookmark? b = Bookmark.fromKey(id, at);
+      final Bookmark? b = Bookmark.fromKey(mergedBookmarkKey(id), at);
       if (b != null && seen.add(b.id)) out.add(b);
     }
     return List.unmodifiable(out);
@@ -119,7 +120,7 @@ class BookmarksController extends ChangeNotifier {
     final DateTime now = _clock();
     final Set<String> seen = {};
     final List<Bookmark> out = [
-      for (final String k in items.whereType<String>())
+      for (final String k in items.whereType<String>().map(mergedBookmarkKey))
         if (seen.add(k)) ?Bookmark.fromKey(k, now),
     ];
     _items = List.unmodifiable(out);

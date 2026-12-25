@@ -302,12 +302,6 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get modeLearning => 'Tilmaamo dheeraad';
-
-  @override
-  String get modeLearningHint => 'Ka sii wad akhriska halkii aad ka joogtay';
-
-  @override
   String get modeGuided => 'Habka gudashada';
 
   @override
@@ -316,7 +310,6 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String pageHeroBody(String page) {
     String _temp0 = intl.Intl.selectLogic(page, {
-      'tools': 'Tiriyeyaal iyo qalab kaa caawiya inta aad cibaadada gudanayso.',
       'audience':
           'Tilmaamaha ragga iyo dumarka, mamnuucaadka ixraamka iyo fidyada.',
       'men': 'Waxyaabaha si gaar ah ugu khuseeya ragga.',
@@ -692,9 +685,6 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get umrahCompleteDoubt =>
       'Haddii aad ka shakido tallaabo, mid aad ka tagtay, ama khalad ku dhacay, weydii culimo u qalma. Hagaha khaladaadka iyo xaaladaha gaarka ah ayaa halkan ku jira.';
-
-  @override
-  String get backToGuides => 'Ku noqo hagayaasha';
 
   @override
   String get illustrationEnlarge => 'Taabo si aad u weynayso sawirka';

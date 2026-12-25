@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xajjapp/app.dart';
+import 'package:xajjapp/core/content/content_models.dart';
 import 'package:xajjapp/core/content/content_repository.dart';
 import 'package:xajjapp/core/content/content_types.dart';
+import 'package:xajjapp/core/content/merged_topics.dart';
 import 'package:xajjapp/core/data/asset_json_loader.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/state/bookmarks_controller.dart';
@@ -10,6 +12,7 @@ import 'package:xajjapp/core/state/counter_controller.dart';
 import 'package:xajjapp/core/state/guide_session_controller.dart';
 import 'package:xajjapp/core/state/settings_controller.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
+import 'package:xajjapp/features/search/search_index.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
 import 'package:xajjapp/shared/widgets/widgets.dart';
 
@@ -66,24 +69,6 @@ Future<void> _pumpProd(WidgetTester tester, String location) async {
 }
 
 void main() {
-  testWidgets('More guidance lists no topics', (tester) async {
-    await pumpApp(tester, initialLocation: AppRoutes.guides);
-    // "More guidance" keeps only Continue reading (owner's request); the
-    // topics are linked from the Umrah, Hajj and men & women screens.
-    expect(find.text('Tilmaamo dheeraad'), findsWidgets);
-    for (final String id in [
-      'prohibitions',
-      'fidya',
-      'audience',
-      'special',
-      'mistakes',
-      'evidence-umrah',
-      'evidence-hajj',
-    ]) {
-      expect(_key('guides-$id'), findsNothing, reason: id);
-    }
-  });
-
   testWidgets('S23 leads to the four guidance lists', (tester) async {
     await pumpApp(tester, initialLocation: AppRoutes.audience);
     expect(_screen('S23'), findsOneWidget);
@@ -133,6 +118,53 @@ void main() {
       ),
       findsOneWidget,
     );
+  });
+
+  for (final (String list, String merged, String full) in [
+    (AppRoutes.special, 'sc_menstruation', 'women_menstruation'),
+    (AppRoutes.special, 'sc_postpartum', 'women_postpartum'),
+    (AppRoutes.fidya, 'fid_intimacy', 'proh_intimacy'),
+  ]) {
+    testWidgets('$merged stays listed and opens $full', (tester) async {
+      final AppServices s = await pumpApp(tester, initialLocation: list);
+      final Map<String, GuidanceTopic> topics = s.content.loaded!.bundle.topics;
+      await _tap(tester, 'topic-$merged');
+      expect(_screen('S24b'), findsOneWidget);
+      await _reveal(tester, find.text(topics[full]!.summary.pick('so')!));
+      if (merged == 'fid_intimacy') {
+        await _reveal(tester, _key('topic-merged-fid_intimacy'));
+        await _reveal(tester, find.text(topics[merged]!.summary.pick('so')!));
+      }
+      // No warning of either record is lost.
+      for (final LocalizedText w in [
+        ...topics[full]!.warnings,
+        ...topics[merged]!.warnings,
+      ]) {
+        await _reveal(tester, find.text(w.pick('so')!));
+      }
+    });
+  }
+
+  testWidgets('a merged topic is one search result; its bookmark moves', (
+    tester,
+  ) async {
+    final InMemoryPreferencesStore store = InMemoryPreferencesStore({
+      'bookmarks.v1':
+          '{"v":2,"items":['
+          '{"id":"topic:sc_menstruation","addedAt":"2026-01-02T00:00:00Z"},'
+          '{"id":"topic:women_menstruation","addedAt":"2026-01-01T00:00:00Z"}'
+          ']}',
+    });
+    final AppServices s = await pumpApp(tester, store: store);
+    expect(s.bookmarks.keys, ['topic:women_menstruation']);
+    final SearchIndex index = SearchIndex.of(s.content.loaded!);
+    for (final MapEntry<String, String> e in mergedTopics.entries) {
+      expect(index.doc('topic:${e.key}'), isNull, reason: e.key);
+      expect(index.doc('topic:${e.value}'), isNotNull, reason: e.value);
+    }
+    expect([
+      for (final SearchHit h in index.search('Kafaarada galmada')) h.doc.key,
+    ], contains('topic:proh_intimacy'));
   });
 
   testWidgets('evidence opens on tap; a related step link works', (

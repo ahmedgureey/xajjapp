@@ -199,7 +199,7 @@
   },
   "screenTools": "Qalabka",
   "@screenTools": {
-    "description": "Screen title: Tools hub (S18)."
+    "description": "Heading of the tools section on Home."
   },
   "screenTawafCounter": "Tiriyaha Dawaafka",
   "@screenTawafCounter": {
@@ -417,14 +417,6 @@
       }
     }
   },
-  "modeLearning": "Tilmaamo dheeraad",
-  "@modeLearning": {
-    "description": "Learning mode name."
-  },
-  "modeLearningHint": "Ka sii wad akhriska halkii aad ka joogtay",
-  "@modeLearningHint": {
-    "description": "Learning mode description."
-  },
   "modeGuided": "Habka gudashada",
   "@modeGuided": {
     "description": "Guided mode name."
@@ -433,7 +425,7 @@
   "@homeContinueStart": {
     "description": "Subtitle of the Continue reading card on Home before any step has been read."
   },
-  "pageHeroBody": "{page, select, tools{Tiriyeyaal iyo qalab kaa caawiya inta aad cibaadada gudanayso.} audience{Tilmaamaha ragga iyo dumarka, mamnuucaadka ixraamka iyo fidyada.} men{Waxyaabaha si gaar ah ugu khuseeya ragga.} women{Waxyaabaha si gaar ah ugu khuseeya dumarka.} prohibitions{Waxa aan la sameyn karin inta aad ixraamka ku jirto.} special{Waxa la sameeyo marka xaalad gaar ah ay dhacdo.} fidya{Goorta iyo sida fidyada, damka iyo hadyiga loo bixiyo.} duas{Ducooyinka iyo adkaarta marxalad kasta oo Cumrada iyo Xajka.} places{Goobaha Makka iyo Madiina, iyo khariidadda.} glossary{Ereyada Xajka iyo Cumrada oo si fudud loo sharxay.} checklist{Calaamadee waxa aad diyaarisay ka hor safarka.} other{}}",
+  "pageHeroBody": "{page, select, audience{Tilmaamaha ragga iyo dumarka, mamnuucaadka ixraamka iyo fidyada.} men{Waxyaabaha si gaar ah ugu khuseeya ragga.} women{Waxyaabaha si gaar ah ugu khuseeya dumarka.} prohibitions{Waxa aan la sameyn karin inta aad ixraamka ku jirto.} special{Waxa la sameeyo marka xaalad gaar ah ay dhacdo.} fidya{Goorta iyo sida fidyada, damka iyo hadyiga loo bixiyo.} duas{Ducooyinka iyo adkaarta marxalad kasta oo Cumrada iyo Xajka.} places{Goobaha Makka iyo Madiina, iyo khariidadda.} glossary{Ereyada Xajka iyo Cumrada oo si fudud loo sharxay.} checklist{Calaamadee waxa aad diyaarisay ka hor safarka.} other{}}",
   "@pageHeroBody": {
     "description": "One sentence in the green intro card at the top of a hub or list screen, saying what the screen is for.",
     "placeholders": {
@@ -870,10 +862,6 @@
   "umrahCompleteDoubt": "Haddii aad ka shakido tallaabo, mid aad ka tagtay, ama khalad ku dhacay, weydii culimo u qalma. Hagaha khaladaadka iyo xaaladaha gaarka ah ayaa halkan ku jira.",
   "@umrahCompleteDoubt": {
     "description": "Completion screen note pointing to scholars and guidance."
-  },
-  "backToGuides": "Ku noqo hagayaasha",
-  "@backToGuides": {
-    "description": "Button back to the guides hub."
   },
   "illustrationEnlarge": "Taabo si aad u weynayso sawirka",
   "@illustrationEnlarge": {

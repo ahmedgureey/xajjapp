@@ -16,7 +16,7 @@ abstract final class AppRoutes {
   static const String onboardingLanguage = '/onboarding/language'; // S02
 
   // Guides (full screen). /guides is the Learning-mode hub.
-  static const String guides = '/guides'; // S05
+  static const String guides = '/guides'; // parent path, opens Home
   static const String umrah = '/guides/umrah'; // S06
   static const String umrahComplete = '/guides/umrah/complete'; // S06c
   static const String hajj = '/guides/hajj'; // S07
@@ -43,7 +43,7 @@ abstract final class AppRoutes {
   // Duas and tools (full screen)
   static const String duas = '/duas'; // S15
   static String duaCategory(String category) => '/duas/c/$category'; // S16
-  static const String tools = '/tools'; // S18
+  static const String tools = '/tools'; // parent path, opens Home
   static const String tawafCounter = '/tools/tawaf'; // S19
   static const String saiCounter = '/tools/sai'; // S20
   static const String dhikrCounter = '/tools/dhikr'; // S19d

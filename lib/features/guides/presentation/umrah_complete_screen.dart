@@ -5,7 +5,6 @@ import '../../../core/content/content_models.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../l10n/l10n.dart';
 import '../../../navigation/app_routes.dart';
-import '../../../navigation/home_based_navigation.dart';
 import '../../../shared/widgets/widgets.dart';
 
 /// S06c Umrah completion: reached from the last step's "Finish Umrah"
@@ -65,8 +64,8 @@ class UmrahCompleteScreen extends StatelessWidget {
         const SizedBox(height: AppSpacing.lg),
         AppButton(
           key: const ValueKey('complete-back'),
-          label: l10n.backToGuides,
-          onPressed: () => context.goViaHome(AppRoutes.guides),
+          label: l10n.guidedBackHome,
+          onPressed: () => context.go(AppRoutes.home),
         ),
       ],
     );

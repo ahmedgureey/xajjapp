@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
 import 'package:xajjapp/app.dart';
 import 'package:xajjapp/bootstrap.dart';
 import 'package:xajjapp/core/content/content_repository.dart';
@@ -7,7 +8,6 @@ import 'package:xajjapp/core/content/content_types.dart';
 import 'package:xajjapp/core/state/app_scope.dart';
 import 'package:xajjapp/core/storage/preferences_store.dart';
 import 'package:xajjapp/navigation/app_routes.dart';
-import 'package:xajjapp/shared/widgets/widgets.dart';
 
 import '../helpers/test_app.dart';
 
@@ -39,27 +39,32 @@ Future<void> _pumpProd(WidgetTester tester, String location) async {
 }
 
 void main() {
-  testWidgets('P20-01 Tools hub shows no placeholder and every link works', (
-    tester,
-  ) async {
-    await pumpApp(tester, initialLocation: AppRoutes.tools);
-    expect(_key('screen-S18'), findsOneWidget);
-    expect(find.byType(PendingNotice), findsNothing);
-    const Map<String, String> links = {
-      'tools-tawaf': 'screen-S19c',
-      'tools-sai': 'screen-S20c',
-      'tools-checklist': 'screen-S21',
-      'tools-progress': 'screen-S22',
-    };
-    for (final MapEntry<String, String> e in links.entries) {
-      await tester.tap(_key(e.key));
-      await tester.pumpAndSettle();
-      expect(_key(e.value), findsOneWidget, reason: e.key);
-      await tester.tap(find.byTooltip('Dib u noqo'));
-      await tester.pumpAndSettle();
-      expect(_key('screen-S18'), findsOneWidget);
-    }
-  });
+  testWidgets(
+    'P20-01 the removed hubs lead to Home, their screens still open',
+    (tester) async {
+      await pumpApp(tester, initialLocation: AppRoutes.home);
+      final GoRouter router = GoRouter.of(tester.element(_key('screen-S04')));
+      const Map<String, String> screens = {
+        AppRoutes.tools: 'screen-S04',
+        AppRoutes.guides: 'screen-S04',
+        AppRoutes.tawafCounter: 'screen-S19c',
+        AppRoutes.saiCounter: 'screen-S20c',
+        AppRoutes.checklist: 'screen-S21',
+        AppRoutes.progress: 'screen-S22',
+      };
+      for (final MapEntry<String, String> e in screens.entries) {
+        router.go(e.key);
+        await tester.pumpAndSettle();
+        expect(_key(e.value), findsOneWidget, reason: e.key);
+        // Opened directly, a screen still has a way back to Home.
+        if (e.value != 'screen-S04') {
+          await tester.tap(find.byTooltip('Dib u noqo'));
+          await tester.pumpAndSettle();
+          expect(_key('screen-S04'), findsOneWidget, reason: e.key);
+        }
+      }
+    },
+  );
 
   testWidgets(
     'P20-02 production: an empty dua category shows no sample cards',

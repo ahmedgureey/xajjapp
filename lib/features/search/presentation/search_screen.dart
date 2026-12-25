@@ -77,7 +77,6 @@ class _SearchScreenState extends State<SearchScreen> {
     const String h = SearchCategory.hajj;
     const String u = SearchCategory.umrah;
     return [
-      page(l10n.modeLearning, AppRoutes.guides, {h, u}),
       page(l10n.umrahGuideTitle, AppRoutes.umrah, {u}),
       page(l10n.hajjGuideTitle, AppRoutes.hajj, {h}),
       for (final String t in AppRoutes.hajjTypes)
@@ -92,7 +91,6 @@ class _SearchScreenState extends State<SearchScreen> {
         page(l10n.duaCategory(c), AppRoutes.duaCategory(c), {
           SearchCategory.duas,
         }),
-      page(l10n.screenTools, AppRoutes.tools, {}),
       page(l10n.screenTawafCounter, AppRoutes.tawafCounter, {}),
       page(l10n.screenSaiCounter, AppRoutes.saiCounter, {}),
       page(l10n.screenDhikrCounter, AppRoutes.dhikrCounter, {

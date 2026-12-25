@@ -308,12 +308,6 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get modeLearning => 'تَعْلِيمَاتٌ إِضَافِيَّةٌ';
-
-  @override
-  String get modeLearningHint => 'تَابِعِ الْقِرَاءَةَ مِنْ حَيْثُ تَوَقَّفْتَ';
-
-  @override
   String get modeGuided => 'وَضْعُ الْأَدَاءِ';
 
   @override
@@ -322,8 +316,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String pageHeroBody(String page) {
     String _temp0 = intl.Intl.selectLogic(page, {
-      'tools':
-          'عَدَّادَاتٌ وَأَدَوَاتٌ تُعِينُكَ أَثْنَاءَ أَدَاءِ الْمَنَاسِكِ.',
       'audience': 'إِرْشَادَاتٌ لِلرِّجَالِ وَالنِّسَاءِ، وَمَحْظُورَاتُ الْإِحْرَامِ وَالْفِدْيَةُ.',
       'men': 'مَا يَخُصُّ الرِّجَالَ.',
       'women': 'مَا يَخُصُّ النِّسَاءَ.',
@@ -703,9 +695,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get umrahCompleteDoubt =>
       'إِنْ شَكَكْتَ فِي خُطْوَةٍ أَوْ تَرَكْتَهَا أَوْ وَقَعَ مِنْكَ خَطَأٌ فَاسْأَلْ عَالِمًا مُؤَهَّلًا. وَتَجِدُ هُنَا إِرْشَادَاتِ الْأَخْطَاءِ وَالْحَالَاتِ الْخَاصَّةِ.';
-
-  @override
-  String get backToGuides => 'الْعَوْدَةُ إِلَى الْأَدِلَّةِ';
 
   @override
   String get illustrationEnlarge => 'اضْغَطْ لِتَكْبِيرِ الرَّسْمِ';

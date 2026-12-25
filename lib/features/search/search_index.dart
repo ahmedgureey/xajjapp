@@ -267,14 +267,18 @@ class SearchIndex {
 
     for (final GuidanceSection section in GuidanceSection.values) {
       for (final GuidanceTopic t in c.topicsOf(section)) {
+        // Merged into another topic: found through that one.
+        if (c.topic(t.id)?.id != t.id) continue;
+        final List<GuidanceTopic> merged = c.topicsMergedInto(t.id);
         out.add(
           SearchDoc(
             key: t.bookmarkKey,
             kind: SearchKind.topic,
             categories: {
-              section == GuidanceSection.special
-                  ? SearchCategory.special
-                  : SearchCategory.rulings,
+              for (final GuidanceTopic x in [t, ...merged])
+                x.section == GuidanceSection.special
+                    ? SearchCategory.special
+                    : SearchCategory.rulings,
             },
             title: t.title,
             route: AppRoutes.topic(t.id),
@@ -291,6 +295,11 @@ class SearchIndex {
               for (final GuidanceDetail d in t.details) SearchField(d.text),
               for (final RulingPosition p in t.positions) SearchField(p.note),
               for (final LocalizedText w in t.warnings) SearchField(w),
+              for (final GuidanceTopic m in merged) ...[
+                SearchField(m.title),
+                SearchField(m.summary),
+                for (final LocalizedText w in m.warnings) SearchField(w),
+              ],
             ],
           ),
         );
